@@ -17,7 +17,7 @@ export function Education() {
           <div className="bd-callout bd-callout-info">
             <h4>Best Education</h4>
             <p>
-              Innovative educational tools and outreach activities have the
+              
               ability to establish a two-way dialogue with new communities by
               discussing public values and the science behind synthetic biology.
               How have you developed new opportunities to include more people in
