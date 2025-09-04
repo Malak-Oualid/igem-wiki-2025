@@ -1,6 +1,11 @@
 import { Inspirations, InspirationLink } from "../components/Inspirations";
+import React, { useEffect, useRef } from "react";
+import mapboxgl from "mapbox-gl";
+import "../../styles/hp.css";
 
 export function HumanPractices() {
+  const mapContainerRef = useRef<HTMLDivElement>(null);
+  const mapRef = useRef<mapboxgl.Map | null>(null);
   const links: InspirationLink[] = [
     { year: 2024, teamName: "JU-Krakow", pageName: "human-practices" },
     { year: 2024, teamName: "EPFL", pageName: "human-practices" },
@@ -10,10 +15,76 @@ export function HumanPractices() {
     { year: 2024, teamName: "Stanford", pageName: "human-practices" },
   ];
 
+  useEffect(() => {
+    mapboxgl.accessToken = import.meta.env.VITE_MAPBOX_ACCESS_TOKEN;
+
+    if (!mapboxgl.accessToken) {
+      console.error(
+        "Mapbox access token is missing! Please add VITE_MAPBOX_ACCESS_TOKEN to your .env file"
+      );
+      return;
+    }
+
+    if (mapContainerRef.current) {
+      mapRef.current = new mapboxgl.Map({
+        container: mapContainerRef.current,
+        center: [-74.5, 40],
+        zoom: 9,
+      });
+    }
+
+    return () => {
+      if (mapRef.current) {
+        mapRef.current.remove();
+      }
+    };
+  }, []);
+
   return (
-    <>
+    <div className="container"> {/* Single container for everything */}
+      {/* Description Box */}
+      <div className="row">
+        <div className="col-12">
+          <div className="desc-container mb-5">
+            <div className="desc-text">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam, quis nostrud exercitation ullamco laboris
+              nisi ut aliquip ex ea commodo consequat.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Navigation Tips Section */}
+      <div className="row">
+        <div className="col-12">
+          <div className="navigation-tips mb-5">
+            <div className="navigation-header">
+              <h3>Navigation Tips</h3>
+              <span className="dropdown-arrow">▼</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* World Map Section */}
+      <div className="row">
+        <div className="col-12">
+          <div
+            style={{ height: "400px", width: "100%" }}
+            ref={mapContainerRef}
+            className="map-container mb-4"
+          />
+          <div>
+            
+          </div>
+        </div>
+      </div>
+
+      {/* Callout Sections */}
       <div className="row mt-4">
-        <div className="col">
+        <div className="col-12">
           <div className="bd-callout bd-callout-info">
             <h4>Silver Medal Criterion #2</h4>
             <p>
@@ -54,6 +125,7 @@ export function HumanPractices() {
         </div>
       </div>
 
+      {/* Overview Section */}
       <div className="row mt-4">
         <div className="col-lg-8">
           <h2>Overview</h2>
@@ -106,6 +178,6 @@ export function HumanPractices() {
         </div>
         <Inspirations inspirationLinkList={links} />
       </div>
-    </>
+    </div>
   );
 }
