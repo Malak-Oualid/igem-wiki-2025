@@ -31,13 +31,13 @@ const App = () => {
       {/* Header and PageContent */}
       <Routes>
         {Object.entries(pathMapping).map(
-          ([path, { title, lead, component: Component }]) => (
+          ([path, { title, component: Component }]) => (
             <Route
               key={path}
               path={path}
               element={
                 <>
-                  <Header title={title || ""} lead={lead || ""} />
+                  <Header title={title || ""}  />
                   <div className="container">
                     <Component />
                   </div>
@@ -52,7 +52,6 @@ const App = () => {
             <>
               <Header
                 title="Not Found"
-                lead="The requested URL was not found on this server."
               />
               <NotFound />
             </>

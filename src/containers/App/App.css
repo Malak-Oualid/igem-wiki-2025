@@ -1,6 +1,109 @@
+@import 'mapbox-gl/dist/mapbox-gl.css';
+
+/* Global page styling */
+html, body {
+  background-color: #FEFDF5 !important;
+}
+
 body {
   padding-top: 56px;
+  background-color: #FEFDF5; 
 }
+
+/* Ensure main content containers have correct background, but not footer */
+main .container, 
+main .container-fluid,
+.page-wrapper .container,
+.page-wrapper .container-fluid {
+  background-color: #FEFDF5;
+}
+
+.human-practices-heading {
+  color: #374D82;
+  -webkit-text-stroke-width: 3px; 
+  -webkit-text-stroke-color: #FEFDF5;
+  font-family: Onest, sans-serif;
+  font-size: 160px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  margin: 40px 0 0 100px;
+  text-align: left;
+  display: flex;
+  position: relative;
+  justify-content: center;
+  z-index: 3;
+}
+
+.heading-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 200px; 
+  margin: 0 auto;
+  max-width: 1200px;
+
+}
+
+header {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+header .container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+}
+
+.bubble-decoration-img {
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  top: 50%;
+  right: 150px;
+  transform: translateY(-50%);
+  z-index: 1;                  
+  object-fit: cover; 
+  
+  /* Make it look like a bubble */
+  border-radius: 50%; /* Make it perfectly round */
+  opacity: 0.8; /* Make it slightly transparent */
+  filter: blur(1px); /* Add slight blur for softer look */
+  box-shadow: 
+    0 10px 30px rgba(0, 0, 0, 0.1),
+    inset 0 10px 20px rgba(255, 255, 255, 0.3); /* Add bubble-like shadow */
+  
+  /* Optional: Add a subtle gradient overlay */
+  background: 
+    radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.4) 0%, transparent 50%),
+    radial-gradient(circle at 70% 70%, rgba(255, 255, 255, 0.2) 0%, transparent 50%);
+  background-blend-mode: overlay;
+}
+
+@media (max-width: 768px) {
+  .bubble-decoration-img {
+    width: 200px;
+    height: 200px;
+    right: -75px;
+  }
+  
+}
+
+@media (max-width: 480px) {
+  .bubble-decoration-img {
+    width: 150px;
+    height: 150px;
+    right: -50px;
+  }
+}
+
 
 .left-aligned {
   margin-left: auto;

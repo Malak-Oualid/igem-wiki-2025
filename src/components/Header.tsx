@@ -1,16 +1,34 @@
 interface HeaderProps {
   title: string;
-  lead: string;
 }
 
-export function Header({ title, lead }: HeaderProps) {
+export function Header({ title}: HeaderProps) {
+  // Map titles to bubble images
+  const getBubbleImage = (pageTitle: string): string | null => {
+    const bubbleMap: Record<string, string> = {
+      "Human Practices": "/mcgill/temp.webp",
+    };
+    
+    return bubbleMap[pageTitle] || null;
+  };
+
+  const bubbleImage = getBubbleImage(title);
+
   return (
-    <header className="bg-hero py-5 mb-5">
+    <header className="py-5 mb-5" style={{ backgroundColor: '#FEFDF5' }}>
       <div className="container h-100">
         <div className="row h-100 align-items-center">
           <div className="col-lg-12">
-            <h1 className="display-4 text-white mt-5 mb-2">{title}</h1>
-            <p className="lead mb-5 text-white-50">{lead}</p>
+            <div className="heading-container">
+              <h1 className="human-practices-heading mt-5 mb-2">{title}</h1>
+              {bubbleImage && (
+                <img 
+                  src={bubbleImage}
+                  alt="decorative bubble" 
+                  className="bubble-decoration-img"
+                />
+              )}
+            </div>
           </div>
         </div>
       </div>
