@@ -1,9 +1,21 @@
 @import 'mapbox-gl/dist/mapbox-gl.css';
 
+/* Global page styling */
+html, body {
+  background-color: #FEFDF5 !important;
+}
 
 body {
   padding-top: 56px;
   background-color: #FEFDF5; 
+}
+
+/* Ensure main content containers have correct background, but not footer */
+main .container, 
+main .container-fluid,
+.page-wrapper .container,
+.page-wrapper .container-fluid {
+  background-color: #FEFDF5;
 }
 
 .human-practices-heading {
@@ -16,7 +28,10 @@ body {
   font-weight: 600;
   line-height: normal;
   margin: 40px 0 0 100px;
+  text-align: left;
+  display: flex;
   position: relative;
+  justify-content: center;
   z-index: 3;
 }
 
@@ -27,9 +42,25 @@ body {
   align-items: center;
   width: 100%;
   min-height: 200px; 
+  margin: 0 auto;
+  max-width: 1200px;
+
 }
 
+header {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 
+header .container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+}
 
 .bubble-decoration-img {
   position: absolute;
