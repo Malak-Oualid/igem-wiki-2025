@@ -1,5 +1,4 @@
-import { Inspirations, InspirationLink } from "../components/Inspirations";
-import React, { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 import "../../styles/hp.css";
 
@@ -76,14 +75,7 @@ export function HumanPractices() {
     };
   }, [mapStats.length, mapImages.length]);
 
-  const links: InspirationLink[] = [
-    { year: 2024, teamName: "JU-Krakow", pageName: "human-practices" },
-    { year: 2024, teamName: "EPFL", pageName: "human-practices" },
-    { year: 2024, teamName: "Freiburg", pageName: "human-practices" },
-    { year: 2024, teamName: "Marburg", pageName: "human-practices" },
-    { year: 2024, teamName: "CJUH-JLU-China", pageName: "human-practices" },
-    { year: 2024, teamName: "Stanford", pageName: "human-practices" },
-  ];
+
 
   return (
     <div className="page-wrapper">
