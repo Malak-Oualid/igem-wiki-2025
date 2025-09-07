@@ -1,7 +1,5 @@
 import { useEffect, useRef, useState } from "react";
 
-import "../../styles/hp.css";
-
 export function HumanPractices() {
   const [isNavigationOpen, setIsNavigationOpen] = useState(false);
   const [currentMapIndex, setCurrentMapIndex] = useState(0);
