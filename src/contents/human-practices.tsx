@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from "react";
+import { DropdownSection } from "../components/DropdownSection";
+import { DescriptionBox } from "../components/DescriptionBox";
 
 export function HumanPractices() {
-  const [isNavigationOpen, setIsNavigationOpen] = useState(false);
   const [currentMapIndex, setCurrentMapIndex] = useState(0);
   const [currentStatsIndex, setCurrentStatsIndex] = useState(0);
   const mapSectionRef = useRef<HTMLDivElement>(null);
@@ -81,58 +82,25 @@ export function HumanPractices() {
         {" "}
         {/* Single container for everything */}
       {/* Description Box */}
-      <div className="row" id="overview-section">
-        <div className="col-12">
-          <div className="desc-container mb-5">
-            <div className="desc-text">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
-              enim ad minim veniam, quis nostrud exercitation ullamco laboris
-              nisi ut aliquip ex ea commodo consequat.
-            </div>
-          </div>
-        </div>
-      </div>
+      <DescriptionBox id="overview-section">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+        eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+        enim ad minim veniam, quis nostrud exercitation ullamco laboris
+        nisi ut aliquip ex ea commodo consequat.
+      </DescriptionBox>
       {/* Navigation Tips Section */}
       <div className="row">
         <div className="col-12">
-          <div className="navigation-dropdown mb-5">
-            <div
-              className="navigation-header"
-              onClick={() => setIsNavigationOpen(!isNavigationOpen)}
-            >
-              <h3>Navigation Tips</h3>
-              <svg
-                className={`dropdown-arrow ${isNavigationOpen ? "open" : ""}`}
-                width="30"
-                height="19"
-                viewBox="0 0 36 25"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path
-                  d="M20.7734 23.3972C19.3724 25.2172 16.6276 25.2172 15.2266 23.3972L1.5532 5.63498C-0.218487 3.33349 1.42219 0 4.32662 0L31.6734 0C34.5778 0 36.2185 3.33349 34.4468 5.63498L20.7734 23.3972Z"
-                  fill="#FEFDF5"
-                />
-              </svg>
-            </div>
-
-            {/* Expandable Content */}
-            <div
-              className={`navigation-content ${isNavigationOpen ? "expanded" : ""}`}
-            >
-              <div className="navigation-text">
-                <p>
-                  <a href="#" className="navigation-link">
-                    Duis aute irure dolor in reprehenderit in voluptate velit,
-                    esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-                    occaecat cupidatat non proident, sunt in culpa qui officia
-                    deserunt mollit anim id est laborum.
-                  </a>
-                </p>
-              </div>
-            </div>
-          </div>
+          <DropdownSection title="Navigation Tips">
+            <p>
+              <a href="#" className="navigation-link">
+                Duis aute irure dolor in reprehenderit in voluptate velit,
+                esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
+                occaecat cupidatat non proident, sunt in culpa qui officia
+                deserunt mollit anim id est laborum.
+              </a>
+            </p>
+          </DropdownSection>
         </div>
       </div>
       {/* World Map Section */}

@@ -72,12 +72,14 @@ export function Navbar() {
         {!isScrolled && (
           <Container>
             <BootstrapNavbar.Brand className="navbar-brand-custom" style={{ marginLeft: '-50px' }}>
-              <img 
-                src="/mcgill/logo.png"
-                alt="Team Logo"
-                className="navbar-logo"
-                style={{ height: '60px', width: 'auto' }}
-              />
+              <Link to="/">
+                <img 
+                  src="/mcgill/logo.png"
+                  alt="Team Logo"
+                  className="navbar-logo"
+                  style={{ height: '60px', width: 'auto' }}
+                />
+              </Link>
             </BootstrapNavbar.Brand>
             <BootstrapNavbar.Toggle aria-controls="basic-navbar-nav" />
             <BootstrapNavbar.Collapse id="basic-navbar-nav">
