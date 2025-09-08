@@ -7,6 +7,7 @@ import { Navbar } from "../../components/Navbar";
 import { Header } from "../../components/Header";
 import { NotFound } from "../../components/NotFound";
 import { Footer } from "../../components/Footer";
+import { ScrollToTop } from "../../components/ScrollToTop";
 
 const App = () => {
   const pathMapping = getPathMapping();
@@ -62,6 +63,9 @@ const App = () => {
       {/* Footer */}
       {/* MUST mention license AND have a link to team wiki's repository on gitlab.igem.org */}
       <Footer />
+      
+      {/* Scroll to Top Button */}
+      <ScrollToTop />
     </>
   );
 };

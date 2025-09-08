@@ -496,3 +496,28 @@ footer a:hover {
 .subfoot {
   color: #374D82 !important;
 }
+
+/* Scroll to Top Button */
+.scroll-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 1000;
+  background: transparent;
+  color: #374D82;
+  border: none;
+  border-radius: 0;
+  width: auto;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 8px;
+}
+
+.scroll-to-top:hover {
+  color: #F29807;
+  transform: translateY(-2px);
+}
