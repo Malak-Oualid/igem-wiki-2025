@@ -448,13 +448,46 @@ header .container {
 }
 
 /* footer */
+footer {
+  background: linear-gradient(180deg, rgba(153, 119, 64, 0.00) 0%, rgba(91, 140, 231, 0.12) 61.73%);
+  color: #374D82;
+}
+
+footer * {
+  color: #374D82 !important;
+}
+
 footer a {
-  color: white;
+  color: #374D82 !important;
   font-weight: bold;
   text-decoration: none;
 }
 
 footer a:hover {
-  color: white;
+  color: #6E0C16 !important;
   text-decoration: underline;
+}
+
+.footer-address p {
+  margin-bottom: 0.25rem;
+  font-size: 0.9rem;
+  color: #374D82 !important;
+}
+
+.social-icons a {
+  color: #6E0C16 !important;
+  transition: color 0.3s ease;
+  text-decoration: none;
+}
+
+.social-icons a:hover {
+  color: #F29807 !important;
+}
+
+.social-icons i {
+  font-size: 1.5rem;
+}
+
+.subfoot {
+  color: #374D82 !important;
 }

@@ -44,24 +44,51 @@ export function Footer() {
   };
 
   return (
-    <footer className="pt-5 pb-5 footer py-5 mt-5 bg-dark text-white">
+    <footer className="pt-5 pb-5 footer py-5 mt-5">
       <div className="container">
-        <div className="row text-center">
-          <div className="col-12">
-            <h4 className="mb-3">Connect with Us</h4>
-            <div className="social-icons mb-4">
+        {/* Main footer content */}
+        <div className="row align-items-start mb-4">
+          {/* Left side - Logo and address */}
+          <div className="col-md-8">
+            <div className="d-flex align-items-center mb-3">
+              <img 
+                src="/mcgill/igemlogo.png" 
+                alt="iGEM Logo" 
+                style={{ height: '40px' }}
+              />
+            </div>
+            <div className="footer-address">
+              <p className="mb-1">845 Sherbrooke St W, Montreal, Quebec, Canada</p>
+              <p className="mb-0">
+                <i className="fas fa-envelope me-2"></i>
+                <a href="mailto:igem@mcgilleus.ca">igem@mcgilleus.ca</a>
+              </p>
+            </div>
+          </div>
+          
+          {/* Right side - Social media icons */}
+          <div className="col-md-4 text-end">
+            <div className="social-icons">
               <a href="#" className="me-3">
-                <i className="fab fa-facebook"></i>
+                <i className="fab fa-youtube"></i>
+              </a>
+              <a href="#" className="me-3">
+                <i className="fab fa-spotify"></i>
+              </a>
+              <a href="#" className="me-3">
+                <i className="fab fa-linkedin"></i>
               </a>
               <a href="#" className="me-3">
                 <i className="fab fa-instagram"></i>
               </a>
               <a href="#">
-                <i className="fas fa-envelope"></i>
+                <i className="fas fa-globe"></i>
               </a>
             </div>
           </div>
         </div>
+        
+        {/* Sponsors slider */}
         <div className="row">
           <div className="col-12">
             <div className="slider-container">
@@ -86,15 +113,14 @@ export function Footer() {
             </div>
           </div>
         </div>
-        <hr />
+        
+        {/* Copyright and repository info */}
         <div className="row mt-4">
           <div className="col">
-            <p className="mb-0">
-
+            <p className="mb-0 text-center">
               <small className="subfoot">
-                © 2024 - Content on this site is licensed under a{" "}
+                © 2025 - Content on this site is licensed under a{" "}
                 <a
-                  
                   href="https://creativecommons.org/licenses/by/4.0/"
                   rel="license"
                 >
@@ -103,7 +129,7 @@ export function Footer() {
                 .
               </small>
             </p>
-            <p>
+            <p className="mb-0 text-center">
               <small className="subfoot">
                 The repository used to create this website is available at{" "}
                 <a href={`https://gitlab.igem.org/${teamYear}/${teamSlug}`}>

@@ -28,7 +28,7 @@ export function Navbar() {
     setShowFullMenu(false);
   };
 
-  const pages = Pages.map((item, pageIndex) => {
+  const pages = Pages.filter(item => item.name !== "Home").map((item, pageIndex) => {
     if ("folder" in item && item.folder) {
       const folderItems = item.folder.map((subpage, subpageIndex) => {
         if (subpage.path) {
@@ -69,15 +69,22 @@ export function Navbar() {
         className={`custom-navbar ${isScrolled ? 'navbar-hidden' : ''}`} 
         fixed="top"
       >
-        <Container>
-          <BootstrapNavbar.Brand className="navbar-brand-custom">
-            {import.meta.env.VITE_TEAM_NAME}
-          </BootstrapNavbar.Brand>
-          <BootstrapNavbar.Toggle aria-controls="basic-navbar-nav" />
-          <BootstrapNavbar.Collapse id="basic-navbar-nav">
-            <Nav className="navbar-nav-custom">{pages}</Nav>
-          </BootstrapNavbar.Collapse>
-        </Container>
+        {!isScrolled && (
+          <Container>
+            <BootstrapNavbar.Brand className="navbar-brand-custom" style={{ marginLeft: '-50px' }}>
+              <img 
+                src="/mcgill/logo.png"
+                alt="Team Logo"
+                className="navbar-logo"
+                style={{ height: '60px', width: 'auto' }}
+              />
+            </BootstrapNavbar.Brand>
+            <BootstrapNavbar.Toggle aria-controls="basic-navbar-nav" />
+            <BootstrapNavbar.Collapse id="basic-navbar-nav">
+              <Nav className="navbar-nav-custom">{pages}</Nav>
+            </BootstrapNavbar.Collapse>
+          </Container>
+        )}
       </BootstrapNavbar>
 
       {/* Menu Button with Image - appears when scrolled */}
@@ -108,7 +115,7 @@ export function Navbar() {
           <div className="menu-content">
             <h2>Navigation</h2>
             <div className="menu-items">
-              {Pages.map((item, pageIndex) => {
+              {Pages.filter(item => item.name !== "Home").map((item, pageIndex) => {
                 if ("folder" in item && item.folder) {
                   return (
                     <div key={`menu-page-${pageIndex}`} className="menu-section">

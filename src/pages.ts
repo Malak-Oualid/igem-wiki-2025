@@ -46,25 +46,7 @@ const Pages: (Page | Folder)[] = [
     component: Home,
     lead: "Your iGEM Journey Begins Here! We wish you a successful and rewarding season!",
   },
-  {
-    name: "Team",
-    folder: [
-      {
-        name: "Members",
-        title: "Meet Our Team",
-        path: "/team",
-        component: Members,
-        lead: "This page is dedicated to introducing the individuals who made our iGEM project possible. Here, you'll find information about our team members, instructors, and advisors.",
-      },
-      {
-        name: "Attributions",
-        title: "Attributions",
-        path: "/attributions",
-        component: Attributions,
-        lead: "Accurate attribution is essential in the iGEM Competition. It ensures that the judges can properly assess your team's contributions and recognize the support provided by external collaborators. This page is dedicated to fulfilling the Attributions requirement for judging.",
-      },
-    ],
-  },
+
   {
     name: "Project",
     folder: [
@@ -201,6 +183,25 @@ const Pages: (Page | Folder)[] = [
         path: "/sustainability",
         component: Sustainability,
         lead: "Describe how you have evaluated your project ideas against one or more of the SDGs.",
+      },
+    ],
+  },
+    {
+    name: "Team",
+    folder: [
+      {
+        name: "Members",
+        title: "Meet Our Team",
+        path: "/team",
+        component: Members,
+        lead: "This page is dedicated to introducing the individuals who made our iGEM project possible. Here, you'll find information about our team members, instructors, and advisors.",
+      },
+      {
+        name: "Attributions",
+        title: "Attributions",
+        path: "/attributions",
+        component: Attributions,
+        lead: "Accurate attribution is essential in the iGEM Competition. It ensures that the judges can properly assess your team's contributions and recognize the support provided by external collaborators. This page is dedicated to fulfilling the Attributions requirement for judging.",
       },
     ],
   },
