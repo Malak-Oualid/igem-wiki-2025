@@ -453,7 +453,7 @@ footer {
   color: #374D82;
 }
 
-footer * {
+footer *:not(.social-icons *) {
   color: #374D82 !important;
 }
 
@@ -486,6 +486,11 @@ footer a:hover {
 
 .social-icons i {
   font-size: 1.5rem;
+  color: #6E0C16 !important;
+}
+
+.social-icons i:hover {
+  color: #F29807 !important;
 }
 
 .subfoot {
