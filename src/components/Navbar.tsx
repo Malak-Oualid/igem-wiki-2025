@@ -89,8 +89,8 @@ export function Navbar() {
         )}
       </BootstrapNavbar>
 
-      {/* Menu Button with Image - appears when scrolled */}
-      {isScrolled && (
+      {/* Menu Button with Image - appears when scrolled OR when full menu is open */}
+      {(isScrolled || showFullMenu) && (
         <button 
           className="menu-button" 
           onClick={toggleFullMenu}
@@ -107,52 +107,63 @@ export function Navbar() {
       {/* Full Page Menu Overlay */}
       {showFullMenu && (
         <div className="full-page-menu">
-          <button 
-            className="close-menu-button" 
-            onClick={closeFullMenu}
-            aria-label="Close menu"
-          >
-            ×
-          </button>
+          <button className="close-menu-button" onClick={closeFullMenu}>×</button>
           <div className="menu-content">
-            <h2>Navigation</h2>
+            <Link to="/" className="central-logo" onClick={closeFullMenu}>
+              <img 
+                src="/mcgill/cohera.png"
+                alt="Team Logo"
+              />
+            </Link>
             <div className="menu-items">
-              {Pages.filter(item => item.name !== "Home").map((item, pageIndex) => {
-                if ("folder" in item && item.folder) {
-                  return (
-                    <div key={`menu-page-${pageIndex}`} className="menu-section">
-                      <h3 className="menu-section-title">{item.name}</h3>
-                      <div className="menu-subitems">
-                        {item.folder.map((subpage, subpageIndex) => {
-                          if (subpage.path) {
-                            return (
-                              <Link
-                                key={`menu-subpage-${pageIndex}-${subpageIndex}`}
-                                to={subpage.path}
-                                className="menu-link"
-                                onClick={closeFullMenu}
-                              >
-                                {subpage.name}
-                              </Link>
-                            );
-                          }
-                        })}
-                      </div>
-                    </div>
-                  );
-                } else if ("path" in item && item.path) {
-                  return (
-                    <Link 
-                      key={`menu-page-${pageIndex}`} 
-                      to={item.path} 
-                      className="menu-link main-link"
-                      onClick={closeFullMenu}
-                    >
-                      {item.name}
-                    </Link>
-                  );
-                }
-              })}
+              {/* Project Bubble */}
+              <Link 
+                to="/description" 
+                className="menu-bubble bubble-project"
+                onClick={closeFullMenu}
+              >
+                <span className="menu-bubble-text">Project</span>
+              </Link>
+      
+              {/* Human Practices Bubble */}
+              <Link 
+                to="/human-practices" 
+                className="menu-bubble bubble-human-practices"
+                onClick={closeFullMenu}
+              >
+                <span className="menu-bubble-text">Human<br/>Practices</span>
+              </Link>
+      
+              {/* Wet Lab Bubble */}
+              <Link 
+                to="/experiments" 
+                className="menu-bubble bubble-wet-lab"
+                onClick={closeFullMenu}
+              >
+                <span className="menu-bubble-text">Wet Lab</span>
+              </Link>
+      
+              {/* Dry Lab Bubble */}
+              <Link 
+                to="/model" 
+                className="menu-bubble bubble-dry-lab"
+                onClick={closeFullMenu}
+              >
+                <span className="menu-bubble-text">Dry Lab</span>
+              </Link>
+      
+              {/* Team Bubble */}
+              <Link 
+                to="/members" 
+                className="menu-bubble bubble-team"
+                onClick={closeFullMenu}
+              >
+                <span className="menu-bubble-text">Team</span>
+              </Link>
+      
+              {/* Small decorative bubbles */}
+              <div className="menu-bubble bubble-small"></div>
+              <div className="menu-bubble bubble-small-2"></div>
             </div>
           </div>
         </div>
