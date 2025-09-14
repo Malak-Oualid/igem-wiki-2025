@@ -1,92 +1,143 @@
-import { Inspirations, InspirationLink } from "../components/Inspirations";
+import { DescriptionBox } from "../components/DescriptionBox";
+import { DropdownSection } from "../components/DropdownSection";
+import { PageNavigation } from "../components/PageNavigation";
 
 export function Description() {
-  const links: InspirationLink[] = [
-    { year: 2024, teamName: "Heidelberg", pageName: "description" },
-    { year: 2024, teamName: "Marburg", pageName: "description" },
-    { year: 2024, teamName: "EPFL", pageName: "description" },
-    { year: 2024, teamName: "JU-Krakow", pageName: "description" },
-    { year: 2024, teamName: "UToronto", pageName: "description" },
-    { year: 2023, teamName: "Estonia-TUIT", pageName: "description" },
+  // Define the navigation structure
+  const navigationHeadings = [
+    {
+      id: 'heading-section',
+      title: 'Heading 1',
+      subHeadings: [
+        { id: 'subheading-1-section', title: 'Subheading' },
+        { id: 'subheading-2-section', title: 'Subheading 2' }
+      ]
+    },
+    {
+      id: 'heading2-section',
+      title: 'Heading 2',
+      subHeadings: [
+        { id: 'heading2-subheading-section', title: 'Subheading' },
+        { id: 'heading2-subheading2-section', title: 'Subheading 2' }
+      ]
+    }
   ];
+
+  // Style objects
+  const styles = {
+    headingContainer: {
+      marginTop: '40px',
+      marginBottom: '30px'
+    },
+    heading: {
+      color: '#121212',
+      margin: 0,
+      fontSize: '2.5rem',
+      fontWeight: 'bold' as const
+    },
+    separator: {
+      backgroundColor: '#374D82',
+      height: '4px',
+      width: '100%',
+      marginBottom: '30px'
+    },
+    paragraph: {
+      marginBottom: '20px'
+    },
+    highlight: {
+      backgroundColor: '#8BB6E8',
+      padding: '2px 4px'
+    },
+    highlightOrange: {
+      backgroundColor: '#F4A261',
+      padding: '2px 4px'
+    }
+  };
 
   return (
     <>
-      <div className="row mt-4">
-        <div className="col">
-          <div className="bd-callout bd-callout-info">
-            <h4>Bronze Medal Criterion #1: Wiki</h4>
-            <p>Describe how and why you chose your iGEM project.</p>
-            <hr />
+      <div className="row">
+        {/* Sidebar Navigation */}
+        <PageNavigation headings={navigationHeadings} />
+
+        {/* Main Content */}
+        <div className="col-lg-9">
+          {/* Initial Description Box */}
+          <DescriptionBox>
             <p>
-              Visit the{" "}
-              <a href="https://competition.igem.org/judging/medals">
-                Medals page
-              </a>{" "}
-              for more information.
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+              tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+              veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+              commodo consequat.
             </p>
+          </DescriptionBox>
+
+          {/* Heading Section */}
+          <div id="heading-section" style={styles.headingContainer}>
+            <h2 style={styles.heading}>
+              Heading
+            </h2>
           </div>
-        </div>
-      </div>
-
-      <div className="row mt-4">
-        <div className="col-lg-8">
-          <h2>What Should this Page Contain?</h2>
-          <hr />
-          <ul>
-            <li>
-              Explain the problem your project addresses and its potential
-              impact.
-            </li>
-            <li>
-              Provide a clear and concise summary of your project's goals and
-              objectives.
-            </li>
-            <li>
-              Detail the specific reasons why your team chose this project.
-            </li>
-            <li>
-              Explain the inspiration behind your project, including any prior
-              research or real-world problems that motivated your team.
-            </li>
-            <li>
-              Use illustrations, diagrams, and other visual aids to enhance
-              understanding.
-            </li>
-            <li>
-              Include relevant scientific background, technical details, and
-              experimental approaches.
-            </li>
-          </ul>
-        </div>
-        <Inspirations inspirationLinkList={links} />
-      </div>
-
-      <div className="row mt-4">
-        <div className="col-lg-8">
-          <h2>Tips for Success</h2>
-          <hr />
-          <ul>
-            <li>
-              While providing detailed information, strive for clarity and
-              conciseness.
-            </li>
-            <li>Use summaries and subheadings to organize your content.</li>
-            <li>Utilize visuals to enhance understanding and engagement.</li>
-            <li>Document your research process and sources thoroughly.</li>
-          </ul>
-        </div>
-        <div className="col-lg-4">
-          <h2>References</h2>
-          <hr />
-          <p>
-            Cite all relevant research papers, scientific articles, and other
-            sources that informed your project.
+          <div style={styles.separator}></div>
+          
+          <p style={styles.paragraph}>
+            Lorem ipsum <span style={styles.highlight}>dolor sit</span> amet, consectetur adipiscing elit, sed do
+            eiusmod tempor <span style={styles.highlightOrange}>incididunt</span> ut labore et dolore magna aliqua. Ut
+            enim ad minim veniam, quis nostrud exercitation ullamco laboris
+            nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
+            reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+            pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
+            culpa qui officia deserunt mollit anim id est laborum.
           </p>
-          <p>
-            Create a dedicated "References" section at the end of the page, and
-            use a consistent citation style.
-          </p>
+
+          {/* Subheading 1 using DropdownSection */}
+          <DropdownSection title="Subheading">
+            <div id="subheading-1-section">
+              <p>
+                Content for the first subheading goes here. This demonstrates
+                the dropdown structure that matches the layout shown
+                in the image.
+              </p>
+            </div>
+          </DropdownSection>
+
+          {/* Subheading 2 using DropdownSection */}
+          <DropdownSection title="Subheading 2">
+            <div id="subheading-2-section">
+              <p>
+                Content for the second subheading goes here with additional
+                information and explanations in the dropdown section.
+              </p>
+            </div>
+          </DropdownSection>
+
+          {/* Heading 2 Section */}
+          <div id="heading2-section" style={styles.headingContainer}>
+            <h2 style={styles.heading}>
+              Heading 2
+            </h2>
+          </div>
+          <div style={styles.separator}></div>
+
+          {/* Heading 2 - Subheading 1 using DropdownSection */}
+          <DropdownSection title="Subheading">
+            <div id="heading2-subheading-section">
+              <p>
+                Content for the first subheading under Heading 2. This shows
+                how nested content can be organized with the dropdown component.
+              </p>
+            </div>
+          </DropdownSection>
+
+          {/* Heading 2 - Subheading 2 using DropdownSection */}
+          <DropdownSection title="Subheading 2">
+            <div id="heading2-subheading2-section">
+              <p>
+                Final subheading content with detailed explanations and
+                comprehensive information in the dropdown section.
+              </p>
+            </div>
+          </DropdownSection>
         </div>
       </div>
     </>
