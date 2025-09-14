@@ -9,6 +9,7 @@ import Pages from "../pages.ts";
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [showFullMenu, setShowFullMenu] = useState(false);
+  const [hoveredSection, setHoveredSection] = useState<string | null>(null);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -26,6 +27,23 @@ export function Navbar() {
 
   const closeFullMenu = () => {
     setShowFullMenu(false);
+    setHoveredSection(null);
+  };
+
+  const handleBubbleHover = (sectionName: string) => {
+    setHoveredSection(sectionName);
+  };
+
+  const handleCentralLeave = () => {
+    setHoveredSection(null);
+  };
+
+  const getSectionItems = (sectionName: string) => {
+    const section = Pages.find(page => page.name === sectionName);
+    if (section && "folder" in section && section.folder) {
+      return section.folder;
+    }
+    return [];
   };
 
   const pages = Pages.filter(item => item.name !== "Home").map((item, pageIndex) => {
@@ -109,18 +127,38 @@ export function Navbar() {
         <div className="full-page-menu">
           <button className="close-menu-button" onClick={closeFullMenu}>×</button>
           <div className="menu-content">
-            <Link to="/" className="central-logo" onClick={closeFullMenu}>
-              <img 
-                src="/mcgill/cohera.png"
-                alt="Team Logo"
-              />
-            </Link>
+            <div className="central-content" onMouseLeave={handleCentralLeave}>
+              {hoveredSection ? (
+                <div className="section-navigation">
+                  <div className="section-items">
+                    {getSectionItems(hoveredSection).map((item, index) => (
+                      <Link 
+                        key={index}
+                        to={item.path || '#'} 
+                        className="section-item"
+                        onClick={closeFullMenu}
+                      >
+                        {item.name}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              ) : (
+                <Link to="/" className="central-logo" onClick={closeFullMenu}>
+                  <img 
+                    src="/mcgill/cohera.png"
+                    alt="Team Logo"
+                  />
+                </Link>
+              )}
+            </div>
             <div className="menu-items">
               {/* Project Bubble */}
               <Link 
                 to="/description" 
                 className="menu-bubble bubble-project"
                 onClick={closeFullMenu}
+                onMouseEnter={() => handleBubbleHover("Project")}
               >
                 <span className="menu-bubble-text">Project</span>
               </Link>
@@ -130,6 +168,7 @@ export function Navbar() {
                 to="/human-practices" 
                 className="menu-bubble bubble-human-practices"
                 onClick={closeFullMenu}
+                onMouseEnter={() => handleBubbleHover("Human Practices")}
               >
                 <span className="menu-bubble-text">Human<br/>Practices</span>
               </Link>
@@ -139,6 +178,7 @@ export function Navbar() {
                 to="/experiments" 
                 className="menu-bubble bubble-wet-lab"
                 onClick={closeFullMenu}
+                onMouseEnter={() => handleBubbleHover("Wet Lab")}
               >
                 <span className="menu-bubble-text">Wet Lab</span>
               </Link>
@@ -148,6 +188,7 @@ export function Navbar() {
                 to="/model" 
                 className="menu-bubble bubble-dry-lab"
                 onClick={closeFullMenu}
+                onMouseEnter={() => handleBubbleHover("Dry Lab")}
               >
                 <span className="menu-bubble-text">Dry Lab</span>
               </Link>
@@ -157,6 +198,7 @@ export function Navbar() {
                 to="/members" 
                 className="menu-bubble bubble-team"
                 onClick={closeFullMenu}
+                onMouseEnter={() => handleBubbleHover("Team")}
               >
                 <span className="menu-bubble-text">Team</span>
               </Link>
