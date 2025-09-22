@@ -1,10 +1,14 @@
 import { useEffect, useRef, useState } from "react";
 import { DropdownSection } from "../components/DropdownSection";
 import { DescriptionBox } from "../components/DescriptionBox";
+import { SectionHeader } from "../components/SectionHeader";
+import { TimelineSection } from "../components/TimelineSection";
 
 export function HumanPractices() {
   const [currentMapIndex, setCurrentMapIndex] = useState(0);
   const [currentStatsIndex, setCurrentStatsIndex] = useState(0);
+  const [imageFading, setImageFading] = useState(false);
+  const [statsFading, setStatsFading] = useState(false);
   const mapSectionRef = useRef<HTMLDivElement>(null);
 
   const mapImages = ["/mcgill/hp-map.jpg", "/mcgill/mcgill.png"];
@@ -16,63 +20,30 @@ export function HumanPractices() {
     { number: "500+", text: "surveys completed" },
   ];
 
+  // Only change stats/text on scroll (not image)
   useEffect(() => {
-    let timeoutId: NodeJS.Timeout;
+    const mapDiv = mapSectionRef.current?.querySelector('.world-map-section');
+    if (!mapDiv) return;
 
-    const handleScroll = () => {
-      clearTimeout(timeoutId);
-      timeoutId = setTimeout(() => {
-        const scrollY = window.scrollY;
-
-        // Stats change more frequently than images
-        const statsChangePoints = [0, 400, 800, 1200]; // Stats change every 400px
-        const imageChangePoints = [0, 1000]; // Images change every 1000px
-
-        // Calculate stats index
-        let statsIndex = 0;
-        for (let i = 0; i < statsChangePoints.length; i++) {
-          if (scrollY >= statsChangePoints[i]) {
-            statsIndex = i;
-          }
+    const handleWheel = (e: Event) => {
+      const wheelEvent = e as WheelEvent;
+      wheelEvent.preventDefault();
+      setStatsFading(true);
+      setTimeout(() => {
+        setStatsFading(false);
+        if (wheelEvent.deltaY > 0) {
+          setCurrentStatsIndex((prevIdx) => Math.min(prevIdx + 1, mapStats.length - 1));
+        } else if (wheelEvent.deltaY < 0) {
+          setCurrentStatsIndex((prevIdx) => Math.max(prevIdx - 1, 0));
         }
-
-        // Calculate image index (separate from stats)
-        let imageIndex = 0;
-        for (let i = 0; i < imageChangePoints.length; i++) {
-          if (scrollY >= imageChangePoints[i]) {
-            imageIndex = i;
-          }
-        }
-
-        // Cap at available indices
-        statsIndex = Math.min(statsIndex, mapStats.length - 1);
-        imageIndex = Math.min(imageIndex, mapImages.length - 1);
-
-        setCurrentMapIndex(imageIndex);
-        setCurrentStatsIndex(statsIndex);
-
-        // Debug info - you can remove this later
-        console.log(
-          "Scroll Y:",
-          scrollY,
-          "Stats index:",
-          statsIndex,
-          "Image index:",
-          imageIndex
-        );
-      }, 50);
+      }, 150);
     };
 
-    window.addEventListener("scroll", handleScroll, { passive: true });
-
-    // Initial call
-    handleScroll();
-
+    mapDiv.addEventListener('wheel', handleWheel, { passive: false });
     return () => {
-      window.removeEventListener("scroll", handleScroll);
-      clearTimeout(timeoutId);
+      mapDiv.removeEventListener('wheel', handleWheel);
     };
-  }, [mapStats.length, mapImages.length]);
+  }, [mapStats.length]);
 
 
 
@@ -107,18 +78,36 @@ export function HumanPractices() {
       <div className="row mb-5" ref={mapSectionRef}>
         <div className="col-12">
           <div className="world-map-section">
-            <div className="map-image-container">
+            <div
+              className="map-image-container"
+              onMouseEnter={() => {
+                setImageFading(true);
+                setTimeout(() => {
+                  setImageFading(false);
+                  setCurrentMapIndex(1 % mapImages.length);
+                }, 150);
+              }}
+              onMouseLeave={() => {
+                setImageFading(true);
+                setTimeout(() => {
+                  setImageFading(false);
+                  setCurrentMapIndex(0);
+                }, 150);
+              }}
+            >
               <img
                 src={mapImages[currentMapIndex]}
                 alt="World Map"
-                className="world-map-image scroll-changing"
+                className={`world-map-image scroll-changing${imageFading ? ' fading' : ''}`}
               />
             </div>
-            <div className="map-stats-below">
+            <div className={`map-stats-below${statsFading ? ' fading' : ''}`}>
               <div className="map-numbers">
                 {mapStats[currentStatsIndex].number}
               </div>
-              <div className="map-text">{mapStats[currentStatsIndex].text}</div>
+              <div className="map-text">
+                {mapStats[currentStatsIndex].text}
+              </div>
               <div className="stats-indicators">
                 {mapStats.map((_, index) => (
                   <div
@@ -137,11 +126,7 @@ export function HumanPractices() {
           <div className="row mt-5">
             <div className="col-12">
               <div className="applications-section">
-                <div className="applications-header">
-                  <div className="header-line"></div>
-                  <h2 className="applications-title">Applications</h2>
-                  <div className="header-line"></div>
-                </div>
+                <SectionHeader title="Applications" color="#121212" />
 
                 <div className="applications-content">
                   <div className="application-circle">
@@ -211,6 +196,9 @@ export function HumanPractices() {
           </div>
         </div>
       </div>
+      {/* Timeline Section */}
+       <SectionHeader title="Timeline" color="#121212" />
+      <TimelineSection />
     </div>
     </div>
   );
