@@ -46,92 +46,23 @@ const TimelineEgg: React.FC<{
   description: string;
 }> = ({ color, name, description }) => {
   return (
-    <div
-      style={{
-        display: "flex",
-        flexDirection: "column",
-        alignItems: "center",
-        position: "relative",
-        zIndex: 2,
-      }}
-    >
+    <div className="timeline-egg">
       {/* Bubble (oval) */}
-      <div
-        className="timeline-bubble"
-        style={{
-          borderColor: color,
-          background: color + "20",
-          borderWidth: "0.25em",
-          borderStyle: "solid",
-          borderRadius: "50%",
-          width: "25vw",
-          height: "16vw",
-          boxShadow: "0 0.3em 1.5em 0 rgba(80,0,80,0.10)",
-          display: "flex",
-          flexDirection: "row",
-          alignItems: "center",
-          justifyContent: "flex-start",
-          gap: "1.5em",
-          padding: "0.5em 2em 0.5em 0.5em",
-          position: "relative",
-          marginBottom: "4em",
-        }}
-      >
-        <div
-          className="timeline-bubble-image"
-          style={{
-            width: "7em",
-            height: "7em",
-            borderRadius: "50%",
-            background: "#fff",
-            border: "0.15em solid #eee",
-            marginRight: "1em",
-            flexShrink: 0,
-          }}
-        />
+      <div className="timeline-bubble" style={{ borderColor: color, background: color + "20" }}>
+        <div className="timeline-bubble-image" />
 
-        <div
-          className="timeline-bubble-content"
-          style={{
-            flex: 1,
-            display: "flex",
-            flexDirection: "column",
-            justifyContent: "center",
-            alignItems: "flex-start",
-            gap: "0.5em",
-          }}
-        >
-          <div
-            className="timeline-bubble-name"
-            style={{ fontWeight: 700, fontSize: "1.5em", marginBottom: 0 }}
-          >
+        <div className="timeline-bubble-content">
+          <div className="timeline-bubble-name">
             {name}
           </div>
-          <div
-            className="timeline-bubble-description"
-            style={{ fontSize: "1.2em", color: "#222", marginBottom: 0 }}
-          >
+          <div className="timeline-bubble-description">
             {description}
           </div>
           <button
             className="timeline-bubble-more"
             style={{
-              borderRadius: "0.5em",
-              border: "1px solid #755A5A",
-              padding: "0.3em 1em",
-              background: "#f5f5f5",
-              fontWeight: 400,
-              fontSize: "1.1em",
-              cursor: "pointer",
-              transition: "background 0.2s, color 0.2s",
-              outline: "none",
-              marginTop: "-0.5em",
-              boxShadow: "0 0.08em 0.15em 0 rgba(0,0,0,0.04)",
-              color: "#755A5A",
-              fontFamily: "Onest",
-              fontStyle: "normal",
-              lineHeight: "normal",
-              alignSelf: "flex-start",
+              borderColor: color,
+              color: color,
             }}
             onMouseOver={(e) => {
               (e.currentTarget as HTMLButtonElement).style.background = color;
