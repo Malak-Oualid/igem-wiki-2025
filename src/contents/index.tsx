@@ -23,3 +23,7 @@ export * from "./human-practices.tsx";
 export * from "./education.tsx";
 export * from "./inclusivity.tsx";
 export * from "./sustainability.tsx";
+// Human Practices Applications
+export * from "./natural-rubber-manufacturing.tsx";
+export * from "./colorectal-cancer-therapeutic.tsx";
+export * from "./wastewater-treatment.tsx";

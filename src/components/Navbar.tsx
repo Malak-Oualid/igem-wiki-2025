@@ -46,7 +46,7 @@ export function Navbar() {
     return [];
   };
 
-  const pages = Pages.filter(item => item.name !== "Home").map((item, pageIndex) => {
+  const pages = Pages.filter(item => item.name !== "Home" && item.name !== undefined).map((item, pageIndex) => {
     if ("folder" in item && item.folder) {
       const folderItems = item.folder.map((subpage, subpageIndex) => {
         if (subpage.path) {

@@ -457,6 +457,17 @@
   transform: translateX(-50%);
 }
 
+.application-subtitle {
+ color: #374D82;
+text-align: center;
+font-family: Onest;
+font-size: 32px;
+font-style: normal;
+font-weight: 600;
+line-height: normal;
+
+}
+
 .header-line {
   flex: 1;
   max-width: calc(50vw - 250px);

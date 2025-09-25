@@ -13,6 +13,9 @@ import {
   Inclusivity,
   Model,
   Plant,
+  NaturalRubberManufacturing,
+  ColorectalCancerTherapeutic,
+  WastewaterTreatment,
 } from "./contents";
 
 interface Base {
@@ -191,6 +194,28 @@ const Pages: (Page | Folder)[] = [
         lead: "Document the various collaborations and partnerships established throughout the project development process.",
       },
     ],
+  },
+  // Hidden individual pages (accessible via URL but not in navbar)
+  {
+    name: undefined, // No name means it won't appear in navbar
+    title: "Natural Rubber Manufacturing",
+    path: "/natural-rubber-manufacturing",
+    component: NaturalRubberManufacturing,
+    lead: "Explore our innovative approach to natural rubber manufacturing and its applications.",
+  },
+  {
+    name: undefined, // No name means it won't appear in navbar
+    title: "Colorectal Cancer Therapeutic",
+    path: "/colorectal-cancer-therapeutic",
+    component: ColorectalCancerTherapeutic,
+    lead: "Learn about our therapeutic approach to treating colorectal cancer.",
+  },
+  {
+    name: undefined, // No name means it won't appear in navbar
+    title: "Wastewater Treatment", 
+    path: "/wastewater-treatment",
+    component: WastewaterTreatment,
+    lead: "Discover our sustainable solutions for wastewater treatment.",
   },
 ];
 

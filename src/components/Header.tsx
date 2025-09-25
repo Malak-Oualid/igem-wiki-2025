@@ -3,6 +3,18 @@ interface HeaderProps {
 }
 
 export function Header({ title}: HeaderProps) {
+  // List of pages that shouldn't show the header
+  const noHeaderPages = [
+    "Natural Rubber Manufacturing",
+    "Colorectal Cancer Therapeutic", 
+    "Wastewater Treatment"
+  ];
+
+  // Don't render header for special application pages
+  if (noHeaderPages.includes(title)) {
+    return null;
+  }
+
   // Map titles to bubble images
   const getBubbleImage = (pageTitle: string): string | null => {
     const bubbleMap: Record<string, string> = {

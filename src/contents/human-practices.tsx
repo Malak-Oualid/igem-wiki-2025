@@ -128,66 +128,73 @@ export function HumanPractices() {
               <div className="applications-section">
                 <SectionHeader title="Applications" color="#121212" />
 
-                <div className="applications-content">
-                  <div className="application-circle">
-                    <img
-                      src="/mcgill/mcgill.png"
-                      alt="Application 1"
-                      className="application-image"
-                    />
-                    <div className="hover-overlay">
-                      <button
-                        className="hover-button"
-                        onClick={() => {
-                          const element = document.getElementById(
-                            "silver-medal-section"
-                          );
-                          element?.scrollIntoView({ behavior: "smooth" });
-                        }}
-                      >
-                       Read More
-                      </button>
+                <div className="applications-content" style={{ display: 'flex', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'nowrap', gap: '20px' }}>
+                  <div style={{ display: 'flex', flexDirection: "column", alignItems: 'center', flex: '1 1 0', minWidth: '0' }}>
+                    <div className="application-circle">
+                      <img
+                        src="/mcgill/mcgill.png"
+                        alt="Application 1"
+                        className="application-image"
+                      />
+                      <div className="hover-overlay">
+                        <button
+                          className="hover-button"
+                          onClick={() => {
+                            window.location.href = "/mcgill/natural-rubber-manufacturing";
+                          }}
+                        >
+                         Read More
+                        </button>
+                      </div>
+                    </div>
+                    <div className="application-subtitle" style={{ width: '100%', textAlign: 'center', wordWrap: 'break-word', overflowWrap: 'break-word' }}>
+                      Natural Rubber Manufacturing
                     </div>
                   </div>
 
-                  <div className="application-circle">
-                    <img
-                      src="/mcgill/mcgill.png"
-                      alt="Application 2"
-                      className="application-image"
-                    />
-                    <div className="hover-overlay">
-                      <button
-                        className="hover-button"
-                        onClick={() => {
-                          const element = document.getElementById(
-                            "best-practices-section"
-                          );
-                          element?.scrollIntoView({ behavior: "smooth" });
-                        }}
-                      >
-                        Read More
-                      </button>
+                  <div style={{ display: 'flex', flexDirection: "column", alignItems: 'center', flex: '1 1 0', minWidth: '0' }}>
+                    <div className="application-circle">
+                      <img
+                        src="/mcgill/mcgill.png"
+                        alt="Application 2"
+                        className="application-image"
+                      />
+                      <div className="hover-overlay">
+                        <button
+                          className="hover-button"
+                          onClick={() => {
+                            window.location.href = "/mcgill/colorectal-cancer-therapeutic";
+                          }}
+                        >
+                          Read More
+                        </button>
+                      </div>
+                    </div>
+                    <div className="application-subtitle" style={{ width: '100%', textAlign: 'center', wordWrap: 'break-word', overflowWrap: 'break-word' }}>
+                      Colorectal Cancer Therapeutic
                     </div>
                   </div>
 
-                  <div className="application-circle">
-                    <img
-                      src="/mcgill/mcgill.png"
-                      alt="Application 3"
-                      className="application-image"
-                    />
-                    <div className="hover-overlay">
-                      <button
-                        className="hover-button"
-                        onClick={() => {
-                          const element =
-                            document.getElementById("overview-section");
-                          element?.scrollIntoView({ behavior: "smooth" });
-                        }}
-                      >
-                       Read More
-                      </button>
+                  <div style={{ display: 'flex', flexDirection: "column", alignItems: 'center', flex: '1 1 0', minWidth: '0' }}>
+                    <div className="application-circle">
+                      <img
+                        src="/mcgill/mcgill.png"
+                        alt="Application 3"
+                        className="application-image"
+                      />
+                      <div className="hover-overlay">
+                        <button
+                          className="hover-button"
+                          onClick={() => {
+                            window.location.href = "/mcgill/wastewater-treatment";
+                          }}
+                        >
+                         Read More
+                        </button>
+                      </div>
+                    </div>
+                    <div className="application-subtitle" style={{ width: '100%', textAlign: 'center', wordWrap: 'break-word', overflowWrap: 'break-word' }}>
+                      Wastewater Treatment
                     </div>
                   </div>
                 </div>
