@@ -1,10 +1,8 @@
 import { PageNavigation, DescriptionBox, DropdownSection } from "../components";
-import { useState } from "react";
+
 
 export function NaturalRubberManufacturing() {
-  const [selectedSection, setSelectedSection] = useState<string | null>(null);
-  const [hoveredSection, setHoveredSection] = useState<string | null>(null);
-  const [hoveredStar, setHoveredStar] = useState<boolean>(false);
+
   const navigationHeadings = [
     {
       id: "heading-section",
