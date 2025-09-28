@@ -6,9 +6,16 @@ export function Header({ title }: HeaderProps) {
   // List of pages that shouldn't show the header
   const noHeaderPages = [
     "Natural Rubber Manufacturing",
+<<<<<<< HEAD
     "Colorectal Cancer Therapeutic",
     "Wastewater Treatment",
     "Engineering",
+=======
+    "Colorectal Cancer Therapeutic", 
+    "Wastewater Treatment",
+    "Home"
+
+>>>>>>> origin/main
   ];
 
   // Don't render header for special application pages

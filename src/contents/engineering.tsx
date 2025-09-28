@@ -71,9 +71,15 @@ export function Engineering() {
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
               enim ad minim veniam, quis nostrud exercitation ullamco laboris
-              nisi ut aliquip ex ea commodo consequat.
+              nisi ut aliquip ex ea commodo consequat. merge tests
             </p>
           </DescriptionBox>
+
+          {/* Heading Section */}
+          <div id="heading-section" style={styles.headingContainer}>
+            <h2 style={styles.heading}>hello</h2>
+          </div>
+          <div style={styles.separator}></div>
 
           <p style={styles.paragraph}>
             Lorem ipsum <span style={styles.highlight}>dolor sit</span> amet,
