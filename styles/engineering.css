@@ -1,50 +1,84 @@
+/* =====================================
+📱 Common Responsive Breakpoints
+=====================================
+
+Small phones:    max-width: 480px
+Phones:          max-width: 768px
+Tablets:         max-width: 1024px
+Small laptops:   max-width: 1280px
+Large desktops:  max-width: 1440px */
+
+.engineering-container {
+  font-size: 62.5%;
+}
+
 /* 
 ===========================
 HERO WRAPPER  START
 ===========================
 */
 .engineering-hero-wrapper {
-  position: relative;
-  background: #fefdf5;
-  padding: 3rem 1rem 2rem 1rem;
-  min-height: 30rem;
   display: flex;
-  align-items: flex-start;
+  justify-content: start;
+  align-items: center;
+  height: 100vh;
+  padding: 2em;
+  margin-top: 4em;
+  margin-left: 6em;
+
+  /* Font:  */
+  /* font-family: Onest; */
+}
+.engineering-title-box {
+  position: relative; /* makes this the anchor */
 }
 
 .engineering-hero-title {
-  font-size: 3rem;
+  font-size: 16em;
   color: #29457a;
   font-weight: 700;
   margin: 0;
   z-index: 2;
 }
 
-.engineering-gear-blue {
+.blue-cog-svg {
   position: absolute;
-  top: 1.5rem;
-  right: 7rem;
-  width: 80px;
+  width: 18.6em; /*Change to clamp for responsiveness */
+  height: auto;
+  top: -90%; /* stick to top-right corner of title */
+  right: -7%; /* nudge out from text edge */
+  z-index: 1;
+
+  animation: spin 6s linear infinite;
+}
+
+.orange-cog-svg {
+  position: absolute;
+  width: 14.5em; /* Change to clamp for responsiveness   */
+  height: auto;
+  top: 0; /* stick to bottom-left corner of title */
+  right: -20%; /* nudge out from text edge */
+  z-index: 1;
+
+  animation: spin 6s linear infinite;
+}
+
+.orange-ellipse-svg {
+  position: absolute;
+  width: 10.7em; /* Change to clamp for responsiveness   */
+  height: auto;
+  top: -80%; /* stick to bottom-left corner of title */
+  right: -28%; /* nudge out from text edge */
   z-index: 1;
 }
 
-.engineering-gear-orange {
-  position: absolute;
-  top: 3.5rem;
-  right: 3rem;
-  width: 60px;
-  z-index: 1;
-}
-
-.engineering-hero-circle {
-  position: absolute;
-  top: 1.2rem;
-  right: 2rem;
-  width: 50px;
-  height: 50px;
-  background: radial-gradient(circle, #ffb347 0%, #ff9900 100%);
-  border-radius: 50%;
-  z-index: 1;
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 /* 
@@ -52,7 +86,3 @@ HERO WRAPPER  START
 HERO WRAPPER  END
 ===========================
 */
-
-.engineering-container {
-  font-size: 62.5%; /* 1rem = 10px */
-}
