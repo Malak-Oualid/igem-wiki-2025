@@ -37,7 +37,7 @@ class Page implements Base {
 
 const Pages: (Page | Folder)[] = [
   {
-    name: "Home",
+    name: undefined,
     title: "Home",
     path: "/",
     component: Home,
@@ -148,7 +148,7 @@ const Pages: (Page | Folder)[] = [
     folder: [
       {
         name: "Integrated HP",
-        title: "Integrated Human Practices",
+        title: "Human Practices",
         path: "/human-practices",
         component: HumanPractices,
         lead: "Demonstrate how you have integrated the considerations, insights and feedback you have received throughout your project into the design, execution and/or orientation of your project.",
