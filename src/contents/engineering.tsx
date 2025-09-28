@@ -65,14 +65,14 @@ export function Engineering() {
           {/* Initial Description Box */}
           <DescriptionBox>
             <p>
-              merge
+              merge tests
             </p>
           </DescriptionBox>
 
           {/* Heading Section */}
           <div id="heading-section" style={styles.headingContainer}>
             <h2 style={styles.heading}>
-              Heading
+              hello 
             </h2>
           </div>
           <div style={styles.separator}></div>
