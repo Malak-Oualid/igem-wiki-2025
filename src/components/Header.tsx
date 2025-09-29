@@ -7,7 +7,9 @@ export function Header({ title}: HeaderProps) {
   const noHeaderPages = [
     "Natural Rubber Manufacturing",
     "Colorectal Cancer Therapeutic", 
-    "Wastewater Treatment"
+    "Wastewater Treatment",
+    "Home"
+
   ];
 
   // Don't render header for special application pages
