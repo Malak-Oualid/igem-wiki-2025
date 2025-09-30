@@ -11,10 +11,17 @@
   }
 }
 /* Animated SVG lines for bubble nav */
+
 .bubble-nav-home-line-animate {
   stroke-dasharray: 1000;
   stroke-dashoffset: 1000;
-  animation: drawLine 2.5s ease forwards;
+  animation: drawLineBubbleNav 3.5s cubic-bezier(.4,0,.2,1) forwards;
+}
+
+@keyframes drawLineBubbleNav {
+  to {
+    stroke-dashoffset: 0;
+  }
 }
 
 @keyframes drawLine {
@@ -90,6 +97,27 @@
   animation: floatBubbleHome 4.5s ease-in-out infinite;
 }
 
+.bubble-nav-home-bubble > div {
+  display: flex !important;
+  flex-direction: column;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100%;
+  height: 100%;
+  gap: 0.5em;
+}
+
+.bubble-nav-home-bubble img {
+  width: 96px !important;
+  height: 96px !important;
+  display: block;
+  margin: 0 auto 0 auto !important;
+  padding: 0 !important;
+  box-sizing: content-box;
+  object-fit: contain !important;
+  aspect-ratio: 1/1 !important;
+}
+
 @keyframes floatBubbleHome {
   0% {
     transform: translateY(0) scale(1);
@@ -125,13 +153,19 @@
   animation-delay: 4.2s;
 }
 .bubble-nav-home-bubble:hover {
-  transform: scale(1.15) translateY(-8px);
+  transform: scale(1.10) translateY(-6px);
   box-shadow:
-    0 20px 45px rgba(0, 0, 0, 0.2),
-    inset 0 4px 15px rgba(255, 255, 255, 0.8);
-  text-decoration: none !important;
-  z-index: 3;
+    0 10px 24px rgba(255, 193, 92, 0.18),
+    0 8px 24px rgba(0, 0, 0, 0.15);
+  filter: brightness(1.07) saturate(1.08);
+  outline: 2px solid #ffe06666;
+  outline-offset: 2px;
+  z-index: 4;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 }
+
+/* Animate lines on bubble hover */
+
 
 .bubble-nav-orange,
 .bubble-nav-orange-main {

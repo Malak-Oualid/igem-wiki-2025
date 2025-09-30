@@ -10,7 +10,7 @@ export function Home() {
   return (
     <div
       style={{
-        width: "100%",
+        width: "100vw",
         height: "100vh",
         overflowY: "auto",
         overflowX: "hidden",
@@ -18,7 +18,7 @@ export function Home() {
         scrollBehavior: "smooth",
         marginLeft: "calc(-50vw + 50%)",
         marginRight: "calc(-50vw + 50%)",
-        width: "100vw",
+      
         scrollbarWidth: "none", // Firefox
         msOverflowStyle: "none", // IE/Edge
       }}
@@ -49,16 +49,16 @@ export function Home() {
 function HomeHero() {
   const [showTagline, setShowTagline] = useState(false);
   const [showMultiText, setShowMultiText] = useState(false);
-  
+
   useEffect(() => {
-    if (window.scrollY > 60) setShowTagline(true);
-    if (window.scrollY > 300) setShowMultiText(true);
-    const onScroll = () => {
-      if (window.scrollY > 60) setShowTagline(true);
-      if (window.scrollY > 300) setShowMultiText(true);
+    // Show tagline after short delay on mount
+    const taglineTimeout = setTimeout(() => setShowTagline(true), 300);
+    // Show rest of content after tagline appears
+    const multiTimeout = setTimeout(() => setShowMultiText(true), 1100);
+    return () => {
+      clearTimeout(taglineTimeout);
+      clearTimeout(multiTimeout);
     };
-    window.addEventListener("scroll", onScroll);
-    return () => window.removeEventListener("scroll", onScroll);
   }, []);
   
   return (

@@ -1,21 +1,30 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
+
 
 export const NatureEngineeringSection: React.FC = () => {
   const [isVisible, setIsVisible] = useState(false);
   const [hoveredImage, setHoveredImage] = useState<number | null>(null);
+  const sectionRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    // Force animation to trigger
-    const timer = setTimeout(() => {
-      console.log("NatureEngineeringSection: Triggering animation");
-      setIsVisible(true);
-    }, 100);
-
-    return () => clearTimeout(timer);
+    const node = sectionRef.current;
+    if (!node) return;
+    const observer = new window.IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.2 }
+    );
+    observer.observe(node);
+    return () => observer.disconnect();
   }, []);
 
   return (
     <div
+      ref={sectionRef}
       style={{
         width: "100vw",
         background: "#25457a",

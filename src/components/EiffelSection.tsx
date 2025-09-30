@@ -130,16 +130,14 @@ export const EiffelSection: React.FC = () => {
             fontSize: 32,
             fontWeight: 700,
             textAlign: "right",
-            marginTop: "2em",
+            marginTop: "1em",
             maxWidth: 900,
             ...(showText1 ? fadeInStyle : { opacity: 0 }),
           }}
         >
           ...and flexibility to change and adapt.
         </p>
-        <span style={{ marginTop: 48, color: "#888", fontSize: 20 }}>
-          Scroll to continue
-        </span>
+       
   </section>
   <section
         id="eiffel-section-2"

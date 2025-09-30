@@ -22,15 +22,15 @@ export const CellsBecomeBricksSection: React.FC = () => {
       ref={sectionRef}
       style={{
         width: "100vw",
-        height: "100vh",
+  height: "auto",
         display: "flex",
         flexDirection: "column",
         alignItems: "center",
-        justifyContent: "center",
-        position: "relative",
-        padding: "2em 0",
-        overflow: "hidden",
-        background: "#FEFDF5",
+  justifyContent: "flex-start",
+  position: "relative",
+  paddingTop: "2em",
+  overflow: "visible",
+  background: "#FEFDF5",
       }}
     >
       {/* Decorative icons/arrows with fly/zoom animation */}
@@ -64,13 +64,13 @@ export const CellsBecomeBricksSection: React.FC = () => {
           color: "#111",
           fontFamily: "Onest, Arial, sans-serif",
           fontWeight: 600,
-          fontSize: 24,
+          fontSize: 48,
           textAlign: "center",
           lineHeight: 1.3,
-          maxWidth: 600,
+        width: "100%",
           position: "relative",
           zIndex: 10,
-          marginTop: "2em",
+          marginTop: 0,
         }}
       >
         With Cohera, entire <b>cells become bricks</b>,<br />

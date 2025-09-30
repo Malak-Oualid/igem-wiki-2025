@@ -1,11 +1,31 @@
-import React from "react";
+import React, { useRef, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import "../styles/bubbleNavHome.css";
 
-export const BubbleNavHome: React.FC = () => (
-  <div className="bubble-nav-home-bg">
-    <div className="bubble-nav-home-title">Learn more about Cohera:</div>
-    <div className="bubble-nav-home-network">
+export const BubbleNavHome: React.FC = () => {
+  const [linesVisible, setLinesVisible] = useState(false);
+  const sectionRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const node = sectionRef.current;
+    if (!node) return;
+    const observer = new window.IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setLinesVisible(true);
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.2 }
+    );
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, []);
+
+  return (
+    <div className="bubble-nav-home-bg" ref={sectionRef}>
+      <div className="bubble-nav-home-title">Learn more about Cohera:</div>
+      <div className="bubble-nav-home-network">
       {/* Results */}
       <Link to="/results" className="bubble-nav-home-bubble bubble-nav-orange" style={{ left: "10%", top: "12%", width: 170, height: 170, background: 'none', padding: 0 }}>
         <svg width="170" height="170" viewBox="0 0 170 170" fill="none" xmlns="http://www.w3.org/2000/svg" style={{position:'absolute',inset:0,width:'100%',height:'100%',zIndex:0}}>
@@ -18,7 +38,7 @@ export const BubbleNavHome: React.FC = () => (
           </defs>
         </svg>
         <div style={{position:'relative',zIndex:1,display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center'}}>
-            <img src="/mcgill/results.png" alt="Results" style={{width:80,height:80,marginBottom:8,marginLeft:8}} />
+            <img src="/mcgill/results.png" alt="Results" style={{width:80,height:80}} />
           <span className="bubble-nav-home-label" style={{fontSize:'1rem'}}>Results</span>
         </div>
       </Link>
@@ -119,28 +139,29 @@ export const BubbleNavHome: React.FC = () => (
         </div>
       </Link>
       {/* SVG lines connecting bubbles */}
-      <svg className="bubble-nav-home-lines" width="100%" height="100%" style={{ position: "absolute", left: 0, top: 0, pointerEvents: "none" }}>
+  <svg className="bubble-nav-home-lines" width="100%" height="100%" style={{ position: "absolute", left: 0, top: 0, pointerEvents: "none" }}>
   {/* Results to Project Description */}
-  <line className="bubble-nav-home-line-animate" x1="19%" y1="18%" x2="36%" y2="36%" stroke="#b3c6f7" strokeWidth="4" opacity="1" />
+  <line className={linesVisible ? "bubble-nav-home-line-animate" : ""} x1="19%" y1="18%" x2="36%" y2="36%" stroke="#b3c6f7" strokeWidth="4" opacity="1" />
   {/* Project Description to Human Practices */}
-  <line className="bubble-nav-home-line-animate" x1="36%" y1="36%" x2="13%" y2="65%" stroke="#b3c6f7" strokeWidth="4" opacity="1" />
+  <line className={linesVisible ? "bubble-nav-home-line-animate" : ""} x1="36%" y1="36%" x2="13%" y2="65%" stroke="#b3c6f7" strokeWidth="4" opacity="1" />
   {/* Project Description to Applications (moved right) */}
-  <line className="bubble-nav-home-line-animate" x1="36%" y1="36%" x2="54%" y2="68%" stroke="#b3c6f7" strokeWidth="4" opacity="1" />
+  <line className={linesVisible ? "bubble-nav-home-line-animate" : ""} x1="36%" y1="36%" x2="54%" y2="68%" stroke="#b3c6f7" strokeWidth="4" opacity="1" />
   {/* Project Description to Inclusivity */}
-  <line className="bubble-nav-home-line-animate" x1="36%" y1="36%" x2="62%" y2="22%" stroke="#b3c6f7" strokeWidth="4" opacity="1" />
+  <line className={linesVisible ? "bubble-nav-home-line-animate" : ""} x1="36%" y1="36%" x2="62%" y2="22%" stroke="#b3c6f7" strokeWidth="4" opacity="1" />
   {/* Inclusivity to Parts (moved right) */}
-  <line className="bubble-nav-home-line-animate" x1="62%" y1="22%" x2="85%" y2="28%" stroke="#b3c6f7" strokeWidth="4" opacity="1" />
+  <line className={linesVisible ? "bubble-nav-home-line-animate" : ""} x1="62%" y1="22%" x2="85%" y2="28%" stroke="#b3c6f7" strokeWidth="4" opacity="1" />
   {/* Inclusivity to Engineering */}
-  <line className="bubble-nav-home-line-animate" x1="62%" y1="22%" x2="74%" y2="62%" stroke="#b3c6f7" strokeWidth="4" opacity="1" />
+  <line className={linesVisible ? "bubble-nav-home-line-animate" : ""} x1="62%" y1="22%" x2="74%" y2="62%" stroke="#b3c6f7" strokeWidth="4" opacity="1" />
   {/* Applications to Engineering */}
-  <line className="bubble-nav-home-line-animate" x1="54%" y1="68%" x2="74%" y2="62%" stroke="#b3c6f7" strokeWidth="4" opacity="1" />
+  <line className={linesVisible ? "bubble-nav-home-line-animate" : ""} x1="54%" y1="68%" x2="74%" y2="62%" stroke="#b3c6f7" strokeWidth="4" opacity="1" />
   {/* Engineering to Parts */}
-  <line className="bubble-nav-home-line-animate" x1="74%" y1="62%" x2="85%" y2="28%" stroke="#b3c6f7" strokeWidth="4" opacity="1" />
+  <line className={linesVisible ? "bubble-nav-home-line-animate" : ""} x1="74%" y1="62%" x2="85%" y2="28%" stroke="#b3c6f7" strokeWidth="4" opacity="1" />
   {/* Applications to Human Practices */}
-  <line className="bubble-nav-home-line-animate" x1="59%" y1="75%" x2="13%" y2="75%" stroke="#b3c6f7" strokeWidth="4" opacity="1" />
+  <line className={linesVisible ? "bubble-nav-home-line-animate" : ""} x1="59%" y1="75%" x2="13%" y2="75%" stroke="#b3c6f7" strokeWidth="4" opacity="1" />
   {/* Results to Human Practices */}
-  <line className="bubble-nav-home-line-animate" x1="20%" y1="22%" x2="18%" y2="65%" stroke="#b3c6f7" strokeWidth="4" opacity="1" />
+  <line className={linesVisible ? "bubble-nav-home-line-animate" : ""} x1="20%" y1="22%" x2="18%" y2="65%" stroke="#b3c6f7" strokeWidth="4" opacity="1" />
       </svg>
     </div>
   </div>
-);
+  );
+}
