@@ -1,89 +1,55 @@
-import { useEffect, useState, useRef } from "react";
+import { useEffect, useState } from "react";
 import { FadeInCoheraSection } from "../components/FadeInCoheraSection";
 import { AdhesionGrid } from "../components/AdhesionGrid";
 import { NatureEngineeringSection } from "../components/NatureEngineeringSection";
 import { CellsBecomeBricksSection } from "../components/CellsBecomeBricksSection";
+import { BubbleNavHome } from "../components/BubbleNavHome";
+import { EiffelSection } from "../components/EiffelSection";
 
 export function Home() {
-  return <HomeHero />;
+  return (
+    <div
+      style={{
+        width: "100%",
+        height: "100vh",
+        overflowY: "auto",
+        overflowX: "hidden",
+        scrollSnapType: "y mandatory",
+        scrollBehavior: "smooth",
+        marginLeft: "calc(-50vw + 50%)",
+        marginRight: "calc(-50vw + 50%)",
+        width: "100vw",
+        scrollbarWidth: "none", // Firefox
+        msOverflowStyle: "none", // IE/Edge
+      }}
+      className="hide-scrollbar"
+    >
+      <section style={{ scrollSnapAlign: "start", minHeight: "100vh", width: "100vw", background: "#FEFDF5", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", position: "relative" }}>
+        <HomeHero />
+      </section>
+      <EiffelSection />
+      <section style={{ scrollSnapAlign: "start", minHeight: "100vh", width: "100vw", background: "#FEFDF5", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center" }}>
+        <FadeInCoheraSection />
+      </section>
+      <section style={{ scrollSnapAlign: "start", minHeight: "100vh", width: "100vw", background: "#FEFDF5", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center" }}>
+        <AdhesionGrid />
+      </section>
+      <section style={{ scrollSnapAlign: "start", minHeight: "100vh", width: "100vw", background: "#FEFDF5", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center" }}>
+        <NatureEngineeringSection />
+      </section>
+      <section style={{ scrollSnapAlign: "start", minHeight: "100vh", width: "100vw", background: "#FEFDF5", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center" }}>
+        <CellsBecomeBricksSection />
+      </section>
+      <section style={{ scrollSnapAlign: "start", minHeight: "100vh", width: "100vw", background: "#FEFDF5", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center" }}>
+        <BubbleNavHome />
+      </section>
+    </div>
+  );
 }
-
 function HomeHero() {
-  // Video refs for both eiffel videos
-  const eifellRef = useRef<HTMLVideoElement | null>(null);
-  const eifell2Ref = useRef<HTMLVideoElement | null>(null);
-  const eifellSectionRef = useRef<HTMLDivElement | null>(null);
-  const [showEiffelText, setShowEiffelText] = useState(false);
-  const [videoInView, setVideoInView] = useState(false);
-  
-  // Control which video plays based on text state and visibility
-  useEffect(() => {
-    const video1 = eifellRef.current;
-    const video2 = eifell2Ref.current;
-    
-    if (!videoInView) {
-      // Pause both videos when not in view
-      if (video1) video1.pause();
-      if (video2) video2.pause();
-    } else if (showEiffelText) {
-      // Play eiffel2.mov when text changes
-      if (video2) video2.play();
-      if (video1) video1.pause();
-    } else {
-      // Play eiffel.mov when original text is showing
-      if (video1) video1.play();
-      if (video2) video2.pause();
-    }
-  }, [showEiffelText, videoInView]);
-
-  // Intersection Observer for video visibility
-  useEffect(() => {
-    const section = eifellSectionRef.current;
-    if (!section) return;
-    const observer = new window.IntersectionObserver(
-      ([entry]) => {
-        setVideoInView(entry.isIntersecting);
-      },
-      { threshold: 0.3 }
-    );
-    observer.observe(section);
-    return () => observer.disconnect();
-  }, []);
-
-  // Scroll-based text change logic with optimized performance
-  useEffect(() => {
-    let ticking = false;
-    
-    const onScroll = () => {
-      if (!ticking) {
-        requestAnimationFrame(() => {
-          const section = eifellSectionRef.current;
-          if (!section || !videoInView) {
-            ticking = false;
-            return;
-          }
-          
-          const rect = section.getBoundingClientRect();
-          const windowHeight = window.innerHeight;
-          
-          // Change text when video section is more than halfway up the screen
-          if (rect.top < windowHeight * 0.3) {
-            setShowEiffelText(true);
-          } else {
-            setShowEiffelText(false);
-          }
-          ticking = false;
-        });
-        ticking = true;
-      }
-    };
-    
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, [videoInView]);
-
   const [showTagline, setShowTagline] = useState(false);
   const [showMultiText, setShowMultiText] = useState(false);
+  
   useEffect(() => {
     if (window.scrollY > 60) setShowTagline(true);
     if (window.scrollY > 300) setShowMultiText(true);
@@ -94,6 +60,7 @@ function HomeHero() {
     window.addEventListener("scroll", onScroll);
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
+  
   return (
     <div
       style={{
@@ -107,7 +74,6 @@ function HomeHero() {
         margin: "0 0 2em 0",
         background: "#FEFDF5",
         overflow: "hidden",
-        marginLeft: "calc(50% - 50vw)",
       }}
     >
       {/* Bubbles placed around the logo, never behind or on top */}
@@ -122,7 +88,6 @@ function HomeHero() {
           animation: "floatBubble 7s ease-in-out infinite",
         }}
       >
-        {/* Example SVG, replace with your provided SVG if needed */}
         <svg
           width="84"
           height="84"
@@ -260,8 +225,8 @@ function HomeHero() {
               gradientUnits="userSpaceOnUse"
               gradientTransform="translate(79.495 54.4879) rotate(52.6082) scale(76.2538)"
             >
-              <stop stop-color="#A8BDF4" />
-              <stop offset="1" stop-color="#6288E7" />
+              <stop stopColor="#A8BDF4" />
+              <stop offset="1" stopColor="#6288E7" />
             </radialGradient>
           </defs>
         </svg>
@@ -310,7 +275,6 @@ function HomeHero() {
           }}
         >
           <span style={{ color: "#416E91" }}>Engineering unexpected </span>
-          <span style={{ color: "#416E91", fontWeight: 800 }}>unexpected </span>
           <span style={{ color: "#F9A825", fontWeight: 800 }}>
             connections.
           </span>
@@ -393,10 +357,8 @@ function HomeHero() {
                 width: "100%",
                 textAlign: "center",
                 zIndex: 1,
-
                 fontFamily: "Onest",
                 fontSize: "32px",
-
                 fontWeight: 500,
               }}
             >
@@ -461,8 +423,6 @@ function HomeHero() {
                     objectFit: "cover",
                     transform: "scale(1.35)",
                     display: "block",
-               
-                   
                   }}
                 >
                   <source src="/mcgill/tcells.mp4" type="video/mp4" />
@@ -473,9 +433,7 @@ function HomeHero() {
                 style={{
                   fontFamily: "Onest",
                   fontSize: "32px",
-
                   fontWeight: 500,
-
                   display: "inline-block",
                   textAlign: "center",
                   width: "100%",
@@ -513,168 +471,7 @@ function HomeHero() {
             of a single cell.
           </div>
         </div>
-        
-        {/* Combined text and video section that matches your screenshots */}
-        <div
-          ref={eifellSectionRef}
-          style={{
-            width: "100vw",
-            minHeight: "80vh",
-            display: "flex",
-            flexDirection: "column",
-            alignItems: "center",
-            justifyContent: "center",
-            margin: "6em 0 0 0",
-            background: "#fefdf5",
-            position: "relative",
-            padding: "4em 2em",
-          }}
-        >
-          {/* First state: Triangle + original text */}
-          <div
-            style={{
-              opacity: !showEiffelText ? 1 : 0,
-              transition: "opacity 0.3s ease-out",
-              position: "absolute",
-              width: "100%",
-              height: "100%",
-              display: "flex",
-              flexDirection: "column",
-              alignItems: "center",
-              justifyContent: "center",
-              zIndex: 2,
-            }}
-          >
-            <p
-              style={{
-                color: "#000",
-                fontFamily: "Onest",
-                fontSize: "24px",
-                fontWeight: 600,
-                textAlign: "center",
-                marginBottom: "2em",
-                maxWidth: "600px",
-              }}
-            >
-              To achieve this, cells in nature require strength to retain function...
-            </p>
-            <div style={{ margin: "2em 0" }}>
-              <video
-                ref={eifellRef}
-                src="/mcgill/eiffel.mov"
-                muted
-                playsInline
-                style={{
-                  width: "200px",
-                  height: "200px",
-                  objectFit: "contain",
-                }}
-              >
-                <source src="/mcgill/eiffel.mov" type="video/quicktime" />
-                <source src="/mcgill/eiffel.mp4" type="video/mp4" />
-                Your browser does not support the video tag.
-              </video>
-            </div>
-            <p
-              style={{
-                color: "#000",
-                fontFamily: "Onest",
-                fontSize: "18px",
-                fontWeight: 400,
-                textAlign: "center",
-                marginTop: "2em",
-                maxWidth: "600px",
-              }}
-            >
-              ...and flexibility to change and adapt.
-            </p>
-          </div>
-
-          {/* Second state: Eiffel + new text */}
-          <div
-            style={{
-              opacity: showEiffelText ? 1 : 0,
-              transition: "opacity 0.3s ease-out",
-              position: "absolute",
-              width: "100%",
-              height: "100%",
-              display: "flex",
-              flexDirection: "column",
-              alignItems: "center",
-              justifyContent: "center",
-              zIndex: 2,
-            }}
-          >
-            <p
-              style={{
-                color: "#000",
-                fontFamily: "Onest",
-                fontSize: "24px",
-                fontWeight: 600,
-                textAlign: "center",
-                marginBottom: "2em",
-                maxWidth: "600px",
-              }}
-            >
-              however, current methods fall short of the standard nature sets
-            </p>
-            <div style={{ margin: "2em 0" }}>
-              <video
-                ref={eifell2Ref}
-                src="/mcgill/eiffel2.mov"
-                muted
-                playsInline
-                style={{
-                  width: "200px",
-                  height: "200px",
-                  objectFit: "contain",
-                }}
-              >
-                <source src="/mcgill/eiffel2.mov" type="video/quicktime" />
-                Your browser does not support the video tag.
-              </video>
-            </div>
-          </div>
-        </div>
       </div>
- 
-      <p
-        style={{
-          color: "#000",
-          textAlign: "center",
-          fontFamily: "Onest",
-          fontSize: "52px",
-          fontStyle: "normal",
-          fontWeight: 600,
-          lineHeight: "normal",
-          opacity: !showEiffelText ? 1 : 0,
-          transition: "opacity 0.3s ease-out",
-          marginTop: "4em",
-        }}
-      >
-        ...and flexibility to change and adapt.{" "}
-      </p>
-      <p
-        style={{
-          color: "#000",
-          textAlign: "center",
-          fontFamily: "Onest",
-          fontSize: "52px",
-          fontStyle: "normal",
-          fontWeight: 600,
-          lineHeight: "normal",
-          marginTop: "6em",
-        }}
-      >
-        Imagine a tool that could harness the full potential of cell-cell adhesion…
-      </p>
-
-  {/* Fade-in Cohera section */}
-  <FadeInCoheraSection />
-  {/* Adhesion grid section (4-square visual) */}
-  <AdhesionGrid />
-  <NatureEngineeringSection />
-  <CellsBecomeBricksSection />
     </div>
   );
 }

@@ -21,12 +21,13 @@ export const AdhesionGrid: React.FC = () => {
       ref={gridRef}
       style={{
         width: "100vw",
-        minHeight: "70vh",
+        height: "100vh",
         background: "#fefdf5",
         display: "flex",
         alignItems: "center",
         justifyContent: "center",
-        padding: "6em 0 7em 0",
+        padding: "4em 0",
+        overflow: "hidden",
       }}
     >
       <div
@@ -34,35 +35,36 @@ export const AdhesionGrid: React.FC = () => {
           display: "grid",
           gridTemplateColumns: "1fr 1fr",
           gridTemplateRows: "1fr 1fr 1fr",
-          rowGap: "7em",
-          columnGap: "6em",
-          width: "min(950px, 98vw)",
+          rowGap: "3em",
+          columnGap: "4em",
+          width: "min(1000px, 90vw)",
+          height: "min(700px, 85vh)",
           background: "#fefdf5",
         }}
       >
         {/* Top Left */}
-        <div className={`adhesion-fade-row adhesion-fade-row-1${visible ? " adhesion-fade-in" : ""}`} style={{ textAlign: "center", fontFamily: "Onest, Arial, sans-serif", fontWeight: 700, fontSize: 28, alignSelf: "center", lineHeight: 1.25 }}>
+        <div className={`adhesion-fade-row adhesion-fade-row-1${visible ? " adhesion-fade-in" : ""}`} style={{ textAlign: "center", fontFamily: "Onest, Arial, sans-serif", fontWeight: 700, fontSize: 24, alignSelf: "center", lineHeight: 1.25 }}>
           Creates bonds strong<br />enough to resist heavy<br />agitation.
         </div>
         {/* Top Right */}
         <div className={`adhesion-fade-row adhesion-fade-row-1${visible ? " adhesion-fade-in" : ""}`} style={{ display: "flex", alignItems: "center", justifyContent: "center" }}>
-          <img src="/mcgill/muscle.png" alt="muscle icon" style={{ width: 120, height: 120, opacity: 0.9 }} />
+          <img src="/mcgill/muscle.png" alt="muscle icon" style={{ width: 180, height: 180, opacity: 0.9 }} />
         </div>
         {/* Bottom Left */}
         <div className={`adhesion-fade-row adhesion-fade-row-2${visible ? " adhesion-fade-in" : ""}`} style={{ display: "flex", alignItems: "center", justifyContent: "center" }}>
-          <img src="/mcgill/refresh.png" alt="refresh icon" style={{ width: 100, height: 100, opacity: 0.9 }} />
+          <img src="/mcgill/refresh.png" alt="refresh icon" style={{ width: 150, height: 150, opacity: 0.9 }} />
         </div>
         {/* Bottom Right */}
-        <div className={`adhesion-fade-row adhesion-fade-row-2${visible ? " adhesion-fade-in" : ""}`} style={{ textAlign: "center", fontFamily: "Onest, Arial, sans-serif", fontWeight: 700, fontSize: 28, alignSelf: "center", lineHeight: 1.25 }}>
+        <div className={`adhesion-fade-row adhesion-fade-row-2${visible ? " adhesion-fade-in" : ""}`} style={{ textAlign: "center", fontFamily: "Onest, Arial, sans-serif", fontWeight: 700, fontSize: 24, alignSelf: "center", lineHeight: 1.25 }}>
           Allows for adhesion<br />with flexibility
         </div>
         {/* Lower Left Text */}
-        <div className={`adhesion-fade-row adhesion-fade-row-3${visible ? " adhesion-fade-in" : ""}`} style={{ textAlign: "center", fontFamily: "Onest, Arial, sans-serif", fontWeight: 700, fontSize: 28, alignSelf: "center", lineHeight: 1.25 }}>
+        <div className={`adhesion-fade-row adhesion-fade-row-3${visible ? " adhesion-fade-in" : ""}`} style={{ textAlign: "center", fontFamily: "Onest, Arial, sans-serif", fontWeight: 700, fontSize: 24, alignSelf: "center", lineHeight: 1.25 }}>
           Connects diverse<br />organisms
         </div>
         {/* Lower Right Icon */}
         <div className={`adhesion-fade-row adhesion-fade-row-3${visible ? " adhesion-fade-in" : ""}`} style={{ display: "flex", alignItems: "center", justifyContent: "center" }}>
-          <img src="/mcgill/network.png" alt="network icon" style={{ width: 120, height: 120, opacity: 0.9 }} />
+          <img src="/mcgill/network.png" alt="network icon" style={{ width: 180, height: 180, opacity: 0.9 }} />
         </div>
       </div>
     </div>
