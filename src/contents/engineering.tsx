@@ -1,61 +1,64 @@
 import { DescriptionBox } from "../components/DescriptionBox";
 import { DropdownSection } from "../components/DropdownSection";
 import { PageNavigation } from "../components/PageNavigation";
+import EngineeringHero from "../components/EngineeringHero";
 
 export function Engineering() {
   // Define the navigation structure
   const navigationHeadings = [
     {
-      id: 'heading-section',
-      title: 'Heading 1',
+      id: "heading-section",
+      title: "Heading 1",
       subHeadings: [
-        { id: 'subheading-1-section', title: 'Subheading' },
-        { id: 'subheading-2-section', title: 'Subheading 2' }
-      ]
+        { id: "subheading-1-section", title: "Subheading" },
+        { id: "subheading-2-section", title: "Subheading 2" },
+      ],
     },
     {
-      id: 'heading2-section',
-      title: 'Heading 2',
+      id: "heading2-section",
+      title: "Heading 2",
       subHeadings: [
-        { id: 'heading2-subheading-section', title: 'Subheading' },
-        { id: 'heading2-subheading2-section', title: 'Subheading 2' }
-      ]
-    }
+        { id: "heading2-subheading-section", title: "Subheading" },
+        { id: "heading2-subheading2-section", title: "Subheading 2" },
+      ],
+    },
   ];
 
   // Style objects
   const styles = {
     headingContainer: {
-      marginTop: '40px',
-      marginBottom: '30px'
+      marginTop: "40px",
+      marginBottom: "30px",
     },
     heading: {
-      color: '#121212',
+      color: "#121212",
       margin: 0,
-      fontSize: '2.5rem',
-      fontWeight: 'bold' as const
+      fontSize: "2.5rem",
+      fontWeight: "bold" as const,
     },
     separator: {
-      backgroundColor: '#374D82',
-      height: '4px',
-      width: '100%',
-      marginBottom: '30px'
+      backgroundColor: "#374D82",
+      height: "4px",
+      width: "100%",
+      marginBottom: "30px",
     },
     paragraph: {
-      marginBottom: '20px'
+      marginBottom: "20px",
     },
     highlight: {
-      backgroundColor: '#8BB6E8',
-      padding: '2px 4px'
+      backgroundColor: "#8BB6E8",
+      padding: "2px 4px",
     },
     highlightOrange: {
-      backgroundColor: '#F4A261',
-      padding: '2px 4px'
-    }
+      backgroundColor: "#F4A261",
+      padding: "2px 4px",
+    },
   };
 
   return (
-    <>
+    <div className="engineering-container">
+      {/* Engineering Hero Section with dynamic title */}
+      <EngineeringHero title="Engineering" />
       <div className="row">
         {/* Sidebar Navigation */}
         <PageNavigation headings={navigationHeadings} />
@@ -64,27 +67,26 @@ export function Engineering() {
         <div className="col-lg-9">
           {/* Initial Description Box */}
           <DescriptionBox>
-            <p>
-              merge tests
-            </p>
+            <p>First Box</p>
           </DescriptionBox>
 
           {/* Heading Section */}
           <div id="heading-section" style={styles.headingContainer}>
-            <h2 style={styles.heading}>
-              Heading 1
-            </h2>
+            <h2 style={styles.heading}>hello</h2>
+            <h2 style={styles.heading}>Heading 1</h2>
           </div>
           <div style={styles.separator}></div>
-          
+
           <p style={styles.paragraph}>
-            Lorem ipsum <span style={styles.highlight}>dolor sit</span> amet, consectetur adipiscing elit, sed do
-            eiusmod tempor <span style={styles.highlightOrange}>incididunt</span> ut labore et dolore magna aliqua. Ut
-            enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
-            reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
-            pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
-            culpa qui officia deserunt mollit anim id est laborum.
+            Lorem ipsum <span style={styles.highlight}>dolor sit</span> amet,
+            consectetur adipiscing elit, sed do eiusmod tempor{" "}
+            <span style={styles.highlightOrange}>incididunt</span> ut labore et
+            dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+            exercitation ullamco laboris nisi ut aliquip ex ea commodo
+            consequat. Duis aute irure dolor in reprehenderit in voluptate velit
+            esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+            cupidatat non proident, sunt in culpa qui officia deserunt mollit
+            anim id est laborum.
           </p>
 
           {/* Subheading 1 using DropdownSection */}
@@ -92,8 +94,8 @@ export function Engineering() {
             <div id="subheading-1-section">
               <p>
                 Content for the first subheading goes here. This demonstrates
-                the dropdown structure that matches the layout shown
-                in the image.
+                the dropdown structure that matches the layout shown in the
+                image.
               </p>
             </div>
           </DropdownSection>
@@ -110,9 +112,7 @@ export function Engineering() {
 
           {/* Heading 2 Section */}
           <div id="heading2-section" style={styles.headingContainer}>
-            <h2 style={styles.heading}>
-              Heading 2
-            </h2>
+            <h2 style={styles.heading}>Heading 2</h2>
           </div>
           <div style={styles.separator}></div>
 
@@ -120,8 +120,8 @@ export function Engineering() {
           <DropdownSection title="Subheading">
             <div id="heading2-subheading-section">
               <p>
-                Content for the first subheading under Heading 2. This shows
-                how nested content can be organized with the dropdown component.
+                Content for the first subheading under Heading 2. This shows how
+                nested content can be organized with the dropdown component.
               </p>
             </div>
           </DropdownSection>
@@ -137,6 +137,6 @@ export function Engineering() {
           </DropdownSection>
         </div>
       </div>
-    </>
+    </div>
   );
 }
