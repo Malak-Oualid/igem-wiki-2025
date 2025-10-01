@@ -1,3 +1,92 @@
+/*
+============================
+Dynamic Category Header with Lines
+============================
+*/
+.category-header-with-lines {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 2.5em 0 1.5em 0;
+  width: 100%;
+}
+.category-header-line {
+  flex: 1;
+  height: 0.18em;
+  background: #b3c6e6;
+  opacity: 0.5;
+  margin: 0 2.5em;
+  border-radius: 1em;
+  transition:
+    background 0.3s,
+    opacity 0.3s;
+}
+.category-header-line.active {
+  background: #29457a;
+  opacity: 1;
+}
+.category-header-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 320px;
+  max-width: 600px;
+}
+.category-header-title {
+  font-size: 3.2em;
+  color: #29457a;
+  font-weight: 700;
+  margin: 0 0 0.3em 0;
+  letter-spacing: 0.01em;
+  text-align: center;
+}
+.category-header-description {
+  font-size: 1.5em;
+  color: #29457a;
+  margin: 0 0 0.2em 0;
+  text-align: center;
+  opacity: 0.85;
+}
+/* DBTL Phase Tabs and Content */
+.dbtl-phase-tabs {
+  display: flex;
+  gap: 1em;
+  margin: 1.5em 0 1em 0;
+}
+
+.dbtl-phase-tab {
+  background: #f3f6fa;
+  border: none;
+  border-radius: 2em;
+  padding: 0.6em 1.6em;
+  font-size: 1.2em;
+  color: #29457a;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    color 0.2s;
+  box-shadow: 0 1px 4px rgba(41, 69, 122, 0.07);
+}
+.dbtl-phase-tab.active,
+.dbtl-phase-tab:focus {
+  background: #29457a;
+  color: #fff;
+  outline: none;
+  box-shadow: 0 2px 8px rgba(41, 69, 122, 0.13);
+}
+
+.dbtl-phase-content {
+  background: #fff;
+  border-radius: 1.2em;
+  box-shadow: 0 2px 8px rgba(41, 69, 122, 0.08);
+  padding: 1.5em 2em;
+  font-size: 1.15em;
+  color: #29457a;
+  margin-bottom: 1.5em;
+  min-height: 5em;
+  border: 1.5px solid #e6eaf3;
+}
 /* =====================================
 📱 Common Responsive Breakpoints
 =====================================
@@ -21,7 +110,7 @@ HERO WRAPPER  START
   display: flex;
   justify-content: start;
   align-items: center;
-  height: 75vh;
+  height: 60vh;
   padding: 2em;
   margin-top: 6em;
   margin-left: 6em;
@@ -86,3 +175,281 @@ HERO WRAPPER  START
 HERO WRAPPER  END
 ===========================
 */
+
+/* 
+=========================
+ENGINEERING MAIN CONTENT START
+=========================
+*/
+.categories-container {
+  display: flex;
+  gap: 1.2em;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 2.5em;
+  padding: 1em 0;
+  /* background: #f7faff; To see container */
+  border-radius: 2.5em;
+}
+.category-btn {
+  width: 10em; /* Set a fixed width */
+  min-height: 4em;
+
+  position: relative;
+  background: radial-gradient(circle at 60% 40%, #b3c6ff 60%, #6a8dff 100%);
+  border: none;
+  border-radius: 2em;
+  /* padding: 1.2em 2.2em; */
+  font-size: 2.5em;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 0.125em 0.375em rgba(41, 69, 122, 0.08);
+  cursor: pointer;
+  margin-right: 1em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+}
+.category-badge {
+  position: absolute;
+  top: -0.9em;
+  left: -0.9em;
+  width: 2em;
+  height: 2em;
+  background: radial-gradient(circle at 60% 40%, #f7faff 60%, #b3c6ff 100%);
+  color: #29457a;
+  font-size: 1.3em;
+  font-weight: 700;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0.1em 0.3em rgba(41, 69, 122, 0.1);
+  border: 2px solid #fff;
+  z-index: 2;
+}
+.category-btn:last-child {
+  margin-right: 0;
+}
+.category-btn:hover,
+.category-btn:focus {
+  /* background: #c7d8fa; */
+  transform: translateY(-0.2em) scale(1.04);
+}
+
+/* ==========
+Category Header
+===========
+*/
+
+.category-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 2em 0 1.5em 0;
+}
+
+.category-title {
+  font-size: 4em;
+  color: #29457a;
+  font-weight: 700;
+  margin-top: 1.5em;
+  white-space: nowrap;
+  letter-spacing: 0.01em;
+}
+
+.category-description-box {
+  margin: 0 auto 2em auto;
+  padding: 1.2em 1.5em;
+  background: #f7faff;
+  border: 0.18em solid #b3c6e6;
+  border-radius: 1em;
+  font-size: 2em;
+  color: #29457a;
+  max-width: 60em;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+/* ===============
+CYCLES SECTION
+================ */
+.engineering-cycles-section {
+  display: flex;
+  flex-direction: row;
+  gap: 2em;
+  margin-top: 2em;
+  align-items: flex-start;
+}
+
+.category-badges-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2em;
+  margin-right: 2em;
+}
+
+.category-badge-vertical {
+  width: 2.5em;
+  height: 2.5em;
+  background: radial-gradient(circle at 60% 40%, #f7faff 60%, #b3c6ff 100%);
+  color: #29457a;
+  font-size: 1.3em;
+  font-weight: 700;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0.1em 0.3em rgba(41, 69, 122, 0.1);
+  border: 2px solid #fff;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    transform 0.1s;
+}
+.category-badge-vertical.active {
+  background: radial-gradient(circle at 60% 40%, #b3c6ff 60%, #6a8dff 100%);
+  color: #fff;
+  transform: scale(1.08);
+}
+
+.dbtl-wheel-content {
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 2.5em;
+  width: 100%;
+}
+
+.dbtl-wheel-and-content-box {
+  display: flex;
+  flex-direction: row;
+  gap: 2.5em;
+  align-items: flex-start;
+  width: 100%;
+}
+.dbtl-wheel-svg-container {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.dbtl-content-box {
+  flex: 1 1 0;
+  min-width: 260px;
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+@media (max-width: 900px) {
+  .dbtl-wheel-content,
+  .dbtl-wheel-and-content-box {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.2em;
+  }
+  .dbtl-content-box {
+    max-width: 100%;
+    min-width: 0;
+  }
+}
+
+.dbtl-wheel-svg-placeholder {
+  width: 16em;
+  height: 16em;
+  background: #e6edff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #29457a;
+  font-size: 1.5em;
+  margin-bottom: 1em;
+}
+
+.cycle-info {
+  text-align: left;
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto 1em auto;
+}
+
+.cycle-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1em;
+  margin-top: 2.5em;
+  width: 100%;
+  background: #f7faff;
+  border-radius: 1.5em;
+  padding: 1.2em 2em;
+  box-shadow: 0 2px 8px rgba(41, 69, 122, 0.06);
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  min-width: 320px;
+  max-width: 900px;
+}
+.cycle-navigation button {
+  background: #e6edff;
+  border: none;
+  border-radius: 50%;
+  width: 2.2em;
+  height: 2.2em;
+  font-size: 1.2em;
+  color: #29457a;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    transform 0.1s;
+}
+.cycle-navigation button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.cycle-badge {
+  padding: 0.4em 1em;
+  background: #f7faff;
+  border-radius: 1em;
+  color: #29457a;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    color 0.2s,
+    transform 0.1s;
+}
+.cycle-badge.active {
+  background: #6a8dff;
+  color: #fff;
+  transform: scale(1.08);
+}
+
+/* =========================
+   MEDIA QUERIES
+   ========================= */
+@media (max-width: 1440px) {
+  html {
+    font-size: 62.5%;
+  }
+}
+
+@media (max-width: 768px) {
+  html {
+    font-size: 40%;
+  }
+}
+
+@media (max-width: 480px) {
+  html {
+    font-size: 30%;
+  }
+}
