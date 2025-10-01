@@ -1,9 +1,34 @@
+/* Hide scrollbars and prevent horizontal scroll for snap container */
+.snap-y-container {
+  height: 100vh;
+  width: 100vw;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scroll-snap-type: y mandatory;
+  scrollbar-width: none; /* Firefox */
+  scroll-behavior: smooth;
+  overscroll-behavior: contain;
+}
+.snap-y-container::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+
+/* Hide scrollbars for home page snap sections */
+.hide-scrollbar {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge */
+}
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Onest:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import "../../../styles/hp.css";
+
 @keyframes floatBubble {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-30px); }
 }
-@import url('https://fonts.googleapis.com/css2?family=Onest:wght@100;200;300;400;500;600;700;800;900&display=swap');
-@import "../../../styles/hp.css";
 
 /* Global page styling */
 html,
@@ -920,4 +945,12 @@ footer a:hover {
 @keyframes floatBubble {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-30px); }
+
+
+}
+.snap-y-container {
+  height: 100vh;
+  width: 100vw;
+  overflow-y: auto;
+  scroll-snap-type: y mandatory;
 }

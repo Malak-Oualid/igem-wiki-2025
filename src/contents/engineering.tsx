@@ -73,6 +73,7 @@ export function Engineering() {
           {/* Heading Section */}
           <div id="heading-section" style={styles.headingContainer}>
             <h2 style={styles.heading}>hello</h2>
+            <h2 style={styles.heading}>Heading 1</h2>
           </div>
           <div style={styles.separator}></div>
 

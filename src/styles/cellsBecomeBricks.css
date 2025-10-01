@@ -1,0 +1,55 @@
+/* Animation styles for CellsBecomeBricksSection arrows */
+.cbb-fly {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) scale(0.2);
+  opacity: 0;
+  transition: none;
+  z-index: 2;
+  will-change: transform, opacity; /* performance hint */
+}
+
+/* Blue arrow */
+.cbb-fly-in.cbb-fly-blue {
+  animation: cbb-fly-blue-anim 1.1s cubic-bezier(.4,0,.2,1) forwards;
+}
+@keyframes cbb-fly-blue-anim {
+  to {
+    transform: translate(-15em, -12em) scale(1);
+    opacity: 1;
+  }
+}
+
+/* Orange arrow */
+.cbb-fly-in.cbb-fly-orange {
+  animation: cbb-fly-orange-anim 1.1s cubic-bezier(.4,0,.2,1) forwards;
+}
+@keyframes cbb-fly-orange-anim {
+  to {
+    transform: translate(-15em, 5em) scale(1);
+    opacity: 1;
+  }
+}
+
+/* Red arrow */
+.cbb-fly-in.cbb-fly-red {
+  animation: cbb-fly-red-anim 1.1s cubic-bezier(.4,0,.2,1) forwards;
+}
+@keyframes cbb-fly-red-anim {
+  to {
+    transform: translate(12em, 5em) scale(1);
+    opacity: 1;
+  }
+}
+
+/* Cyan arrow */
+.cbb-fly-in.cbb-fly-cyan {
+  animation: cbb-fly-cyan-anim 1.1s cubic-bezier(.4,0,.2,1) forwards;
+}
+@keyframes cbb-fly-cyan-anim {
+  to {
+    transform: translate(10em, -15em) scale(1);
+    opacity: 1;
+  }
+}

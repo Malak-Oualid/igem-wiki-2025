@@ -1,4 +1,5 @@
 import "./App.css";
+import "../../../styles/hp.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 import { Route, Routes } from "react-router-dom";
 import { getPathMapping, stringToSlug } from "../../utils";

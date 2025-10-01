@@ -1,0 +1,263 @@
+/* Animated SVG lines for FadeInCoheraSection */
+.fadein-bubble-line-animate {
+  stroke-dasharray: 3000;
+  stroke-dashoffset: 3000;
+  animation: drawLineFadeIn 2.5s cubic-bezier(.4,0,.2,1) forwards;
+}
+
+@keyframes drawLineFadeIn {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+/* Animated SVG lines for bubble nav */
+
+.bubble-nav-home-line-animate {
+  stroke-dasharray: 1000;
+  stroke-dashoffset: 1000;
+  animation: drawLineBubbleNav 3.5s cubic-bezier(.4,0,.2,1) forwards;
+}
+
+@keyframes drawLineBubbleNav {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes drawLine {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+/* Hero SVG Bubbles (decorative, glowing on hover) */
+.hero-svg-bubble {
+  transition:
+    filter 0.3s,
+    box-shadow 0.3s;
+  cursor: pointer;
+  pointer-events: auto;
+}
+.hero-svg-bubble:hover {
+  filter: drop-shadow(0 0 18px #ffe066) brightness(1.1);
+  box-shadow: 0 0 32px 8px #ffe06644;
+  z-index: 2;
+}
+.hero-svg-bubble-yellow:hover {
+  filter: drop-shadow(0 0 18px #ffe066) brightness(1.15);
+  box-shadow: 0 0 32px 8px #ffe06688;
+}
+.bubble-nav-home-bg {
+  position: relative;
+  width: 100%;
+  min-height: 600px;
+
+  padding: 64px 0 32px 0;
+  overflow: hidden;
+}
+
+.bubble-nav-home-title {
+    margin: 2em 0 2em 5em ;
+  color: #000;
+  font-family: Onest;
+  font-size: 2.375rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  text-align: left;
+}
+
+.bubble-nav-home-network {
+  position: relative;
+  width: 90vw;
+  max-width: 1200px;
+  height: 500px;
+  margin: 0 auto;
+}
+
+.bubble-nav-home-bubble {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  backdrop-filter: blur(10px);
+
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.1),
+    inset 0 2px 8px rgba(255, 255, 255, 0.4);
+  text-decoration: none !important;
+  font-family: "Onest", sans-serif;
+  font-weight: 600;
+  color: #fff;
+  text-align: center;
+  z-index: 2;
+  user-select: none;
+  animation: floatBubbleHome 4.5s ease-in-out infinite;
+}
+
+.bubble-nav-home-bubble > div {
+  display: flex !important;
+  flex-direction: column;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100%;
+  height: 100%;
+  gap: 0.5em;
+}
+
+.bubble-nav-home-bubble img {
+  width: 96px !important;
+  height: 96px !important;
+  display: block;
+  margin: 0 auto 0 auto !important;
+  padding: 0 !important;
+  box-sizing: content-box;
+  object-fit: contain !important;
+  aspect-ratio: 1/1 !important;
+}
+
+@keyframes floatBubbleHome {
+  0% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-18px) scale(1.03);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Staggered animation delays for a more natural effect */
+.bubble-nav-home-bubble:nth-child(1) {
+  animation-delay: 0s;
+}
+.bubble-nav-home-bubble:nth-child(2) {
+  animation-delay: 0.7s;
+}
+.bubble-nav-home-bubble:nth-child(3) {
+  animation-delay: 1.4s;
+}
+.bubble-nav-home-bubble:nth-child(4) {
+  animation-delay: 2.1s;
+}
+.bubble-nav-home-bubble:nth-child(5) {
+  animation-delay: 2.8s;
+}
+.bubble-nav-home-bubble:nth-child(6) {
+  animation-delay: 3.5s;
+}
+.bubble-nav-home-bubble:nth-child(7) {
+  animation-delay: 4.2s;
+}
+.bubble-nav-home-bubble:hover {
+  transform: scale(1.10) translateY(-6px);
+  box-shadow:
+    0 10px 24px rgba(255, 193, 92, 0.18),
+    0 8px 24px rgba(0, 0, 0, 0.15);
+  filter: brightness(1.07) saturate(1.08);
+  outline: 2px solid #ffe06666;
+  outline-offset: 2px;
+  z-index: 4;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Animate lines on bubble hover */
+
+
+.bubble-nav-orange,
+.bubble-nav-orange-main {
+  background: radial-gradient(
+    72.43% 72.43% at 26% 60%,
+    #ffc15c 4.9%,
+    #ffa008 100%
+  );
+}
+.bubble-nav-blue {
+  background: radial-gradient(
+    108.3% 108.3% at 63% 36%,
+    #a8bdf4 0%,
+    #6288e7 100%
+  );
+}
+.bubble-nav-orange-main {
+  font-size: 1.3rem;
+  font-weight: 700;
+  z-index: 4;
+}
+
+.bubble-nav-orange-main {
+  font-size: 1.3rem;
+  font-weight: 700;
+  z-index: 4;
+}
+.bubble-nav-blue {
+  background: linear-gradient(135deg, #7ecbff 0%, #5f7eff 100%);
+}
+
+.bubble-nav-home-label {
+  color: #f5f5f5;
+  text-align: center;
+  font-family: "Open Sans", Arial, Helvetica, sans-serif;
+  font-size: 1.6725rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  pointer-events: none;
+}
+
+.bubble-nav-home-icon {
+  display: inline-block;
+  margin-left: 8px;
+  font-size: 1.2em;
+  vertical-align: middle;
+}
+
+/* Example icons (replace with SVGs or font icons as needed) */
+.bubble-nav-home-icon.clipboard::before {
+  content: "\1F4CB";
+}
+.bubble-nav-home-icon.people::before {
+  content: "\1F465";
+}
+.bubble-nav-home-icon.gears::before {
+  content: "\2699";
+}
+.bubble-nav-home-icon.handshake::before {
+  content: "\1F91D";
+}
+
+.bubble-nav-home-lines {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+@media (max-width: 900px) {
+  .bubble-nav-home-network {
+    height: 350px;
+  }
+  .bubble-nav-home-bubble {
+    font-size: 0.95rem;
+  }
+}
+@media (max-width: 600px) {
+  .bubble-nav-home-network {
+    height: 250px;
+  }
+  .bubble-nav-home-bubble {
+    font-size: 0.8rem;
+    min-width: 60px;
+    min-height: 60px;
+  }
+  .bubble-nav-home-title {
+    font-size: 1.2rem;
+  }
+}
