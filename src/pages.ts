@@ -96,7 +96,7 @@ const Pages: (Page | Folder)[] = [
       },
       {
         name: "Engineering",
-        title: "Engineering Success",
+        title: "Engineering",
         path: "/engineering",
         component: Engineering,
         lead: "Demonstrate engineering success in a technical aspect of your project by going through at least one iteration of the engineering design cycle.",
@@ -169,7 +169,7 @@ const Pages: (Page | Folder)[] = [
       },
     ],
   },
-    {
+  {
     name: "Team",
     folder: [
       {
@@ -212,7 +212,7 @@ const Pages: (Page | Folder)[] = [
   },
   {
     name: undefined, // No name means it won't appear in navbar
-    title: "Wastewater Treatment", 
+    title: "Wastewater Treatment",
     path: "/wastewater-treatment",
     component: WastewaterTreatment,
     lead: "Discover our sustainable solutions for wastewater treatment.",
