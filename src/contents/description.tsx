@@ -1,5 +1,6 @@
 import { DescriptionBox } from "../components/DescriptionBox";
 import { DropdownSection } from "../components/DropdownSection";
+import { ImpactScrollImages } from "../components/ImpactScrollImages";
 import { PageNavigation } from "../components/PageNavigation";
 
 export function Description() {
@@ -7,7 +8,7 @@ export function Description() {
   const navigationHeadings = [
     {
       id: 'heading-section',
-      title: 'Heading 1',
+      title: 'Introduction',
       subHeadings: [
         { id: 'subheading-1-section', title: 'Subheading' },
         { id: 'subheading-2-section', title: 'Subheading 2' }
@@ -15,12 +16,21 @@ export function Description() {
     },
     {
       id: 'heading2-section',
-      title: 'Heading 2',
+      title: 'Our System',
+      subHeadings: [
+        { id: 'heading2-subheading-section', title: 'Subheading' },
+        { id: 'heading2-subheading2-section', title: 'Subheading 2' }
+      ]
+    },
+     {
+      id: 'heading3-section',
+      title: 'Impact',
       subHeadings: [
         { id: 'heading2-subheading-section', title: 'Subheading' },
         { id: 'heading2-subheading2-section', title: 'Subheading 2' }
       ]
     }
+
   ];
 
   // Style objects
@@ -75,7 +85,7 @@ export function Description() {
           {/* Heading Section */}
           <div id="heading-section" style={styles.headingContainer}>
             <h2 style={styles.heading}>
-              Heading
+              Introduction
             </h2>
           </div>
           <div style={styles.separator}></div>
@@ -89,6 +99,7 @@ export function Description() {
             pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
             culpa qui officia deserunt mollit anim id est laborum.
           </p>
+          <img src="/mcgill/desc-intro.png" alt="Description" style={{width:'100%',height:'auto',marginBottom:20}} />
 
           {/* Subheading 1 using DropdownSection */}
           <DropdownSection title="Subheading">
@@ -114,11 +125,67 @@ export function Description() {
           {/* Heading 2 Section */}
           <div id="heading2-section" style={styles.headingContainer}>
             <h2 style={styles.heading}>
-              Heading 2
+              Our System
             </h2>
           </div>
           <div style={styles.separator}></div>
+            <p style={styles.paragraph}>
+            Lorem ipsum <span style={styles.highlight}>dolor sit</span> amet, consectetur adipiscing elit, sed do
+            eiusmod tempor <span style={styles.highlightOrange}>incididunt</span> ut labore et dolore magna aliqua. Ut
+            enim ad minim veniam, quis nostrud exercitation ullamco laboris
+            nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
+            reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+            pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
+            culpa qui officia deserunt mollit anim id est laborum.
+          </p>
+          <img src="/mcgill/desc-intro.png" alt="Description System" style={{width:'100%',height:'auto',marginBottom:8}} />
+          <div style={{
+            color: '#31373F',
+            fontFamily: 'Onest',
+            fontSize: '16px',
+            fontStyle: 'normal',
+            fontWeight: 400,
+            lineHeight: 'normal',
+            marginBottom: "5em",
+            textAlign: 'left',
+          }}>
+            Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+          </div>
 
+           <p style={styles.paragraph}>
+            Lorem ipsum <span style={styles.highlight}>dolor sit</span> amet, consectetur adipiscing elit, sed do
+            eiusmod tempor <span style={styles.highlightOrange}>incididunt</span> ut labore et dolore magna aliqua. Ut
+            enim ad minim veniam, quis nostrud exercitation ullamco laboris
+            nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
+            reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+            pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
+            culpa qui officia deserunt mollit anim id est laborum.
+          </p>
+
+         <img src="/mcgill/desc-cell-shake.gif" alt="cell shake" style={{width:'100%',height:'auto',marginBottom:8}} />
+
+           <p style={styles.paragraph}>
+            Lorem ipsum <span style={styles.highlight}>dolor sit</span> amet, consectetur adipiscing elit, sed do
+            eiusmod tempor <span style={styles.highlightOrange}>incididunt</span> ut labore et dolore magna aliqua. Ut
+            enim ad minim veniam, quis nostrud exercitation ullamco laboris
+            nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
+            reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+            pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
+            culpa qui officia deserunt mollit anim id est laborum.
+          </p>
+          <img src="/mcgill/desc-intro.png" alt="Description System" style={{width:'100%',height:'auto',marginBottom:8}} />
+          <div style={{
+            color: '#31373F',
+            fontFamily: 'Onest',
+            fontSize: '16px',
+            fontStyle: 'normal',
+            fontWeight: 400,
+            lineHeight: 'normal',
+            marginBottom: "5em",
+            textAlign: 'left',
+          }}>
+            Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+          </div>
           {/* Heading 2 - Subheading 1 using DropdownSection */}
           <DropdownSection title="Subheading">
             <div id="heading2-subheading-section">
@@ -138,8 +205,54 @@ export function Description() {
               </p>
             </div>
           </DropdownSection>
+          <div id ="heading3-section" style={styles.headingContainer}>
+      <h2 style={styles.heading}>
+        Impact
+      </h2>
+      <div style={styles.separator}></div>
+      <div style={{ marginBottom: 30 }}></div>
+        <p style={styles.paragraph}>
+          Lorem ipsum <span style={styles.highlight}>dolor sit</span> amet, consectetur adipiscing elit, sed do
+          eiusmod tempor <span style={styles.highlightOrange}>incididunt</span> ut labore et dolore magna aliqua. Ut
+          enim ad minim veniam, quis nostrud exercitation ullamco laboris
+          nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
+          reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+          pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
+          culpa qui officia deserunt mollit anim id est laborum.
+        </p>
+               
+        
+     
+        <div>
+          <ImpactScrollImages
+            images={[
+              "/mcgill/desc-impact-1.png",
+              "/mcgill/desc-impact-2.png",
+              "/mcgill/desc-impact-3.png",
+              "/mcgill/desc-impact-4.png"
+            ]}
+          />
         </div>
+        <div style={{
+            fontFamily: 'Onest',
+            fontSize: '16px',
+            fontStyle: 'normal',
+            fontWeight: 400,
+            lineHeight: 'normal',
+            marginBottom: "5em",
+            textAlign: 'left',
+          }}>
+            Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+          </div>
       </div>
+        </div>
+        
+
+      </div>
+
+      
+
+
     </>
   );
 }

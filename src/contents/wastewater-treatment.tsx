@@ -1,4 +1,4 @@
-import { DescriptionBox, DropdownSection } from "../components";
+import { DescriptionBox, DropdownSection, PageNavigation } from "../components";
 
 
 export function WastewaterTreatment() {
