@@ -21,9 +21,9 @@ HERO WRAPPER  START
   display: flex;
   justify-content: start;
   align-items: center;
-  height: 100vh;
+  height: 75vh;
   padding: 2em;
-  margin-top: 4em;
+  margin-top: 6em;
   margin-left: 6em;
 
   /* Font:  */

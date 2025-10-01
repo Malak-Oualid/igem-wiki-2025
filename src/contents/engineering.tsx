@@ -67,12 +67,7 @@ export function Engineering() {
         <div className="col-lg-9">
           {/* Initial Description Box */}
           <DescriptionBox>
-            <p>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
-              enim ad minim veniam, quis nostrud exercitation ullamco laboris
-              nisi ut aliquip ex ea commodo consequat. merge tests
-            </p>
+            <p>First Box</p>
           </DescriptionBox>
 
           {/* Heading Section */}
