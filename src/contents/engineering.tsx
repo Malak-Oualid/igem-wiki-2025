@@ -163,9 +163,8 @@ export function Engineering() {
             <div className="dbtl-wheel-svg-container">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
-                width="367"
-                height="366"
                 viewBox="0 0 367 366"
+                preserveAspectRatio="xMidYMid meet"
                 fill="none"
                 className="dbtl-wheel-svg"
               >

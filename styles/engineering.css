@@ -339,6 +339,14 @@ CYCLES SECTION
   display: flex;
   align-items: center;
   justify-content: center;
+  /* Give the wheel explicit space so it can grow in the row layout */
+  flex-basis: clamp(26em, 35vw, 40em);
+}
+.dbtl-wheel-svg {
+  width: 100%;
+  height: auto;
+  /* Let the container decide the final size */
+  max-width: 100%;
 }
 .dbtl-content-box {
   flex: 1 1 0;
