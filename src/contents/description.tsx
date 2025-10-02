@@ -9,6 +9,7 @@ export function Description() {
     {
       id: 'heading-section',
       title: 'Introduction',
+      title: 'Introduction',
       subHeadings: [
         { id: 'subheading-1-section', title: 'Subheading' },
         { id: 'subheading-2-section', title: 'Subheading 2' }
@@ -95,6 +96,7 @@ export function Description() {
           {/* Heading Section */}
           <div id="heading-section" style={styles.headingContainer}>
             <h2 style={styles.heading}>
+              Introduction
               Introduction
             </h2>
           </div>
