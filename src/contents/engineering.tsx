@@ -247,6 +247,29 @@ export function Engineering() {
               </div>
             </div>
           </div>
+          {/*  Cycle Navbar below the DBTL content box */}
+          <nav className="cycle-navbar" aria-label="All cycles">
+            {selectedCategory.cycles.map((cycle, idx) => {
+              const label = (() => {
+                const raw = (cycle?.name || "").trim();
+                const onlyNumbered = /^cycle\s*\d+$/i.test(raw);
+                const cleaned = raw.replace(/^cycle\s*\d+\s*:*/i, "").trim();
+                if (onlyNumbered || !cleaned) return `Cycle ${idx + 1}`;
+                return `Cycle ${idx + 1}: ${cleaned}`;
+              })();
+              return (
+                <button
+                  key={`${cycle.name}-${idx}`}
+                  className={`cycle-badge${cycleIdx === idx ? " active" : ""}`}
+                  onClick={() => setCycleIdx(idx)}
+                  aria-current={cycleIdx === idx ? "true" : undefined}
+                  type="button"
+                >
+                  {label}
+                </button>
+              );
+            })}
+          </nav>
         </div>
       </div>
     </div>

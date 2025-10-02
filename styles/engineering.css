@@ -33,7 +33,7 @@ Dynamic Category Header with Lines
   max-width: 600px;
 }
 .category-header-title {
-  font-size: 3.2em;
+  font-size: 5em;
   color: #29457a;
   font-weight: 700;
   margin: 0 0 0.3em 0;
@@ -245,6 +245,8 @@ Category Header
 
 .category-header-row {
   display: flex;
+  flex-direction: column;
+
   align-items: center;
   justify-content: center;
   margin: 2em 0 1.5em 0;
@@ -380,6 +382,8 @@ CYCLES SECTION
 }
 
 .cycle-navigation {
+  font-size: 1.4em;
+
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -441,6 +445,45 @@ CYCLES SECTION
   background: #6a8dff;
   color: #fff;
   transform: scale(1.08);
+}
+
+/* =====================
+   Cycle Navbar Styling
+   ===================== */
+.cycle-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 2em;
+  flex-wrap: wrap;
+  max-width: 60em;
+  margin: 1.5em auto 0;
+}
+
+/* Make badges look like simple text links within the navbar */
+.cycle-navbar .cycle-badge {
+  font-size: 1.8em;
+
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0;
+  color: #374d82;
+  font-weight: 700;
+}
+
+.cycle-navbar .cycle-badge:hover,
+.cycle-navbar .cycle-badge:focus {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+  outline: none;
+}
+
+.cycle-navbar .cycle-badge.active {
+  color: #6288e7;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
 }
 
 /* =========================
