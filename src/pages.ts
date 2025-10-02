@@ -2,6 +2,7 @@ import {
   Attributions,
   Contribution,
   Description,
+  Design,
   Engineering,
   Experiments,
   Home,
@@ -20,7 +21,6 @@ import {
   ColorectalCancerTherapeutic,
   WastewaterTreatment,
 } from "./contents";
-
 
 interface Base {
   name: string | undefined;
@@ -62,7 +62,7 @@ const Pages: (Page | Folder)[] = [
         name: "Applications",
         title: "Applications",
         path: "/applications",
-        component: Results, 
+        component: Results,
         lead: "Explore the practical applications of our project.",
       },
       {
@@ -88,7 +88,7 @@ const Pages: (Page | Folder)[] = [
         name: "Design",
         title: "Design",
         path: "/design",
-        component: Engineering, // Using Engineering component temporarily
+        component: Design, // Using Engineering component temporarily
         lead: "Our design approach and methodology.",
       },
       {
@@ -244,7 +244,7 @@ const Pages: (Page | Folder)[] = [
     path: "/internal",
     component: Internal,
     lead: "Present the results of your project, along with a detailed analysis and discussion of their significance. Also outline future plans and reflections on the impact of your project.",
-  }
+  },
 ];
 
 export default Pages;
