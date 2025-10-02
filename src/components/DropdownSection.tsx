@@ -1,4 +1,4 @@
-import { useState, ReactNode } from 'react';
+import { useState, ReactNode, useRef } from 'react';
 
 interface DropdownSectionProps {
   title: string;
@@ -8,6 +8,7 @@ interface DropdownSectionProps {
 
 export function DropdownSection({ title, children, className = '' }: DropdownSectionProps) {
   const [isOpen, setIsOpen] = useState(false);
+  const contentRef = useRef<HTMLDivElement>(null);
 
   return (
     <div className={`navigation-dropdown mb-5 ${className}`}>
@@ -33,7 +34,14 @@ export function DropdownSection({ title, children, className = '' }: DropdownSec
 
       {/* Expandable Content */}
       <div
-        className={`navigation-content ${isOpen ? "expanded" : ""}`}
+        ref={contentRef}
+        className="navigation-content"
+        style={{
+          maxHeight: isOpen ? `${contentRef.current?.scrollHeight}px` : '0px',
+          overflow: 'hidden',
+          transition: 'max-height 0.3s ease',
+          backgroundColor: '#e8f0fe'
+        }}
       >
         <div className="navigation-text">
           {children}

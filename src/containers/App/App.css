@@ -67,7 +67,7 @@ main .container-fluid,
   text-align: left;
   display: flex;
   position: relative;
-  justify-content: center;
+  justify-content: left;
   z-index: 3;
 }
 
