@@ -52,7 +52,7 @@ export function Engineering() {
   // State for selected category and cycle
   const [selectedCategory, setSelectedCategory] = useState(categories[0]);
   const [cycleIdx, setCycleIdx] = useState(0);
-  type DBTLPhase = "Design" | "Build" | "Test" | "Learn";
+  type DBTLPhase = "Learn" | "Design" | "Build" | "Test";
   const [currentPhase, setCurrentPhase] = useState<DBTLPhase>("Design");
   const currentCycle = selectedCategory.cycles[cycleIdx];
 
@@ -148,6 +148,31 @@ export function Engineering() {
                   onClick={() => setCurrentPhase("Build")}
                 />
                 <defs>
+                  {/* Orange glow filter for selected segment and label */}
+                  <filter
+                    id="orange-glow"
+                    x="-50%"
+                    y="-50%"
+                    width="200%"
+                    height="200%"
+                  >
+                    <feFlood
+                      floodColor="#FF9D01"
+                      floodOpacity="0.9"
+                      result="flood"
+                    />
+                    <feComposite
+                      in="flood"
+                      in2="SourceAlpha"
+                      operator="in"
+                      result="mask"
+                    />
+                    <feGaussianBlur in="mask" stdDeviation="6" result="glow" />
+                    <feMerge>
+                      <feMergeNode in="glow" />
+                      <feMergeNode in="SourceGraphic" />
+                    </feMerge>
+                  </filter>
                   <radialGradient
                     id="paint0_radial_623_452"
                     cx="0"
@@ -193,6 +218,58 @@ export function Engineering() {
                     <stop offset="1" stopColor="#6288E7" />
                   </radialGradient>
                 </defs>
+                {/* Labels for each segment */}
+                <g
+                  fontFamily="inherit"
+                  fontWeight={700}
+                  fontSize={20}
+                  fill="#fff"
+                >
+                  {/* Learn */}
+                  <text
+                    x={120}
+                    y={140}
+                    textAnchor="middle"
+                    transform="rotate(-40 20 150)"
+                    style={{ cursor: "pointer" }}
+                    onClick={() => setCurrentPhase("Learn")}
+                  >
+                    Learn
+                  </text>
+                  {/* Design */}
+                  <text
+                    x={280}
+                    y={110}
+                    textAnchor="middle"
+                    transform="rotate(50 300 120)"
+                    style={{ cursor: "pointer" }}
+                    onClick={() => setCurrentPhase("Design")}
+                  >
+                    Design
+                  </text>
+                  {/* Build */}
+                  <text
+                    x={255}
+                    y={310}
+                    textAnchor="middle"
+                    transform="rotate(-40 255 275)"
+                    style={{ cursor: "pointer" }}
+                    onClick={() => setCurrentPhase("Build")}
+                  >
+                    Build
+                  </text>
+                  {/* Test */}
+                  <text
+                    x={105}
+                    y={310}
+                    textAnchor="middle"
+                    transform="rotate(40 105 280)"
+                    style={{ cursor: "pointer" }}
+                    onClick={() => setCurrentPhase("Test")}
+                  >
+                    Test
+                  </text>
+                </g>
               </svg>
             </div>
             <div className="dbtl-content-box">
@@ -227,7 +304,7 @@ export function Engineering() {
                   {currentCycle.name}: {selectedCategory.title}
                 </h3> */}
                 <div className="dbtl-phase-tabs">
-                  {(["Design", "Build", "Test", "Learn"] as DBTLPhase[]).map(
+                  {(["Learn", "Design", "Build", "Test"] as DBTLPhase[]).map(
                     (phase) => (
                       <button
                         key={phase}

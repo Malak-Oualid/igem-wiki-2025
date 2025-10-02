@@ -246,6 +246,7 @@ Category Header
 .category-header-row {
   display: flex;
   flex-direction: column;
+  gap: 10em;
 
   align-items: center;
   justify-content: center;
