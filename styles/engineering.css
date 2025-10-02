@@ -226,7 +226,7 @@ ENGINEERING MAIN CONTENT START
   align-items: center;
   justify-content: center;
   box-shadow: 0 0.1em 0.3em rgba(41, 69, 122, 0.1);
-  border: 2px solid #fff;
+  border: 0.2em solid #fff;
   z-index: 2;
 }
 .category-btn:last-child {
@@ -303,7 +303,7 @@ CYCLES SECTION
   align-items: center;
   justify-content: center;
   box-shadow: 0 0.1em 0.3em rgba(41, 69, 122, 0.1);
-  border: 2px solid #fff;
+  border: 0.2em solid #fff;
   cursor: pointer;
   transition:
     background 0.2s,
@@ -319,8 +319,6 @@ CYCLES SECTION
   flex: 1;
   display: flex;
   flex-direction: row;
-  align-items: flex-start;
-  justify-content: flex-start;
   gap: 2.5em;
   width: 100%;
 }
@@ -329,7 +327,8 @@ CYCLES SECTION
   display: flex;
   flex-direction: row;
   gap: 2.5em;
-  align-items: flex-start;
+  align-items: start;
+  justify-content: center;
   width: 100%;
 }
 .dbtl-wheel-svg-container {
@@ -340,14 +339,14 @@ CYCLES SECTION
 }
 .dbtl-content-box {
   flex: 1 1 0;
-  min-width: 260px;
-  max-width: 480px;
+  min-width: 26em;
+  max-width: 48em;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 56.25em) {
   .dbtl-wheel-content,
   .dbtl-wheel-and-content-box {
     flex-direction: column;
@@ -376,7 +375,7 @@ CYCLES SECTION
 .cycle-info {
   text-align: left;
   width: 100%;
-  max-width: 400px;
+  max-width: 40em;
   margin: 0 auto 1em auto;
 }
 
@@ -385,34 +384,45 @@ CYCLES SECTION
   align-items: center;
   justify-content: space-between;
   gap: 1em;
-  margin-top: 2.5em;
-  width: 100%;
-  background: #f7faff;
-  border-radius: 1.5em;
-  padding: 1.2em 2em;
-  box-shadow: 0 2px 8px rgba(41, 69, 122, 0.06);
+  margin-top: 2em;
+  max-width: 40em;
+  min-width: 32em;
   position: relative;
   left: 50%;
   transform: translateX(-50%);
-  min-width: 320px;
-  max-width: 900px;
 }
-.cycle-navigation button {
-  background: #e6edff;
-  border: none;
-  border-radius: 50%;
-  width: 2.2em;
-  height: 2.2em;
-  font-size: 1.2em;
+
+.cycle-nav-title {
+  flex: 1;
+  text-align: center;
   color: #29457a;
   font-weight: 700;
+  font-size: 2.2em;
+}
+
+.cycle-chevron {
+  background: transparent;
+  border: none;
+  color: #29457a;
+  font-size: 2.4em;
+  width: 1.6em;
+  height: 1.6em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
   cursor: pointer;
   transition:
     background 0.2s,
-    transform 0.1s;
+    transform 0.1s,
+    color 0.2s;
 }
-.cycle-navigation button:disabled {
-  opacity: 0.5;
+.cycle-chevron:hover:not(:disabled) {
+  background: rgba(41, 69, 122, 0.08);
+  transform: translateY(-1px);
+}
+.cycle-chevron:disabled {
+  opacity: 0.45;
   cursor: not-allowed;
 }
 .cycle-badge {
@@ -436,19 +446,19 @@ CYCLES SECTION
 /* =========================
    MEDIA QUERIES
    ========================= */
-@media (max-width: 1440px) {
+@media (max-width: 90em) {
   html {
     font-size: 62.5%;
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 48em) {
   html {
     font-size: 40%;
   }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 30em) {
   html {
     font-size: 30%;
   }

@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import EngineeringHero from "../components/EngineeringHero";
 
 export function Engineering() {
@@ -56,6 +56,15 @@ export function Engineering() {
   const [currentPhase, setCurrentPhase] = useState<DBTLPhase>("Design");
   const currentCycle = selectedCategory.cycles[cycleIdx];
 
+  // Compute clean display title like: "Cycle X: Name of cycle"
+  const cycleTitle = (() => {
+    const raw = (currentCycle?.name || "").trim();
+    const onlyNumbered = /^cycle\s*\d+$/i.test(raw);
+    const cleaned = raw.replace(/^cycle\s*\d+\s*:*/i, "").trim();
+    if (onlyNumbered || !cleaned) return `Cycle ${cycleIdx + 1}`;
+    return `Cycle ${cycleIdx + 1}: ${cleaned}`;
+  })();
+
   // Handlers
   const handleCategoryClick = (cat: (typeof categories)[0]) => {
     setSelectedCategory(cat);
@@ -80,14 +89,17 @@ export function Engineering() {
           ))}
         </div>
 
-
         {/* Dynamic Category Header with lines */}
         <div className="category-header-with-lines">
-          <div className={`category-header-line${selectedCategory ? " active" : ""}`} />
+          <div
+            className={`category-header-line${selectedCategory ? " active" : ""}`}
+          />
           <div className="category-header-content">
             <h2 className="category-header-title">{selectedCategory.title}</h2>
           </div>
-          <div className={`category-header-line${selectedCategory ? " active" : ""}`} />
+          <div
+            className={`category-header-line${selectedCategory ? " active" : ""}`}
+          />
         </div>
 
         {/* Category Description Box */}
@@ -184,10 +196,36 @@ export function Engineering() {
               </svg>
             </div>
             <div className="dbtl-content-box">
+              {/* Cycle Navigation (Chevron + Centered Title) */}
+              <nav className="cycle-navigation" aria-label="Cycle navigation">
+                <button
+                  className="cycle-chevron"
+                  onClick={() => setCycleIdx((idx) => Math.max(0, idx - 1))}
+                  disabled={cycleIdx === 0}
+                  aria-label="Previous cycle"
+                  type="button"
+                >
+                  &#8592;
+                </button>
+                <div className="cycle-nav-title">{cycleTitle}</div>
+                <button
+                  className="cycle-chevron"
+                  onClick={() =>
+                    setCycleIdx((idx) =>
+                      Math.min(selectedCategory.cycles.length - 1, idx + 1)
+                    )
+                  }
+                  disabled={cycleIdx === selectedCategory.cycles.length - 1}
+                  aria-label="Next cycle"
+                  type="button"
+                >
+                  &#8594;
+                </button>
+              </nav>
               <div className="cycle-info">
-                <h3>
+                {/* <h3>
                   {currentCycle.name}: {selectedCategory.title}
-                </h3>
+                </h3> */}
                 <div className="dbtl-phase-tabs">
                   {(["Design", "Build", "Test", "Learn"] as DBTLPhase[]).map(
                     (phase) => (
