@@ -23,6 +23,10 @@ export * from "./entrepreneurship.tsx";
 export * from "./human-practices.tsx";
 export * from "./education.tsx";
 export * from "./inclusivity.tsx";
+export * from "./lgbtqia.tsx";
+export * from "./internal.tsx";
+export * from "./artsci.tsx";
+// Sustainability
 export * from "./sustainability.tsx";
 // Human Practices Applications
 export * from "./natural-rubber-manufacturing.tsx";

@@ -31,7 +31,7 @@
   font-style: normal;
   font-weight: 400;
   line-height: normal;
-  text-align: center;
+  text-align: left;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -92,7 +92,7 @@
 }
 
 .navigation-content.expanded {
-  max-height: 500px;
+  max-height: 2000px;
 }
 
 .navigation-text {
