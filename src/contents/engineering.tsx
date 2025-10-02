@@ -46,7 +46,57 @@ export function Engineering() {
         },
       ],
     },
-    // ...add more categories as needed
+    // 3rd Category
+    {
+      id: 3,
+      title: "Cocolturing",
+      description: "Protein Purification description goes here.",
+      cycles: [
+        {
+          name: "Cycle 1",
+          dbtl: {
+            Design: "Design phase content for Protein Purification Cycle 1.",
+            Build: "Build phase content for Protein Purification Cycle 1.",
+            Test: "Test phase content for Protein Purification Cycle 1.",
+            Learn: "Learn phase content for Protein Purification Cycle 1.",
+          },
+        },
+      ],
+    },
+    // 4th category
+    {
+      id: 4,
+      title: "Clicking",
+      description: "Protein Purification description goes here.",
+      cycles: [
+        {
+          name: "Cycle 1",
+          dbtl: {
+            Design: "Design phase content for Protein Purification Cycle 1.",
+            Build: "Build phase content for Protein Purification Cycle 1.",
+            Test: "Test phase content for Protein Purification Cycle 1.",
+            Learn: "Learn phase content for Protein Purification Cycle 1.",
+          },
+        },
+      ],
+    },
+    // 5th category
+    {
+      id: 5,
+      title: "Reversibility",
+      description: "Protein Purification description goes here.",
+      cycles: [
+        {
+          name: "Cycle 1",
+          dbtl: {
+            Design: "Design phase content for Protein Purification Cycle 1.",
+            Build: "Build phase content for Protein Purification Cycle 1.",
+            Test: "Test phase content for Protein Purification Cycle 1.",
+            Learn: "Learn phase content for Protein Purification Cycle 1.",
+          },
+        },
+      ],
+    },
   ];
 
   // State for selected category and cycle
@@ -108,7 +158,7 @@ export function Engineering() {
         </div>
 
         {/* Category Header and Description */}
-        <div className="category-header-row">
+        <div className="category-content-row">
           <div className="dbtl-wheel-and-content-box">
             <div className="dbtl-wheel-svg-container">
               <svg
