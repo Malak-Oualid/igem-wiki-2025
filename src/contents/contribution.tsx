@@ -7,19 +7,39 @@ export function Contribution() {
   const navigationHeadings = [
     {
       id: 'heading-section',
-      title: 'Heading 1',
-      subHeadings: [
-        { id: 'subheading-1-section', title: 'Subheading' },
-        { id: 'subheading-2-section', title: 'Subheading 2' }
-      ]
+      title: 'SynBio Collective Workshops',
     },
     {
       id: 'heading2-section',
-      title: 'Heading 2',
-      subHeadings: [
-        { id: 'heading2-subheading-section', title: 'Subheading' },
-        { id: 'heading2-subheading2-section', title: 'Subheading 2' }
-      ]
+      title: 'OnTheVerge Conference',
+    },
+    {
+      id: 'heading3-section',
+      title: 'Synbiosis Art Gallery',
+    },
+    {
+      id: 'heading4-section',
+      title: 'miniGEM Canadian High School Competition',
+    },
+    {
+      id: 'heading5-section',
+      title: 'Inclusivity Survey',
+    },
+    {
+      id: 'heading6-section',
+      title: 'Two-Eyed Microbial Painting Workshops',
+    },
+    {
+      id: 'heading7-section',
+      title: 'Cohera: Part Collection',
+    },
+    {
+      id: 'heading8-section',
+      title: 'Cohera: CoheraTune',
+    },
+    {
+      id: 'heading9-section',
+      title: 'Cohera: DBTL Engineering Cycles',
     }
   ];
 
