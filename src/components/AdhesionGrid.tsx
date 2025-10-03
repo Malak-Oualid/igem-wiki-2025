@@ -44,7 +44,7 @@ export const AdhesionGrid: React.FC = () => {
       >
         {/* Top Left */}
         <div className={`adhesion-fade-row adhesion-fade-row-1${visible ? " adhesion-fade-in" : ""}`} style={{ textAlign: "center", fontFamily: "Onest, Arial, sans-serif", fontWeight: 700, fontSize: 24, alignSelf: "center", lineHeight: 1.25 }}>
-          Creates bonds strong<br />enough to resist heavy<br />agitation.
+          Bonds strong <br />enough to withstand<br />agitation
         </div>
         {/* Top Right */}
         <div className={`adhesion-fade-row adhesion-fade-row-1${visible ? " adhesion-fade-in" : ""}`} style={{ display: "flex", alignItems: "center", justifyContent: "center" }}>
@@ -56,11 +56,11 @@ export const AdhesionGrid: React.FC = () => {
         </div>
         {/* Bottom Right */}
         <div className={`adhesion-fade-row adhesion-fade-row-2${visible ? " adhesion-fade-in" : ""}`} style={{ textAlign: "center", fontFamily: "Onest, Arial, sans-serif", fontWeight: 700, fontSize: 24, alignSelf: "center", lineHeight: 1.25 }}>
-          Allows for adhesion<br />with flexibility
+          Fine-tuned control<br />and flexibility
         </div>
         {/* Lower Left Text */}
         <div className={`adhesion-fade-row adhesion-fade-row-3${visible ? " adhesion-fade-in" : ""}`} style={{ textAlign: "center", fontFamily: "Onest, Arial, sans-serif", fontWeight: 700, fontSize: 24, alignSelf: "center", lineHeight: 1.25 }}>
-          Connects diverse<br />organisms
+          Diversity of<br />organisms
         </div>
         {/* Lower Right Icon */}
         <div className={`adhesion-fade-row adhesion-fade-row-3${visible ? " adhesion-fade-in" : ""}`} style={{ display: "flex", alignItems: "center", justifyContent: "center" }}>

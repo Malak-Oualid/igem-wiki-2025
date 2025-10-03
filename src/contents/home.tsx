@@ -27,6 +27,27 @@ export function Home() {
       <section style={{ scrollSnapAlign: "start", minHeight: "100vh", width: "100vw", background: "#FEFDF5", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", position: "relative" }}>
         <HomeHero />
       </section>
+      <section style={{ scrollSnapAlign: "start", minHeight: "100vh", width: "100vw", background: "#FEFDF5", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center" }}>
+        <div
+          style={{
+            width: "100vw",
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            color: "#274F89",
+            textAlign: "center",
+            fontFamily: "Onest",
+            fontSize: "2.625rem",
+            fontStyle: "normal",
+            fontWeight: 600,
+            lineHeight: "normal",
+            padding: "1em 2em",
+            background: "#FEFDF5",
+          }}
+        >
+          In nature, cell-cell adhesion is a prerequisite for many key biological interactions.
+        </div>
+      </section>
       <EiffelSection />
       <section style={{ scrollSnapAlign: "start", minHeight: "100vh", width: "100vw", background: "#FEFDF5", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center" }}>
         <FadeInCoheraSection />
@@ -304,7 +325,7 @@ function HomeHero() {
               justifyContent: "center",
               textAlign: "center",
               fontSize: "42px",
-              fontWeight: 600,
+              fontWeight: 500,
               fontFamily: "Onest, Open Sans, Arial, sans-serif",
               color: "#111",
               lineHeight: 1.2,
@@ -335,20 +356,34 @@ function HomeHero() {
               padding: "2em 1em",
             }}
           >
-            <video
-              autoPlay
-              loop
-              muted
-              playsInline
+            <div
               style={{
                 width: "100%",
                 height: "100%",
                 marginBottom: "5em",
+                overflow: "hidden",
+                position: "relative",
               }}
             >
-              <source src="/mcgill/neurons2.mp4" type="video/mp4" />
-              Your browser does not support the video tag.
-            </video>
+              <iframe
+                title="McGill: neurons (2025)"
+                width="100%"
+                height="100%"
+                src="https://video.igem.org/videos/embed/2kPgTY3xM8cQ4F3fVbiK4R?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0"
+                style={{
+                  width: "177.8%", // 16:9 aspect ratio scaled to fill height
+                  height: "100%",
+                  position: "absolute",
+                  top: "0%",
+                  left: "-38.9%", // Center the wider iframe
+                  border: "0px",
+                  pointerEvents: "none",
+                  objectFit: "contain",
+                }}
+                allow="autoplay; fullscreen"
+                sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
+              ></iframe>
+            </div>
             <div
               style={{
                 position: "absolute",
@@ -453,7 +488,7 @@ function HomeHero() {
               justifyContent: "center",
               textAlign: "center",
               fontSize: "42px",
-              fontWeight: 600,
+              fontWeight: 500,
               fontFamily: "Onest, Open Sans, Arial, sans-serif",
               color: "#111",
               lineHeight: 1.2,
@@ -471,6 +506,7 @@ function HomeHero() {
             of a single cell.
           </div>
         </div>
+        
       </div>
     </div>
   );

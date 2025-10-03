@@ -54,8 +54,7 @@ export const NatureEngineeringSection: React.FC = () => {
           transitionDelay: isVisible ? "0.5s" : "0s",
         }}
       >
-        This enables us to bring nature's engineering powers to diverse<br />fields of synthetic biology.
-      </div>
+ Cohera enables us to bring the power of multicellularity to diverse fields of synthetic biology.      </div>
       <div
         style={{
           display: "flex",
