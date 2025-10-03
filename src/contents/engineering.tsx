@@ -139,7 +139,6 @@ export function Engineering() {
           ))}
         </div>
 
-<<<<<<< HEAD
         {/* Dynamic Category Header with lines */}
         <div className="category-header-with-lines">
           <div
@@ -147,51 +146,6 @@ export function Engineering() {
           />
           <div className="category-header-content">
             <h2 className="category-header-title">{selectedCategory.title}</h2>
-=======
-        {/* Main Content */}
-        <div className="col-lg-9">
-          {/* Initial Description Box */}
-          <DescriptionBox>
-            <p>First Box</p>
-          </DescriptionBox>
-
-          <p style={styles.paragraph}>
-            Lorem ipsum <span style={styles.highlight}>dolor sit</span> amet,
-            consectetur adipiscing elit, sed do eiusmod tempor{" "}
-            <span style={styles.highlightOrange}>incididunt</span> ut labore et
-            dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
-            exercitation ullamco laboris nisi ut aliquip ex ea commodo
-            consequat. Duis aute irure dolor in reprehenderit in voluptate velit
-            esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
-            cupidatat non proident, sunt in culpa qui officia deserunt mollit
-            anim id est laborum.
-          </p>
-
-          {/* Subheading 1 using DropdownSection */}
-          <DropdownSection title="Subheading">
-            <div id="subheading-1-section">
-              <p>
-                Content for the first subheading goes here. This demonstrates
-                the dropdown structure that matches the layout shown in the
-                image.
-              </p>
-            </div>
-          </DropdownSection>
-
-          {/* Subheading 2 using DropdownSection */}
-          <DropdownSection title="Subheading 2">
-            <div id="subheading-2-section">
-              <p>
-                Content for the second subheading goes here with additional
-                information and explanations in the dropdown section.
-              </p>
-            </div>
-          </DropdownSection>
-
-          {/* Heading 2 Section */}
-          <div id="heading2-section" style={styles.headingContainer}>
-            <h2 style={styles.heading}>Heading 2</h2>
->>>>>>> dbf6766 (feat: eng hero final)
           </div>
           <div
             className={`category-header-line${selectedCategory ? " active" : ""}`}

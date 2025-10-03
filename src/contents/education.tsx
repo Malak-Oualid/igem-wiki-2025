@@ -1,4 +1,3 @@
-import { Tab } from "react-bootstrap";
 import { DescriptionBox } from "../components/DescriptionBox";
 import { DropdownSection } from "../components/DropdownSection";
 import { PageNavigation } from "../components/PageNavigation";
@@ -61,7 +60,13 @@ export function Education() {
       marginBottom: '30px'
     },
     paragraph: {
-      marginBottom: '20px'
+      color: "#31373F",
+      fontFamily: "Onest",
+      fontSize: "1.75rem",
+      fontStyle: "normal",
+      fontWeight: 400,
+      lineHeight: "normal",
+      marginBottom: '2rem'
     },
     highlight: {
       backgroundColor: '#8BB6E8',
@@ -75,13 +80,9 @@ export function Education() {
 
   return (
     <>
+      {/* Description Box - Full Width */}
       <div className="row">
-        {/* Sidebar Navigation */}
-        <PageNavigation headings={navigationHeadings} />
-
-        {/* Main Content */}
-        <div className="col-lg-9">
-          {/* Initial Description Box */}
+        <div className="col-12">
           <DescriptionBox>
             <p>
             Perspective in Synbio is often obscured by a lack of understanding. We focused on broadening the understanding of various groups, and
@@ -92,7 +93,16 @@ export function Education() {
             with <span style={styles.highlightOrange}>15 iGEM teams/organizations.</span> Keep reading to find out exactly how we made this happen!
             </p>
           </DescriptionBox>
+        </div>
+      </div>
 
+      {/* Sidebar Navigation and Main Content */}
+      <div className="row">
+        {/* Sidebar Navigation */}
+        <PageNavigation headings={navigationHeadings} />
+
+        {/* Main Content */}
+        <div className="col-lg-9">
           {/* Heading Section */}
           <div id="heading-section" style={styles.headingContainer}>
             <h2 style={styles.heading}>
@@ -165,7 +175,7 @@ export function Education() {
           {/* Subheading 3 using DropdownSection */}
           <DropdownSection title="Execution (Synthetic Biology Exploration Week)">
             <div id="subheading-3-section">
-              <p>
+             <p>
                 MiniGEM took place in the week of May 12th to 15th with 162 students participating from six provinces and one territory around Canada.
                 To allow our students to actually begin producing valuable ideas in Synbio, we gave a 20 minute workshop on all things synthetic biology and distributed some sample projects. 
                 Understanding that our target audience had a limited biology background, the workshop started from the very basics, teaching students the essentials from the structure of DNA all the way up to the different ways that we can modify DNA to solve problems. To inspire
@@ -182,7 +192,7 @@ export function Education() {
                 We also incorporated the special prize award, allowing students to compete for sustainability and entrepreneurship special prizes.
                 At the end of May, we announced three winners, one for each special prize and an overall winner. These projects are featured below under ‘The Future of SynBio’. The full collection of miniGEM resources as well as other student submissions are also available by email!
               
-              </p>
+           </p>
             </div>
           </DropdownSection>
 
