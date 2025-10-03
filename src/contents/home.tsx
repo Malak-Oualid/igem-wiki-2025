@@ -441,28 +441,26 @@ function HomeHero() {
               <div
                 style={{
                   width: "100%",
-                  maxWidth: 500,
+                  maxWidth: 600,
                   overflow: "hidden",
                   borderRadius: 8,
                   background: "#eee",
+                  aspectRatio: "16/9",
                 }}
               >
-                <video
-                  autoPlay
-                  loop
-                  muted
-                  playsInline
+                <iframe
+                  title="McGill: tcells (2025)"
+                  src="https://video.igem.org/videos/embed/mRCBEQ7Aq3HXti5dV7Hjnt?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0"
                   style={{
                     width: "100%",
-                    height: 300,
-                    objectFit: "cover",
-                    transform: "scale(1.35)",
+                    height: "100%",
+                    border: "0px",
                     display: "block",
+                    pointerEvents: "none",
                   }}
-                >
-                  <source src="/mcgill/tcells.mp4" type="video/mp4" />
-                  Your browser does not support the video tag.
-                </video>
+                  allow="autoplay; fullscreen"
+                  sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
+                ></iframe>
               </div>
               <span
                 style={{
