@@ -10,10 +10,8 @@ export function Members() {
       major: "Major, Year",
       bio: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
       igem: "iGEM Fuel: whatever",
-      image: "https://static.igem.wiki/teams/5556/team/mollee-silly.webp", // Replace with actual image path
-      hoverImage: "/mcgill/temp.webp", // Second image for hover effect
-
-      // Add more team members here...
+      image: "https://static.igem.wiki/teams/5556/team/mollee-silly.webp",
+      hoverImage: "/mcgill/temp.webp",
     },
     {
       name: "John Smith",
@@ -22,8 +20,68 @@ export function Members() {
       major: "Major, Year",
       bio: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
       igem: "iGEM Fuel: whatever",
-      image: "https://static.igem.wiki/teams/5556/team/mollee-silly.webp", // Replace with actual image path
-      hoverImage: "/public/mcgill.png", // Second image for hover effect
+      image: "https://static.igem.wiki/teams/5556/team/mollee-silly.webp",
+      hoverImage: "/public/mcgill.png",
+    },
+    {
+      name: "Sarah Johnson",
+      role: "Lab Manager",
+      subteam: "Subteam | Subteam | Subteam",
+      major: "Major, Year",
+      bio: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+      igem: "iGEM Fuel: coffee and curiosity",
+      image: "https://static.igem.wiki/teams/5556/team/mollee-silly.webp",
+      hoverImage: "/mcgill/temp.webp",
+    },
+    {
+      name: "Mike Chen",
+      role: "Design Lead",
+      subteam: "Subteam | Subteam | Subteam",
+      major: "Major, Year",
+      bio: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+      igem: "iGEM Fuel: innovation and collaboration",
+      image: "https://static.igem.wiki/teams/5556/team/mollee-silly.webp",
+      hoverImage: "/mcgill/temp.webp",
+    },
+    {
+      name: "Emily Rodriguez",
+      role: "Data Analyst",
+      subteam: "Subteam | Subteam | Subteam",
+      major: "Major, Year",
+      bio: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+      igem: "iGEM Fuel: data and discovery",
+      image: "https://static.igem.wiki/teams/5556/team/mollee-silly.webp",
+      hoverImage: "/mcgill/temp.webp",
+    },
+    {
+      name: "Alex Turner",
+      role: "Software Developer",
+      subteam: "Subteam | Subteam | Subteam",
+      major: "Major, Year",
+      bio: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+      igem: "iGEM Fuel: code and creativity",
+      image: "https://static.igem.wiki/teams/5556/team/mollee-silly.webp",
+      hoverImage: "/mcgill/temp.webp",
+    },
+    {
+      name: "Lisa Wang",
+      role: "Communications",
+      subteam: "Subteam | Subteam | Subteam",
+      major: "Major, Year",
+      bio: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+      igem: "iGEM Fuel: storytelling and science",
+      image: "https://static.igem.wiki/teams/5556/team/mollee-silly.webp",
+      hoverImage: "/mcgill/temp.webp",
+    },
+    {
+      name: "David Kim",
+      role: "Safety Officer",
+      subteam: "Subteam | Subteam | Subteam",
+      major: "Major, Year",
+      bio: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+      igem: "iGEM Fuel: safety and precision",
+      image: "https://static.igem.wiki/teams/5556/team/mollee-silly.webp",
+      hoverImage: "/mcgill/temp.webp",
     },
   ];
 
@@ -365,6 +423,7 @@ export function Members() {
                   paddingRight: "1rem",
                   flex: 1,
                   alignItems: "center",
+                  justifyContent: "flex-start", // Ensure consistent left alignment
                   // Hide scrollbar
                   scrollbarWidth: "none",
                   msOverflowStyle: "none",
@@ -387,6 +446,11 @@ export function Members() {
                     opacity: index === currentMemberIndex ? 1 : 0.6,
                     transform:
                       index === currentMemberIndex ? "scale(1.1)" : "scale(1)",
+                    transformOrigin: "center center", // Ensure scaling happens from center
+                    position: "relative", // Ensure consistent positioning
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "center",
                   }}
                 />
               ))}
