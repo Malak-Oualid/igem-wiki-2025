@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 
 export function Members() {
@@ -11,7 +10,7 @@ export function Members() {
       major: "Major, Year",
       bio: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
       igem: "iGEM Fuel: whatever",
-      image: "/mcgill/viccy.png", // Replace with actual image path
+      image: "https://static.igem.wiki/teams/5556/team/mollee-silly.webp", // Replace with actual image path
       hoverImage: "/mcgill/temp.webp", // Second image for hover effect
 
       // Add more team members here...
@@ -23,7 +22,7 @@ export function Members() {
       major: "Major, Year",
       bio: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
       igem: "iGEM Fuel: whatever",
-      image: "/mcgill/viccy.png", // Replace with actual image path
+      image: "https://static.igem.wiki/teams/5556/team/mollee-silly.webp", // Replace with actual image path
       hoverImage: "/public/mcgill.png", // Second image for hover effect
     },
   ];
@@ -66,7 +65,7 @@ export function Members() {
         </h2>
 
         <img
-          src="/mcgill/split-orange.png"
+          src="https://static.igem.wiki/teams/5556/team/split-orange.webp"
           alt="decorative"
           style={{ width: "150px", opacity: 0.7, marginBottom: "4rem" }}
         />
@@ -77,7 +76,7 @@ export function Members() {
             style={{
               borderRadius: "5rem",
               border: "4px solid #1B5A9D",
-          
+
               height: "40rem",
               width: "60rem",
             }}
@@ -195,12 +194,16 @@ export function Members() {
                       height="28"
                       viewBox="0 0 24 24"
                       fill="#374D82"
-                      style={{ 
+                      style={{
                         cursor: "pointer",
-                        transition: "fill 0.3s ease"
+                        transition: "fill 0.3s ease",
                       }}
-                      onMouseEnter={(e) => e.currentTarget.style.fill = "#F29807"}
-                      onMouseLeave={(e) => e.currentTarget.style.fill = "#374D82"}
+                      onMouseEnter={(e) =>
+                        (e.currentTarget.style.fill = "#F29807")
+                      }
+                      onMouseLeave={(e) =>
+                        (e.currentTarget.style.fill = "#374D82")
+                      }
                     >
                       <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
                     </svg>
@@ -255,7 +258,7 @@ export function Members() {
                     fontSize: "1.375rem",
                     fontStyle: "normal",
                     fontWeight: 600,
-                    lineHeight: "152.8%", /* 2.101rem */
+                    lineHeight: "152.8%" /* 2.101rem */,
                   }}
                 >
                   {teamMembers[currentMemberIndex].major}
@@ -272,7 +275,6 @@ export function Members() {
                   {teamMembers[currentMemberIndex].bio}
                 </div>
 
-             
                 {/* iGEM Fuel */}
                 <div>
                   <span
@@ -294,13 +296,11 @@ export function Members() {
                       lineHeight: "1.6",
                     }}
                   >
-                    {" " + teamMembers[currentMemberIndex].igem.split(': ')[1]}
+                    {" " + teamMembers[currentMemberIndex].igem.split(": ")[1]}
                   </span>
                 </div>
               </div>
             </div>
-
-
           </div>
         )}
 
@@ -321,7 +321,11 @@ export function Members() {
           >
             {/* Left Arrow */}
             <button
-              onClick={() => setCurrentMemberIndex(prev => prev > 0 ? prev - 1 : teamMembers.length - 1)}
+              onClick={() =>
+                setCurrentMemberIndex((prev) =>
+                  prev > 0 ? prev - 1 : teamMembers.length - 1
+                )
+              }
               style={{
                 width: "40px",
                 height: "40px",
@@ -337,7 +341,7 @@ export function Members() {
               }}
             >
               <img
-                src="/mcgill/team-arrow.png"
+                src="https://static.igem.wiki/teams/5556/team/polygon-1.webp"
                 alt="Previous"
                 style={{
                   width: "100%",
@@ -390,7 +394,11 @@ export function Members() {
 
             {/* Right Arrow */}
             <button
-              onClick={() => setCurrentMemberIndex(prev => prev < teamMembers.length - 1 ? prev + 1 : 0)}
+              onClick={() =>
+                setCurrentMemberIndex((prev) =>
+                  prev < teamMembers.length - 1 ? prev + 1 : 0
+                )
+              }
               style={{
                 width: "40px",
                 height: "40px",
@@ -406,11 +414,217 @@ export function Members() {
               }}
             >
               <img
-                src="/mcgill/team-arrow.png"
+                src="https://static.igem.wiki/teams/5556/team/polygon-1.webp"
                 alt="Next"
-                style={{ width: "100%", height: "100%", transform: "scaleX(-1)" }}
+                style={{
+                  width: "100%",
+                  height: "100%",
+                  transform: "scaleX(-1)",
+                }}
               />
             </button>
+          </div>
+        </div>
+
+        {/* Principal Investigators and Advisors Section */}
+        <div style={{ marginTop: "8rem", marginBottom: "4rem" }}>
+          <h2
+            style={{
+              color: "#374D82",
+              fontFamily: "Onest",
+              fontSize: "3rem",
+              fontStyle: "normal",
+              fontWeight: 700,
+              lineHeight: "normal",
+              textAlign: "center",
+              marginBottom: "1rem",
+            }}
+          >
+            Principal Investigators
+          </h2>
+          <h2
+            style={{
+              color: "#374D82",
+              fontFamily: "Onest",
+              fontSize: "3rem",
+              fontStyle: "normal",
+              fontWeight: 700,
+              lineHeight: "normal",
+              textAlign: "center",
+              marginBottom: "2rem",
+            }}
+          >
+            and Advisors
+          </h2>
+
+          {/* Pagination Dots */}
+          <img
+            src="https://static.igem.wiki/teams/5556/team/split-orange-1.webp"
+            alt="decorative"
+            style={{
+              width: "150px",
+              opacity: 0.7,
+              marginBottom: "5rem",
+              display: "block",
+              marginLeft: "auto",
+              marginRight: "auto",
+            }}
+          />
+
+          {/* Advisors List */}
+          <div
+            style={{
+              display: "flex",
+              flexDirection: "column",
+              gap: "3rem",
+
+              margin: "0 auto",
+            }}
+          >
+            {/* First Advisor Row */}
+            <div
+              style={{
+                display: "flex",
+                flexDirection: "row",
+                alignItems: "center",
+                gap: "5rem",
+              }}
+            >
+              {/* Circular image */}
+              <div
+                style={{
+                  width: "20rem",
+                  height: "20rem",
+                  borderRadius: "50%",
+                  backgroundColor: "#E8EBF0",
+                  backgroundImage:
+                    "url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgdmlld0JveD0iMCAwIDEyMCAxMjAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiBmaWxsPSIjRThFQkYwIi8+CjxwYXRoIGQ9Ik0wIDBoMTIwdjEyMEgweiIgZmlsbD0iI0U4RUJGMCIvPgo8cGF0aCBkPSJNNjAgNjBMMTIwIDg3VjBIMjRMNjAgNjB6IiBmaWxsPSIjRDZEQURGIi8+CjxwYXRoIGQ9Ik02MCA2MEwwIDg3VjBINzJMNjAgNjB6IiBmaWxsPSIjRDlEREQwIi8+Cjwvc3ZnPgo=')",
+                  backgroundSize: "cover",
+                  backgroundPosition: "center",
+                  flexShrink: 0,
+                }}
+              />
+
+              {/* Text content */}
+              <div
+                style={{
+                  display: "flex",
+                  flexDirection: "column",
+                  alignItems: "flex-start",
+                  textAlign: "left",
+                  gap: "1rem",
+                }}
+              >
+                <h3
+                  style={{
+                    fontSize: "4rem",
+                    fontWeight: 700,
+                    color: "#374D82",
+                    margin: 0,
+                    fontFamily: "Onest, sans-serif",
+                  }}
+                >
+                  Jane Doe
+                </h3>
+                <div
+                  style={{
+                    color: "#F29807",
+                    fontSize: "3rem",
+                    fontWeight: 700,
+                    fontFamily: "Onest, sans-serif",
+             
+                  }}
+                >
+                  Role
+                </div>
+                <p
+                  style={{
+                    color: "#31373F",
+                    fontFamily: "Onest",
+                    fontSize: "1.5rem",
+                    fontStyle: "normal",
+                    fontWeight: 400,
+                    lineHeight: "1.5rem",
+                  }}
+                >
+                  Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                  laboris nisi ut aliquip ex ea commodo consequat.
+                </p>
+              </div>
+            </div>
+
+            {/* Second Advisor Row */}
+            <div
+              style={{
+                display: "flex",
+                flexDirection: "row",
+                alignItems: "center",
+                gap: "5rem",
+              }}
+            >
+              {/* Circular image */}
+              <div
+                style={{
+                  width: "20rem",
+                  height: "20rem",
+                  borderRadius: "50%",
+                  backgroundColor: "#E8EBF0",
+                  backgroundImage:
+                    "url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgdmlld0JveD0iMCAwIDEyMCAxMjAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiBmaWxsPSIjRThFQkYwIi8+CjxwYXRoIGQ9Ik0wIDBoMTIwdjEyMEgweiIgZmlsbD0iI0U4RUJGMCIvPgo8cGF0aCBkPSJNNjAgNjBMMTIwIDg3VjBIMjRMNjAgNjB6IiBmaWxsPSIjRDZEQURGIi8+CjxwYXRoIGQ9Ik02MCA2MEwwIDg3VjBINzJMNjAgNjB6IiBmaWxsPSIjRDlEREQwIi8+Cjwvc3ZnPgo=')",
+                  backgroundSize: "cover",
+                  backgroundPosition: "center",
+                  flexShrink: 0,
+                }}
+              />
+
+              {/* Text content */}
+              <div
+                style={{
+                  display: "flex",
+                  flexDirection: "column",
+                  alignItems: "flex-start",
+                  textAlign: "left",
+                  gap: "1rem",
+                }}
+              >
+                <h3
+                  style={{
+                    fontSize: "4rem",
+                    fontWeight: 700,
+                    color: "#374D82",
+                    margin: 0,
+                    fontFamily: "Onest, sans-serif",
+                  }}
+                >
+                  Jane Doe
+                </h3>
+                <div
+                  style={{
+                    color: "#F29807",
+                    fontSize: "3rem",
+                    fontWeight: 700,
+                    fontFamily: "Onest, sans-serif",
+             
+                  }}
+                >
+                  Role
+                </div>
+                <p
+                  style={{
+                    color: "#31373F",
+                    fontFamily: "Onest",
+                    fontSize: "1.5rem",
+                    fontStyle: "normal",
+                    fontWeight: 400,
+                    lineHeight: "1.5rem",
+                  }}
+                >
+                  Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                  laboris nisi ut aliquip ex ea commodo consequat.
+                </p>
+              </div>
+            </div>
+
           </div>
         </div>
       </div>

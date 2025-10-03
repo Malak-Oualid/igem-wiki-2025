@@ -84,7 +84,12 @@ export function Model() {
       marginBottom: '30px'
     },
     paragraph: {
-      marginBottom: '20px'
+      color: '#31373F',
+      fontFamily: 'Onest',
+      fontSize: '1.75rem',
+      fontStyle: 'normal',
+      fontWeight: 400,
+      lineHeight: 'normal',
     },
     highlight: {
       backgroundColor: '#8BB6E8',
