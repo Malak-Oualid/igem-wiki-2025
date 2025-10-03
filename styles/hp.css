@@ -92,6 +92,7 @@
 }
 
 .navigation-content.expanded {
+  height: 100000px;
   max-height: 2000px;
 }
 

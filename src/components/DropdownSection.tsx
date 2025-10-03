@@ -1,13 +1,12 @@
 import { useState, ReactNode, useRef } from 'react';
-
 interface DropdownSectionProps {
   title: string;
   children: ReactNode;
   className?: string;
 }
-
 export function DropdownSection({ title, children, className = '' }: DropdownSectionProps) {
   const [isOpen, setIsOpen] = useState(false);
+  const contentRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
 
   return (
@@ -31,7 +30,6 @@ export function DropdownSection({ title, children, className = '' }: DropdownSec
           />
         </svg>
       </div>
-
       {/* Expandable Content */}
       <div
         ref={contentRef}
@@ -40,7 +38,7 @@ export function DropdownSection({ title, children, className = '' }: DropdownSec
           maxHeight: isOpen ? `${contentRef.current?.scrollHeight}px` : '0px',
           overflow: 'hidden',
           transition: 'max-height 0.3s ease',
-          backgroundColor: '#e8f0fe'
+          backgroundColor: '#E8F0FE'
         }}
       >
         <div className="navigation-text">
