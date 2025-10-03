@@ -72,8 +72,8 @@ export const NatureEngineeringSection: React.FC = () => {
       >
         {[
           { src: "https://static.igem.wiki/teams/5556/home/field1.webp", alt: "Field 1" },
-          { src: "/mcgill/field2.png", alt: "Field 2" },
-          { src: "/mcgill/field3.png", alt: "Field 3" }
+          { src: "https://static.igem.wiki/teams/5556/home/field2.webp", alt: "Field 2" },
+          { src: "https://static.igem.wiki/teams/5556/home/field3.webp", alt: "Field 3" }
         ].map((image, index) => (
           <img
             key={index}
