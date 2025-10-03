@@ -7,6 +7,7 @@ interface DropdownSectionProps {
 export function DropdownSection({ title, children, className = '' }: DropdownSectionProps) {
   const [isOpen, setIsOpen] = useState(false);
   const contentRef = useRef<HTMLDivElement>(null);
+
   return (
     <div className={`navigation-dropdown mb-5 ${className}`}>
       <div
