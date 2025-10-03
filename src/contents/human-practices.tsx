@@ -11,7 +11,7 @@ export function HumanPractices() {
   const [statsFading, setStatsFading] = useState(false);
   const mapSectionRef = useRef<HTMLDivElement>(null);
 
-  const mapImages = ["/mcgill/hp-map.jpg", "/mcgill/mcgill.png"];
+  const mapImages = ["https://static.igem.wiki/teams/5556/team/collaboration/hp-map.webp", "https://static.igem.wiki/teams/5556/home/mcgill.webp"];
 
   const mapStats = [
     { number: "30000+", text: "people reached" },
@@ -132,7 +132,7 @@ export function HumanPractices() {
                   <div style={{ display: 'flex', flexDirection: "column", alignItems: 'center', flex: '1 1 0', minWidth: '0' }}>
                     <div className="application-circle">
                       <img
-                        src="/mcgill/mcgill.png"
+                        src="https://static.igem.wiki/teams/5556/home/mcgill.webp"
                         alt="Application 1"
                         className="application-image"
                       />
@@ -155,7 +155,7 @@ export function HumanPractices() {
                   <div style={{ display: 'flex', flexDirection: "column", alignItems: 'center', flex: '1 1 0', minWidth: '0' }}>
                     <div className="application-circle">
                       <img
-                        src="/mcgill/mcgill.png"
+                        src="https://static.igem.wiki/teams/5556/home/mcgill.webp"
                         alt="Application 2"
                         className="application-image"
                       />
@@ -178,7 +178,7 @@ export function HumanPractices() {
                   <div style={{ display: 'flex', flexDirection: "column", alignItems: 'center', flex: '1 1 0', minWidth: '0' }}>
                     <div className="application-circle">
                       <img
-                        src="/mcgill/mcgill.png"
+                        src="https://static.igem.wiki/teams/5556/home/mcgill.webp"
                         alt="Application 3"
                         className="application-image"
                       />

@@ -99,7 +99,7 @@ export function Description() {
             pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
             culpa qui officia deserunt mollit anim id est laborum.
           </p>
-          <img src="/mcgill/desc-intro.png" alt="Description" style={{width:'100%',height:'auto',marginBottom:20}} />
+          <img src="https://static.igem.wiki/teams/5556/project/description/desc-intro.webp" alt="Description" style={{width:'100%',height:'auto',marginBottom:20}} />
 
           {/* Subheading 1 using DropdownSection */}
           <DropdownSection title="Subheading">
@@ -138,7 +138,7 @@ export function Description() {
             pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
             culpa qui officia deserunt mollit anim id est laborum.
           </p>
-          <img src="/mcgill/desc-intro.png" alt="Description System" style={{width:'100%',height:'auto',marginBottom:8}} />
+          <img src="https://static.igem.wiki/teams/5556/project/description/desc-intro.webp" alt="Description System" style={{width:'100%',height:'auto',marginBottom:8}} />
           <div style={{
             color: '#31373F',
             fontFamily: 'Onest',
@@ -173,7 +173,7 @@ export function Description() {
             pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
             culpa qui officia deserunt mollit anim id est laborum.
           </p>
-          <img src="/mcgill/desc-intro.png" alt="Description System" style={{width:'100%',height:'auto',marginBottom:8}} />
+          <img src="https://static.igem.wiki/teams/5556/project/description/desc-intro.webp" alt="Description System" style={{width:'100%',height:'auto',marginBottom:8}} />
           <div style={{
             color: '#31373F',
             fontFamily: 'Onest',
@@ -226,10 +226,10 @@ export function Description() {
         <div>
           <ImpactScrollImages
             images={[
-              "/mcgill/desc-impact-1.png",
-              "/mcgill/desc-impact-2.png",
-              "/mcgill/desc-impact-3.png",
-              "/mcgill/desc-impact-4.png"
+              "https://static.igem.wiki/teams/5556/project/description/desc-impact-1.webp",
+              "https://static.igem.wiki/teams/5556/project/description/desc-impact-2.webp",
+              "https://static.igem.wiki/teams/5556/project/description/desc-impact-3.webp",
+              "https://static.igem.wiki/teams/5556/project/description/desc-impact-4.webp"
             ]}
           />
         </div>

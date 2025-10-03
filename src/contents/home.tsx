@@ -245,7 +245,7 @@ function HomeHero() {
         }}
       >
         <img
-          src="/mcgill/logo.png"
+          src="https://static.igem.wiki/teams/5556/home/mcgill.webp"
           alt="Cohera Logo"
           style={{
             width: "min(700px, 95vw)",
