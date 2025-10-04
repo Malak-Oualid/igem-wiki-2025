@@ -150,7 +150,7 @@ export const FadeInCoheraSection: React.FC = () => {
       <div style={{ position: "relative", zIndex: 1, display: "flex", flexDirection: "column", alignItems: "center" }}>
         {/* Logo (use your own image if needed) */}
         <img 
-          src="/mcgill/logo.png" 
+          src="https://static.igem.wiki/teams/5556/home/logo.webp" 
           alt="Cohera Logo" 
           style={{ 
             width: 480, 

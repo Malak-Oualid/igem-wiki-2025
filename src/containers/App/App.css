@@ -60,14 +60,14 @@ main .container-fluid,
   -webkit-text-stroke-width: 3px;
   -webkit-text-stroke-color: #fefdf5;
   font-family: "Onest", sans-serif;
-  font-size: 160px;
+  font-size: 140px;
   font-style: normal;
   font-weight: normal;
-  margin: 40px 0 0 100px;
+
   text-align: left;
   display: flex;
   position: relative;
-  justify-content: center;
+  justify-content: left;
   z-index: 3;
 }
 
