@@ -1,7 +1,7 @@
-import { m } from "framer-motion";
 import { DescriptionBox } from "../components/DescriptionBox";
 import { DropdownSection } from "../components/DropdownSection";
 import { PageNavigation } from "../components/PageNavigation";
+import "../styles/global-links.css";
 
 export function Contribution() {
   // Define the navigation structure
