@@ -3,8 +3,10 @@ export * from "./home.tsx";
 // Team
 export * from "./members.tsx";
 export * from "./attributions.tsx";
+export * from "./judging.tsx";
 // Project
 export * from "./description.tsx";
+export * from "./design.tsx";
 export * from "./engineering.tsx";
 export * from "./results.tsx";
 export * from "./contribution.tsx";
@@ -23,6 +25,10 @@ export * from "./entrepreneurship.tsx";
 export * from "./human-practices.tsx";
 export * from "./education.tsx";
 export * from "./inclusivity.tsx";
+export * from "./lgbtqia.tsx";
+export * from "./internal.tsx";
+export * from "./artsci.tsx";
+// Sustainability
 export * from "./sustainability.tsx";
 // Human Practices Applications
 export * from "./natural-rubber-manufacturing.tsx";

@@ -59,7 +59,7 @@ export function ColorectalCancerTherapeutic() {
       {/* Hero/Header Section with background */}
       <div
         style={{
-          backgroundImage: "url(/mcgill/temp.webp)",
+          backgroundImage: "https://static.igem.wiki/teams/5556/home/temp.webp",
           backgroundSize: "cover",
           backgroundPosition: "center",
           backgroundRepeat: "no-repeat",
@@ -114,7 +114,7 @@ export function ColorectalCancerTherapeutic() {
                   }}
                 >
                   <img
-                    src="/mcgill/mcgill.png"
+                    src="https://static.igem.wiki/teams/5556/home/mcgill.webp"
                     alt="Colorectal Cancer Therapeutic"
                     style={{
                       width: "100%",

@@ -38,7 +38,7 @@ export const BubbleNavHome: React.FC = () => {
           </defs>
         </svg>
         <div style={{position:'relative',zIndex:1,display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center'}}>
-            <img src="/mcgill/results.png" alt="Results" style={{width:80,height:80}} />
+            <img src="https://static.igem.wiki/teams/5556/home/results.webp" alt="Results" style={{width:80,height:80}} />
           <span className="bubble-nav-home-label" style={{fontSize:'1rem'}}>Results</span>
         </div>
       </Link>
@@ -54,7 +54,7 @@ export const BubbleNavHome: React.FC = () => {
           </defs>
         </svg>
         <div style={{position:'relative',zIndex:1,display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center'}}>
-            <img src="/mcgill/description.png" alt="Description" style={{width:64,height:64,marginBottom:8}} />
+            <img src="https://static.igem.wiki/teams/5556/home/description.webp" alt="Description" style={{width:64,height:64,marginBottom:8}} />
           <span className="bubble-nav-home-label" style={{fontSize:'1rem'}}>Project<br/>Description</span>
         </div>
       </Link>
@@ -70,7 +70,7 @@ export const BubbleNavHome: React.FC = () => {
           </defs>
         </svg>
         <div style={{position:'relative',zIndex:1,display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center'}}>
-            <img src="/mcgill/hp.png" alt="Human Practices" style={{width:64,height:64,marginBottom:8}} />
+            <img src="https://static.igem.wiki/teams/5556/home/hp.webp" alt="Human Practices" style={{width:64,height:64,marginBottom:8}} />
           <span className="bubble-nav-home-label" style={{fontSize:'1rem'}}>Human<br/>Practices</span>
         </div>
       </Link>
@@ -86,7 +86,7 @@ export const BubbleNavHome: React.FC = () => {
           </defs>
         </svg>
         <div style={{position:'relative',zIndex:1,display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center'}}>
-            <img src="/mcgill/applications.png" alt="Applications" style={{width:64,height:64,marginBottom:8}} />
+            <img src="https://static.igem.wiki/teams/5556/home/applications.webp" alt="Applications" style={{width:64,height:64,marginBottom:8}} />
           <span className="bubble-nav-home-label" style={{fontSize:'1rem'}}>Applications</span>
         </div>
       </Link>
@@ -102,7 +102,7 @@ export const BubbleNavHome: React.FC = () => {
           </defs>
         </svg>
         <div style={{position:'relative',zIndex:1,display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center'}}>
-            <img src="/mcgill/inclusivity.png" alt="Inclusivity" style={{width:64,height:64,marginBottom:8,borderRadius:8}} />
+            <img src="https://static.igem.wiki/teams/5556/home/inclusivity.webp" alt="Inclusivity" style={{width:64,height:64,marginBottom:8,borderRadius:8}} />
           <span className="bubble-nav-home-label" style={{fontSize:'1rem'}}>Inclusivity</span>
         </div>
       </Link>
@@ -118,7 +118,7 @@ export const BubbleNavHome: React.FC = () => {
           </defs>
         </svg>
         <div style={{position:'relative',zIndex:1,display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center'}}>
-            <img src="/mcgill/eng.png" alt="Engineering" style={{width:64,height:64,marginBottom:8}} />
+            <img src="https://static.igem.wiki/teams/5556/home/eng.webp" alt="Engineering" style={{width:64,height:64,marginBottom:8}} />
           <span className="bubble-nav-home-label" style={{fontSize:'1rem'}}>Engineering</span>
         </div>
       </Link>
