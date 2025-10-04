@@ -954,3 +954,19 @@ footer a:hover {
   overflow-y: auto;
   scroll-snap-type: y mandatory;
 }
+
+.custom-link, .custom-link:visited {
+  color: #F29807;
+  font-family: Onest, Arial, sans-serif;
+  font-size: 1.75rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  text-decoration: underline;
+  transition: color 0.2s;
+}
+
+.custom-link:hover, .custom-link:focus {
+  color: #d17d00;
+  text-decoration: underline;
+}

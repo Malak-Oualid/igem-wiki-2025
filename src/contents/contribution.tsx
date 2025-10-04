@@ -1,7 +1,7 @@
 import { DescriptionBox } from "../components/DescriptionBox";
 import { DropdownSection } from "../components/DropdownSection";
 import { PageNavigation } from "../components/PageNavigation";
-import "../styles/global-links.css";
+
 
 export function Contribution() {
   // Define the navigation structure
@@ -156,7 +156,7 @@ export function Contribution() {
             performance, Entrepreneurship, and Sustainability.
             <br></br><br></br>
             For more details on how miniGEM was run and our impact on Canada’s young synthetic 
-            biology community, please visit our <a href="http://2025.igem.wiki/mcgill/education">Education page</a>.
+            biology community, please visit our <a href="http://2025.igem.wiki/mcgill/education" className="custom-link">Education page</a>.
           </p>
 
           {/* Heading Section */}
