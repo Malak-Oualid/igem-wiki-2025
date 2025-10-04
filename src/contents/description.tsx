@@ -149,7 +149,7 @@ An “aggregate”, or assembly of many microorganisms through synthetic adhesio
             }}
           >
             Figure 2: Side-By-Side of Nanobody-Antigen Binding and ncAA Binding. (Media Should Make)
-A diagram of two notable systems for synthetic cell-cell adhesion and their respective differences. **THIS IS THE RIGHT IMAGE**
+A diagram of two notable systems for synthetic cell-cell adhesion and their respective differences. 
 </div>
 
 <p style={styles.paragraph}>
@@ -202,11 +202,15 @@ A diagram of two notable systems for synthetic cell-cell adhesion and their resp
             </p>
           </div>
          
-          <img
-            src="https://static.igem.wiki/teams/5556/project/description/desc-intro.webp"
-            alt="Description System"
-            style={{ width: "100%", height: "auto", marginBottom: 8 }}
-          />
+          <ImpactScrollImages
+                images={[
+                  "https://static.igem.wiki/teams/5556/description/spytag-and-spy-catcher-clicking-and-tev-protease.webp",
+                  "https://static.igem.wiki/teams/5556/description/group-24.webp",
+                  "https://static.igem.wiki/teams/5556/description/group-24-1.webp",
+                  "https://static.igem.wiki/teams/5556/description/group-24-2.webp",
+                  "https://static.igem.wiki/teams/5556/description/group-24-3.webp",
+                ]}
+              />
           <div
             style={{
               color: "#31373F",
@@ -221,8 +225,7 @@ A diagram of two notable systems for synthetic cell-cell adhesion and their resp
           >
             Small Scale Visual: Animation of SpyTag and Spy Catcher clicking on left half,
              TEV Protease like a shark mouth on right half. Paragraph below wrapped into animation, 
-             describing visual. (Media should make) **THISIMAGEISAPLACEHOLDER**
-
+             describing visual. (Media should make) 
           </div>
           <p style={styles.paragraph}>
              SpyTag and SpyCatcher are a pair of highly specific adhesion partners engineered from the S. pyogenes fibronectin-binding protein FbaB by the Howarth Lab at Cambridge University (cit). This peptide-protein pair is capable of rapidly forming an isopeptide bond with each other and, when combined with other protein domains, can form the basis of complex protein assemblies.
@@ -235,11 +238,13 @@ A diagram of two notable systems for synthetic cell-cell adhesion and their resp
             </p>
 
          
-<img
-            src="https://static.igem.wiki/teams/5556/project/description/desc-intro.webp"
-            alt="Description System"
-            style={{ width: "100%", height: "auto", marginBottom: 8 }}
-          />
+<ImpactScrollImages
+                images={[
+                  "https://static.igem.wiki/teams/5556/description/st-sc-tev-revised.webp",
+                  "https://static.igem.wiki/teams/5556/description/s-cerevisiae-membrane-1.webp",
+                  
+                ]}
+              />
           <div
             style={{
               color: "#31373F",
@@ -253,7 +258,7 @@ A diagram of two notable systems for synthetic cell-cell adhesion and their resp
             }}
           >
             Visual: 2 columns, animation on one side text on the other. Membrane proteins “pop” out of the E. coli as you scroll, pop back in while scrolling up. Same for SC. In EC the anchor domain is barrel-like, in SC it is like a long disordered string. As you continue to scroll, SC comes down from top and EC comes from top, connecting on right side. (Media should make)
- **THISIMAGEISAPLACEHOLDER**
+ 
 
           </div>
           <p style={styles.paragraph}>
@@ -294,7 +299,7 @@ In E. coli, these proteins are fused to a truncated EhaA autotransporter, which 
           </p>
 
           <img
-            src="https://static.igem.wiki/teams/5556/project/description/desc-intro.webp"
+            src="https://static.igem.wiki/teams/5556/description/strength-of-bonds-1.webp"
             alt="Description System"
             style={{ width: "100%", height: "auto", marginBottom: 8 }}
           />
