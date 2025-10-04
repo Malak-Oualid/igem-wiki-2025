@@ -52,7 +52,7 @@ export function Footer() {
           <div className="col-md-8">
             <div className="d-flex align-items-center mb-3">
               <img 
-                src="https://static.igem.wiki/teams/5556/home/igemlogo.webp" 
+                src="/mcgill/igemlogo.png" 
                 alt="iGEM Logo" 
                 style={{ height: '40px' }}
               />
@@ -94,19 +94,19 @@ export function Footer() {
             <div className="slider-container">
               <Slider {...sliderSettings}>
                 <div className="rectangle-logo">
-                  <img src="https://static.igem.wiki/teams/5556/home/mcgill.webp" alt="Sponsor 1" />
+                  <img src="mcgill.png" alt="Sponsor 1" />
                 </div>
                 <div className="rectangle-logo">
-                  <img src="https://static.igem.wiki/teams/5556/home/mcgill.webp" alt="Sponsor 2" />
+                  <img src="mcgill.png" alt="Sponsor 2" />
                 </div>
                 <div className="rectangle-logo">
-                  <img src="https://static.igem.wiki/teams/5556/home/mcgill.webp" alt="Sponsor 3" />
+                  <img src="mcgill.png" alt="Sponsor 3" />
                 </div>
                 <div className="rectangle-logo">
-                  <img src="https://static.igem.wiki/teams/5556/home/mcgill.webp" alt="Sponsor 4" />
+                  <img src="mcgill.png" alt="Sponsor 4" />
                 </div>
                 <div className="rectangle-logo">
-                  <img src="https://static.igem.wiki/teams/5556/home/mcgill.webp" alt="Sponsor 5" />
+                  <img src="mcgill.png" alt="Sponsor 5" />
                 </div>
                 {/* Add more logos as needed */}
               </Slider>

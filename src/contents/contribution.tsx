@@ -69,12 +69,12 @@ export function Contribution() {
       marginBottom: '30px'
     },
     paragraph: {
-      color: '#31373F',
-      fontFamily: 'Onest, sans-serif',
-      fontSize: '1.75rem',
-      fontStyle: 'normal',
+      color: "#31373F",
+      fontFamily: "Onest",
+      fontSize: "1.75rem",
+      fontStyle: "normal",
       fontWeight: 400,
-      lineHeight: 'normal'
+      lineHeight: "normal",
     },
     highlight: {
       backgroundColor: '#8BB6E8',

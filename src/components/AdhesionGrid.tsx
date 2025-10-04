@@ -44,27 +44,27 @@ export const AdhesionGrid: React.FC = () => {
       >
         {/* Top Left */}
         <div className={`adhesion-fade-row adhesion-fade-row-1${visible ? " adhesion-fade-in" : ""}`} style={{ textAlign: "center", fontFamily: "Onest, Arial, sans-serif", fontWeight: 700, fontSize: 24, alignSelf: "center", lineHeight: 1.25 }}>
-          Bonds strong <br />enough to withstand<br />agitation
+          Creates bonds strong<br />enough to resist heavy<br />agitation.
         </div>
         {/* Top Right */}
         <div className={`adhesion-fade-row adhesion-fade-row-1${visible ? " adhesion-fade-in" : ""}`} style={{ display: "flex", alignItems: "center", justifyContent: "center" }}>
-          <img src="https://static.igem.wiki/teams/5556/home/muscle.webp" alt="muscle icon" style={{ width: 180, height: 180, opacity: 0.9 }} />
+          <img src="/mcgill/muscle.png" alt="muscle icon" style={{ width: 180, height: 180, opacity: 0.9 }} />
         </div>
         {/* Bottom Left */}
         <div className={`adhesion-fade-row adhesion-fade-row-2${visible ? " adhesion-fade-in" : ""}`} style={{ display: "flex", alignItems: "center", justifyContent: "center" }}>
-          <img src="https://static.igem.wiki/teams/5556/home/refresh.webp" alt="refresh icon" style={{ width: 150, height: 150, opacity: 0.9 }} />
+          <img src="/mcgill/refresh.png" alt="refresh icon" style={{ width: 150, height: 150, opacity: 0.9 }} />
         </div>
         {/* Bottom Right */}
         <div className={`adhesion-fade-row adhesion-fade-row-2${visible ? " adhesion-fade-in" : ""}`} style={{ textAlign: "center", fontFamily: "Onest, Arial, sans-serif", fontWeight: 700, fontSize: 24, alignSelf: "center", lineHeight: 1.25 }}>
-          Fine-tuned control<br />and flexibility
+          Allows for adhesion<br />with flexibility
         </div>
         {/* Lower Left Text */}
         <div className={`adhesion-fade-row adhesion-fade-row-3${visible ? " adhesion-fade-in" : ""}`} style={{ textAlign: "center", fontFamily: "Onest, Arial, sans-serif", fontWeight: 700, fontSize: 24, alignSelf: "center", lineHeight: 1.25 }}>
-          Diversity of<br />organisms
+          Connects diverse<br />organisms
         </div>
         {/* Lower Right Icon */}
         <div className={`adhesion-fade-row adhesion-fade-row-3${visible ? " adhesion-fade-in" : ""}`} style={{ display: "flex", alignItems: "center", justifyContent: "center" }}>
-          <img src="https://static.igem.wiki/teams/5556/home/network.webp" alt="network icon" style={{ width: 180, height: 180, opacity: 0.9 }} />
+          <img src="/mcgill/network.png" alt="network icon" style={{ width: 180, height: 180, opacity: 0.9 }} />
         </div>
       </div>
     </div>

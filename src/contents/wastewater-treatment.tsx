@@ -57,7 +57,7 @@ export function WastewaterTreatment() {
       {/* Hero/Header Section with background */}
       <div
         style={{
-          backgroundImage: "https://static.igem.wiki/teams/5556/home/temp.webp",
+          backgroundImage: "url(/mcgill/temp.webp)",
           backgroundSize: "cover",
           backgroundPosition: "center",
           backgroundRepeat: "no-repeat",
@@ -112,7 +112,7 @@ export function WastewaterTreatment() {
                   }}
                 >
                   <img
-                    src="https://static.igem.wiki/teams/5556/home/mcgill.webp"
+                    src="/mcgill/mcgill.png"
                     alt="Colorectal Cancer Therapeutic"
                     style={{
                       width: "100%",

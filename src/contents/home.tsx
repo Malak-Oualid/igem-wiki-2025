@@ -27,27 +27,6 @@ export function Home() {
       <section style={{ scrollSnapAlign: "start", minHeight: "100vh", width: "100vw", background: "#FEFDF5", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", position: "relative" }}>
         <HomeHero />
       </section>
-      <section style={{ scrollSnapAlign: "start", minHeight: "100vh", width: "100vw", background: "#FEFDF5", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center" }}>
-        <div
-          style={{
-            width: "100vw",
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            color: "#274F89",
-            textAlign: "center",
-            fontFamily: "Onest",
-            fontSize: "2.625rem",
-            fontStyle: "normal",
-            fontWeight: 600,
-            lineHeight: "normal",
-            padding: "1em 2em",
-            background: "#FEFDF5",
-          }}
-        >
-          In nature, cell-cell adhesion is a prerequisite for many key biological interactions.
-        </div>
-      </section>
       <EiffelSection />
       <section style={{ scrollSnapAlign: "start", minHeight: "100vh", width: "100vw", background: "#FEFDF5", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center" }}>
         <FadeInCoheraSection />
@@ -266,7 +245,7 @@ function HomeHero() {
         }}
       >
         <img
-          src="https://static.igem.wiki/teams/5556/home/logo.webp"
+          src="/mcgill/logo.png"
           alt="Cohera Logo"
           style={{
             width: "min(700px, 95vw)",
@@ -325,7 +304,7 @@ function HomeHero() {
               justifyContent: "center",
               textAlign: "center",
               fontSize: "42px",
-              fontWeight: 500,
+              fontWeight: 600,
               fontFamily: "Onest, Open Sans, Arial, sans-serif",
               color: "#111",
               lineHeight: 1.2,
@@ -356,34 +335,20 @@ function HomeHero() {
               padding: "2em 1em",
             }}
           >
-            <div
+            <video
+              autoPlay
+              loop
+              muted
+              playsInline
               style={{
                 width: "100%",
                 height: "100%",
                 marginBottom: "5em",
-                overflow: "hidden",
-                position: "relative",
               }}
             >
-              <iframe
-                title="McGill: neurons (2025)"
-                width="100%"
-                height="100%"
-                src="https://video.igem.org/videos/embed/2kPgTY3xM8cQ4F3fVbiK4R?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0"
-                style={{
-                  width: "177.8%", // 16:9 aspect ratio scaled to fill height
-                  height: "100%",
-                  position: "absolute",
-                  top: "0%",
-                  left: "-38.9%", // Center the wider iframe
-                  border: "0px",
-                  pointerEvents: "none",
-                  objectFit: "contain",
-                }}
-                allow="autoplay; fullscreen"
-                sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
-              ></iframe>
-            </div>
+              <source src="/mcgill/neurons2.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
             <div
               style={{
                 position: "absolute",
@@ -441,26 +406,28 @@ function HomeHero() {
               <div
                 style={{
                   width: "100%",
-                  maxWidth: 600,
+                  maxWidth: 500,
                   overflow: "hidden",
                   borderRadius: 8,
                   background: "#eee",
-                  aspectRatio: "16/9",
                 }}
               >
-                <iframe
-                  title="McGill: tcells (2025)"
-                  src="https://video.igem.org/videos/embed/mRCBEQ7Aq3HXti5dV7Hjnt?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0"
+                <video
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
                   style={{
                     width: "100%",
-                    height: "100%",
-                    border: "0px",
+                    height: 300,
+                    objectFit: "cover",
+                    transform: "scale(1.35)",
                     display: "block",
-                    pointerEvents: "none",
                   }}
-                  allow="autoplay; fullscreen"
-                  sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
-                ></iframe>
+                >
+                  <source src="/mcgill/tcells.mp4" type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
               </div>
               <span
                 style={{
@@ -486,7 +453,7 @@ function HomeHero() {
               justifyContent: "center",
               textAlign: "center",
               fontSize: "42px",
-              fontWeight: 500,
+              fontWeight: 600,
               fontFamily: "Onest, Open Sans, Arial, sans-serif",
               color: "#111",
               lineHeight: 1.2,
@@ -504,7 +471,6 @@ function HomeHero() {
             of a single cell.
           </div>
         </div>
-        
       </div>
     </div>
   );

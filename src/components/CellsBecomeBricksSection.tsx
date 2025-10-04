@@ -35,25 +35,25 @@ export const CellsBecomeBricksSection: React.FC = () => {
     >
       {/* Decorative icons/arrows with fly/zoom animation */}
       <img
-        src="https://static.igem.wiki/teams/5556/home/arrow-blue.webp"
+        src="/mcgill/arrow-blue.png"
         alt="arrow blue"
         className={`cbb-fly cbb-fly-blue${visible ? " cbb-fly-in" : ""}`}
         style={{ width: 110, height: 110 }}
       />
       <img
-        src="https://static.igem.wiki/teams/5556/home/arrow-orange.webp"
+        src="/mcgill/arrow-orange.png"
         alt="arrow orange"
         className={`cbb-fly cbb-fly-orange${visible ? " cbb-fly-in" : ""}`}
         style={{ width: 115, height: 120 }}
       />
       <img
-        src="https://static.igem.wiki/teams/5556/home/arrow-red.svg"
+        src="/mcgill/arrow-red.svg"
         alt="arrow red"
         className={`cbb-fly cbb-fly-red${visible ? " cbb-fly-in" : ""}`}
         style={{ width: 130, height: 130 }}
       />
       <img
-        src="https://static.igem.wiki/teams/5556/home/arrow-cyan.webp"
+        src="/mcgill/arrow-cyan.png"
         alt="arrow cyan"
         className={`cbb-fly cbb-fly-cyan${visible ? " cbb-fly-in" : ""}`}
         style={{ width: 200, height: 200 }}

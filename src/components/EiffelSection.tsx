@@ -94,7 +94,7 @@ export const EiffelSection: React.FC = () => {
             color: "#000",
             fontFamily: "Onest",
             fontSize: 32,
-            fontWeight: 500,
+            fontWeight: 700,
             textAlign: "left",
             marginBottom: "1em",
             
@@ -102,7 +102,7 @@ export const EiffelSection: React.FC = () => {
             ...(showText1 ? fadeInStyle : { opacity: 0 }),
           }}
         >
-          Cellular networks exhibit <span style={{ fontWeight: 700 }}>stability </span> to retain function...
+          To achieve this, cells in nature require strength to retain function...
         </p>
         <div style={{ margin: "1em 0" }}>
           <video
@@ -128,14 +128,14 @@ export const EiffelSection: React.FC = () => {
             color: "#000",
             fontFamily: "Onest",
             fontSize: 32,
-            fontWeight: 500,
+            fontWeight: 700,
             textAlign: "right",
             marginTop: "1em",
             maxWidth: 900,
             ...(showText1 ? fadeInStyle : { opacity: 0 }),
           }}
         >
-          ...and <span style={{ fontWeight: 700 }}>flexibility</span> to change and adapt.
+          ...and flexibility to change and adapt.
         </p>
        
   </section>
@@ -161,14 +161,14 @@ export const EiffelSection: React.FC = () => {
             color: "#000",
             fontFamily: "Onest",
             fontSize: 36,
-            fontWeight: 500,
+            fontWeight: 700,
             textAlign: "center",
             
             maxWidth: 900,
             ...(showText2 ? fadeInStyle : { opacity: 0 }),
           }}
         >
-          however,<span style={{ fontWeight: 700 }}> current methods fall short </span>of the standard nature sets.
+          however, current methods fall short of the standard nature sets
         </p>
         <div style={{ margin: "2em 0" }}>
           <video

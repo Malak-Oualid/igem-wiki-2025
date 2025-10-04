@@ -96,7 +96,7 @@ export function PageNavigation({ headings }: PageNavigationProps) {
 
   return (
     <div className="col-lg-3">
-      <div style={{ position: 'sticky', top: '100px', marginTop: '40px' }}>
+      <div style={{ position: 'sticky', top: '100px' }}>
         <div>
           {headings.map((heading) => (
             <div key={heading.id}>
