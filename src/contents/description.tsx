@@ -103,52 +103,69 @@ The basis of multicellularity is cell-cell adhesion, dictating the organization 
 Existing adhesion systems employ various inter-cell bond formation strategies, each with its own set of strengths and weaknesses. A popular method of synthetic adhesion utilizes nanobody-antigen binding [1]. While highly specific and interchangeable, this method suffers from relatively low bond strength and vulnerability to environmental disruption, which limits its use in diverse applications where resilient adhesion is required.
 
           </p>
-
-          {/* Subheading 1 using DropdownSection */}
-          <DropdownSection
-            title="
-Figure 1: Picture of Aggregate of Choice, Bullseye from [1]
-An “aggregate,” or assembly of many microorganisms through synthetic adhesion that creates large blobs.
-"
+          <img
+            src="https://static.igem.wiki/teams/5556/project/description/desc-intro.webp"
+            alt="Description System"
+            style={{ width: "100%", height: "auto", marginBottom: 8 }}
+          />
+          <div
+            style={{
+              color: "#31373F",
+              fontFamily: "Onest",
+              fontSize: "16px",
+              fontStyle: "normal",
+              fontWeight: 400,
+              lineHeight: "normal",
+              marginBottom: "5em",
+              textAlign: "left",
+            }}
           >
-            <div id="subheading-1-section">
-              <p>
-                Existing adhesion systems employ various inter-cell bond
-                formation strategies, each with its own set of strengths and
-                weaknesses. A popular method of synthetic adhesion utilizes
-                nanobody-antigen binding [1]. While highly specific and
-                interchangeable, this method suffers from relatively low bond
-                strength and vulnerability to environmental disruption, which
-                limits its use in diverse applications where resilient adhesion
-                is required. Alternatively, covalent adhesion through click
-                chemistry-based bonding can be implemented with non-canonical
-                amino acids (ncAAs) using Genetic Code Expansion (GCE) [2].
-                While these bonds are significantly stronger than
-                nanobody-antigen interactions, GCE is difficult to implement in
-                a wide roster of organisms (cit). This inflexibility limits
-                modular implementation across organisms. Additionally, while the
-                adhesion strength conferred by ncAA systems is desirable, this
-                binding is irreversible, leaving little control over systems
-                requiring flexibility.
-              </p>
-            </div>
-          </DropdownSection>
+            Figure 1: Picture of Aggregate of Choice, Bullseye from [1]
+An “aggregate”, or assembly of many microorganisms through synthetic adhesion that creates large blobs. **THISIMAGEISAPLACEHOLDER**
 
-          {/* Subheading 2 using DropdownSection */}
-          <DropdownSection
-            title="Figure 2: Side-By-Side of Nanobody-Antigen Binding and ncAA Binding. (Media Should Make)
-A diagram of two notable systems for synthetic cell-cell adhesion and their respective differences.
-"
+          </div>
+<p style={styles.paragraph}>
+           Alternatively, covalent adhesion through click chemistry-based bonding can be implemented with non-canonical amino acids (ncAAs) 
+           using genetic code expansion (GCE) [2]. While these bonds are significantly stronger than nanobody-antigen interactions, GCE cannot
+            be implemented in a wide roster of organisms (cit). This inflexibility limits modular implementation across organisms.
+             Additionally, while the adhesion strength conferred by ncAA systems is desirable, this binding is irreversible, leaving
+            little control over systems requiring flexibility.
+</p>
+ <img
+            src="https://static.igem.wiki/teams/5556/project/description/desc-intro.webp"
+            alt="Description System"
+            style={{ width: "100%", height: "auto", marginBottom: 8 }}
+          />
+          <div
+            style={{
+              color: "#31373F",
+              fontFamily: "Onest",
+              fontSize: "16px",
+              fontStyle: "normal",
+              fontWeight: 400,
+              lineHeight: "normal",
+              marginBottom: "5em",
+              textAlign: "left",
+            }}
           >
-            <div id="subheading-2-section">
-              <p>
-                While existing methods have begun to approach the prowess of
-                natural adhesion, a critical gap remains—there is a need for a
-                synthetic adhesion system that balances fortitude and control.
-                That’s why McGill iGEM endeavored to deliver a solution: Cohera.
-              </p>
-            </div>
-          </DropdownSection>
+            Figure 2: Side-By-Side of Nanobody-Antigen Binding and ncAA Binding. (Media Should Make)
+A diagram of two notable systems for synthetic cell-cell adhesion and their respective differences. **THIS IS THE RIGHT IMAGE**
+</div>
+
+<p style={styles.paragraph}>
+  These tools for cell-cell adhesion have enabled new possibilities in multicellular engineering in limited environments.
+ They have begun to approach the prowess of natural adhesion, but a critical gap remains.
+            </p>
+            <p style={styles.paragraph}>
+  What if you wanted to create a complex, layered system to clean up the environment with hardy microbes? You might need multiple species collaborating to uptake pollutants or provide nutrition, with resilient bonds to keep the system together in turbulent water. 
+            </p>
+          <p style={styles.paragraph}>
+  Or what if you dreamed up a live therapeutic that combines the strengths of different microbes to treat a disease, while being adjustable on command? You’d need a tailor-made administrative method to account for every patient.
+            </p>
+<p style={styles.paragraph}>
+  There is a need for a synthetic adhesion system that balances fortitude and control. That’s why McGill iGEM endeavored to deliver a solution: Cohera.
+            </p>
+      
 
           {/* Heading 2 Section */}
           <div id="heading2-section" style={styles.headingContainer}>
