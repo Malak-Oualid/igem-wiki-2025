@@ -1,3 +1,4 @@
+import App from "./containers/App/App";
 import {
   Attributions,
   Contribution,
@@ -21,6 +22,7 @@ import {
   ColorectalCancerTherapeutic,
   WastewaterTreatment,
 } from "./contents";
+import { Applications } from "./contents/applications";
 
 interface Base {
   name: string | undefined;
@@ -62,7 +64,7 @@ const Pages: (Page | Folder)[] = [
         name: "Applications",
         title: "Applications",
         path: "/applications",
-        component: Results,
+        component: Applications,
         lead: "Explore the practical applications of our project.",
       },
       {
