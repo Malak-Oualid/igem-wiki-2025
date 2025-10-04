@@ -1,4 +1,3 @@
-import App from "./containers/App/App";
 import {
   Attributions,
   Contribution,
