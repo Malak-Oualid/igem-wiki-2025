@@ -20,6 +20,7 @@ import {
   NaturalRubberManufacturing,
   ColorectalCancerTherapeutic,
   WastewaterTreatment,
+  Judging,
 } from "./contents";
 import { Applications } from "./contents/applications";
 
@@ -75,9 +76,9 @@ const Pages: (Page | Folder)[] = [
       },
       {
         name: "Judging",
-        title: "Judging",
+        title: "Medal Requirements",
         path: "/judging",
-        component: Engineering, // Using Engineering component temporarily
+        component: Judging, 
         lead: "Information for judges about our project.",
       },
     ],

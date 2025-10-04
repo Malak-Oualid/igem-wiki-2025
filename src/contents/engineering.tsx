@@ -28,6 +28,24 @@ export function Engineering() {
             Learn: "Learn phase content for Cloning Cycle 2.",
           },
         },
+        {
+          name: "Cycle 3",
+          dbtl: {
+            Design: "Design phase content for Cloning Cycle 3.",
+            Build: "Build phase content for Cloning Cycle 3.",
+            Test: "Test phase content for Cloning Cycle 3.",
+            Learn: "Learn phase content for Cloning Cycle 3.",
+          },
+        },
+        {
+          name: "Cycle 4",
+          dbtl: {
+            Design: "Design phase content for Cloning Cycle 4.",
+            Build: "Build phase content for Cloning Cycle 4.",
+            Test: "Test phase content for Cloning Cycle 4.",
+            Learn: "Learn phase content for Cloning Cycle 4.",
+          },
+        },
       ],
     },
     {
@@ -353,7 +371,7 @@ export function Engineering() {
                   {currentCycle.name}: {selectedCategory.title}
                 </h3> */}
                 <div className="dbtl-phase-tabs">
-                  {(["Learn", "Design", "Build", "Test"] as DBTLPhase[]).map(
+                  {(["Design", "Build", "Test", "Learn"] as DBTLPhase[]).map(
                     (phase) => (
                       <button
                         key={phase}
