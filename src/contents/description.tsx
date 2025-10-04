@@ -191,7 +191,7 @@ A diagram of two notable systems for synthetic cell-cell adhesion and their resp
             </p>
             
             <p style={styles.paragraph}>
-              3. Expand the range of inter-organismal interactions
+              3. Expand the range of inter-organismal interactions.
 
             </p>
             </DescriptionBox>
@@ -361,87 +361,72 @@ Visual: Animation TEV “biting” and separation. At final scroll, cells fly of
             seek to further long-term progress. Foundational Advance teams
             develop a core upgrade to the essential toolkit of synthetic
             biologists that drives change across many different areas of human
-            endeavor. With Cohera, we have turned one of the basic tricks used
-            by nature—cell-cell adhesion—into a tunable parameter to be
-            engineered with precision and ease. Our work opens doors for new,
-            creative solutions to emerge, addressing problems across all iGEM
-            Villages. We see endless potential in Cohera. To showcase its
-            versatility, our team crafted roadmaps detailing how our project
-            could solve three distinct and pressing challenges. By selecting
-            case studies that span issues in human health, environment, and
-            manufacturing, we hope to inspire synthetic biologists tackling
-            problems of many different natures to think about how our system
-            could create unexpected connections in their own work. In
-            healthcare, our tool could make yeast-based Live Microbial Therapies
-            (LMTs) for the treatment of Colorectal Cancer (CRC) a reality. CRC
-            claims nearly one million lives every year, and current therapeutic
-            modalities are only mildly effective while being highly invasive and
-            prohibitively costly (cit). LMTs are alternatives to current
-            treatment options based on the use of microbes with natural or
-            engineered therapeutic properties to treat the disease (cit).
-            Current versions of these therapies have shown promising results in
-            mice models, but suffer from short gastrointestinal transit times
-            that greatly limit their efficacy (cit). By using Cohera to tether
-            the therapeutic yeast to a gut microbe with a strong gut-colonizing
-            capacity, we can mitigate the retention challenge currently faced by
-            LMTs and thus elevate CRC treatment to start saving lives.
+            endeavor. 
           </p>
+<p style={styles.paragraph}>
+           With Cohera, we have turned one of the basic tricks used by nature—cell-cell adhesion—into a tunable parameter to be engineered with precision and ease.
+            Our work opens doors for new, creative solutions to emerge, addressing problems across all iGEM Villages. 
+          </p>
+          <p style={styles.paragraph}>
+            We see endless potential in Cohera. To showcase its versatility, our team crafted roadmaps detailing how our project could solve three distinct and pressing challenges.
+             By selecting case studies that span issues in human health, environment, and manufacturing, we hope to inspire synthetic biologists tackling 
+             problems of different natures to think about how our system could create unexpected connections in their own work. 
+          </p>
+          <p style={styles.paragraph}>
+            In healthcare, our tool could make yeast-based live microbial therapies (LMTs) for the treatment of colorectal cancer (CRC) a reality. CRC claims nearly one million lives every year, and current therapeutic modalities are only mildly effective while being highly invasive and prohibitively costly (cit). LMTs are alternative treatments based on the use of microbes with natural or engineered therapeutic properties to treat the disease (cit). Current versions of these therapies have shown promising results in mice models, but suffer from short gastrointestinal transit times that greatly limit their efficacy (cit).
 
-          {/* Subheading 1 using DropdownSection */}
-          <DropdownSection
-            title="Figure #: Biorender or Other Relevant Pic of LMT in the gut microbiome (media should make)
-"
+          </p>
+          <p style={styles.paragraph}>
+            By using Cohera to tether the therapeutic yeast to a gut microbe with a strong gut-colonizing capacity,
+            we can mitigate the retention challenge currently faced by LMTs and thus elevate CRC treatment to start
+            saving lives.
+
+          </p>
+<ImpactScrollImages
+                images={[
+                  "https://static.igem.wiki/teams/5556/project/description/desc-impact-1.webp",
+                  "https://static.igem.wiki/teams/5556/project/description/desc-impact-2.webp",
+                  "https://static.igem.wiki/teams/5556/project/description/desc-impact-3.webp",
+                  "https://static.igem.wiki/teams/5556/project/description/desc-impact-4.webp",
+                ]}
+              />
+          <div
+              style={{
+                fontFamily: "Onest",
+                fontSize: "16px",
+                fontStyle: "normal",
+                fontWeight: 400,
+                lineHeight: "normal",
+                marginBottom: "5em",
+                textAlign: "left",
+              }}
           >
-            <div id="subheading-1-section">
-              <p>
-                In the environmental field, Cohera has the potential to amplify
-                symbiotic relationships used in wastewater treatment to
-                never-before-seen efficiencies. Micro-algal Bacterial Granular
-                Sludge (MBGS) is a technology that uses multicellular structures
-                composed of microalgae and bacteria to purify water. In these
-                structures, a layer of microalgae surrounds a core of bacteria,
-                forming spherical biofilms. The different species trade oxygen
-                and carbon dioxide while metabolizing organic pollutants in
-                wastewater, thereby acting as a self-sustaining treatment system
-                (cit). The catch: existing technology is limited by lengthy
-                assembly times, often exceeding a month in duration, as well as
-                a high risk of structural disruption from environmental
-                stressors (cit). With Cohera, these symbiotic granules can be
-                assembled in a fraction of the time and sustain significant
-                environmental stress without dissociation. Granule size can also
-                be modulated via selective bond cleavage, thus enabling the
-                consistent maintenance of optimal geometry for efficient
-                purification. By optimizing MBGS wastewater treatment, Cohera
-                paves the way for greater bio-based environmental remediation.
-                Finally, in manufacturing, we propose a revolution in the way we
-                currently produce natural rubber. This material is an
-                indispensable element of essentially all human activities—for
-                instance, it is used to make airplane tires, medical gloves, and
-                machinery. It is currently made by processing latex harvested
-                from the rubber tree, Hevea brasiliensis. The industry
-                surrounding this process is deeply exploitative of workers in
-                local communities in Southeast Asia, where over X% of all
-                natural rubber is produced. In addition, the drastic
-                deforestation and establishment of large rubber tree
-                monocultures involved in rubber cultivation are profoundly
-                disruptive to the local landscape and have dire environmental
-                consequences. With Cohera, we envision the creation of
-                multicellular biofactories, where cells with distinct
-                specializations are linked together in a joint effort to
-                synthesize a product of interest. In this case, we plan to
-                engineer E. coli to drive the generation of a large amount of
-                Isopentenyl Pyrophosphate (IPP), the key monomer comprising
-                natural rubber. The E. coli will be physically linked to a
-                strain of S. cerevisiae capable of rapidly stringing together
-                IPP molecules into the desired final product of natural rubber,
-                thereby overcoming current biosynthesis challenges. To learn
-                more about the challenges we have selected as case studies and
-                how exactly Cohera can solve them, please consult our
-                Applications page. — More citations needed
-              </p>
-            </div>
-          </DropdownSection>
+            Figure #: Biorender or Other Relevant Pic of LMT in the gut microbiome (media should make) ***Place Holder this is dear disciple**
+          </div>
+<p style={styles.paragraph}>
+           In the environmental field, Cohera has the potential to amplify symbiotic relationships used in wastewater treatment to never-before-seen efficiencies. Micro-algal Bacterial Granular Sludge (MBGS) is a technology that uses multicellular structures composed of microalgae and bacteria to purify water. In these structures, a layer of microalgae surrounds a core of bacteria, forming spherical biofilms. The different species trade oxygen and carbon dioxide while metabolizing organic pollutants in wastewater, thereby acting as a self-sustaining treatment system (cit). The catch: existing technology is limited by lengthy assembly times, often exceeding a month in duration, as well as a high risk of structural disruption from environmental stressors (cit).
 
+
+          </p>
+          <p style={styles.paragraph}>
+           With Cohera, these symbiotic granules can be assembled in a fraction of the time and sustain significant environmental stress without dissociation. Granule size can also be modulated via selective bond cleavage, thus enabling the consistent maintenance of optimal geometry for efficient purification. By optimizing MBGS wastewater treatment, Cohera paves the way for greater bio-based environmental remediation
+          </p>
+          <p style={styles.paragraph}>
+           Finally, in manufacturing, we propose a revolution in the way we currently produce natural rubber. This material is an indispensable element for almost all human activities—for instance, it is used to make airplane tires, medical gloves, and machinery. It is currently made by processing latex harvested from the rubber tree, Hevea brasiliensis. The industry surrounding this process is deeply exploitative of workers in local communities in Southeast Asia, where over X% of all natural rubber is produced. In addition, the drastic deforestation and establishment of large rubber tree monocultures involved in rubber cultivation are profoundly disruptive to the local landscape and have dire environmental consequences. 
+
+
+
+          </p>
+          <p style={styles.paragraph}>
+           With Cohera, we envision the creation of multicellular biofactories, where cells with distinct specializations are linked together in a joint effort to synthesize a product of interest. In this case, we plan to engineer E. coli to drive the generation of a large amount of Isopentenyl Pyrophosphate (IPP), the key monomer comprising natural rubber. The E. coli will be physically linked to a strain of S. cerevisiae capable of rapidly stringing together IPP molecules into the desired final product of natural rubber, thereby overcoming current biosynthesis challenges.
+
+          </p>
+          <p style={styles.paragraph}>
+            To learn more about the challenges we have selected as case studies and how exactly Cohera can solve them, please consult our Applications page.
+
+
+          </p>
+          
           {/* Heading Section */}
           <div id="heading-section" style={styles.headingContainer}>
             <h2 style={styles.heading}>
@@ -455,71 +440,10 @@ Visual: Animation TEV “biting” and separation. At final scroll, cells fly of
             (impact)
           </p>
 
-          {/* Subheading 1 using DropdownSection */}
-          <DropdownSection
-            title="
-Figure 1: Picture of Aggregate of Choice, Bullseye from [1]
-An “aggregate,” or assembly of many microorganisms through synthetic adhesion that creates large blobs.
-"
-          >
-            <div id="subheading-1-section">
-              <p>jj</p>
-            </div>
-          </DropdownSection>
-
-          {/* Subheading 2 using DropdownSection */}
-          <DropdownSection
-            title="Figure 2: Side-By-Side of Nanobody-Antigen Binding and ncAA Binding. (Media Should Make)
-A diagram of two notable systems for synthetic cell-cell adhesion and their respective differences.
-"
-          >
-            <div id="subheading-2-section">
-              <p>jj</p>
-            </div>
-          </DropdownSection>
-          <div id="heading3-section" style={styles.headingContainer}>
-            <h2 style={styles.heading}>Impact</h2>
-            <div style={styles.separator}></div>
-            <div style={{ marginBottom: 30 }}></div>
-            <p style={styles.paragraph}>
-              Lorem ipsum <span style={styles.highlight}>dolor sit</span> amet,
-              consectetur adipiscing elit, sed do eiusmod tempor{" "}
-              <span style={styles.highlightOrange}>incididunt</span> ut labore
-              et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
-              exercitation ullamco laboris nisi ut aliquip ex ea commodo
-              consequat. Duis aute irure dolor in reprehenderit in voluptate
-              velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-              occaecat cupidatat non proident, sunt in culpa qui officia
-              deserunt mollit anim id est laborum.
-            </p>
-
-            <div>
-              <ImpactScrollImages
-                images={[
-                  "https://static.igem.wiki/teams/5556/project/description/desc-impact-1.webp",
-                  "https://static.igem.wiki/teams/5556/project/description/desc-impact-2.webp",
-                  "https://static.igem.wiki/teams/5556/project/description/desc-impact-3.webp",
-                  "https://static.igem.wiki/teams/5556/project/description/desc-impact-4.webp",
-                ]}
-              />
-            </div>
-            <div
-              style={{
-                fontFamily: "Onest",
-                fontSize: "16px",
-                fontStyle: "normal",
-                fontWeight: 400,
-                lineHeight: "normal",
-                marginBottom: "5em",
-                textAlign: "left",
-              }}
-            >
-              Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
-              officia deserunt mollit anim id est laborum.
-            </div>
+         
           </div>
         </div>
-      </div>
+     
     </>
   );
 }
