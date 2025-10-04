@@ -170,30 +170,38 @@ A diagram of two notable systems for synthetic cell-cell adhesion and their resp
           {/* Heading 2 Section */}
           <div id="heading2-section" style={styles.headingContainer}>
             <h2 style={styles.heading}>Our System</h2>
+            <div style={styles.separator}></div>
             <p style={styles.paragraph}>
-              Cohera fills the gap in existing synthetic cell-cell adhesion
-              methods as a modular, standard toolkit usable in a diverse roster
-              of organisms, eliminating the trade-off between bond strength and
-              tunable control. Specifically, Cohera aims to: Create inter-cell
-              bonds that are mechanically resilient; Control the formation and
-              dissociation of bonds between organisms; Expand the range of
-              inter-organismal interactions. To achieve our goals, we engineered
-              a set of complementary fusion proteins for expression in each
-              organism.
+              Cohera fills the gap in existing synthetic cell-cell adhesion methods as a modular,
+               standard toolkit usable in a diverse roster of organisms, eliminating the trade-off
+                between bond strength and tunable control.
+            </p>
+            <DescriptionBox>
+            <p style={styles.paragraph}>
+              Specifically, Cohera aims to:
+
+            </p>
+           <p style={styles.paragraph}>
+              1. Create inter-cell bonds that are mechanically resilient;
+
+            </p>
+            <p style={styles.paragraph}>
+              2. Control the formation and dissociation of bonds between organisms;
+
+            </p>
+            
+            <p style={styles.paragraph}>
+              3. Expand the range of inter-organismal interactions
+
+            </p>
+            </DescriptionBox>
+            <p style={styles.paragraph}>
+              To achieve our goals, we engineered a set of complementary fusion proteins for expression in each of our proof-of-concept organisms.
+
+
             </p>
           </div>
-          <div style={styles.separator}></div>
-          <p style={styles.paragraph}>
-            Lorem ipsum <span style={styles.highlight}>dolor sit</span> amet,
-            consectetur adipiscing elit, sed do eiusmod tempor{" "}
-            <span style={styles.highlightOrange}>incididunt</span> ut labore et
-            dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
-            exercitation ullamco laboris nisi ut aliquip ex ea commodo
-            consequat. Duis aute irure dolor in reprehenderit in voluptate velit
-            esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
-            cupidatat non proident, sunt in culpa qui officia deserunt mollit
-            anim id est laborum.
-          </p>
+         
           <img
             src="https://static.igem.wiki/teams/5556/project/description/desc-intro.webp"
             alt="Description System"
@@ -211,38 +219,105 @@ A diagram of two notable systems for synthetic cell-cell adhesion and their resp
               textAlign: "left",
             }}
           >
-            Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
-            officia deserunt mollit anim id est laborum.
+            Small Scale Visual: Animation of SpyTag and Spy Catcher clicking on left half,
+             TEV Protease like a shark mouth on right half. Paragraph below wrapped into animation, 
+             describing visual. (Media should make) **THISIMAGEISAPLACEHOLDER**
+
           </div>
-
           <p style={styles.paragraph}>
-            Lorem ipsum <span style={styles.highlight}>dolor sit</span> amet,
-            consectetur adipiscing elit, sed do eiusmod tempor{" "}
-            <span style={styles.highlightOrange}>incididunt</span> ut labore et
-            dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
-            exercitation ullamco laboris nisi ut aliquip ex ea commodo
-            consequat. Duis aute irure dolor in reprehenderit in voluptate velit
-            esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
-            cupidatat non proident, sunt in culpa qui officia deserunt mollit
-            anim id est laborum.
-          </p>
+             SpyTag and SpyCatcher are a pair of highly specific adhesion partners engineered from the S. pyogenes fibronectin-binding protein FbaB by the Howarth Lab at Cambridge University (cit). This peptide-protein pair is capable of rapidly forming an isopeptide bond with each other and, when combined with other protein domains, can form the basis of complex protein assemblies.
 
+            </p>
+            <p style={styles.paragraph}>
+             The Tobacco Etch Virus (TEV) protease is a sequence-specific cysteine protease. Its efficiency and high specificity to its cleavage site (ENLYFQ/S) makes it a popular choice for researchers to controllably remove affinity tags from or cleave fusion proteins [citation needed].
+
+
+            </p>
+
+         
+<img
+            src="https://static.igem.wiki/teams/5556/project/description/desc-intro.webp"
+            alt="Description System"
+            style={{ width: "100%", height: "auto", marginBottom: 8 }}
+          />
+          <div
+            style={{
+              color: "#31373F",
+              fontFamily: "Onest",
+              fontSize: "16px",
+              fontStyle: "normal",
+              fontWeight: 400,
+              lineHeight: "normal",
+              marginBottom: "5em",
+              textAlign: "left",
+            }}
+          >
+            Visual: 2 columns, animation on one side text on the other. Membrane proteins “pop” out of the E. coli as you scroll, pop back in while scrolling up. Same for SC. In EC the anchor domain is barrel-like, in SC it is like a long disordered string. As you continue to scroll, SC comes down from top and EC comes from top, connecting on right side. (Media should make)
+ **THISIMAGEISAPLACEHOLDER**
+
+          </div>
+          <p style={styles.paragraph}>
+            In our system, SpyTag, SpyCatcher, and the TEV protease are presented on the membrane of selected microbes through surface display methods.
+
+          </p>
+          <p style={styles.paragraph}>
+In E. coli, these proteins are fused to a truncated EhaA autotransporter, which is derived from the enterohemorrhagic E. coli strain O157:H7. 
+
+          </p>
+          <p style={styles.paragraph}>
+            In S. cerevisiae, they are displayed via the synthetic 649-stalk and attached to the yeast cell wall by the GPI anchor [citation needed]. 
+          </p>
           <img
             src="/mcgill/desc-cell-shake.gif"
-            alt="cell shake"
+            alt="cell shake ñaña"
             style={{ width: "100%", height: "auto", marginBottom: 8 }}
           />
+          <div
+            style={{
+              color: "#31373F",
+              fontFamily: "Onest",
+              fontSize: "16px",
+              fontStyle: "normal",
+              fontWeight: 400,
+              lineHeight: "normal",
+              marginBottom: "5em",
+              textAlign: "left",
+            }}
+          >
+            Visual: Cells stay in place and shake! (Media should make) **THISIMAGEISAPLACEHOLDER**
+
+          </div>
 
           <p style={styles.paragraph}>
-            Lorem ipsum <span style={styles.highlight}>dolor sit</span> amet,
-            consectetur adipiscing elit, sed do eiusmod tempor{" "}
-            <span style={styles.highlightOrange}>incididunt</span> ut labore et
-            dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
-            exercitation ullamco laboris nisi ut aliquip ex ea commodo
-            consequat. Duis aute irure dolor in reprehenderit in voluptate velit
-            esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
-            cupidatat non proident, sunt in culpa qui officia deserunt mollit
-            anim id est laborum.
+            A TEV protease cleavage site is then engineered into the linker sequences of the membrane-bound adhesion proteins,
+             allowing for the controllable separation of cells following the inducible expression of the protease.
+          </p>
+
+          <img
+            src="https://static.igem.wiki/teams/5556/project/description/desc-intro.webp"
+            alt="Description System"
+            style={{ width: "100%", height: "auto", marginBottom: 8 }}
+          />
+          <div
+            style={{
+              color: "#31373F",
+              fontFamily: "Onest",
+              fontSize: "16px",
+              fontStyle: "normal",
+              fontWeight: 400,
+              lineHeight: "normal",
+              marginBottom: "5em",
+              textAlign: "left",
+            }}
+          >
+Visual: Animation TEV “biting” and separation. At final scroll, cells fly off to the side. (Media Should Make)
+**THISIMAGEISAPLACEHOLDER**
+
+          </div>
+
+          <p style={styles.paragraph}>
+            See our [Design page] for more details regarding engineering choices.
+
           </p>
           <img
             src="https://static.igem.wiki/teams/5556/project/description/desc-intro.webp"
@@ -261,82 +336,18 @@ A diagram of two notable systems for synthetic cell-cell adhesion and their resp
               textAlign: "left",
             }}
           >
-            Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
-            officia deserunt mollit anim id est laborum.
-          </div>
-          {/* Heading 2 - Subheading 1 using DropdownSection */}
-          <DropdownSection
-            title="Small Scale Visual: Animation of SpyTag and Spy Catcher clicking on left half, TEV Protease like a shark mouth on right half. Paragraph below wrapped into animation, describing visual. (Media should make)
-"
-          >
-            <div id="heading2-subheading-section">
-              <p>
-                SpyTag and SpyCatcher are a pair of highly specific adhesion
-                partners engineered from the S. pyogenes fibronectin-binding
-                protein FbaB by the Howarth Lab at Cambridge University (cit).
-                This peptide-protein pair is capable of rapidly forming an
-                isopeptide bond with each other and, when combined with other
-                protein domains, can form the basis of complex protein
-                assemblies. The Tobacco Etch Virus (TEV) protease is a
-                sequence-specific cysteine protease. Its efficiency and high
-                specificity to its cleavage site (ENLYFQ/S) makes it a popular
-                choice for researchers to controllably remove affinity tags from
-                or cleave fusion proteins [citation needed].
-              </p>
-            </div>
-          </DropdownSection>
+            THE BIG PICTURE(S): Whether SEM or Confocal, pictures in a series: Together, Separated. Reversible Rxn arrows! (Wet lab makes) **THISIMAGEISAPLACEHOLDER**
 
-          {/* Heading 2 - Subheading 2 using DropdownSection */}
-          <DropdownSection
-            title="Visual: 2 columns, animation on one side text on the other. Membrane proteins “pop” out of the E. coli as you scroll, pop back in while scrolling up. Same for SC. In EC the anchor domain is barrel-like, in SC it is like a long disordered string. As you continue to scroll, SC comes down from top and EC comes from top, connecting on right side. (Media should make)
-"
-          >
-            <div id="heading2-subheading2-section">
-              <p>
-                SpyTag, SpyCatcher, and the TEV protease are presented on the
-                membrane of selected microbes through surface display methods.
-                In E. coli, these proteins are fused to a truncated EhaA
-                autotransporter, which is derived from the enterohemorrhagic E.
-                coli strain O157:H7. In S. cerevisiae, they are displayed via
-                the synthetic 649-stalk and attached to the yeast cell wall by
-                the GPI anchor [citation needed].
-              </p>
-            </div>
-          </DropdownSection>
-          {/* Heading 2 - Subheading 3 using DropdownSection */}
-          <DropdownSection title="Visual: Cells stay in place and shake! (Media should make)">
-            <div id="heading2-subheading-section">
-              <p>
-                A TEV protease cleavage site is then engineered into the linker
-                sequences of the membrane-bound adhesion proteins, allowing for
-                the controllable separation of cells following the inducible
-                expression of the protease.
-              </p>
-            </div>
-          </DropdownSection>
-          {/* Heading 2 - Subheading 4 using DropdownSection */}
-          <DropdownSection title="Visual: Animation TEV “biting” and separation. At final scroll, cells fly off to the side. (Media Should Make)">
-            <div id="heading2-subheading-section">
-              <p>
-                See our [Design page] for more details regarding engineering
-                choices.
-              </p>
-            </div>
-          </DropdownSection>
-          {/* Heading 2 - Subheading 4 using DropdownSection */}
-          <DropdownSection title="THE BIG PICTURE(S): Whether SEM or Confocal, pictures in a series: Together, Separated. Reversible Rxn arrows! (Wet lab makes)">
-            <div id="heading2-subheading-section">
-              <p>
-                We confirmed the proper functioning of our system through
-                microscopy-based validation experiments. Confocal microscopy
-                following the induction of SpyTag, SpyCatcher, and/or the TEV
-                protease in E. coli and S. cerevisiae was used to visualize
-                aggregation formation and dissociation respectively between the
-                two species. See our [Proof of Concept page] for more details
-                regarding experimental validation.
-              </p>
-            </div>
-          </DropdownSection>
+          </div>
+          <p style={styles.paragraph}>
+           We confirmed the proper functioning of our system through microscopy-based validation experiments.
+            Confocal microscopy following the induction of SpyTag, SpyCatcher, and/or the TEV protease in 
+            E. coli and S. cerevisiae was used to visualize aggregation formation and dissociation respectively between the two species.
+
+          </p>
+          <p style={styles.paragraph}>
+           See our [Proof of Concept page] for more details regarding experimental validation
+          </p>
 
           {/* Heading Section */}
           <div id="heading-section" style={styles.headingContainer}>
