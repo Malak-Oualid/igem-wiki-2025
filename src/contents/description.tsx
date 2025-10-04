@@ -91,25 +91,17 @@ export function Description() {
 
           {/* Heading Section */}
           <div id="heading-section" style={styles.headingContainer}>
-            <h2 style={styles.heading}>Introduction Introduction</h2>
+            <h2 style={styles.heading}>Introduction</h2>
           </div>
           <div style={styles.separator}></div>
 
           <p style={styles.paragraph}>
-            Biology’s smartest engineer has always been evolution. Selective
-            pressure in nature drives adaptation in living organisms, giving
-            rise to unique features that allow life to prosper. One of nature’s
-            greatest feats is multicellularity—allowing single cells to join
-            together into a whole that is greater than the sum of its parts. The
-            existence of multicellular systems enables complex phenomena such as
-            pattern formation and division of labour, eventually culminating in
-            the emergence of higher-order life. The basis of multicellularity is
-            cell-cell adhesion, dictating the organization of larger structures:
-            tissues, organs, and multicellular organisms. Many in the field of
-            synthetic biology have developed synthetic adhesion systems to mimic
-            natural adhesion and its properties. Engineering adhesion creates
-            possibilities as simple as bringing two cells together and as
-            complex as controlling the architecture of multicellular organisms.
+           Evolution is biology’s best engineer. Selective pressures in nature drive adaptation in living organisms, giving rise to unique features that allow life to prosper in new habitats. One of nature’s greatest feats is multicellularity—joining together single cells into a whole that is greater than the sum of its parts. The existence of multicellular systems enables complex phenomena, such as pattern formation and division of labour, and culminates in the emergence of higher-order life.
+ </p><p style={styles.paragraph}>
+The basis of multicellularity is cell-cell adhesion, dictating the organization of larger structures: tissues, organs, and multicellular organisms. A few in the field of synthetic biology (SynBio) have recognized the power of natural adhesion, and have developed synthetic adhesion systems to mimic its properties. Engineering adhesion creates possibilities for SynBio to flourish in novel niches—anything as simple as bringing two cells together and as complex as controlling the architecture of entire organisms.
+</p><p style={styles.paragraph}>
+Existing adhesion systems employ various inter-cell bond formation strategies, each with its own set of strengths and weaknesses. A popular method of synthetic adhesion utilizes nanobody-antigen binding [1]. While highly specific and interchangeable, this method suffers from relatively low bond strength and vulnerability to environmental disruption, which limits its use in diverse applications where resilient adhesion is required.
+
           </p>
 
           {/* Subheading 1 using DropdownSection */}
