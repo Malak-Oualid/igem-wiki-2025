@@ -131,7 +131,9 @@ export function Model() {
             <br></br>3. Rational protein design with wet lab validation is a costly and time-consuming endeavour. For example, it took 7 years to advance from SpyTag001/SpyCatcher001 (Zakeri et al., 2012) to SpyTag003/SpyCatcher003 (Keeble et al., 2019). Our proposed pipeline is capable of rapid and computationally inexpensive mutant generation.
             <br></br>
             <br></br>4. SpyTag/SpyCatcher, although able to perform at a range of pH’s and temperatures, is reduced in efficiency at low temperatures and high pH’s. More specifically, reconstitution rates after 1 minute are around 50% at 25oC but only around 30% at 4oC, and at almost 60% at pH 6 but only around 25% at pH 8 (Zakeri et al., 2012). We seek to produce mutant complexes with improved performance in these environmental conditions.
-                    
+            <br></br>
+            <br></br>Although McGill iGEM utilizes CoheraTune’s pipeline for mutating SpyCatcher and SpyTag, we emphasize that it can be applied to any protein. To facilitate this, we provide a User Manual detailing how to apply CoheraTune to other proteins. 
+
           </p>
 
           {/* Heading Section */}
@@ -739,7 +741,10 @@ We used Bayesian optimization to generate 8 mutated proteins, each with a differ
           <DropdownSection title="Future extensions">
             <div id="Future extensions">
               <p>
-                CoheraTune is a highly experimental model for protein redesign. We test a variety of mutation strategies, with different numbers and types of mutations, as well as different methods of optimization (PPPL-first versus ddG-first). However, due to limits in time and computational power, we were only able to generate one mutated protein for each mutation strategy. A future extension on this project would include generating a larger quantity of mutated proteins for each strategy, to allow for a more robust examination of how different mutations affect protein fitness and stability. Moreover, as beneficial mutations are very rare, this would increase the likelihood of improving fitness and stability.
+                <br></br>
+<br></br>CoheraTune is a highly exploratory model for protein redesign. We test a variety of mutation strategies, with different numbers and types of mutations (insertions, deletions and substitutions), as well as different methods of optimization (PPPL-first versus ddG-first). Due to limits in time and computational power, we were only able to generate one mutated protein for each mutation strategy.
+<br></br>
+<br></br>The model we are presenting is a strong proof of concept showing that our pipeline is a feasible alternative to early wet lab experimentation in the protein design process. However, the future of CoheraTune would necessarily involve generating a larger quantity of mutated proteins for each strategy, to allow for a more robust examination of the effect of different mutations. Moreover, as beneficial mutations are very rare, this would increase the likelihood of improving fitness and stability. Lastly, although our model is capable of narrowing down the mutation and fitness search-space, wet-lab experimentation will eventually be required to validate our mutated proteins.
               </p>
             </div>
           </DropdownSection>
