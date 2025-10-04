@@ -1,4 +1,3 @@
-import React from 'react';
 import { PageNavigation } from '../components/PageNavigation';
 
 export function Judging() {
