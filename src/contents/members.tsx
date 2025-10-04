@@ -136,7 +136,7 @@ export function Members() {
       linkedin: "https://www.linkedin.com/in/evelyn-yu-1031321b8/"
     },
     {
-      name: "Malak Ouaid",
+      name: "Malak Oualid",
       role: "Web Developper",
       subteam: "",
       major: "BEng Software Engineering, ‘27",
@@ -231,7 +231,7 @@ export function Members() {
       bio: "iGEM is an amalgamation of everything Alexandra loves about research in biology: the creativity of ideation, the excitement of exploring new computational tools, and the challenge of testing our project's real-world impact. That being said, she does need breaks from staring at her computer screen trying to fix broken code - her hobbies include knitting, reading, and baking (she is a grandma at heart).",
       igem: "iGEM Fuel: Sugar, sugar, and more sugar",
       image: "https://static.igem.wiki/teams/5556/team/alexandra-headshot.webp",
-      hoverImage: "https://static.igem.wiki/teams/5556/team/alexandra-headshot.webp",
+      hoverImage: "https://static.igem.wiki/teams/5556/team/alexandra-silly.webp",
       linkedin: "http://www.linkedin.com/in/alexandra-mclean-226aa92b7"
     },
     {
