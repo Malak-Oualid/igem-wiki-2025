@@ -14,8 +14,8 @@ export function HumanPractices() {
   const mapSectionRef = useRef<HTMLDivElement>(null);
 
   const mapImages = [
-    "https://static.igem.wiki/teams/5556/team/collaboration/hp-map.webp",
-    "https://static.igem.wiki/teams/5556/home/mcgill.webp",
+    "https://static.igem.wiki/teams/5556/hp/stakeholders-collage.webp",
+    "https://static.igem.wiki/teams/5556/hp/stakeholder-map.webp",
   ];
 
   const mapStats = [
@@ -216,7 +216,6 @@ export function HumanPractices() {
                         objectFit: "contain",
                         objectPosition: "center",
                         backfaceVisibility: "hidden",
-                        transform: "scaleX(-1)",
                       }}
                     />
 
@@ -234,7 +233,7 @@ export function HumanPractices() {
                         objectFit: "contain",
                         objectPosition: "center",
                         backfaceVisibility: "hidden",
-                        transform: "rotateY(180deg) scaleX(-1)",
+                        transform: "rotateY(180deg)",
                       }}
                     />
                   </div>
@@ -348,7 +347,7 @@ export function HumanPractices() {
                       >
                         <div className="application-circle">
                           <img
-                            src="https://static.igem.wiki/teams/5556/home/mcgill.webp"
+                            src="https://static.igem.wiki/teams/5556/home/application-2.webp"
                             alt="Application 1"
                             className="application-image"
                           />
@@ -388,7 +387,7 @@ export function HumanPractices() {
                       >
                         <div className="application-circle">
                           <img
-                            src="https://static.igem.wiki/teams/5556/home/mcgill.webp"
+                            src="https://static.igem.wiki/teams/5556/home/application-1.webp"
                             alt="Application 2"
                             className="application-image"
                           />
@@ -428,7 +427,7 @@ export function HumanPractices() {
                       >
                         <div className="application-circle">
                           <img
-                            src="https://static.igem.wiki/teams/5556/home/mcgill.webp"
+                            src="https://static.igem.wiki/teams/5556/home/application-3.webp"
                             alt="Application 3"
                             className="application-image"
                           />

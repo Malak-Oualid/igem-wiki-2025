@@ -52,7 +52,7 @@ export function HumanPracticesHeader() {
 
               <div>
                 <img
-                  src="https://static.igem.wiki/teams/5556/home/temp.webp"
+                  src="https://static.igem.wiki/teams/5556/home/human-practices.webp"
                   alt="decorative bubble"
                   className="bubble-decoration-img"
                 />

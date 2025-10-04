@@ -57,7 +57,7 @@ export function NaturalRubberManufacturing() {
       {/* Hero/Header Section with background */}
       <div
         style={{
-          backgroundImage: "https://static.igem.wiki/teams/5556/home/temp.webp",
+          backgroundImage: "url(https://static.igem.wiki/teams/5556/home/background-manufacturing.webp)",
           backgroundSize: "cover",
           backgroundPosition: "center",
           backgroundRepeat: "no-repeat",
