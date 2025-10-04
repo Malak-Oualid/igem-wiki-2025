@@ -60,14 +60,14 @@ main .container-fluid,
   -webkit-text-stroke-width: 3px;
   -webkit-text-stroke-color: #fefdf5;
   font-family: "Onest", sans-serif;
-  font-size: 160px;
+  font-size: 140px;
   font-style: normal;
   font-weight: normal;
-  margin: 40px 0 0 100px;
+
   text-align: left;
   display: flex;
   position: relative;
-  justify-content: center;
+  justify-content: left;
   z-index: 3;
 }
 
@@ -953,4 +953,20 @@ footer a:hover {
   width: 100vw;
   overflow-y: auto;
   scroll-snap-type: y mandatory;
+}
+
+.custom-link, .custom-link:visited {
+  color: #F29807;
+  font-family: Onest, Arial, sans-serif;
+  font-size: 1.75rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  text-decoration: underline;
+  transition: color 0.2s;
+}
+
+.custom-link:hover, .custom-link:focus {
+  color: #d17d00;
+  text-decoration: underline;
 }

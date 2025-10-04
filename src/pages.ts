@@ -2,6 +2,7 @@ import {
   Attributions,
   Contribution,
   Description,
+  Design,
   Engineering,
   Experiments,
   Home,
@@ -11,12 +12,17 @@ import {
   Members,
   Education,
   Inclusivity,
+  LGBTQIA,
+  Internal,
+  Artsci,
   Model,
   Plant,
   NaturalRubberManufacturing,
   ColorectalCancerTherapeutic,
   WastewaterTreatment,
+  Judging,
 } from "./contents";
+import { Applications } from "./contents/applications";
 
 interface Base {
   name: string | undefined;
@@ -58,7 +64,7 @@ const Pages: (Page | Folder)[] = [
         name: "Applications",
         title: "Applications",
         path: "/applications",
-        component: Results, // Using Results component temporarily
+        component: Applications,
         lead: "Explore the practical applications of our project.",
       },
       {
@@ -70,9 +76,9 @@ const Pages: (Page | Folder)[] = [
       },
       {
         name: "Judging",
-        title: "Judging",
+        title: "Medal Requirements",
         path: "/judging",
-        component: Engineering, // Using Engineering component temporarily
+        component: Judging, 
         lead: "Information for judges about our project.",
       },
     ],
@@ -84,7 +90,7 @@ const Pages: (Page | Folder)[] = [
         name: "Design",
         title: "Design",
         path: "/design",
-        component: Engineering, // Using Engineering component temporarily
+        component: Design, // Using Engineering component temporarily
         lead: "Our design approach and methodology.",
       },
       {
@@ -216,6 +222,30 @@ const Pages: (Page | Folder)[] = [
     path: "/wastewater-treatment",
     component: WastewaterTreatment,
     lead: "Discover our sustainable solutions for wastewater treatment.",
+  },
+
+  {
+    name: undefined, // No name means it won't appear in navbar
+    title: "2SLGBTQIA+",
+    path: "/lgbtqia",
+    component: LGBTQIA,
+    lead: "Present the results of your project, along with a detailed analysis and discussion of their significance. Also outline future plans and reflections on the impact of your project.",
+  },
+
+  {
+    name: undefined, // No name means it won't appear in navbar
+    title: "Art & Science",
+    path: "/artsci",
+    component: Artsci,
+    lead: "Present the results of your project, along with a detailed analysis and discussion of their significance. Also outline future plans and reflections on the impact of your project.",
+  },
+
+  {
+    name: undefined, // No name means it won't appear in navbar
+    title: "iGEM Internal",
+    path: "/internal",
+    component: Internal,
+    lead: "Present the results of your project, along with a detailed analysis and discussion of their significance. Also outline future plans and reflections on the impact of your project.",
   },
 ];
 

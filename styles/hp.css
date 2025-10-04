@@ -31,10 +31,14 @@
   font-style: normal;
   font-weight: 400;
   line-height: normal;
-  text-align: center;
+  text-align: left;
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+.desc-text p {
+  margin: 1em 1em;
 }
 
 /* Navigation Tips */
@@ -101,8 +105,13 @@
 }
 
 .navigation-text p {
-  margin: 0;
-  line-height: 1.5;
+  margin: 1.5em 1em;
+  line-height: normal;
+  color: #374D82;
+  font-family: Onest;
+  font-size: 1.75rem;
+  font-style: normal;
+  font-weight: 400;
 }
 
 .navigation-link {
@@ -321,10 +330,6 @@
   background-color: #e8f0fe;
 }
 
-.navigation-content.expanded {
-  max-height: 500px; /* Adjust based on your content */
-}
-
 /* Navigation Text Content */
 .navigation-text {
   padding: 20px;
@@ -332,8 +337,13 @@
 }
 
 .navigation-text p {
-  margin: 0;
-  line-height: 1.5;
+  margin: 1.5em 1em;
+  line-height: normal;
+  color: #374D82;
+  font-family: Onest;
+  font-size: 1.75rem;
+  font-style: normal;
+  font-weight: 400;
 }
 
 .navigation-link {

@@ -92,7 +92,7 @@ export function Navbar() {
             <BootstrapNavbar.Brand className="navbar-brand-custom" style={{ marginLeft: '-50px' }}>
               <Link to="/">
                 <img 
-                  src="/mcgill/logo.png"
+                  src="https://static.igem.wiki/teams/5556/home/logo.webp"
                   alt="Team Logo"
                   className="navbar-logo"
                   style={{ height: '60px', width: 'auto' }}
@@ -115,7 +115,7 @@ export function Navbar() {
           aria-label="Open menu"
         >
           <img 
-            src="/mcgill/bubbles.png"
+            src="https://static.igem.wiki/teams/5556/home/bubbles.webp"
             alt="Menu" 
             className="menu-icon"
           />
