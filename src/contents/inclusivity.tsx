@@ -31,17 +31,17 @@ export function Inclusivity() {
 
   const cards = [
     {
-      img: "/mcgill/inclusivity2.png",
+      img: "https://static.igem.wiki/teams/5556/home/inclusivity2.webp",
       label: "2SLGBTQIA+",
       color: "#FFD180"
     },
     {
-      img: "/mcgill/inclusivity3.png",
+      img: "https://static.igem.wiki/teams/5556/home/inclusivity3.webp",
       label: "ART & SCIENCE",
       color: "#FFB6C1"
     },
     {
-      img: "/mcgill/inclusivity1.png",
+      img: "https://static.igem.wiki/teams/5556/home/inclusivity1.webp",
       label: "iGEM INTERNAL",
       color: "#B3D1FF"
     }
@@ -131,7 +131,7 @@ export function Inclusivity() {
       }}>
         {/* Background hand illustration */}
         <img
-          src="/mcgill/hands.png"
+          src="https://static.igem.wiki/teams/5556/home/hands.webp"
           alt="hands"
           style={{
             position: "absolute",
@@ -228,7 +228,7 @@ export function Inclusivity() {
           Our impact worldwide...
         </div>
         <img
-          src="/mcgill/inclusivity-map.png"
+          src="https://static.igem.wiki/teams/5556/home/hp.webp"
           alt="World map"
           style={{
             width: '100%',

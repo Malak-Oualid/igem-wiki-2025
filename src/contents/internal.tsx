@@ -157,8 +157,8 @@ export function Internal() {
           }}
         >
           <img
-            src="/mcgill/microscope.png"
-            alt="microscope"
+            src="https://static.igem.wiki/teams/5556/inclusivity/funding.webp"
+            alt="funding"
             style={{ width: "8rem", height: "8rem" }}
           />
         </div>
@@ -198,7 +198,7 @@ export function Internal() {
           }}
         >
           <img
-            src="/mcgill/globe.png"
+            src="https://static.igem.wiki/teams/5556/inclusivity/globe.webp"
             alt="globe"
             style={{ width: "8rem", height: "8rem" }}
           />
@@ -217,6 +217,46 @@ export function Internal() {
           </h3>
         </div>
       </div>
+
+      {/* Goal 3 */}
+      <div
+        style={{
+          display: "flex",
+          alignItems: "center",
+          marginBottom: "30px",
+          gap: "20px",
+        }}
+      >
+        <div
+          style={{
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            flexShrink: 0,
+            marginTop: "5px",
+          }}
+        >
+          <img
+            src="https://static.igem.wiki/teams/5556/inclusivity/language.webp"
+            alt="language"
+            style={{ width: "8rem", height: "8rem" }}
+          />
+        </div>
+        <div>
+          <h3
+            style={{
+              color: "#31373F",
+              fontFamily: "Open Sans",
+              fontSize: "1.5rem",
+              fontStyle: "normal",
+            }}
+          >
+            To encourage the scientific community to reflect on and address
+            research gaps in queer healthcare and well-being
+          </h3>
+        </div>
+      </div>
+
       <DropdownSection title="Citations"> </DropdownSection>
         <SectionHeader title="Our Initiatives" color="#121212" />
       
@@ -226,7 +266,15 @@ export function Internal() {
 
         {/* Main Content */}
         <div className="col-lg-9">
-              <p style={styles.paragraph}>
+
+          {/* Heading Section */}
+          <div id="heading-section" style={styles.headingContainer}>
+            <h2 style={styles.heading}>iGEM-wide Survey</h2>
+          </div>
+          <div style={styles.separator}></div>
+
+          {/* Text Content */}
+            <p style={styles.paragraph}>
             Lorem ipsum <span style={styles.highlight}>dolor sit</span> amet, consectetur adipiscing elit, sed do
             eiusmod tempor <span style={styles.highlightOrange}>incididunt</span> ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris

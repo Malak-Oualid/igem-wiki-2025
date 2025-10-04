@@ -135,7 +135,7 @@ export function Artsci() {
             marginBottom: "4rem",
           }}
         >
-          This is why at McGill iGEM, we set two critical goals:
+          At McGill iGEM, we wanted to challenge the art-science divide:
         </h2>
       </div>
 
@@ -160,7 +160,7 @@ export function Artsci() {
 
 
           <img
-            src="/mcgill/microscope.png"
+            src="https://static.igem.wiki/teams/5556/inclusivity/art.webp"
             alt="microscope"
             style={{ width: "8rem", height: "8rem" }}
           />
@@ -201,7 +201,7 @@ export function Artsci() {
           }}
         >
           <img
-            src="/mcgill/globe.png"
+            src="https://static.igem.wiki/teams/5556/inclusivity/globe.webp"
             alt="globe"
             style={{ width: "8rem", height: "8rem" }}
           />
@@ -229,7 +229,15 @@ export function Artsci() {
 
         {/* Main Content */}
         <div className="col-lg-9">
-              <p style={styles.paragraph}>
+
+          {/* Heading Section */}
+          <div id="heading-section" style={styles.headingContainer}>
+            <h2 style={styles.heading}>Synbiosis</h2>
+          </div>
+          <div style={styles.separator}></div>
+
+          {/* Text Content */}
+            <p style={styles.paragraph}>
             Lorem ipsum <span style={styles.highlight}>dolor sit</span> amet, consectetur adipiscing elit, sed do
             eiusmod tempor <span style={styles.highlightOrange}>incididunt</span> ut labore et dolore magna aliqua. Ut
             enim ad minim veniam, quis nostrud exercitation ullamco laboris

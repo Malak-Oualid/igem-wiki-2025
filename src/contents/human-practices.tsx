@@ -132,7 +132,7 @@ export function HumanPractices() {
                   <div style={{ display: 'flex', flexDirection: "column", alignItems: 'center', flex: '1 1 0', minWidth: '0' }}>
                     <div className="application-circle">
                       <img
-                        src="https://static.igem.wiki/teams/5556/home/mcgill.webp"
+                        src="https://static.igem.wiki/teams/5556/home/application-1.webp"
                         alt="Application 1"
                         className="application-image"
                       />
@@ -155,7 +155,7 @@ export function HumanPractices() {
                   <div style={{ display: 'flex', flexDirection: "column", alignItems: 'center', flex: '1 1 0', minWidth: '0' }}>
                     <div className="application-circle">
                       <img
-                        src="https://static.igem.wiki/teams/5556/home/mcgill.webp"
+                        src="https://static.igem.wiki/teams/5556/home/application-2.webp"
                         alt="Application 2"
                         className="application-image"
                       />
@@ -178,7 +178,7 @@ export function HumanPractices() {
                   <div style={{ display: 'flex', flexDirection: "column", alignItems: 'center', flex: '1 1 0', minWidth: '0' }}>
                     <div className="application-circle">
                       <img
-                        src="https://static.igem.wiki/teams/5556/home/mcgill.webp"
+                        src="https://static.igem.wiki/teams/5556/home/application-3.webp"
                         alt="Application 3"
                         className="application-image"
                       />

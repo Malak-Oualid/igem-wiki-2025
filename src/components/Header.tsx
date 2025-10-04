@@ -20,7 +20,7 @@ export function Header({ title }: HeaderProps) {
   // Map titles to bubble images
   const getBubbleImage = (pageTitle: string): string | null => {
     const bubbleMap: Record<string, string> = {
-      "Human Practices": "https://static.igem.wiki/teams/5556/home/temp.webp",
+      "Human Practices": "https://static.igem.wiki/teams/5556/home/human-practices.webp",
     };
 
     return bubbleMap[pageTitle] || null;
