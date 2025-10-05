@@ -83,7 +83,7 @@ export function Contribution() {
     highlightOrange: {
       backgroundColor: '#F4A261',
       padding: '2px 4px'
-    }
+    },
   };
 
   return (
@@ -222,7 +222,10 @@ export function Contribution() {
             bioethics and entrepreneurship. Keynote speeches highlighted the future of synthetic biology,
             while workshops, networking events, and an industry showcase created space for more 
             interactive engagement with the biotech community.
-            <img src="https://static.igem.wiki/teams/5556/contributions/ontheverge-networking.webp" alt="lunch-and-learn" style={{width: "60rem", height: "50rem", objectFit: "contain"}}></img>
+            <div class="flex-container">
+
+            </div>
+            <img src="https://static.igem.wiki/teams/5556/contributions/ontheverge-networking.webp" alt="lunch-and-learn" style={{alignItems: "justified", width: "60rem", height: "50rem", objectFit: "contain"}}></img>
             <br></br><br></br>
             Some of our notable speakers include Andrew Hessel, one of the first iGEM ambassadors, 
             Nathan Hillson, Head of Synthetic Biology research and Biodesign at the Lawrence Berkeley 

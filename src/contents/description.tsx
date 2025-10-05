@@ -1,4 +1,4 @@
-import { DescriptionBox } from "../components/DescriptionBox";
+// import { DescriptionBox } from "../components/DescriptionBox";
 import { DropdownSection } from "../components/DropdownSection";
 import { ImpactScrollImages } from "../components/ImpactScrollImages";
 import { PageNavigation } from "../components/PageNavigation";
@@ -84,11 +84,6 @@ export function Description() {
 
         {/* Main Content */}
         <div className="col-lg-9">
-          {/* Initial Description Box */}
-          <DescriptionBox>
-            <p>d</p>
-          </DescriptionBox>
-
           {/* Heading Section */}
           <div id="heading-section" style={styles.headingContainer}>
             <h2 style={styles.heading}>Introduction</h2>
@@ -96,43 +91,35 @@ export function Description() {
           <div style={styles.separator}></div>
 
           <p style={styles.paragraph}>
-           Evolution is biology’s best engineer. Selective pressures in nature drive adaptation in living organisms, giving rise to unique features that allow life to prosper in new habitats. One of nature’s greatest feats is multicellularity—joining together single cells into a whole that is greater than the sum of its parts. The existence of multicellular systems enables complex phenomena, such as pattern formation and division of labour, and culminates in the emergence of higher-order life.
- </p><p style={styles.paragraph}>
-The basis of multicellularity is cell-cell adhesion, dictating the organization of larger structures: tissues, organs, and multicellular organisms. A few in the field of synthetic biology (SynBio) have recognized the power of natural adhesion, and have developed synthetic adhesion systems to mimic its properties. Engineering adhesion creates possibilities for SynBio to flourish in novel niches—anything as simple as bringing two cells together and as complex as controlling the architecture of entire organisms.
-</p><p style={styles.paragraph}>
-Existing adhesion systems employ various inter-cell bond formation strategies, each with its own set of strengths and weaknesses. A popular method of synthetic adhesion utilizes nanobody-antigen binding [1]. While highly specific and interchangeable, this method suffers from relatively low bond strength and vulnerability to environmental disruption, which limits its use in diverse applications where resilient adhesion is required.
+          &emsp;&emsp;Evolution is biology’s best engineer. Selective pressures in nature drive adaptation in living organisms, giving rise to unique features that allow life to prosper in new habitats. One of nature’s greatest feats is multicellularity—joining together single cells into a whole that is greater than the sum of its parts. The existence of multicellular systems enables complex phenomena, such as pattern formation and division of labour, and culminates in the emergence of higher-order life. <br></br>
+          &emsp;&emsp;The basis of multicellularity is cell-cell adhesion, dictating the organization of larger structures: tissues, organs, and multicellular organisms. A few in the field of synthetic biology (SynBio) have recognized the power of natural adhesion, and have developed synthetic adhesion systems to mimic its properties. Engineering adhesion creates possibilities for SynBio to flourish in novel niches—anything as simple as bringing two cells together and as complex as controlling the architecture of entire organisms.<br></br>
+          &emsp;&emsp;Existing adhesion systems employ various inter-cell bond formation strategies, each with its own set of strengths and weaknesses. A popular method of synthetic adhesion utilizes nanobody-antigen binding [1]. While highly specific and interchangeable, this method suffers from relatively low bond strength and vulnerability to environmental disruption, which limits its use in diverse applications where resilient adhesion is required.
 
           </p>
-
-          {/* Subheading 1 using DropdownSection */}
-          <DropdownSection
-            title="
-Figure 1: Picture of Aggregate of Choice, Bullseye from [1]
-An “aggregate,” or assembly of many microorganisms through synthetic adhesion that creates large blobs.
-"
+          <div style={{
+            width: "65vw",
+            height: "80vh",
+            display: "flex",
+            flexDirection: "row",
+            alignItems: "stretch",
+            justifyContent: "center",
+            margin: "5em 0 2em 0",
+          }}
           >
-            <div id="subheading-1-section">
-              <p>
-                Existing adhesion systems employ various inter-cell bond
-                formation strategies, each with its own set of strengths and
-                weaknesses. A popular method of synthetic adhesion utilizes
-                nanobody-antigen binding [1]. While highly specific and
-                interchangeable, this method suffers from relatively low bond
-                strength and vulnerability to environmental disruption, which
-                limits its use in diverse applications where resilient adhesion
-                is required. Alternatively, covalent adhesion through click
-                chemistry-based bonding can be implemented with non-canonical
-                amino acids (ncAAs) using Genetic Code Expansion (GCE) [2].
-                While these bonds are significantly stronger than
-                nanobody-antigen interactions, GCE is difficult to implement in
-                a wide roster of organisms (cit). This inflexibility limits
-                modular implementation across organisms. Additionally, while the
-                adhesion strength conferred by ncAA systems is desirable, this
-                binding is irreversible, leaving little control over systems
-                requiring flexibility.
-              </p>
-            </div>
-          </DropdownSection>
+          <img src="https://static.igem.wiki/teams/5556/description/bullseye-riedel-kruse.webp" alt="microbial-bullseye" style={{ objectFit: "contain"}}></img>
+          </div>
+          <p style ={{
+            fontSize: "2.2rem",
+          }}>
+              <b>Figure 1: An Engineered Microbial "Bullseye," made with Antibody-Antigen Binding [1] </b>
+              <br></br><i> An “aggregate,” or assembly of many microorganisms through synthetic adhesion that creates large blobs.</i>
+          </p>
+          <p style={styles.paragraph}>
+            &emsp;&emsp;Alternatively, covalent adhesion through click chemistry-based bonding can be implemented with non-canonical amino acids (ncAAs) using genetic code expansion (GCE) [2].
+            While these bonds are significantly stronger than nanobody-antigen interactions, GCE cannot be implemented in a wide roster of organisms (cit). This inflexibility limits modular implementation across organisms.
+            Additionally, while the adhesion strength conferred by ncAA systems is desirable, this binding is irreversible, leaving little control over systems requiring flexibility.
+
+          </p>
 
           {/* Subheading 2 using DropdownSection */}
           <DropdownSection
