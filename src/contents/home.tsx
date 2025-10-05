@@ -362,7 +362,9 @@ function HomeHero() {
                 height: "100%",
                 marginBottom: "5em",
                 overflow: "hidden",
-                position: "relative",
+                display: "flex",
+                justifyContent: "center",
+                alignItems: "center",
               }}
             >
               <iframe
@@ -372,8 +374,8 @@ function HomeHero() {
               style={{
                 position: "absolute",
                 bottom: 16,
-                left: 0,
-                width: "100%",
+                left: "50%",
+                transform: "translateX(-50%)",
                 textAlign: "center",
                 zIndex: 1,
                 fontFamily: "Onest",
