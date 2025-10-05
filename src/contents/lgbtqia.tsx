@@ -331,7 +331,7 @@ export function LGBTQIA() {
             
                     
           </p>
-          <img src="https://static.igem.wiki/teams/5556/inclusivity/queercase/queercase-1.webp" alt="queercase photo of winners"></img>
+          <img src="https://static.igem.wiki/teams/5556/inclusivity/queercase/queercase-1.webp" alt="queercase photo of winners"style={{ width: "50rem" }}></img>
           <p style={styles.paragraph}> 
           <br/>
           <br/>

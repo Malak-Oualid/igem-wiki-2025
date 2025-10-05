@@ -32,17 +32,17 @@ export function Inclusivity() {
 
   const cards = [
     {
-      img: "/mcgill/inclusivity2.png",
+      img: "https://static.igem.wiki/teams/5556/inclusivity/queercase/queercase-2.webp",
       label: "2SLGBTQIA+",
       color: "#FFD180"
     },
     {
-      img: "/mcgill/inclusivity3.png",
+      img: "https://static.igem.wiki/teams/5556/inclusivity/artscience/artgallery1-3.webp",
       label: "ART & SCIENCE",
       color: "#FFB6C1"
     },
     {
-      img: "/mcgill/inclusivity1.png",
+      img: "https://static.igem.wiki/teams/5556/inclusivity/artscience/igem-internal-photo.webp",
       label: "iGEM INTERNAL",
       color: "#B3D1FF"
     }

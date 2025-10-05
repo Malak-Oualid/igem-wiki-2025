@@ -43,6 +43,11 @@ export function Internal() {
       title: "Guidlines to Conducting an Ethical Study",
       subHeadings: [],
     },
+    {
+      id: "Supplementary Materials",
+      title: "Supplementary Materials",
+      subHeadings: [],
+    },
   ];
 
   // Style objects
@@ -276,6 +281,8 @@ export function Internal() {
             <p style={styles.paragraph}>
             Blurb intoducing survey
             </p>
+          <embed src="https://static.igem.wiki/teams/5556/inclusivity/survey/inclusivity-wiki-2.pdf" type="application/pdf" width="100%" height="600px" title="Embedded PDF Document" />
+          
           {/* Heading Section */}
           <div id="Calls To Action" style={styles.headingContainer}>
             <h2 style={styles.heading}>
@@ -391,9 +398,6 @@ export function Internal() {
               We came upon the Translation Initiative (link) in our research for this study. This initiative includes a synthetic biology glossary translated into English, French, Spanish, Portuguese, Italian, German and Mandarin, containing key terms meant to homogenize the terminology used in synthetic biology. We think this is a great start in bridging language barriers within the scientific community, and that it should be expanded and promoted to more teams. Equally, we think it would be beneficial to translate the iGEM website, or at least important parts of it, to be accessible to more teams. One of the testimonies we received from our survey explained that the iGEM competition guidelines are confusing, and we think this confusion could be exacerbated by language barriers. Thus, we call upon the iGEM organization to translate key iGEM resources into non-English languages, or employ the help of online software/ AI to do so.
               <br/>
               <br/>
-
-            
-
             </p>
           {/* Heading Section */}
           <div id="Guidlines to Conducting an Ethical Study" style={styles.headingContainer}>
@@ -403,6 +407,21 @@ export function Internal() {
           <div style={styles.separator}></div>
             <p style={styles.paragraph}>
             Blurb intoducing guidelines
+            </p>
+            <embed src="https://static.igem.wiki/teams/5556/inclusivity/survey/handbook-ethical-survey.pdf" type="application/pdf" width="100%" height="600px" title="Embedded PDF Document" />
+          {/* Heading Section */}
+          <div id="Supplementary Materials" style={styles.headingContainer}>
+            <h2 style={styles.heading}>
+            Supplementary Materials           </h2>
+          </div>
+          <div style={styles.separator}></div>
+            <p style={styles.paragraph}>
+            Blurb intoducing Supplementary Materials
+            </p>
+            <embed src="https://static.igem.wiki/teams/5556/inclusivity/survey/inclusivity-wiki-4.pdf" type="application/pdf" width="100%" height="600px" title="Embedded PDF Document" />
+            <p style={styles.paragraph}>
+            <embed src="https://static.igem.wiki/teams/5556/inclusivity/survey/inclusivity-wiki-5.pdf" type="application/pdf" width="100%" height="600px" title="Embedded PDF Document" />
+
             </p>
           
         </div>
