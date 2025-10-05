@@ -48,11 +48,27 @@ export const AdhesionGrid: React.FC = () => {
         </div>
         {/* Top Right */}
         <div className={`adhesion-fade-row adhesion-fade-row-1${visible ? " adhesion-fade-in" : ""}`} style={{ display: "flex", alignItems: "center", justifyContent: "center" }}>
-          <img src="https://static.igem.wiki/teams/5556/home/muscle.webp" alt="muscle icon" style={{ width: 180, height: 180, opacity: 0.9 }} />
+          <iframe 
+            title="McGill: home_flexibility_animation (2025)" 
+            width="280" 
+            height="157" 
+            src="https://video.igem.org/videos/embed/gugKv4EvjJQkjyE7arpzcu?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0" 
+            style={{border: "0px"}} 
+            allow="fullscreen" 
+            sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
+          />
         </div>
         {/* Bottom Left */}
-        <div className={`adhesion-fade-row adhesion-fade-row-2${visible ? " adhesion-fade-in" : ""}`} style={{ display: "flex", alignItems: "center", justifyContent: "center" }}>
-          <img src="https://static.igem.wiki/teams/5556/home/refresh.webp" alt="refresh icon" style={{ width: 150, height: 150, opacity: 0.9 }} />
+        <div className={`adhesion-fade-row adhesion-fade-row-1${visible ? " adhesion-fade-in" : ""}`} style={{ display: "flex", alignItems: "center", justifyContent: "center" }}>
+          <iframe 
+            title="McGill: home_flexibility_animation (2025)" 
+            width="280" 
+            height="157" 
+            src="https://video.igem.org/videos/embed/gugKv4EvjJQkjyE7arpzcu?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0" 
+            style={{border: "0px"}} 
+            allow="fullscreen" 
+            sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
+          />
         </div>
         {/* Bottom Right */}
         <div className={`adhesion-fade-row adhesion-fade-row-2${visible ? " adhesion-fade-in" : ""}`} style={{ textAlign: "center", fontFamily: "Onest, Arial, sans-serif", fontWeight: 700, fontSize: 24, alignSelf: "center", lineHeight: 1.25 }}>
@@ -64,7 +80,15 @@ export const AdhesionGrid: React.FC = () => {
         </div>
         {/* Lower Right Icon */}
         <div className={`adhesion-fade-row adhesion-fade-row-3${visible ? " adhesion-fade-in" : ""}`} style={{ display: "flex", alignItems: "center", justifyContent: "center" }}>
-          <img src="https://static.igem.wiki/teams/5556/home/network.webp" alt="network icon" style={{ width: 180, height: 180, opacity: 0.9 }} />
+          <iframe 
+            title="McGill: home_diversity (2025)" 
+            width="280" 
+            height="157" 
+            src="https://video.igem.org/videos/embed/452c7tA2KB9NameFq1SU53?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0" 
+            style={{border: "0px"}} 
+            allow="fullscreen" 
+            sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
+          />
         </div>
       </div>
     </div>
