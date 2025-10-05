@@ -1,4 +1,4 @@
-import { PageNavigation, DescriptionBox, DropdownSection } from "../components";
+import { PageNavigation} from "../components";
 
 export function Parts() {
   
