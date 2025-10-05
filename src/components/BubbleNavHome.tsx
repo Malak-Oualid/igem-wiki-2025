@@ -123,8 +123,8 @@ export const BubbleNavHome: React.FC = () => {
         </div>
       </Link>
       {/* Parts */}
-      <Link to="/parts" className="bubble-nav-home-bubble bubble-nav-orange" style={{ left: "80%", top: "20%", width: 120, height: 120, background: 'none', padding: 0 }}>
-        <svg width="120" height="120" viewBox="0 0 156 156" fill="none" xmlns="http://www.w3.org/2000/svg" style={{position:'absolute',inset:0,width:'100%',height:'100%',zIndex:0}}>
+      <Link to="/parts" className="bubble-nav-home-bubble bubble-nav-orange" style={{ left: "80%", top: "20%", width: 150, height: 150, background: 'none', padding: 0 }}>
+        <svg width="150" height="150" viewBox="0 0 156 156" fill="none" xmlns="http://www.w3.org/2000/svg" style={{position:'absolute',inset:0,width:'100%',height:'100%',zIndex:0}}>
           <circle cx="78.0022" cy="78.0022" r="78.0022" fill="url(#orange4)" />
           <defs>
             <radialGradient id="orange4" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(40.6968 93.9157) rotate(59.0009) scale(72.4341)">
@@ -134,8 +134,8 @@ export const BubbleNavHome: React.FC = () => {
           </defs>
         </svg>
         <div style={{position:'relative',zIndex:1,display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center'}}>
-          
-          <span className="bubble-nav-home-label" style={{fontSize:'1rem'}}>Parts</span>
+          <img src="https://static.igem.wiki/teams/5556/home/parts.webp" alt="Parts" style={{width:40,height:40,marginBottom:4}} />
+          <span className="bubble-nav-home-label" style={{fontSize:'0.9rem'}}>Parts</span>
         </div>
       </Link>
       {/* SVG lines connecting bubbles */}

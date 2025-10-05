@@ -134,8 +134,6 @@ export function LGBTQIA() {
         research has led to consistent scientific disparities, namely in the
         healthcare sector^2. 
         <br/>
-      
-
       </DescriptionBox>
 
       {/* Goals Section */}

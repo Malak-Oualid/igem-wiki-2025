@@ -46,8 +46,9 @@ export function Inclusivity() {
       color: "#B3D1FF"
     }
   ];
-
+    
   return (
+    
     <>
       {/* Card grid (existing) */}
       <div style={{
