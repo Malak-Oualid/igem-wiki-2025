@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useRef, useEffect } from "react";
 
 export function Members() {
   // Sample team members data - replace with your actual team data
@@ -141,8 +141,8 @@ export function Members() {
       subteam: "",
       major: "BEng Software Engineering, ‘27",
       bio: "Malak is this year’s wiki developer, and she loves exploring the intersections software has with other domains, especially finding creative ways to bring ideas to life. iGEM has been an amazing space to do that with such a talented team, while also pushing herself to grow as a front-end developer. Beyond coding, she enjoys sharing perspectives through her lens, whether it’s building websites, taking photos, or capturing moments at concerts.",
-      igem: "iGEM Fuel: Maynard fuzzy peach",
-      image: "",
+      igem: "iGEM Fuel: Maynard fuzzy peach and a banger 2000's pop playlist",
+      image: "https://static.igem.wiki/teams/5556/team/malak-headshot.webp",
       hoverImage: "https://static.igem.wiki/teams/5556/team/malak-silly2.webp",
       linkedin: "https://www.linkedin.com/in/malakoualid/"
     },
@@ -282,6 +282,18 @@ export function Members() {
 
   const [currentMemberIndex, setCurrentMemberIndex] = useState(0);
   const [isImageHovered, setIsImageHovered] = useState(false);
+  const scrollRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (scrollRef.current) {
+      const selected = scrollRef.current.querySelector(
+        `.member-thumb.selected`
+      ) as HTMLElement | null;
+      if (selected) {
+        selected.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+      }
+    }
+  }, [currentMemberIndex]);
 
   return (
     <>
@@ -289,6 +301,64 @@ export function Members() {
       <style>{`
         #team-scroll-container::-webkit-scrollbar {
           display: none;
+        }
+        .member-card {
+          scrollbar-width: thin;
+          scrollbar-color: #1B5A9D #f1f1f1;
+        }
+        .member-card::-webkit-scrollbar {
+          width: 10px;
+        }
+        .member-card::-webkit-scrollbar-track {
+          background: #f1f1f1;
+          border-radius: 8px;
+        }
+        .member-card::-webkit-scrollbar-thumb {
+          background: #1B5A9D;
+          border-radius: 8px;
+          border: 2px solid #f1f1f1;
+        }
+        .member-card::-webkit-scrollbar-thumb:hover {
+          background: #F29807;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+          display: none;
+        }
+        .hide-scrollbar {
+          -ms-overflow-style: none;
+          scrollbar-width: none;
+        }
+        @media (max-width: 1100px) {
+          .member-card {
+            width: 95vw !important;
+            min-width: 0 !important;
+            height: auto !important;
+            padding: 1.5rem 0;
+          }
+          .member-flex {
+            flex-direction: column !important;
+            gap: 2rem !important;
+            align-items: center !important;
+          }
+          .member-img {
+            width: 220px !important;
+            height: 220px !important;
+          }
+        }
+        @media (max-width: 600px) {
+          .member-card {
+            width: 100vw !important;
+            min-width: 0 !important;
+            border-radius: 2rem !important;
+            padding: 1rem 0;
+          }
+          .member-img {
+            width: 120px !important;
+            height: 120px !important;
+          }
+          .member-name {
+            font-size: 1.3rem !important;
+          }
         }
       `}</style>
 
@@ -326,20 +396,32 @@ export function Members() {
         {/* Team Member Card */}
         {teamMembers.length > 0 && (
           <div
+            className="member-card hide-scrollbar"
             style={{
               borderRadius: "5rem",
               border: "4px solid #1B5A9D",
-
               height: "40rem",
               width: "60rem",
+              minWidth: 0,
+              overflowY: "auto",
+              boxSizing: "border-box",
+              background: "#FCFCF7",
+              position: "relative",
+              display: "flex",
+              flexDirection: "column",
             }}
           >
             <div
+              className="member-flex"
               style={{
                 display: "flex",
                 gap: "5rem",
                 alignItems: "center",
-                minHeight: "400px",
+                minHeight: 0,
+                flexWrap: "wrap",
+                width: "100%",
+                boxSizing: "border-box",
+                flex: 1,
               }}
             >
               {/* Left Side - Centered Member Profile */}
@@ -350,17 +432,25 @@ export function Members() {
                   alignItems: "center",
                   textAlign: "center",
                   gap: "2.5rem",
-                  flexShrink: 0,
+                  flexBasis: "280px",
+                  width: "280px",
+                  minWidth: "280px",
+                  maxWidth: "280px",
                   marginTop: "3rem",
-                  marginLeft: "2rem",
+                  marginLeft: "1.5rem",
+                  boxSizing: "border-box",
+                  paddingLeft: "1rem",
+                  paddingBottom: "2rem",
                 }}
               >
                 {/* Member Image - Circular with Flip Animation */}
                 <div
+                  className="member-img"
                   style={{
-                    width: "320px",
-                    height: "320px",
+                    width: "280px",
+                    height: "280px",
                     perspective: "1000px",
+                    minWidth: 0,
                   }}
                   onMouseEnter={() => setIsImageHovered(true)}
                   onMouseLeave={() => setIsImageHovered(false)}
@@ -421,6 +511,10 @@ export function Members() {
                     gap: "0.6rem",
                     flexShrink: 0,
                     marginTop: "0rem",
+                    width: "100%",
+                    minWidth: 0,
+                    maxWidth: "100%",
+                    boxSizing: "border-box",
                   }}
                 >
                   {/* Name and LinkedIn */}
@@ -432,12 +526,20 @@ export function Members() {
                     }}
                   >
                     <h3
+                      className="member-name"
                       style={{
                         fontSize: "2.5rem",
                         fontWeight: "bold",
                         color: "#374D82",
                         margin: 0,
                         fontFamily: "Onest, sans-serif",
+                        wordBreak: "break-word",
+                        overflowWrap: "anywhere",
+                        minWidth: 0,
+                        maxWidth: "100%",
+                        whiteSpace: "normal",
+                        overflow: "hidden",
+                        textOverflow: "ellipsis",
                       }}
                     >
                       {teamMembers[currentMemberIndex].name}
@@ -492,6 +594,14 @@ export function Members() {
                       fontStyle: "normal",
                       fontWeight: 700,
                       lineHeight: "normal",
+                      wordBreak: "break-word",
+                      overflowWrap: "anywhere",
+                      minWidth: 0,
+                      maxWidth: "100%",
+                      whiteSpace: "normal",
+                      overflow: "hidden",
+                      textOverflow: "ellipsis",
+                      marginBottom: "2rem",
                     }}
                   >
                     {teamMembers[currentMemberIndex].subteam}
@@ -613,6 +723,7 @@ export function Members() {
             {/* Scrollable Container */}
             <div
               id="team-scroll-container"
+              ref={scrollRef}
               style={
                 {
                   display: "flex",
@@ -635,6 +746,7 @@ export function Members() {
               {teamMembers.map((member, index) => (
                 <button
                   key={index}
+                  className={`member-thumb${index === currentMemberIndex ? " selected" : ""}`}
                   onClick={() => setCurrentMemberIndex(index)}
                   style={{
                     width: "150px",
