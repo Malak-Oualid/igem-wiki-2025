@@ -20,40 +20,31 @@ const fadeInStyle = {
 import React, { useRef, useEffect, useState } from "react";
 
 export const EiffelSection: React.FC = () => {
-  const eifellRef = useRef<HTMLVideoElement>(null);
-  const eifell2Ref = useRef<HTMLVideoElement>(null);
+  const eifellRef = useRef<HTMLIFrameElement>(null);
   const [showText1, setShowText1] = useState(false);
   const [showText2, setShowText2] = useState(false);
 
-  // Autoplay first video on mount
+  // Iframe autoplays via URL parameters
   useEffect(() => {
-    if (eifellRef.current) eifellRef.current.play();
+    // No manual play needed for iframe with autoplay=1
   }, []);
 
-  // Play/pause and reset videos based on which section is in view
+  // Show/hide text based on which section is in view (iframes autoplay via URL params)
   useEffect(() => {
     const section1 = document.getElementById("eiffel-section-1");
     const section2 = document.getElementById("eiffel-section-2");
-    const video1 = eifellRef.current;
-    const video2 = eifell2Ref.current;
-    if (!section1 || !section2 || !video1 || !video2) return;
+    if (!section1 || !section2) return;
     const observer = new window.IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
           if (entry.target === section1) {
             if (entry.isIntersecting) {
-              video1.play();
-              video2.pause();
-              video2.currentTime = 0;
               setShowText1(true);
             } else {
               setShowText1(false);
             }
           } else if (entry.target === section2) {
             if (entry.isIntersecting) {
-              video2.play();
-              video1.pause();
-              video1.currentTime = 0;
               setShowText2(true);
             } else {
               setShowText2(false);
@@ -105,23 +96,18 @@ export const EiffelSection: React.FC = () => {
           Cellular networks exhibit <span style={{ fontWeight: 700 }}>stability </span> to retain function...
         </p>
         <div style={{ margin: "1em 0" }}>
-          <video
+          <iframe
             ref={eifellRef}
-            src="/mcgill/eiffel.mov"
-            muted
-            playsInline
-            autoPlay
-            loop
+            src="https://video.igem.org/videos/embed/fz3cDTv5BSUBSDgfuxJgTN?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0"
+            allow="fullscreen"
+            sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
             style={{
-              width: 400,
-              height: 400,
+              width: 390,
+              height: 415,
               objectFit: "contain",
+              border: "0px",
             }}
-          >
-            <source src="/mcgill/eiffel.mov" type="video/quicktime" />
-            <source src="/mcgill/eiffel.mp4" type="video/mp4" />
-            Your browser does not support the video tag.
-          </video>
+          />
         </div>
         <p
           style={{
@@ -171,25 +157,15 @@ export const EiffelSection: React.FC = () => {
           however,<span style={{ fontWeight: 700 }}> current methods fall short </span>of the standard nature sets.
         </p>
         <div style={{ margin: "2em 0" }}>
-          <video
-            ref={eifell2Ref}
-            src="/mcgill/eiffel2.mov"
-            muted
-            playsInline
-            autoPlay
-            loop
-            style={{
-              width: 500,
-              height: 500,
-              objectFit: "contain",
-             
-             
-            }}
-          >
-            <source src="/mcgill/eiffel2.mov" type="video/quicktime" />
-            <source src="/mcgill/eiffel2.mp4" type="video/mp4" />
-            Your browser does not support the video tag.
-          </video>
+          <iframe 
+            title="McGill: eiffel2 (2025)" 
+            width="582" 
+            height="400" 
+            src="https://video.igem.org/videos/embed/2Ahfh37cQF6pMnvZsMpniV?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0&start=1s" 
+            style={{border: "0px"}} 
+            allow="fullscreen" 
+            sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
+          />
         </div>
       </section>
     </>
