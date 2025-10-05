@@ -15,7 +15,7 @@ import {
   Internal,
   Artsci,
   Model,
-  Plant,
+  Parts,
   NaturalRubberManufacturing,
   GastrointestinalTherapeutic,
   WastewaterTreatment,
@@ -117,7 +117,7 @@ const Pages: (Page | Folder)[] = [
         name: "Parts",
         title: "Parts",
         path: "/parts",
-        component: Plant, // Using Plant component temporarily
+        component: Parts, // Using Plant component temporarily
         lead: "BioBrick parts used and contributed to the Registry.",
       },
       {
