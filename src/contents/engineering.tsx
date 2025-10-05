@@ -559,7 +559,9 @@ Following this methodology, we eventually got successful results for all of our 
                     ? currentCycle.dbtl[currentPhase]
                         .trim()
                         .split(/\n\s*\n/)
-                        .map((para) => <p key={para.slice(0, 24)}>{para}</p>)
+                        .map((para: string) => (
+                          <p key={para.slice(0, 24)}>{para}</p>
+                        ))
                     : currentCycle.dbtl[currentPhase]}
                 </div>
                 {/* Cycle navigation bar INSIDE the content box (original position) */}
