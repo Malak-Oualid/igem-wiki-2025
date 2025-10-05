@@ -44,7 +44,9 @@ const TimelineEgg: React.FC<{
   color: string;
   name: string;
   description: string;
-}> = ({ color, name, description }) => {
+  onOpenModal: (name: string, description: string, color: string) => void;
+}> = ({ color, name, description, onOpenModal }) => {
+
   return (
     <div className="timeline-egg">
       {/* Bubble (oval) */}
@@ -64,6 +66,7 @@ const TimelineEgg: React.FC<{
               borderColor: color,
               color: color,
             }}
+            onClick={() => onOpenModal(name, description, color)}
             onMouseOver={(e) => {
               (e.currentTarget as HTMLButtonElement).style.background = color;
               (e.currentTarget as HTMLButtonElement).style.color = "#fff";
@@ -76,6 +79,7 @@ const TimelineEgg: React.FC<{
           >
             more
           </button>
+
         </div>
       </div>
 
@@ -119,6 +123,20 @@ const TimelineEgg: React.FC<{
 
 export const TimelineSection: React.FC = () => {
   const [activeFilter, setActiveFilter] = useState("All");
+  const [modalData, setModalData] = useState<{
+    isOpen: boolean;
+    name: string;
+    description: string;
+    color: string;
+  }>({ isOpen: false, name: "", description: "", color: "" });
+
+  const openModal = (name: string, description: string, color: string) => {
+    setModalData({ isOpen: true, name, description, color });
+  };
+
+  const closeModal = () => {
+    setModalData({ isOpen: false, name: "", description: "", color: "" });
+  };
 
   const filteredItems =
     activeFilter === "All"
@@ -191,10 +209,124 @@ export const TimelineSection: React.FC = () => {
               color={item.color}
               name={item.name}
               description={item.description}
+              onOpenModal={openModal}
             />
           ))}
         </div>
       </div>
+      
+      {/* Modal rendered at top level */}
+      {modalData.isOpen && (
+        <div
+          style={{
+            position: "fixed",
+            top: 0,
+            left: 0,
+            width: "100vw",
+            height: "100vh",
+            backgroundColor: "rgba(0, 0, 0, 0.5)",
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            zIndex: 9999,
+          }}
+          onClick={closeModal}
+        >
+          <div
+            style={{
+              backgroundColor: "white",
+              borderRadius: "12px",
+              padding: "2rem",
+              maxWidth: "600px",
+              width: "90%",
+              maxHeight: "80vh",
+              overflowY: "auto",
+              position: "relative",
+              boxShadow: "0 20px 60px rgba(0, 0, 0, 0.3)",
+            }}
+            onClick={(e) => e.stopPropagation()}
+          >
+            {/* Close button */}
+            <button
+              onClick={closeModal}
+              style={{
+                position: "absolute",
+                top: "1rem",
+                right: "1rem",
+                background: "none",
+                border: "none",
+                fontSize: "1.5rem",
+                cursor: "pointer",
+                color: "#666",
+                width: "32px",
+                height: "32px",
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "center",
+                borderRadius: "50%",
+                transition: "background-color 0.2s",
+              }}
+              onMouseOver={(e) => {
+                (e.currentTarget as HTMLButtonElement).style.backgroundColor = "#f0f0f0";
+              }}
+              onMouseOut={(e) => {
+                (e.currentTarget as HTMLButtonElement).style.backgroundColor = "transparent";
+              }}
+            >
+              ×
+            </button>
+            
+            {/* Modal content */}
+            <div style={{ paddingRight: "2rem" }}>
+              <h2
+                style={{
+                  color: modalData.color,
+                  fontFamily: "Onest, sans-serif",
+                  fontSize: "2rem",
+                  fontWeight: 700,
+                  marginBottom: "1rem",
+                  borderBottom: `2px solid ${modalData.color}`,
+                  paddingBottom: "0.5rem",
+                }}
+              >
+                {modalData.name}
+              </h2>
+              <p
+                style={{
+                  color: "#333",
+                  fontFamily: "Onest, sans-serif",
+                  fontSize: "1rem",
+                  lineHeight: "1.6",
+                  marginBottom: "1.5rem",
+                }}
+              >
+                {modalData.description}
+              </p>
+              <div
+                style={{
+                  color: "#666",
+                  fontFamily: "Onest, sans-serif",
+                  fontSize: "1rem",
+                  lineHeight: "1.6",
+                }}
+              >
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                  eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+                  enim ad minim veniam, quis nostrud exercitation ullamco laboris
+                  nisi ut aliquip ex ea commodo consequat.
+                </p>
+                <p>
+                  Duis aute irure dolor in reprehenderit in voluptate velit esse
+                  cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+                  cupidatat non proident, sunt in culpa qui officia deserunt
+                  mollit anim id est laborum.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 };

@@ -9,6 +9,7 @@ export function Header({ title }: HeaderProps) {
     "Colorectal Cancer Therapeutic",
     "Wastewater Treatment",
     "Engineering",
+    "Human Practices",
     "Home",
   ];
 
@@ -17,17 +18,6 @@ export function Header({ title }: HeaderProps) {
     return null;
   }
 
-  // Map titles to bubble images
-  const getBubbleImage = (pageTitle: string): string | null => {
-    const bubbleMap: Record<string, string> = {
-      "Human Practices": "https://static.igem.wiki/teams/5556/home/temp.webp",
-    };
-
-    return bubbleMap[pageTitle] || null;
-  };
-
-  const bubbleImage = getBubbleImage(title);
-
   return (
     <header className="py-5 mb-5" style={{ backgroundColor: "#FEFDF5" }}>
       <div className="container h-100">
@@ -35,13 +25,38 @@ export function Header({ title }: HeaderProps) {
           <div className="col-lg-12">
             <div className="heading-container">
               <h1 className="human-practices-heading mt-5 mb-2">{title}</h1>
-              {bubbleImage && (
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+  );
+}
+
+// New component for Human Practices header with bubble, with extra top margin
+export function HumanPracticesHeader() {
+  return (
+    <header style={{ marginTop: "6rem", marginBottom: "6rem" }}>
+      <div className="container">
+        <div className="row">
+          <div className="col-12">
+            <div
+              style={{
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "space-between",
+                width: "100%",
+              }}
+            >
+              <h1 className="hp-heading">Human Practices</h1>
+
+              <div>
                 <img
-                  src={bubbleImage}
+                  src="https://static.igem.wiki/teams/5556/home/human-practices.webp"
                   alt="decorative bubble"
                   className="bubble-decoration-img"
                 />
-              )}
+              </div>
             </div>
           </div>
         </div>

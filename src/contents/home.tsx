@@ -366,23 +366,7 @@ function HomeHero() {
               }}
             >
               <iframe
-                title="McGill: neurons (2025)"
-                width="100%"
-                height="100%"
-                src="https://video.igem.org/videos/embed/2kPgTY3xM8cQ4F3fVbiK4R?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0"
-                style={{
-                  width: "177.8%", // 16:9 aspect ratio scaled to fill height
-                  height: "100%",
-                  position: "absolute",
-                  top: "0%",
-                  left: "-38.9%", // Center the wider iframe
-                  border: "0px",
-                  pointerEvents: "none",
-                  objectFit: "contain",
-                }}
-                allow="autoplay; fullscreen"
-                sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
-              ></iframe>
+           title="McGill: neurons (2025)" width="561.75" height="316" src="https://video.igem.org/videos/embed/h71orwLs8H84M578g3WUBC?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0" allow="fullscreen" sandbox="allow-same-origin allow-scripts allow-popups allow-forms" style={{border: "0px"}}></iframe>
             </div>
             <div
               style={{
