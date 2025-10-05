@@ -19,10 +19,7 @@ export function Description() {
     {
       id: "heading3-section",
       title: "Impact",
-      subHeadings: [
-        { id: "heading2-subheading-section", title: "Subheading" },
-        { id: "heading2-subheading2-section", title: "Subheading 2" },
-      ],
+      subHeadings: [],
     },
     {
       id: "heading4-section",
@@ -269,49 +266,17 @@ export function Description() {
               <p style={styles.paragraph}>
                 Finally, in <span style={styles.highlight}><b>the environment</b></span>, Cohera has the potential to amplify symbiotic relationships used in wastewater treatment to never-before-seen efficiencies. Micro-algal Bacterial Granular Sludge (MBGS) is a technology that uses multicellular structures composed of microalgae and bacteria to purify water. In these structures, a layer of microalgae surrounds a core of bacteria, forming spherical biofilms. The different species trade oxygen and carbon dioxide while metabolizing organic pollutants in wastewater, thereby acting as a self-sustaining treatment system [X+8]. The catch: existing technology is limited by lengthy assembly times, ranging from weeks to several months, as well as a high risk of structural disruption from environmental stressors [X+9].<br></br><br></br>
                 With <span style={styles.highlightOrange}><b>Cohera</b></span>, these symbiotic granules can be assembled in a fraction of the time and sustain significant environmental stress without dissociation. Granule size can also be modulated via selective bond cleavage, thus enabling the consistent maintenance of optimal geometry for efficient purification. By optimizing MBGS wastewater treatment, Cohera paves the way for greater bio-based environmental remediation.<br></br><br></br>
-                To learn more about the challenges we have selected as case studies and how exactly Cohera can solve them, please consult our Applications page.<br></br><br></br>
+                To learn more about the challenges we have selected as case studies and how exactly Cohera can solve them, please consult our <a href="http://2025.igem.wiki/mcgill/applications"className="custom-link">Applications</a> page.<br></br><br></br>
               </p>
           {/* Heading Section */}
           <div id="heading-section" style={styles.headingContainer}>
             <h2 style={styles.heading}>
-              References (To Be Formatted Coherently at Finish)
+              References
             </h2>
           </div>
           <div style={styles.separator}></div>
-          <div id="heading3-section" style={styles.headingContainer}>
-            <h2 style={styles.heading}>Impact</h2>
-            <div style={styles.separator}></div>
-            <div style={{ marginBottom: 30 }}></div>
-            <p style={styles.paragraph}>
-              Lorem ipsum <span style={styles.highlight}>dolor sit</span> amet,
-              consectetur adipiscing elit, sed do eiusmod tempor{" "}
-              <span style={styles.highlightOrange}>incididunt</span> ut labore
-              et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
-              exercitation ullamco laboris nisi ut aliquip ex ea commodo
-              consequat. Duis aute irure dolor in reprehenderit in voluptate
-              velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-              occaecat cupidatat non proident, sunt in culpa qui officia
-              deserunt mollit anim id est laborum.
-            </p>
-
-            
-            <div
-              style={{
-                fontFamily: "Onest",
-                fontSize: "16px",
-                fontStyle: "normal",
-                fontWeight: 400,
-                lineHeight: "normal",
-                marginBottom: "5em",
-                textAlign: "left",
-              }}
-            >
-              Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
-              officia deserunt mollit anim id est laborum.
-            </div>
           </div>
         </div>
-      </div>
     </>
   );
 }
