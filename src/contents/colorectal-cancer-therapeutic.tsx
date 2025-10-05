@@ -521,6 +521,18 @@ export function GastrointestinalTherapeutic() {
             3. Online training modules do exist for developing some of these skills. <br></br><br></br>
             An alternative option may be to go through an ‘honest broker’ (a clinician or patient representative) who could provide knowledge on behalf of patients or help facilitate conversations.   <br></br><br></br>
           </p>
+          {/* Heading9 Section */}
+          <div id="heading9-section" style={styles.headingContainer}>
+            <h2 style={styles.heading}>Patient Engagement</h2>
+          </div>
+          <div style={styles.separator}></div>
+
+          <p style={styles.paragraph}>
+            In developing a new platform for gastrointestinal therapeutics, we have made it a priority to consistently engage with the individuals for whom we have created this tool. This approach has enabled us to prioritize patient needs throughout the design process, with the ultimate goal of creating a treatment that directly addresses patient-identified needs.<br></br><br></br>
+            At the same time, placing patient perspectives at the core of our work raised critical ethical questions. We recognized that we would be engaging with a population we considered to be vulnerable, yet found few existing resources that offered practical guidance for navigating this responsibility in our specific context.<br></br><br></br>
+            Inspired by our discussion with Dr. Jennifer Bell, we developed the following framework to guide and assess our work, as well as the work of future iGEM teams. <br></br><br></br>
+            Read the full report titled <i> Integrating the Perspectives of Vulnerable Populations in iGEM Research</i>, which breaks down our solution-based model for responsibly navigating such consultations, under the "Safety Outside the Lab" section of our <a href="http://2025.igem.wiki/mcgill/human-practices" className="custom-link">Human Practices Page.</a>  Alternatively, read below to see our documented work using this framework.  <br></br><br></br>
+          </p>
 
           {/* Interactive Circular Diagram */}
           <div
@@ -710,12 +722,10 @@ export function GastrointestinalTherapeutic() {
                         marginBottom: "0.5em",
                       }}
                     >
-                      Overview
+                      Honest Broker
                     </h2>
                     <p style={{ margin: 0, marginBottom: "1em" }}>
-                      Central hub for gastrointestinal therapeutic research.
-                      This comprehensive approach integrates all aspects of
-                      treatment development and implementation.
+                      <u><b>Goal:</b></u> To facilitate feedback integration from a vulnerable population by way of a third-party honest broker.
                     </p>
                   </div>
                 )}
@@ -730,11 +740,10 @@ export function GastrointestinalTherapeutic() {
                         marginBottom: "0.5em",
                       }}
                     >
-                      Targeted Therapy
+                      Identify
                     </h2>
                     <p style={{ margin: 0, marginBottom: "1em" }}>
-                      Advanced targeted therapy approaches for precision
-                      treatment of gastrointestinal cancer cells.
+                      <b><u>Goal:</u></b> to identify relevant stakeholders belonging to a vulnerable population and any substitute stakeholders
                     </p>
                   </div>
                 )}
@@ -749,11 +758,10 @@ export function GastrointestinalTherapeutic() {
                         marginBottom: "0.5em",
                       }}
                     >
-                      Drug Delivery
+                      Prioritize
                     </h2>
                     <p style={{ margin: 0, marginBottom: "1em" }}>
-                      Innovative drug delivery systems to maximize therapeutic
-                      efficacy while minimizing side effects.
+                      <b><u>Goal:</u></b> To set team-specific priorities to guide engagement with vulnerable stakeholders.
                     </p>
                   </div>
                 )}
@@ -768,11 +776,10 @@ export function GastrointestinalTherapeutic() {
                         marginBottom: "0.5em",
                       }}
                     >
-                      Biomarkers
+                      Seek Guidance
                     </h2>
                     <p style={{ margin: 0, marginBottom: "1em" }}>
-                      Identification and utilization of biomarkers for
-                      personalized treatment strategies.
+                      <b><u>Goal: </u></b>To rely on external supports to build the skills needed for engaging in dialogue with vulnerable populations.
                     </p>
                   </div>
                 )}
@@ -943,11 +950,15 @@ export function GastrointestinalTherapeutic() {
           </DropdownSection>
 
           {/* Subheading 2 using DropdownSection */}
-          <DropdownSection title="Subheading 2">
+          <DropdownSection title="The Honest Broker">
             <div id="subheading-2-section">
               <p>
-                Content for the second subheading goes here with additional
-                information and explanations in the dropdown section.
+                Our team was fortunate to have the opportunity to speak with Simba Zaffino, an oncology-certified nurse based in Pennsylvania with extensive experience in both clinical and research settings. Since beginning her career caring for cancer patients in 1993, Simba has transitioned to her current role as an oncology researcher. We reached out to her to deepen our understanding of current care for gastrointestinal cancers, explore potential challenges in implementing our therapy in clinical practice, and gain a nursing perspective on the therapeutic application of Cohera.
+                Throughout her career, Simba described substantial experience treating colorectal cancer patients, “In an outpatient setting, you see lung, breast in females, prostate in males, and you see colorectal [cancer] in everybody.” She described how patients with gastrointestinal cancer tend to be very symptomatic, with some common symptoms being nausea, bloating, and difficulty eating. She was also able to address the challenges these patients may face beyond problems with their physical health. For example, in rural areas, access to care can be a significant issue. As a Canadian team — a country with many residents living in rural or remote communities — this concern resonated with us. We were thus excited to hear Simba explain that oral medications for oncology treatment can be an ideal option, requiring less frequent trips to a clinic. 
+                However, Simba was also extremely helpful in describing some of the challenges with oral therapeutics. One issue, she said, is that, unlike with intravenously administered drugs, the care team cannot control whether a patient is taking a medication as prescribed or not. Additionally, when the medication is taken at home, the care team must trust that if a patient experiences side effects, they will report them to their physician. Next, with oral medications, it can be hard to titrate the drug and find the proper dosage for a given patient. 
+                Simba also suggested we think about the role that pill size can play in a patient being willing or unwilling to take an oral medication, which was echoed in our patient consultation with Sara Levitt. Depending on the size, frequency of their dosage, and complexity of the instructions for taking the pill, patients may flat out refuse to add a new medication to their drug regimen and ask instead for other options. Finally, Simba was able to explain the role that cost can play, particularly in the United States, to any new oral medication reaching patients. While the regulations and coverage options for pharmaceuticals differ significantly here in Canada, this helped us further understand the challenges of implementing a new therapeutic into widespread use, not just locally but also internationally, and reaffirmed our team’s commitment to advancing public research into more cost-effective treatment options for gastrointestinal cancers. 
+                “My thoughts are that when it comes to cancer, everything's worth a shot.”
+                Our last question for Simba was to ask for her honest opinion, given her extensive oncologic background, of our system. She described how recently she has seen a trend for gastrointestinal cancer cases to occur in younger and younger patients and how treatments tried in the past (such as live bacterial therapies) that may not have had excellent efficacy, can be retried with newer information or research methods. She did caution us that with oncology treatment, it can be challenging to find treatments that work across the board, describing how in a cohort of seemingly alike patients, the reaction to any given treatment can range drastically across the group. As such, we would need rigorous testing to measure side effects and efficacy across different patient groups, and we would have a long road ahead of us to implement Cohera into clinical use. 
               </p>
             </div>
           </DropdownSection>
