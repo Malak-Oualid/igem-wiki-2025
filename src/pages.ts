@@ -18,7 +18,7 @@ import {
   Model,
   Plant,
   NaturalRubberManufacturing,
-  ColorectalCancerTherapeutic,
+  GastrointestinalTherapeutic,
   WastewaterTreatment,
   Judging,
 } from "./contents";
@@ -199,21 +199,21 @@ const Pages: (Page | Folder)[] = [
   {
     name: undefined, // No name means it won't appear in navbar
     title: "Natural Rubber Manufacturing",
-    path: "/natural-rubber-manufacturing",
+    path: "/hp-natural-rubber-manufacturing",
     component: NaturalRubberManufacturing,
     lead: "Explore our innovative approach to natural rubber manufacturing and its applications.",
   },
   {
     name: undefined, // No name means it won't appear in navbar
-    title: "Colorectal Cancer Therapeutic",
-    path: "/colorectal-cancer-therapeutic",
-    component: ColorectalCancerTherapeutic,
-    lead: "Learn about our therapeutic approach to treating colorectal cancer.",
+    title: "Gastrointestinal Therapeutic",
+    path: "/hp-gastrointestinal-therapeutic",
+    component: GastrointestinalTherapeutic,
+    lead: "Learn about our therapeutic approach to treating gastrointestinal diseases.",
   },
   {
     name: undefined, // No name means it won't appear in navbar
     title: "Wastewater Treatment",
-    path: "/wastewater-treatment",
+    path: "/hp-wastewater-treatment",
     component: WastewaterTreatment,
     lead: "Discover our sustainable solutions for wastewater treatment.",
   },
@@ -221,7 +221,7 @@ const Pages: (Page | Folder)[] = [
   {
     name: undefined, // No name means it won't appear in navbar
     title: "2SLGBTQIA+",
-    path: "/lgbtqia",
+    path: "/inclusivity-lgbtqia",
     component: LGBTQIA,
     lead: "Present the results of your project, along with a detailed analysis and discussion of their significance. Also outline future plans and reflections on the impact of your project.",
   },
@@ -229,7 +229,7 @@ const Pages: (Page | Folder)[] = [
   {
     name: undefined, // No name means it won't appear in navbar
     title: "Art & Science",
-    path: "/artsci",
+    path: "/inclusivity-artsci",
     component: Artsci,
     lead: "Present the results of your project, along with a detailed analysis and discussion of their significance. Also outline future plans and reflections on the impact of your project.",
   },
@@ -237,7 +237,7 @@ const Pages: (Page | Folder)[] = [
   {
     name: undefined, // No name means it won't appear in navbar
     title: "iGEM Internal",
-    path: "/internal",
+    path: "/inclusivity-internal",
     component: Internal,
     lead: "Present the results of your project, along with a detailed analysis and discussion of their significance. Also outline future plans and reflections on the impact of your project.",
   },

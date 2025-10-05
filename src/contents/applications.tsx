@@ -127,7 +127,7 @@ export function Applications() {
                 border: '0 solid #CD4F1D',
                 background: 'rgba(255, 185, 105, 0.64)'
               }}
-              onClick={() => window.location.href = '/mcgill/colorectal-cancer-therapeutic'}
+              onClick={() => window.location.href = '/mcgill/hp-gastrointestinal-therapeutic'}
               onMouseEnter={(e) => {
                 e.currentTarget.style.transform = 'translateY(-2px)';
                 e.currentTarget.style.boxShadow = '0 5px 15px rgba(0,0,0,0.1)';
@@ -150,7 +150,7 @@ export function Applications() {
                 border: '0 solid #4A6FC7',
                 background: 'rgba(189, 222, 126, 0.68)'
               }}
-              onClick={() => window.location.href = '/mcgill/natural-rubber-manufacturing'}
+              onClick={() => window.location.href = '/mcgill/hp-natural-rubber-manufacturing'}
               onMouseEnter={(e) => {
                 e.currentTarget.style.transform = 'translateY(-2px)';
                 e.currentTarget.style.boxShadow = '0 5px 15px rgba(0,0,0,0.1)';
@@ -172,7 +172,7 @@ export function Applications() {
                 borderRadius: '1.25rem',
                 background: 'rgba(164, 183, 232, 0.64)'
               }}
-              onClick={() => window.location.href = '/mcgill/wastewater-treatment'}
+              onClick={() => window.location.href = '/mcgill/hp-wastewater-treatment'}
               onMouseEnter={(e) => {
                 e.currentTarget.style.transform = 'translateY(-2px)';
                 e.currentTarget.style.boxShadow = '0 5px 15px rgba(0,0,0,0.1)';

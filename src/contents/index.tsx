@@ -32,5 +32,5 @@ export * from "./artsci.tsx";
 export * from "./sustainability.tsx";
 // Human Practices Applications
 export * from "./natural-rubber-manufacturing.tsx";
-export * from "./colorectal-cancer-therapeutic.tsx";
+export * from "./gastrointestinal-therapeutic.tsx";
 export * from "./wastewater-treatment.tsx";

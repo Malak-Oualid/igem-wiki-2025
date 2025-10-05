@@ -356,7 +356,7 @@ export function HumanPractices() {
                               className="hover-button"
                               onClick={() => {
                                 window.location.href =
-                                  "/mcgill/colorectal-cancer-therapeutic";
+                                  "/mcgill/hp-gastrointestinal-therapeutic";
                               }}
                             >
                               Read More
@@ -396,7 +396,7 @@ export function HumanPractices() {
                               className="hover-button"
                               onClick={() => {
                                 window.location.href =
-                                  "/mcgill/natural-rubber-manufacturing";
+                                  "/mcgill/hp-natural-rubber-manufacturing";
                               }}
                             >
                               Read More
@@ -436,7 +436,7 @@ export function HumanPractices() {
                               className="hover-button"
                               onClick={() => {
                                 window.location.href =
-                                  "/mcgill/wastewater-treatment";
+                                  "/mcgill/hp-wastewater-treatment";
                               }}
                             >
                               Read More
