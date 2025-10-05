@@ -1,8 +1,6 @@
 import { DescriptionBox, DropdownSection, PageNavigation } from "../components";
 
-
 export function WastewaterTreatment() {
-  
   const navigationHeadings = [
     {
       id: "heading-section",
@@ -57,7 +55,8 @@ export function WastewaterTreatment() {
       {/* Hero/Header Section with background */}
       <div
         style={{
-          backgroundImage: "url(/mcgill/temp.webp)",
+          backgroundImage:
+            "url(https://static.igem.wiki/teams/5556/hp/background-wastewater.webp)",
           backgroundSize: "cover",
           backgroundPosition: "center",
           backgroundRepeat: "no-repeat",
@@ -112,7 +111,7 @@ export function WastewaterTreatment() {
                   }}
                 >
                   <img
-                    src="/mcgill/mcgill.png"
+                    src="https://static.igem.wiki/teams/5556/home/mcgill.webp"
                     alt="Colorectal Cancer Therapeutic"
                     style={{
                       width: "100%",
@@ -380,7 +379,6 @@ export function WastewaterTreatment() {
             anim id est laborum.
           </p>
 
-          
           {/* Subheading 1 using DropdownSection */}
           <DropdownSection title="Subheading">
             <div id="subheading-1-section">

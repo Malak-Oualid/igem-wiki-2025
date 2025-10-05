@@ -200,13 +200,13 @@
 .bubble-nav-home-label {
   color: #f5f5f5;
   text-align: center;
-  font-family: "Open Sans", Arial, Helvetica, sans-serif;
-  font-size: 1.6725rem;
-  font-style: normal;
+  font-family: "Open Sans", sans-serif;
+
+  
   font-weight: 600;
   line-height: normal;
   text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
-  pointer-events: none;
+ 
 }
 
 .bubble-nav-home-icon {
