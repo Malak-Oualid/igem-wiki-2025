@@ -15,7 +15,7 @@ import {
   Internal,
   Artsci,
   Model,
-  Plant,
+  Parts,
   NaturalRubberManufacturing,
   GastrointestinalTherapeutic,
   WastewaterTreatment,
@@ -114,10 +114,10 @@ const Pages: (Page | Folder)[] = [
         lead: "Describe the research, experiments, and protocols you used in your project. It is designed to provide sufficient information for other teams to replicate our work.",
       },
       {
-        name: "Parts",
-        title: "Parts",
+        name: "Part Collection",
+        title: "Part Collection",
         path: "/parts",
-        component: Plant, // Using Plant component temporarily
+        component: Parts, // Using Plant component temporarily
         lead: "BioBrick parts used and contributed to the Registry.",
       },
       {
