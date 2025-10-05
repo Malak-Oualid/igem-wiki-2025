@@ -555,14 +555,11 @@ Following this methodology, we eventually got successful results for all of our 
                   )}
                 </div>
                 <div className="dbtl-phase-content">
-                  {typeof currentCycle.dbtl[currentPhase] === "string"
-                    ? currentCycle.dbtl[currentPhase]
-                        .trim()
-                        .split(/\n\s*\n/)
-                        .map((para: string) => (
-                          <p key={para.slice(0, 24)}>{para}</p>
-                        ))
-                    : currentCycle.dbtl[currentPhase]}
+                  {typeof currentCycle.dbtl[currentPhase] === "string" ? (
+                    <p>{currentCycle.dbtl[currentPhase]}</p>
+                  ) : (
+                    currentCycle.dbtl[currentPhase]
+                  )}
                 </div>
                 {/* Cycle navigation bar INSIDE the content box (original position) */}
               </div>
