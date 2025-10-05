@@ -8,7 +8,6 @@ import {
   Home,
   HumanPractices,
   Results,
-  SafetyAndSecurity,
   Members,
   Education,
   Inclusivity,
@@ -76,7 +75,7 @@ const Pages: (Page | Folder)[] = [
       },
       {
         name: "Judging",
-        title: "Medal Requirements",
+        title: "Judging",
         path: "/judging",
         component: Judging, 
         lead: "Information for judges about our project.",
@@ -128,13 +127,8 @@ const Pages: (Page | Folder)[] = [
         component: Results,
         lead: "Present the results of your project, along with a detailed analysis and discussion of their significance. Also outline future plans and reflections on the impact of your project.",
       },
-      {
-        name: "Safety",
-        title: "Safety and Security",
-        path: "/safety-and-security",
-        component: SafetyAndSecurity,
-        lead: "Detail the safety and security considerations of your project, addressing potential risks and outlining the measures taken to mitigate them.",
-      },
+    
+    
     ],
   },
   {
