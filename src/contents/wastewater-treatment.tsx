@@ -359,257 +359,409 @@ export function WastewaterTreatment() {
             We <strong>identified that Cohera could clearly fill these gaps</strong> and set out to further characterize 
             a wastewater application of Cohera. 
           </p>
-
-          {/* Heading 2 Section */}
-          <div id="heading2-section" style={styles.headingContainer}>
-            <h2 style={styles.heading}>Dr. Rania Hamza</h2>
-          </div>
-          <div style={styles.separator}></div>
-
-          <p>
-            Dr. Rania Hamza is an associate professor in the Department of Civil Engineering at Toronto 
-            Metropolitan University. As a biological wastewater treatment expert, Dr. Hamza works to optimize 
-            the performance and formation of microalgal-bacterial granular sludge (MBGS) technology for the degradation 
-            of pollutants. Our consultation with Dr. Hamza provided us with key insight into <strong>the feasibility of applying 
-            our tool to improve MBGS wastewater treatment.</strong> 
-          </p>
-
-            <p>
-            <div
+            {/* Heading 2 Section */}
+            <div id="heading2-section" style={{ ...styles.headingContainer, display: "flex", alignItems: "center", gap: "1em" }}>
+            {/* Profile picture */}
+            <img
+              src="https://static.igem.wiki/teams/5556/hp/rania-hamza.webp"
+              alt="Dr. Rania Hamza"
               style={{
-              fontSize: "1.4em",
-              fontWeight: "bold",
-              textAlign: "center",
-              margin: "1em 0",
+              width: "112px",
+              height: "112px",
+              borderRadius: "50%",
+              objectFit: "cover",
+              border: "2px solid #8FA8D3",
+              marginRight: "0.5em",
+              flexShrink: 0,
               }}
-            >
-              “<em>You’re reviving an old dream of mine that I just did not have the time to do.</em>”
+            />
+            <h2 style={styles.heading}>Dr. Rania Hamza</h2>
             </div>
+            <div style={styles.separator}></div>
 
-            After presenting an outline of our system, <strong>Dr. Hamza agreed that the concept made sense and was worth testing. </strong>
-            She was able to confirm the ways in which our tool could address some current issues with MGBS wastewater treatment. 
-            First, with current MGBS systems, the granules that form are unable to maintain their structure in continuous 
-            flow reactors (the current type of bioreactor used to treat wastewater), and the granules take a long time to form.
-            <strong> With the strong covalent adhesion mechanism of Cohera, we could support quicker formation and long-term stability of the granules. </strong> 
-            Secondly, she agreed that the <strong>reversibility aspect of Cohera shows strong potential in controlling the granule size and in resource recovery. </strong>
-            According to Dr. Hamza, controlling granule size is currently the main point of research in MBGS technology. If the granules become too large, 
-            they lose their efficiency in aeration and pollutant degradation in the water. This consultation solidified the concept of leveraging 
-            the reversibility aspect of our system for easier control of granular size and algal recovery post-water treatment, thereby promoting a more 
-            circularly economic system. 
+            {/* DropdownSection for text only */}
+            <DropdownSection title="Consultation Summary">
+            <div>
+              <p>
+              Dr. Rania Hamza is an associate professor in the Department of Civil Engineering at Toronto 
+              Metropolitan University. As a biological wastewater treatment expert, Dr. Hamza works to optimize 
+              the performance and formation of microalgal-bacterial granular sludge (MBGS) technology for the degradation 
+              of pollutants. Our consultation with Dr. Hamza provided us with key insight into <strong>the feasibility of applying 
+              our tool to improve MBGS wastewater treatment.</strong> 
+              </p>
 
-          </p>
+              <div
+              style={{
+                fontSize: "1.4em",
+                fontWeight: "bold",
+                textAlign: "center",
+                margin: "1em 0",
+              }}
+              >
+              “<em>You’re reviving an old dream of mine that I just did not have the time to do.</em>”
+              </div>
+
+              <p>
+              After presenting an outline of our system, <strong>Dr. Hamza agreed that the concept made sense and was worth testing. </strong>
+              She was able to confirm the ways in which our tool could address some current issues with MGBS wastewater treatment. 
+              First, with current MGBS systems, the granules that form are unable to maintain their structure in continuous 
+              flow reactors (the current type of bioreactor used to treat wastewater), and the granules take a long time to form.
+              <strong> With the strong covalent adhesion mechanism of Cohera, we could support quicker formation and long-term stability of the granules. </strong> 
+              Secondly, she agreed that the <strong>reversibility aspect of Cohera shows strong potential in controlling the granule size and in resource recovery. </strong>
+              According to Dr. Hamza, controlling granule size is currently the main point of research in MBGS technology. If the granules become too large, 
+              they lose their efficiency in aeration and pollutant degradation in the water. This consultation solidified the concept of leveraging 
+              the reversibility aspect of our system for easier control of granular size and algal recovery post-water treatment, thereby promoting a more 
+              circularly economic system. 
+              </p>
+            </div>
+            </DropdownSection>
 
 
           {/* Heading 3 Section */}
-          <div id="heading2-section" style={styles.headingContainer}>
+            <div id="heading2-section" style={{ ...styles.headingContainer, display: "flex", alignItems: "center", gap: "1em" }}>
+            {/* Profile picture */}
+            <img
+              src="https://static.igem.wiki/teams/5556/hp/pierre-juteau.webp"
+              alt="Dr. Pierre Juteau"
+              style={{
+              width: "112px",
+              height: "112px",
+              borderRadius: "50%",
+              objectFit: "cover",
+              border: "2px solid #8FA8D3",
+              marginRight: "0.5em",
+              flexShrink: 0,
+              }}
+            />
             <h2 style={styles.heading}>Dr. Pierre Juteau</h2>
           </div>
           <div style={styles.separator}></div>
+          {/* DropdownSection for text only */}
+          <DropdownSection title="Consultation Summary">
+          <div>
+            <p>
+              Dr. Pierre Juteau is a wastewater engineer and scientific advisor for the city of Montreal, 
+              with extensive expertise in biological treatment and environmental biotechnologies. 
+              We spoke with him to gain a better understanding of Montreal’s current wastewater treatment 
+              system and to explore whether our algae-bacterial granule application could be applicable in 
+              Montreal’s wastewater treatment facilities.
+            </p>
 
-          <p>
-            Dr. Pierre Juteau is a wastewater engineer and scientific advisor for the city of Montreal, 
-            with extensive expertise in biological treatment and environmental biotechnologies. 
-            We spoke with him to gain a better understanding of Montreal’s current wastewater treatment 
-            system and to explore whether our algae-bacterial granule application could be applicable in 
-            Montreal’s wastewater treatment facilities.
-          </p>
+            <p>
+              He explained that the Jean-R.-Marcotte plant in Montreal currently operates with only advanced 
+              primary treatment, with secondary biological treatment not being expected to be implemented until 2040. 
+              He was <strong>highly skeptical about the feasibility of introducing engineered microbes into an open system</strong>, 
+              emphasizing that native microbial communities would outcompete such organisms and that this technology 
+              could face significant regulatory barriers.
+            </p>
 
-          <p>
-            He explained that the Jean-R.-Marcotte plant in Montreal currently operates with only advanced 
-            primary treatment, with secondary biological treatment not being expected to be implemented until 2040. 
-            He was <strong>highly skeptical about the feasibility of introducing engineered microbes into an open system</strong>, 
-            emphasizing that native microbial communities would outcompete such organisms and that this technology 
-            could face significant regulatory barriers.
-          </p>
+            <p>
+              He described how, throughout his career, he has seen earlier attempts at environmental GMOs, 
+              such as hydrocarbon-degrading bacteria, fail for similar reasons. He noted that while commercial “bacterial cocktails” exist, 
+              they often lack robust evidence and are generally <strong>ineffective outside of narrow niche cases</strong>.
+            </p>
 
-          <p>
-            He described how, throughout his career, he has seen earlier attempts at environmental GMOs, 
-            such as hydrocarbon-degrading bacteria, fail for similar reasons. He noted that while commercial “bacterial cocktails” exist, 
-            they often lack robust evidence and are generally <strong>ineffective outside of narrow niche cases</strong>.
-          </p>
-
-          <p>
-            He commended our team on developing a <strong>project that is conceptually innovative</strong> but stated that, based on his experience, 
-            we would likely <strong>face significant regulatory and ecological challenges</strong> that would prevent real-world municipal deployment 
-            <strong> at the scale of wastewater filtration in Montreal</strong> . This conversation prompted us to <strong>pivot our focus to smaller-scale wastewater treatment, 
-            where we could have a large impact by addressing wastewater crises in rural communities</strong>.
-          </p>
-
+            <p>
+              He commended our team on developing a <strong>project that is conceptually innovative</strong> but stated that, based on his experience, 
+              we would likely <strong>face significant regulatory and ecological challenges</strong> that would prevent real-world municipal deployment 
+              <strong> at the scale of wastewater filtration in Montreal</strong> . This conversation prompted us to <strong>pivot our focus to smaller-scale wastewater treatment, 
+              where we could have a large impact by addressing wastewater crises in rural communities</strong>.
+            </p>
+          </div>
+          </DropdownSection>
 
           {/* Heading 4 Section */}
-          <div id="heading2-section" style={styles.headingContainer}>
+            <div id="heading2-section" style={{ ...styles.headingContainer, display: "flex", alignItems: "center", gap: "1em" }}>
+            {/* Profile picture */}
+            <img
+              src="https://static.igem.wiki/teams/5556/hp/isabel-desgagne-penix.webp"
+              alt="Dr. Isabel Desgagné-Penix"
+              style={{
+              width: "112px",
+              height: "112px",
+              borderRadius: "50%",
+              objectFit: "cover",
+              border: "2px solid #8FA8D3",
+              marginRight: "0.5em",
+              flexShrink: 0,
+              }}
+            />
             <h2 style={styles.heading}>Dr. Isabel Desgagné-Penix</h2>
           </div>
           <div style={styles.separator}></div>
+          
+          {/* DropdownSection for text only */}
+          <DropdownSection title="Consultation Summary">
+          <div>
+            <p>
+              We consulted with Dr. Isabel Desgagné-Penix, a professor at the Université de Québec à Trois-Rivières, whose research focuses on 
+              metabolic processes in algae and the use of synthetic biology tools to produce valuable natural compounds. Our goal for this consultation 
+              was to learn more about <strong>the feasibility of displaying the Cohera system on the cell membrane of microalgae.</strong>
+            </p>
 
-          <p>
-            We consulted with Dr. Isabel Desgagné-Penix, a professor at the Université de Québec à Trois-Rivières, whose research focuses on 
-            metabolic processes in algae and the use of synthetic biology tools to produce valuable natural compounds. Our goal for this consultation 
-            was to learn more about <strong>the feasibility of displaying the Cohera system on the cell membrane of microalgae.</strong>
-          </p>
+            <p>
+              Dr. Desgagné-Penix explained that while algae may not yet have the same breadth of molecular tools as yeast or bacteria, expression strategies 
+              are still possible, with chloroplast expression offering a more reliable path than nuclear expression. Although this approach would require our 
+              team to build new expertise, we were encouraged by <strong>her perspective that the surface display of our system in algae could be achievable!</strong>
+            </p>
 
-          <p>
-            Dr. Desgagné-Penix explained that while algae may not yet have the same breadth of molecular tools as yeast or bacteria, expression strategies 
-            are still possible, with chloroplast expression offering a more reliable path than nuclear expression. Although this approach would require our 
-            team to build new expertise, we were encouraged by <strong>her perspective that the surface display of our system in algae could be achievable!</strong>
-          </p>
-
-          <p>
-            Our conversation with Dr. Desgagné-Penix also highlighted broader considerations for working with algal strains. She emphasized the 
-            importance of strain selection and pointed us to helpful resources such as the Chlamydomonas Resource Center. She also shared practical 
-            advice on culture media, monitoring growth curves, and managing the sensitivity of algae for when we begin to work with it in the lab. 
-          </p>
+            <p>
+              Our conversation with Dr. Desgagné-Penix also highlighted broader considerations for working with algal strains. She emphasized the 
+              importance of strain selection and pointed us to helpful resources such as the Chlamydomonas Resource Center. She also shared practical 
+              advice on culture media, monitoring growth curves, and managing the sensitivity of algae for when we begin to work with it in the lab. 
+            </p>
+          </div>
+          </DropdownSection>
 
           {/* Heading 5 Section */}
-          <div id="heading2-section" style={styles.headingContainer}>
+            <div id="heading2-section" style={{ ...styles.headingContainer, display: "flex", alignItems: "center", gap: "1em" }}>
+            {/* Profile picture */}
+            <img
+              src="https://static.igem.wiki/teams/5556/hp/pierre-naider-fanfan.webp"
+              alt="Dr. Pierre Naider Fanfan"
+              style={{
+              width: "112px",
+              height: "112px",
+              borderRadius: "50%",
+              objectFit: "cover",
+              border: "2px solid #8FA8D3",
+              marginRight: "0.5em",
+              flexShrink: 0,
+              }}
+            />
             <h2 style={styles.heading}>Dr. Pierre Naider Fanfan</h2>
           </div>
           <div style={styles.separator}></div>
+          
+          {/* DropdownSection for text only */}
+          <DropdownSection title="Consultation Summary">
+          <div>
+            <p>
+              Dr. Pierre Naider Fanfan is an engineer and the founder of the company Probiosphere. Probiosphere works with anaerobic granules of 
+              syntrophic oxidative bacteria for wastewater treatment and bioremediation. This method of wastewater treatment is extremely similar 
+              to algal-bacterial granular sludge treatment, the technology our team plans to improve with Cohera. Probiosphere <strong>works specifically 
+              with non-genetically modified </strong> bacterial microbiomes, extracted from natural environments here in Canada.
+            </p>
 
-          <p>
-            Dr. Pierre Naider Fanfan is an engineer and the founder of the company Probiosphere. Probiosphere works with anaerobic granules of 
-            syntrophic oxidative bacteria for wastewater treatment and bioremediation. This method of wastewater treatment is extremely similar 
-            to algal-bacterial granular sludge treatment, the technology our team plans to improve with Cohera. Probiosphere <strong>works specifically 
-            with non-genetically modified </strong> bacterial microbiomes, extracted from natural environments here in Canada.
-          </p>
+            <p>
+              During our conversation with Dr. Fanfan, we discussed the <strong>barriers to becoming established in biological wastewater treatment. </strong>
+              He described his company’s decision not to use genetically modified organisms for their treatment system and explained that this choice 
+              may improve perception and make municipalities and businesses more willing to adopt the Probiosphere system. He also noted that here <strong>in Quebec, 
+              there is a general hesitancy toward biological wastewater treatment, while the western part of Canada is much more receptive to the technology. </strong>
+              As a result, his company operates primarily in western Canada, with some projects also located internationally. This part of the conversation 
+              reminded us significantly of our recent conversation with Dr. Pierre Juteau (a scientific advisor for the city of Montreal), where we were met 
+              with significant skepticism surrounding the introduction of engineered microbes into an open wastewater treatment system. 
+            </p>
 
-          <p>
-            During our conversation with Dr. Fanfan, we discussed the <strong>barriers to becoming established in biological wastewater treatment. </strong>
-            He described his company’s decision not to use genetically modified organisms for their treatment system and explained that this choice 
-            may improve perception and make municipalities and businesses more willing to adopt the Probiosphere system. He also noted that here <strong>in Quebec, 
-            there is a general hesitancy toward biological wastewater treatment, while the western part of Canada is much more receptive to the technology. </strong>
-            As a result, his company operates primarily in western Canada, with some projects also located internationally. This part of the conversation 
-            reminded us significantly of our recent conversation with Dr. Pierre Juteau (a scientific advisor for the city of Montreal), where we were met 
-            with significant skepticism surrounding the introduction of engineered microbes into an open wastewater treatment system. 
-          </p>
-
-          <p>
-            Our final topic of conversation was regarding the formation of anaerobic granules in upflow anaerobic sludge blanket reactors and how 
-            this process is a slow-going one. Upon hearing our project idea, <strong>Dr. Fanfan reacted positively and expressed interest</strong> in controlling the 
-            formation and structure of granules using Cohera. He described how <strong>our system aligns well with what industry experts are currently seeking 
-            in terms of improvements in the field</strong>. We concluded our consultation with Dr. Fanfan by agreeing to stay in touch with updates on our progress, 
-            both leading up to and following the iGEM Grand Jamboree.
-          </p>
+            <p>
+              Our final topic of conversation was regarding the formation of anaerobic granules in upflow anaerobic sludge blanket reactors and how 
+              this process is a slow-going one. Upon hearing our project idea, <strong>Dr. Fanfan reacted positively and expressed interest</strong> in controlling the 
+              formation and structure of granules using Cohera. He described how <strong>our system aligns well with what industry experts are currently seeking 
+              in terms of improvements in the field</strong>. We concluded our consultation with Dr. Fanfan by agreeing to stay in touch with updates on our progress, 
+              both leading up to and following the iGEM Grand Jamboree.
+            </p>
+          </div>
+          </DropdownSection>
 
           {/* Heading 6 Section */}
-          <div id="heading2-section" style={styles.headingContainer}>
+            <div id="heading2-section" style={{ ...styles.headingContainer, display: "flex", alignItems: "center", gap: "1em" }}>
+            {/* Profile picture */}
+            <img
+              src="https://static.igem.wiki/teams/5556/hp/miguel-uyaguari-diaz.webp"
+              alt="Dr. Miguel Uyaguari-Diaz"
+              style={{
+              width: "112px",
+              height: "112px",
+              borderRadius: "50%",
+              objectFit: "cover",
+              border: "2px solid #8FA8D3",
+              marginRight: "0.5em",
+              flexShrink: 0,
+              }}
+            />
             <h2 style={styles.heading}>Dr. Miguel Uyaguari-Diaz</h2>
           </div>
           <div style={styles.separator}></div>
+          
+          {/* DropdownSection for text only */}
+          <DropdownSection title="Consultation Summary">
+          <div>
+            <p>
+              Dr. Miguel Uyaguari-Diaz is an Assistant Professor in the Department of Microbiology at the University of Manitoba. His research focuses on 
+              developing water monitoring tools that support proactive management of and improvements to aquatic ecosystem health, with projects spanning 
+              both urban and rural environments. As part of this work, he collaborates closely with three Indigenous communities in Manitoba to test surface 
+              and drinking water in areas under boil water advisories.
+            </p>
 
-          <p>
-            Dr. Miguel Uyaguari-Diaz is an Assistant Professor in the Department of Microbiology at the University of Manitoba. His research focuses on 
-            developing water monitoring tools that support proactive management of and improvements to aquatic ecosystem health, with projects spanning 
-            both urban and rural environments. As part of this work, he collaborates closely with three Indigenous communities in Manitoba to test surface 
-            and drinking water in areas under boil water advisories.
-          </p>
+            <p>
+              In our conversation, Dr. Uyaguari-Diaz <strong>described common sources of contamination in the regions he has studied</strong>, including aging infrastructure 
+              and seepage from septic tanks. He also noted <strong>barriers to effective water treatment</strong>, such as limited access to federal services and the correlated 
+              sentiments of distrust toward water services felt in some of these communities. 
+            </p>
 
-          <p>
-            In our conversation, Dr. Uyaguari-Diaz <strong>described common sources of contamination in the regions he has studied</strong>, including aging infrastructure 
-            and seepage from septic tanks. He also noted <strong>barriers to effective water treatment</strong>, such as limited access to federal services and the correlated 
-            sentiments of distrust toward water services felt in some of these communities. 
-          </p>
+            <p>
+              For our project, he emphasized the importance of realistically assessing the daily wastewater capacity, determining whether the system would require 
+              continuous monitoring, and demonstrating how improvements in water quality could be clearly demonstrated. <strong>He saw potential interest in our approach 
+              if it could improve source water quality in ways that benefit drinking water and aquatic life</strong>, particularly given the reliance on fishing in some of these communities. 
+              He <strong>did not anticipate any strong reluctance to the adoption of the system</strong> in places where infrastructure is currently lacking, <strong>provided that cost increases remain minimal. </strong>
+              Dr. Uyaguari-Diaz emphasized that cost will be a critical factor, as increases in water service expenses could severely discourage uptake, especially in rural areas. 
+            </p>
 
-          <p>
-            For our project, he emphasized the importance of realistically assessing the daily wastewater capacity, determining whether the system would require 
-            continuous monitoring, and demonstrating how improvements in water quality could be clearly demonstrated. <strong>He saw potential interest in our approach 
-            if it could improve source water quality in ways that benefit drinking water and aquatic life</strong>, particularly given the reliance on fishing in some of these communities. 
-            He <strong>did not anticipate any strong reluctance to the adoption of the system</strong> in places where infrastructure is currently lacking, <strong>provided that cost increases remain minimal. </strong>
-            Dr. Uyaguari-Diaz emphasized that cost will be a critical factor, as increases in water service expenses could severely discourage uptake, especially in rural areas. 
-          </p>
-
-          <p>
-            Finally, we discussed possible next steps for this application of Cohera. Dr. Uyaguari-Diaz suggested that <strong>a pilot study is a valuable future step, 
-            but one that we need to proceed with carefully</strong>. Having a broker in the community to advocate for the project, along with ongoing community engagement 
-            and transparency at every step, would be key components to moving forward in an ethical and effective manner.
-          </p>
+            <p>
+              Finally, we discussed possible next steps for this application of Cohera. Dr. Uyaguari-Diaz suggested that <strong>a pilot study is a valuable future step, 
+              but one that we need to proceed with carefully</strong>. Having a broker in the community to advocate for the project, along with ongoing community engagement 
+              and transparency at every step, would be key components to moving forward in an ethical and effective manner.
+            </p>
+          </div>
+          </DropdownSection>
 
           {/* Heading 7 Section */}
-          <div id="heading2-section" style={styles.headingContainer}>
+            <div id="heading2-section" style={{ ...styles.headingContainer, display: "flex", alignItems: "center", gap: "1em" }}>
+            {/* Profile picture */}
+            <img
+              src="https://static.igem.wiki/teams/5556/hp/gustavo.webp"
+              alt="Gustavo Muro Marchani"
+              style={{
+              width: "112px",
+              height: "112px",
+              borderRadius: "50%",
+              objectFit: "cover",
+              border: "2px solid #8FA8D3",
+              marginRight: "0.5em",
+              flexShrink: 0,
+              }}
+            />
             <h2 style={styles.heading}>Gustavo Muro Marchani</h2>
           </div>
           <div style={styles.separator}></div>
+          
+          {/* DropdownSection for text only */}
+          <DropdownSection title="Consultation Summary">
+          <div>
 
-          <p>
-            Gustavo Muro Marchani, founder of the UBC Okanagan iGEM team and current iGEM judge, met with our team to discuss the potential of incorporating algae into this application of our project. 
-            He generously <strong>provided us with several strains of microalgae</strong> along with buffers for their growth media, and shared practical guidance on how to culture them. He <strong>cautioned that algae are 
-            notoriously difficult to engineer</strong> and highly susceptible to contamination, making culture maintenance a significant challenge.
-          </p>
+            <p>
+              Gustavo Muro Marchani, founder of the UBC Okanagan iGEM team and current iGEM judge, met with our team to discuss the potential of incorporating algae into this application of our project. 
+              He generously <strong>provided us with several strains of microalgae</strong> along with buffers for their growth media, and shared practical guidance on how to culture them. He <strong>cautioned that algae are 
+              notoriously difficult to engineer</strong> and highly susceptible to contamination, making culture maintenance a significant challenge.
+            </p>
 
-          <p>
-            From a design perspective, Gustavo noted that <strong>membrane expression in algae should be feasible</strong>, given their well-defined tagging system for localized protein expression. However, he emphasized that stable genomic 
-            integration would be required, as algae do not perform well with plasmid-based systems. He also <strong>raised concerns about the culture media requirements for establishing a synthetic consortia using microalgae</strong>. 
-            Despite these challenges, he expressed enthusiasm for the concept and described our project idea as exciting and promising!
-          </p>
+            <p>
+              From a design perspective, Gustavo noted that <strong>membrane expression in algae should be feasible</strong>, given their well-defined tagging system for localized protein expression. However, he emphasized that stable genomic 
+              integration would be required, as algae do not perform well with plasmid-based systems. He also <strong>raised concerns about the culture media requirements for establishing a synthetic consortia using microalgae</strong>. 
+              Despite these challenges, he expressed enthusiasm for the concept and described our project idea as exciting and promising!
+            </p>
+          </div>
+          </DropdownSection>
 
           {/* Heading 8 Section */}
-          <div id="heading2-section" style={styles.headingContainer}>
+            <div id="heading2-section" style={{ ...styles.headingContainer, display: "flex", alignItems: "center", gap: "1em" }}>
+            {/* Profile picture */}
+            <img
+              src="https://static.igem.wiki/teams/5556/hp/caroline-duncan.webp"
+              alt="Caroline Duncan"
+              style={{
+              width: "112px",
+              height: "112px",
+              borderRadius: "50%",
+              objectFit: "cover",
+              border: "2px solid #8FA8D3",
+              marginRight: "0.5em",
+              flexShrink: 0,
+              }}
+            />
             <h2 style={styles.heading}>Caroline Duncan</h2>
           </div>
           <div style={styles.separator}></div>
 
-          <p>
-            Caroline Duncan is a PhD student in Civil Engineering at York University, working to develop interdisciplinary approaches for increasing drinking water safety in Northern communities. She is currently modelling 
-            the complex factors that play into water access through an engineering, socioeconomic, and governmental lens. We reached out to Caroline to gain a deeper understanding of the social perspectives surrounding access 
-            to water services and how they intersect with engineering design and technological implementation. We aimed to assess the current challenges in water, particularly in remote and Indigenous communities facing access barriers, 
-            and discuss how we, as scientists, can best incorporate these factors into our work.
-          </p>
+          {/* DropdownSection for text only */}
+          <DropdownSection title="Consultation Summary">
+          <div>
 
-          <p>
-            Next, we inquired about how engineers can design new technologies with these social factors in mind. Caroline said <strong>the biggest aversion to incorporating new projects in small communities is a lack of researcher-stakeholder 
-            engagement</strong>—historically, <strong>after collecting data, most researchers don’t revisit these communities or communicate the implications of their research, exacerbating divides between scientists and the public</strong>. 
-            Caroline’s approach was to <strong>directly incorporate community members</strong> in her research. She developed and ran a youth water operator training program with her supervisor, Dr. Stephanie Gora, which provided a holistic approach 
-            to educate the high school students on the importance of water treatment. Subsequently, the students assisted in communicating the importance of safe water practices to the local residents by presenting their work. 
-          </p>
+            <p>
+              Caroline Duncan is a PhD student in Civil Engineering at York University, working to develop interdisciplinary approaches for increasing drinking water safety in Northern communities. She is currently modelling 
+              the complex factors that play into water access through an engineering, socioeconomic, and governmental lens. We reached out to Caroline to gain a deeper understanding of the social perspectives surrounding access 
+              to water services and how they intersect with engineering design and technological implementation. We aimed to assess the current challenges in water, particularly in remote and Indigenous communities facing access barriers, 
+              and discuss how we, as scientists, can best incorporate these factors into our work.
+            </p>
 
-          <p>
-            We further inquired about our own project and how the use of synthetically engineered organisms would be viewed in public and cultural opinion. She emphasized that new <strong>technologies need to be discussed, explained, 
-            and preferably co-developed with communities, particularly if community members are expected to maintain them</strong>. She highlighted that the Indigenous <strong>communities she worked with were very open to learning about and 
-            piloting new water technologies, but that building trust was a key factor</strong> in these conversations, <strong>especially given the systemic lack of follow-through on improved water services in many Indigenous communities across Canada</strong>. 
-          </p>
+            <p>
+              Next, we inquired about how engineers can design new technologies with these social factors in mind. Caroline said <strong>the biggest aversion to incorporating new projects in small communities is a lack of researcher-stakeholder 
+              engagement</strong>—historically, <strong>after collecting data, most researchers don’t revisit these communities or communicate the implications of their research, exacerbating divides between scientists and the public</strong>. 
+              Caroline’s approach was to <strong>directly incorporate community members</strong> in her research. She developed and ran a youth water operator training program with her supervisor, Dr. Stephanie Gora, which provided a holistic approach 
+              to educate the high school students on the importance of water treatment. Subsequently, the students assisted in communicating the importance of safe water practices to the local residents by presenting their work. 
+            </p>
 
-          <p>
-            This reiterated a topic of conversation we had with Dr. Uyaguari-Diaz. <strong>Any future pilot project we undertake would have to be done in collaboration with local communities - not in isolation from them - to ensure the project makes meaningful change</strong>. 
-            By actively involving these communities in our research, we can ensure new water services are accepted and responsibly managed for generations to come.
-          </p>
+            <p>
+              We further inquired about our own project and how the use of synthetically engineered organisms would be viewed in public and cultural opinion. She emphasized that new <strong>technologies need to be discussed, explained, 
+              and preferably co-developed with communities, particularly if community members are expected to maintain them</strong>. She highlighted that the Indigenous <strong>communities she worked with were very open to learning about and 
+              piloting new water technologies, but that building trust was a key factor</strong> in these conversations, <strong>especially given the systemic lack of follow-through on improved water services in many Indigenous communities across Canada</strong>. 
+            </p>
 
-          <p>
-            Overall, our conversation with Caroline broadened our perspective on improving water services in Canada. <strong>These takeaways will inform our project by guiding us toward low-cost, sustainable implementation strategies that integrate social, 
-            cultural, and technical factors, while ensuring community involvement at every stage of the process</strong>.
-          </p>
+            <p>
+              This reiterated a topic of conversation we had with Dr. Uyaguari-Diaz. <strong>Any future pilot project we undertake would have to be done in collaboration with local communities - not in isolation from them - to ensure the project makes meaningful change</strong>. 
+              By actively involving these communities in our research, we can ensure new water services are accepted and responsibly managed for generations to come.
+            </p>
+
+            <p>
+              Overall, our conversation with Caroline broadened our perspective on improving water services in Canada. <strong>These takeaways will inform our project by guiding us toward low-cost, sustainable implementation strategies that integrate social, 
+              cultural, and technical factors, while ensuring community involvement at every stage of the process</strong>.
+            </p>
+
+          </div>
+          </DropdownSection>
 
           {/* Heading 9 Section */}
-          <div id="heading2-section" style={styles.headingContainer}>
+            <div id="heading2-section" style={{ ...styles.headingContainer, display: "flex", alignItems: "center", gap: "1em" }}>
+            {/* Profile picture */}
+            <img
+              src="https://static.igem.wiki/teams/5556/hp/simon-sieber.webp"
+              alt="Simon Sieber"
+              style={{
+              width: "112px",
+              height: "112px",
+              borderRadius: "50%",
+              objectFit: "cover",
+              border: "2px solid #8FA8D3",
+              marginRight: "0.5em",
+              flexShrink: 0,
+              }}
+            />
             <h2 style={styles.heading}>Simon Sieber</h2>
           </div>
           <div style={styles.separator}></div>
 
-          <p>
-            Simon Sieber is a researcher and project lead at the University of Zurich, whose work focuses on identifying and isolating natural products from cyanobacteria and other microorganisms using genetic techniques. 
-            We reached out to Simon to inquire about a project he had led involving <strong>the development of a new surface display system in microalgae</strong>. In this consultation, we sought technical insights on this surface display system, 
-            as well as advice on genetically engineering algae, a species with which our team has no prior experience.
-          </p>
+          {/* DropdownSection for text only */}
+          <DropdownSection title="Consultation Summary">
+          <div>
 
-          <p>
-            Our conversation with Simon raised several key considerations for our project. He emphasized that their surface display system, which utilizes the GP1 cell wall anchor, has dual functionality and can be fused with both a fluorescent 
-            marker and a recombinant protein of interest—perfect for the validation of our adhesion system in algae. <strong>He also brought up the variability in cell wall thickness of different individual algae</strong>, which is important when considering the 
-            length of the linker needed when adhering two organisms— <strong>something we’d have to troubleshoot</strong>. He further directed us toward the cloning and transformation protocols that his lab used, and provided suggestions for algae culturing conditions 
-            and the feasibility of the setup.
-          </p>
+            <p>
+              Simon Sieber is a researcher and project lead at the University of Zurich, whose work focuses on identifying and isolating natural products from cyanobacteria and other microorganisms using genetic techniques. 
+              We reached out to Simon to inquire about a project he had led involving <strong>the development of a new surface display system in microalgae</strong>. In this consultation, we sought technical insights on this surface display system, 
+              as well as advice on genetically engineering algae, a species with which our team has no prior experience.
+            </p>
 
-          <p>
-            Finally, he spoke more about his own research, which used C. reinhardtii (an algal species our team has been researching) as a catch-and-release system for mercury through membrane display and membrane dissolution using the GP1 anchor system. 
-            He also directed us to his colleague, João Molino, who is continuing the development of this surface display system and is equally involved in the iGEM community.
-          </p>
+            <p>
+              Our conversation with Simon raised several key considerations for our project. He emphasized that their surface display system, which utilizes the GP1 cell wall anchor, has dual functionality and can be fused with both a fluorescent 
+              marker and a recombinant protein of interest—perfect for the validation of our adhesion system in algae. <strong>He also brought up the variability in cell wall thickness of different individual algae</strong>, which is important when considering the 
+              length of the linker needed when adhering two organisms— <strong>something we’d have to troubleshoot</strong>. He further directed us toward the cloning and transformation protocols that his lab used, and provided suggestions for algae culturing conditions 
+              and the feasibility of the setup.
+            </p>
 
-          <p>
-            Overall, our conversation with Simon was <strong>helpful from a technical perspective and provided us with new insights on functionalizing algae with our adhesion system moving forward</strong>.
-          </p>
+            <p>
+              Finally, he spoke more about his own research, which used C. reinhardtii (an algal species our team has been researching) as a catch-and-release system for mercury through membrane display and membrane dissolution using the GP1 anchor system. 
+              He also directed us to his colleague, João Molino, who is continuing the development of this surface display system and is equally involved in the iGEM community.
+            </p>
 
-          <p>
-            Overall, our conversation with Caroline broadened our perspective on improving water services in Canada. <strong>These takeaways will inform our project by guiding us toward low-cost, sustainable implementation strategies that integrate social, 
-            cultural, and technical factors, while ensuring community involvement at every stage of the process</strong>.
-          </p>
+            <p>
+              Overall, our conversation with Simon was <strong>helpful from a technical perspective and provided us with new insights on functionalizing algae with our adhesion system moving forward</strong>.
+            </p>
+
+            <p>
+              Overall, our conversation with Caroline broadened our perspective on improving water services in Canada. <strong>These takeaways will inform our project by guiding us toward low-cost, sustainable implementation strategies that integrate social, 
+              cultural, and technical factors, while ensuring community involvement at every stage of the process</strong>.
+            </p>
+          </div>
+          </DropdownSection>
 
           {/* Heading 9 Section */}
           <div id="heading2-section" style={styles.headingContainer}>
