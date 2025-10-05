@@ -192,13 +192,7 @@ const Pages: (Page | Folder)[] = [
         component: Attributions,
         lead: "Accurate attribution is essential in the iGEM Competition. It ensures that the judges can properly assess your team's contributions and recognize the support provided by external collaborators. This page is dedicated to fulfilling the Attributions requirement for judging.",
       },
-      {
-        name: "Collaborations",
-        title: "Collaborations",
-        path: "/collaborations",
-        component: HumanPractices, // Using HumanPractices component temporarily
-        lead: "Document the various collaborations and partnerships established throughout the project development process.",
-      },
+    
     ],
   },
   // Hidden individual pages (accessible via URL but not in navbar)
