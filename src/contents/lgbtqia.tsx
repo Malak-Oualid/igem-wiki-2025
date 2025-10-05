@@ -168,7 +168,7 @@ export function LGBTQIA() {
           }}
         >
           <img
-            src="/mcgill/microscope.png"
+            src="https://static.igem.wiki/teams/5556/inclusivity/microscope.webp"
             alt="microscope"
             style={{ width: "8rem", height: "8rem" }}
           />
@@ -209,7 +209,7 @@ export function LGBTQIA() {
           }}
         >
           <img
-            src="/mcgill/globe.png"
+            src="https://static.igem.wiki/teams/5556/inclusivity/globe.webp"
             alt="globe"
             style={{ width: "8rem", height: "8rem" }}
           />
@@ -395,8 +395,8 @@ export function LGBTQIA() {
           flexWrap: 'wrap',
         }}>
           <button 
-            onClick={() => window.location.href = '/mcgill/lgbtqia'}
-            style={getButtonStyle('/mcgill/lgbtqia', '#FFD180')}
+            onClick={() => window.location.href = '/mcgill/inclusivity-lgbtqia'}
+            style={getButtonStyle('/mcgill/inclusivity-lgbtqia', '#FFD180')}
             onMouseEnter={(e) => {
               e.currentTarget.style.transform = 'translateY(-2px)';
               e.currentTarget.style.boxShadow = '0 4px 12px 0 rgba(0,0,0,0.08)';
@@ -407,8 +407,8 @@ export function LGBTQIA() {
             }}
           >2SLGBTQIA+</button>
           <button 
-            onClick={() => window.location.href = '/mcgill/artsci'}
-            style={getButtonStyle('/mcgill/artsci', '#FFB6C1')}
+            onClick={() => window.location.href = '/mcgill/inclusivity-artsci'}
+            style={getButtonStyle('/mcgill/inclusivity-artsci', '#FFB6C1')}
             onMouseEnter={(e) => {
               e.currentTarget.style.transform = 'translateY(-2px)';
               e.currentTarget.style.boxShadow = '0 4px 12px 0 rgba(0,0,0,0.08)';
@@ -419,8 +419,8 @@ export function LGBTQIA() {
             }}
           >ART & SCIENCE</button>
           <button 
-            onClick={() => window.location.href = '/mcgill/internal'}
-            style={getButtonStyle('/mcgill/internal', '#B3D1FF')}
+            onClick={() => window.location.href = '/mcgill/inclusivity-internal'}
+            style={getButtonStyle('/mcgill/inclusivity-internal', '#B3D1FF')}
             onMouseEnter={(e) => {
               e.currentTarget.style.transform = 'translateY(-2px)';
               e.currentTarget.style.boxShadow = '0 4px 12px 0 rgba(0,0,0,0.08)';

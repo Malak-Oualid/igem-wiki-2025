@@ -1,7 +1,7 @@
 import { PageNavigation, DescriptionBox, DropdownSection } from "../components";
 import { useState } from "react";
 
-export function ColorectalCancerTherapeutic() {
+export function GastrointestinalTherapeutic() {
   const [selectedSection, setSelectedSection] = useState<string | null>(null);
   const [hoveredSection, setHoveredSection] = useState<string | null>(null);
   const [hoveredStar, setHoveredStar] = useState<boolean>(false);
@@ -115,7 +115,7 @@ export function ColorectalCancerTherapeutic() {
                 >
                   <img
                     src="https://static.igem.wiki/teams/5556/home/mcgill.webp"
-                    alt="Colorectal Cancer Therapeutic"
+                    alt="Gastrointestinal Therapeutic"
                     style={{
                       width: "100%",
                       height: "100%",
@@ -572,7 +572,7 @@ export function ColorectalCancerTherapeutic() {
                       Overview
                     </h2>
                     <p style={{ margin: 0, marginBottom: "1em" }}>
-                      Central hub for colorectal cancer therapeutic research.
+                      Central hub for gastrointestinal therapeutic research.
                       This comprehensive approach integrates all aspects of
                       treatment development and implementation.
                     </p>
@@ -593,7 +593,7 @@ export function ColorectalCancerTherapeutic() {
                     </h2>
                     <p style={{ margin: 0, marginBottom: "1em" }}>
                       Advanced targeted therapy approaches for precision
-                      treatment of colorectal cancer cells.
+                      treatment of gastrointestinal cancer cells.
                     </p>
                   </div>
                 )}
@@ -649,7 +649,7 @@ export function ColorectalCancerTherapeutic() {
                       Immunotherapy
                     </h2>
                     <p style={{ margin: 0, marginBottom: "1em" }}>
-                      Harnessing the immune system to fight colorectal cancer
+                      Harnessing the immune system to fight gastrointestinal cancer
                       through innovative approaches.
                     </p>
                   </div>
@@ -687,7 +687,7 @@ export function ColorectalCancerTherapeutic() {
                       Resistance Mechanisms
                     </h2>
                     <p style={{ margin: 0, marginBottom: "1em" }}>
-                      Understanding and overcoming drug resistance in colorectal
+                      Understanding and overcoming drug resistance in gastrointestinal
                       cancer treatment.
                     </p>
                   </div>
@@ -706,7 +706,7 @@ export function ColorectalCancerTherapeutic() {
                       Future Directions
                     </h2>
                     <p style={{ margin: 0, marginBottom: "1em" }}>
-                      Emerging technologies and future prospects in colorectal
+                      Emerging technologies and future prospects in gastrointestinal
                       cancer therapeutics.
                     </p>
                   </div>
