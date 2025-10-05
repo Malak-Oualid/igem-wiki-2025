@@ -219,8 +219,8 @@ export function Members() {
       major: "BSc. Microbiology and Immunology, ‘29",
       bio: "To Kai, iGEM is a chance to see how biology isn’t just about textbooks, but a toolkit to change the world, even on ideas we haven’t dreamed up yet. iGEM feels like a creative playground, where ideas can grow into real change in all aspect, not just in lab. Outside the lab, you’ll probably find him on a snowboard, playing basketball, playing & enjoying music, or simply sleeping and daydreaming.",
       igem: "iGEM Fuel: Diet Coke",
-      image: "",
-      hoverImage: "",
+      image: "https://static.igem.wiki/teams/5556/team/kev-headshot.webp",
+      hoverImage: "https://static.igem.wiki/teams/5556/team/kev-headshot.webp",
       linkedin: ""
     },
     {
