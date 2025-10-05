@@ -75,7 +75,7 @@ const Pages: (Page | Folder)[] = [
       },
       {
         name: "Judging",
-        title: "Medal Requirements",
+        title: "Judging",
         path: "/judging",
         component: Judging, 
         lead: "Information for judges about our project.",
