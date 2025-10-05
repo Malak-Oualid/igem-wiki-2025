@@ -1,5 +1,5 @@
 // import { DescriptionBox } from "../components/DescriptionBox";
-import { DropdownSection } from "../components/DropdownSection";
+//import { DropdownSection } from "../components/DropdownSection";
 import { ImpactScrollImages } from "../components/ImpactScrollImages";
 import { PageNavigation } from "../components/PageNavigation";
 
@@ -24,10 +24,7 @@ export function Description() {
     {
       id: "heading4-section",
       title: "References",
-      subHeadings: [
-        { id: "heading2-subheading-section", title: "Subheading" },
-        { id: "heading2-subheading2-section", title: "Subheading 2" },
-      ],
+      subHeadings: [],
     },
   ];
 
@@ -84,17 +81,18 @@ export function Description() {
           <p style={styles.paragraph}>
           Evolution is biology’s best engineer. Selective pressures in nature drive adaptation in living organisms, giving rise to unique features that allow life to prosper in new habitats. One of nature’s greatest feats is multicellularity—joining together single cells into a whole that is greater than the sum of its parts. The existence of multicellular systems enables complex phenomena, such as pattern formation and division of labour, and culminates in the emergence of higher-order life. <br></br>
           The basis of multicellularity is cell-cell adhesion, dictating the organization of larger structures: tissues, organs, and multicellular organisms. A few in the field of synthetic biology (SynBio) have recognized the power of natural adhesion, and have developed synthetic adhesion systems to mimic its properties. Engineering adhesion creates possibilities for SynBio to flourish in novel niches—anything as simple as bringing two cells together and as complex as controlling the architecture of entire organisms.<br></br>
-          Existing adhesion systems employ various inter-cell bond formation strategies, each with its own set of strengths and weaknesses. A popular method of synthetic adhesion utilizes nanobody-antigen binding [1]. While highly specific and interchangeable, this method suffers from relatively low bond strength and vulnerability to environmental disruption, which limits its use in diverse applications where resilient adhesion is required.
+          Existing adhesion systems employ various inter-cell bond formation strategies, each with its own set of strengths and weaknesses. A popular method of synthetic adhesion utilizes nanobody-antigen binding <a href="https://doi.org/10.1016/j.cell.2018.06.041"className="custom-link">[1]</a>. 
+          While highly specific and interchangeable, this method suffers from relatively low bond strength and vulnerability to environmental disruption, which limits its use in diverse applications where resilient adhesion is required.
 
           </p>
           <div style={{
-            width: "65vw",
+            width: "60vw",
             height: "80vh",
             display: "flex",
             flexDirection: "row",
             alignItems: "stretch",
             justifyContent: "center",
-            margin: "5em 0 2em 0",
+            margin: "2em 0 2em 0",
           }}
           >
           <img src="https://static.igem.wiki/teams/5556/description/bullseye-riedel-kruse.webp" alt="microbial-bullseye" style={{ objectFit: "contain"}}></img>
@@ -102,11 +100,11 @@ export function Description() {
           <p style ={{
             fontSize: "2.2rem",
           }}>
-              <b>Figure 1: An Engineered Microbial "Bullseye," made with Nanobody-Antigen Binding [1] </b>
+              <b>Figure 1: An Engineered Microbial "Bullseye," made with Nanobody-Antigen Binding <a href="https://doi.org/10.1016/j.cell.2018.06.041"className="custom-link">[1]</a> </b>
               <br></br><i> An “aggregate,” or assembly of many microorganisms through synthetic adhesion that creates large blobs.</i>
           </p>
           <p style={styles.paragraph}>
-            Alternatively, covalent adhesion through click chemistry-based bonding can be implemented with non-canonical amino acids (ncAAs) using genetic code expansion (GCE) [2].
+            Alternatively, covalent adhesion through click chemistry-based bonding can be implemented with non-canonical amino acids (ncAAs) using genetic code expansion (GCE) <a href="https://doi.org/10.1021/acscentsci.2c00533."className="custom-link">[2].</a>.
             While these bonds are significantly stronger than nanobody-antigen interactions, GCE cannot be implemented in a wide roster of organisms (cit). This inflexibility limits modular implementation across organisms.
             Additionally, while the adhesion strength conferred by ncAA systems is desirable, this binding is irreversible, leaving little control over systems requiring flexibility.
 
@@ -156,18 +154,65 @@ export function Description() {
 
             </p>
             <div style={styles.separator}></div>
+        <div style={{
+        width: "60vw",
+        height: "60vh",
+        display: "flex",
+        flexDirection: "row",
+        alignItems: "stretch",
+        justifyContent: "center",
+        margin: "-10em -2em -10em 0",
+        }}
+        >
+        <img src="https://static.igem.wiki/teams/5556/description/spytag-and-spy-catcher-clicking-and-tev-protease.webp" alt="Cohera Clicks!" style={{maxWidth: "200rem", maxHeight: "120rem"}}></img>
+        </div>  
+
+        
+        
           <p style={styles.paragraph}>
-            SpyTag and SpyCatcher are a pair of highly specific adhesion partners engineered from the <i>S. pyogenes</i> fibronectin-binding protein FbaB by the Howarth Lab at Cambridge University. This peptide-protein pair is capable of rapidly forming an isopeptide bond with each other and, when combined with other protein domains, can form the basis of complex protein assemblies [X+1]. <br></br><br></br>
-            The Tobacco Etch Virus (TEV) protease is a sequence-specific cysteine protease. Its efficiency and high specificity to its cleavage site (ENLYFQ/S) makes it a popular choice for researchers to controllably remove affinity tags from or cleave fusion proteins [X+2].
+            SpyTag and SpyCatcher are a pair of highly specific adhesion partners engineered from the <i>S. pyogenes</i> fibronectin-binding protein FbaB by the Howarth Lab at Cambridge University. This peptide-protein pair is capable of rapidly forming an isopeptide bond with each other and, when combined with other protein domains, can form the basis of complex protein assemblies <a href="https://doi.org/10.1073/pnas.1115485109"className="custom-link">[3]</a>. <br></br><br></br>
+            The Tobacco Etch Virus (TEV) protease is a sequence-specific cysteine protease. Its efficiency and high specificity to its cleavage site (ENLYFQ/S) makes it a popular choice for researchers to controllably remove affinity tags from or cleave fusion proteins <a href="https://doi.org/10.1016/j.jbiotec.2016.06.012"className="custom-link">[4]</a>.
           </p>
           <div style={styles.separator}></div>
+          <div style={{
+        width: "60vw",
+        height: "35vh",
+        display: "flex",
+        flexDirection: "row",
+        alignItems: "stretch",
+        justifyContent: "center",
+        margin: "5em 0 2em 0",
+        }}
+        >
+        <img src="https://static.igem.wiki/teams/5556/description/st-sc-tev-revised.webp" alt="E. Coli Fusion Proteins" style={{maxWidth: "34rem", maxHeight: "20rem"}}></img>
+        <img src="https://static.igem.wiki/teams/5556/description/s-cerevisiae-membrane-1.webp" alt="E. Coli Fusion Proteins" style={{maxWidth: "34rem", maxHeight: "20rem"}}></img>
+        </div>
           <p style={styles.paragraph}>
             In our system, <b>SpyTag, SpyCatcher,</b> and the <b> TEV protease </b> are presented on the membrane of selected microbes through surface display methods. <br></br><br></br>
-            In <i>E. coli,</i> these proteins are fused to a truncated EhaA autotransporter, which is derived from the enterohemorrhagic <i>E. coli,</i> strain O157:H7 [X+3]. <br></br><br></br>
+            In <i>E. coli,</i> these proteins are fused to a truncated EhaA autotransporter, which is derived from the enterohemorrhagic <i>E. coli,</i> strain O157:H7 <a href="https://doi.org/10.1111/j.1462-2920.2007.01479.x"className="custom-link">[6]</a>. <br></br><br></br>
             In <i>S. cerevisiae</i>, they are displayed via the synthetic 649-stalk and attached to the yeast cell wall by the GPI anchor [citation needed].
           </p>
-
           <div style={styles.separator}></div>
+          <div
+            style={{
+              width: "65vw",
+              position: "relative",
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              overflow: "hidden",
+              padding: "2em 2em",
+            }}
+          >
+          <iframe 
+          title="McGill: Bonds Shake (2025)" 
+          width="620" height="349" 
+          src="https://video.igem.org/videos/embed/5JWpWbU6wF3m245EHTbEFi?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0" allow="fullscreen" sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
+          style={{border: "0px"}}>
+          
+          </iframe>
+          </div>
+          
           <p style={styles.paragraph}>
             A TEV protease cleavage site is then engineered into the linker sequences of the membrane-bound adhesion proteins, allowing for the controllable separation of cells following the inducible expression of the protease.
           </p>
@@ -183,7 +228,7 @@ export function Description() {
           </p>
       
           {/* Heading Section */}
-          <div id="heading-3section" style={styles.headingContainer}>
+          <div id="heading3-section" style={styles.headingContainer}>
             <h2 style={styles.heading}>Impact</h2>
           </div>
           <div style={styles.separator}></div>
@@ -212,12 +257,12 @@ export function Description() {
             (LMTs) for the treatment of Colorectal Cancer (CRC) a reality. CRC
             claims nearly <b>one million lives every year</b>, and current therapeutic
             modalities are only mildly effective while being highly invasive and
-            prohibitively costly [4]. LMTs are alternatives to current
+            prohibitively costly <a href="https://pubmed.ncbi.nlm.nih.gov/39571582/"className="custom-link">[4]</a>. LMTs are alternatives to current
             treatment options based on the use of microbes with natural or
             engineered therapeutic properties to treat the disease.
             Current versions of these therapies have shown promising results in
             mice models, but suffer from short gastrointestinal transit times
-            that greatly limit their efficacy [5].<br></br><br></br> By using <span style={styles.highlightOrange}><b>Cohera</b></span> to tether
+            that greatly limit their efficacy <a href="https://pubmed.ncbi.nlm.nih.gov/39571582/"className="custom-link">[7]</a>.<br></br><br></br> By using <span style={styles.highlightOrange}><b>Cohera</b></span> to tether
             the therapeutic yeast to a gut microbe with a strong gut-colonizing
             capacity, we can mitigate the retention challenge currently faced by
             LMTs and thus elevate CRC treatment to start saving lives.
@@ -240,11 +285,12 @@ export function Description() {
             </div>
             <div style={styles.separator}></div>
               <p style={styles.paragraph}>
-                In <span style={styles.highlight}><b>manufacturing</b></span>, we propose a revolution in the way we currently produce natural rubber. This material is an indispensable element for almost all human activities—for instance, it is used to make airplane tires, medical gloves, and machinery. It is currently made by processing latex harvested from the rubber tree, Hevea brasiliensis [X+6]. The industry surrounding this process is deeply exploitative of workers in local communities in Southeast Asia, where over Y% of all natural rubber is produced. In addition, the drastic deforestation and establishment of large rubber tree monocultures involved in rubber cultivation are profoundly disruptive to the local landscape and have dire environmental consequences [X+7]. <br></br><br></br>
-                With <span style={styles.highlightOrange}><b>Cohera</b></span>, we envision the creation of multicellular biofactories, where cells with distinct specializations are linked together in a joint effort to synthesize a product of interest. In this case, we plan to engineer E. coli to drive the generation of a large amount of Isopentenyl Pyrophosphate (IPP), the key monomer comprising natural rubber. The E. coli will be physically linked to a strain of S. cerevisiae capable of rapidly stringing together IPP molecules into the desired final product of natural rubber, thereby overcoming current biosynthesis challenges.
+                In <span style={styles.highlight}><b>manufacturing</b></span>, we propose a revolution in the way we currently produce <b>natural rubber</b>. This material is an indispensable element for almost all human activities—for instance, it is used to make airplane tires, medical gloves, and machinery. It is currently made by processing latex harvested from the rubber tree, <i>Hevea brasiliensis</i> <a href="https://doi.org/10.1146/annurev-biochem-013118-111107"className="custom-link">[8]</a>. The industry surrounding this process is deeply exploitative of workers in local communities in Southeast Asia, where over Y% of all natural rubber is produced. In addition, the drastic deforestation and establishment of large rubber tree monocultures involved in rubber cultivation are profoundly disruptive to the local landscape and have dire environmental consequences [X+7]. <br></br><br></br>
+                With <span style={styles.highlightOrange}><b>Cohera</b></span>, we envision the creation of <b>multicellular biofactories</b>, where cells with distinct specializations are linked together in a joint effort to synthesize a product of interest. In this case, we plan to engineer <i>E. coli </i>to drive the generation of a large amount of Isopentenyl Pyrophosphate (IPP), the key monomer comprising natural rubber. The <i>E. coli </i>will be physically linked to a strain of <i>S. cerevisiae</i> capable of rapidly stringing together IPP molecules into the desired final product of natural rubber, thereby overcoming current biosynthesis challenges.
               </p>
-      <div style={{
-        width: "70vw",
+
+        <div style={{
+        width: "60vw",
         height: "80vh",
         display: "flex",
         flexDirection: "row",
@@ -253,7 +299,7 @@ export function Description() {
         margin: "5em 0 2em 0",
         }}
         >
-        <img src="https://static.igem.wiki/teams/5556/description/rubber-pathway-1.webp" alt="microbial-bullseye" style={{ objectFit: "contain"}}></img>
+        <img src="https://static.igem.wiki/teams/5556/description/rubber-pathway-1.webp" alt="Natural Rubber Biosynthesis Pathway" style={{ objectFit: "contain"}}></img>
         </div>
         <p style ={{
           fontSize: "2.2rem",
@@ -268,13 +314,44 @@ export function Description() {
                 With <span style={styles.highlightOrange}><b>Cohera</b></span>, these symbiotic granules can be assembled in a fraction of the time and sustain significant environmental stress without dissociation. Granule size can also be modulated via selective bond cleavage, thus enabling the consistent maintenance of optimal geometry for efficient purification. By optimizing MBGS wastewater treatment, Cohera paves the way for greater bio-based environmental remediation.<br></br><br></br>
                 To learn more about the challenges we have selected as case studies and how exactly Cohera can solve them, please consult our <a href="http://2025.igem.wiki/mcgill/applications"className="custom-link">Applications</a> page.<br></br><br></br>
               </p>
+              <div style={{
+        width: "55vw",
+        height: "55vh",
+        display: "flex",
+        flexDirection: "row",
+        alignItems: "stretch",
+        justifyContent: "center",
+        margin: "1em 0 1em 0",
+        }}
+        >
+        <img src="https://static.igem.wiki/teams/5556/description/algae-ball.webp" alt="Microalgal-Bacterial Granular Sludge" style={{ objectFit: "contain"}}></img>
+        </div>
+        <p style ={{
+          fontSize: "2.2rem",
+        }}>
+          <b>Figure 5: An Illustrated Diagram of the Assembly of Microalgal-Bacterial Granular Sludge </b>
+          <br></br><i> Microbial zones approximated for understanding.</i>
+        </p>
           {/* Heading Section */}
-          <div id="heading-section" style={styles.headingContainer}>
+          <div id="heading4-section" style={styles.headingContainer}>
             <h2 style={styles.heading}>
               References
             </h2>
           </div>
           <div style={styles.separator}></div>
+          <p style={styles.paragraph}>
+            [1]&emsp;&emsp; D. S. Glass and I. H. Riedel-Kruse, "A Synthetic Bacterial Cell-Cell Adhesion Toolbox for Programming Multicellular Morphologies and Patterns," Cell, vol. 174, no. 3, pp. 649-658.e16, 2018, doi: <a href="https://doi.org/10.1016/j.cell.2018.06.041"className="custom-link">https://doi.org/10.1016/j.cell.2018.06.041</a><br></br>
+            [2]&emsp;&emsp; W. F. Song, W. Q. Yao, Q. W. Chen, D. Zheng, Z. Y. Han, and X. Z. Zhang, "In Situ Bioorthogonal Conjugation of Delivered Bacteria with Gut Inhabitants for Enhancing Probiotics Colonization," (in eng), ACS Cent Sci, vol. 8, no. 9, pp. 1306-1317, Sep 28 2022, doi: <a href="https://doi.org/10.1021/acscentsci.2c00533."className="custom-link">https://doi.org/10.1021/acscentsci.2c00533.</a><br></br>
+            [3]&emsp;&emsp; B. Zakeri et al., “Peptide tag forming a rapid covalent bond to a protein, through engineering a bacterial adhesin,” Proceedings of the National Academy of Sciences, vol. 109, no. 12, pp. E690–E697, Feb. 2012, doi: <a href="https://doi.org/10.1073/pnas.1115485109"className="custom-link">https://doi.org/10.1073/pnas.1115485109</a>.<br></br>
+            [4]&emsp;&emsp; F. Cesaratto, O. R. Burrone, and G. Petris, “Tobacco Etch Virus protease: A shortcut across biotechnologies,” Journal of Biotechnology, vol. 231, pp. 239–249, Aug. 2016, doi: <a href="https://doi.org/10.1016/j.jbiotec.2016.06.012"className="custom-link">https://doi.org/10.1016/j.jbiotec.2016.06.012</a>.<br></br>
+            [5]&emsp;&emsp; Timothy et al., “EhaA is a novel autotransporter protein of enterohemorrhagic Escherichia coli O157:H7 that contributes to adhesion and biofilm formation,” vol. 10, no. 3, pp. 589–604, Mar. 2008, doi: <a href="https://doi.org/10.1111/j.1462-2920.2007.01479.x"className="custom-link">https://doi.org/10.1111/j.1462-2920.2007.01479.x</a>.<br></br>
+            [6]&emsp;&emsp; “Cancer,” World Health Organization, <a href="https://www.who.int/news-room/fact-sheets/detail/cancer"className="custom-link">https://www.who.int/news-room/fact-sheets/detail/cancer</a> (accessed Sep. 29, 2025).<br></br>
+            [7]&emsp;&emsp; O. N. Rebeck et al., “A Yeast-Based Oral Therapeutic Delivers Immune Checkpoint Inhibitors to Reduce Intestinal Tumor Burden,” Cell Chemical Biology, <a href="https://pubmed.ncbi.nlm.nih.gov/39571582/"className="custom-link">https://pubmed.ncbi.nlm.nih.gov/39571582/</a> (accessed Sep. 29, 2025).<br></br>
+            [8]&emsp;&emsp; S. Yamashita and S. Takahashi, "Molecular Mechanisms of Natural Rubber Biosynthesis," (in eng), Annu Rev Biochem, vol. 89, pp. 821-851, Jun 20 2020, doi: <a href="https://doi.org/10.1146/annurev-biochem-013118-111107"className="custom-link">https://doi.org/10.1146/annurev-biochem-013118-111107</a>.<br></br>
+            [9]&emsp;&emsp; “South East Asia Rubber Markets in 2020,” HQTS, May 14, 2020. <a href="https://www.hqts.com/south-east-asia-rubber-markets-in-2020/"className="custom-link">https://www.hqts.com/south-east-asia-rubber-markets-in-2020/</a><br></br>
+            [10]&emsp;&emsp; Q. Jiang et al., "Current Progress, Challenges and Perspectives in the Microalgal-Bacterial Aerobic Granular Sludge Process: A Review. LID - <a href="https://doi.org/10.3390/ijerph192113950"className="custom-link">https://doi.org/10.3390/ijerph192113950</a> LID - 13950," no. 1660-4601 (Electronic).<br></br>
+            [11]&emsp;&emsp; Y. Sun, H. Chang, C. Zhang, Y. Xie, and S.-H. Ho, "Emerging biological wastewater treatment using microalgal-bacterial granules: A review," Bioresource Technology, vol. 351, p. 127089, 2022/05/01/ 2022, doi: <a href="https://doi.org/10.1016/j.biortech.2022.127089"className="custom-link">https://doi.org/10.1016/j.biortech.2022.127089</a>.<br></br>
+          </p>
           </div>
         </div>
     </>
