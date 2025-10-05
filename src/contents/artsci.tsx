@@ -246,6 +246,12 @@ export function Artsci() {
           <img src="https://static.igem.wiki/teams/5556/inclusivity/artscience/artgallery1-3.webp" 
             alt="art gallery photo" style={{ width: "50rem" }}>
             </img>
+          <p style={styles.paragraph}>
+            <br/>
+            <br/>
+             </p>
+            <embed src="https://static.igem.wiki/teams/5556/inclusivity/synbiosis-2025-catalogue-small-1-1.pdf" type="application/pdf" width="100%" height="600px" title="Embedded PDF Document" />
+          
          <p style={styles.paragraph}>
           <br/>
           <br/>
@@ -271,9 +277,13 @@ export function Artsci() {
             We further sent out a follow-up survey to gauge how our artists found the gallery
             <br/>
             <br/>
-            Survey Q: What aspects of the gallery shifted or reinforced your perspective on the connection or division between art and science?
+             <span style={{ color: "#374D82", fontWeight: "bold" }}>Survey Question </span> 
+            <br/>What aspects of the gallery shifted or reinforced your perspective on the connection or division between art and science?
+            <br/>
+            <br/>
             <ul>
             <li>The gallery really reinforced my belief that art and science are deeply connected. Seeing how scientific ideas were expressed visually made me realize how powerful art can be in communicating complex concepts. It didn’t feel like two separate worlds at all, more like two different languages telling the same story.</li>
+            <br/>
             <li>Part of appreciating art is habitually appreciating beautiful and interesting things. For example, nematodes are very common model organisms, and fluorescence is a really common technique. The C. elegans piece could probably be a figure in a paper demonstrating some discovery, but in the gallery the purpose was to appreciate how beautiful it was. I liked that idea a lot, that science is so beautiful, and art helps wire our brain to enjoy science in that manner.</li>
 
             </ul>

@@ -1,3 +1,4 @@
+import { DescriptionBox } from "../components";
 
 
 export function Inclusivity() {
@@ -117,7 +118,16 @@ export function Inclusivity() {
           </div>
         ))}
       </div>
-
+        <DescriptionBox> 
+          At McGill iGEM, we believe that true scientific progress is only possible when it reflects the voices and experiences of all people. Diversity brings people into the room, but inclusion ensures that everyone can contribute meaningfully, access opportunities equitably, and actively shape the future of science and technology.
+          <br/>
+          <br/>
+          STEM has historically excluded many communities, and we are committed to dismantling these barriers at their systemic roots. This year, we expanded access for 2SLGBTQIA+ individuals in STEM, bridged gaps between artistic and scientific communities, and looked inwards at financial, institutional and language barriers within iGEM itself. 
+          <br/>
+          <br/>
+          Our mission is to centre inclusivity in all the work that we do, ensuring that advancements in synthetic biology benefit—and are built by—people from all walks of life.
+           <br/>
+           </DescriptionBox>
       {/* Hands + floating stats section */}
       <div style={{
         position: "relative",
@@ -132,7 +142,7 @@ export function Inclusivity() {
       }}>
         {/* Background hand illustration */}
         <img
-          src="/mcgill/hands.png"
+          src="https://static.igem.wiki/teams/5556/inclusivity/handspng-min.webp"
           alt="hands"
           style={{
             position: "absolute",
@@ -164,7 +174,7 @@ export function Inclusivity() {
           zIndex: 2,
    
         }}>
-          Surveyed <span style={{ color: '#F29807', fontWeight: 600 }}>35+ iGEM teams</span> on barriers within iGEM
+          Surveyed <span style={{ color: '#F29807', fontWeight: 600 }}>40+ iGEM teams</span> on barriers within iGEM
         </div>
         <div style={{
           position: "absolute",

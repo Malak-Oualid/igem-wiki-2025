@@ -29,13 +29,18 @@ export function Internal() {
   // Define the navigation structure
   const navigationHeadings = [
     {
-      id: "queercase",
-      title: "QueerCase",
+      id: "Study Results",
+      title: "Study Results",
       subHeadings: [],
     },
     {
-      id: "goals-section",
-      title: "Our Critical Goals",
+      id: "Calls To Action",
+      title: "Calls To Action",
+      subHeadings: [],
+    },
+    {
+      id: "Guidlines to Conducting an Ethical Study",
+      title: "Guidlines to Conducting an Ethical Study",
       subHeadings: [],
     },
   ];
@@ -112,17 +117,7 @@ export function Internal() {
       </div>
 
       <DescriptionBox>
-        According to a recent study in Scientific Advances, LGBTQ+ professionals
-        working in STEM fields are 30% more likely to experience workplace
-        harassment compared to their peers. Equally, they are significantly less
-        likely to access the same career opportunities as non-LBGTQ+
-        professionals¹.  With statistics like this, it’s evident why queer
-        people are often reluctant—or unable—to pursue careers in STEM.  This
-        underrepresentation of queer researchers and scientists creates a
-        vicious cycle: one where the scientific community consistently fails the
-        queer population. Notably, the erasure of gender and sex diversity in
-        research has led to consistent scientific disparities, namely in the
-        healthcare sector^2.  
+      Stuff about survey
       </DescriptionBox>
 
       {/* Goals Section */}
@@ -157,7 +152,7 @@ export function Internal() {
           }}
         >
           <img
-            src="/mcgill/microscope.png"
+            src="https://static.igem.wiki/teams/5556/inclusivity/funding.webp"
             alt="microscope"
             style={{ width: "8rem", height: "8rem" }}
           />
@@ -173,8 +168,7 @@ export function Internal() {
               lineHeight: "normal",
             }}
           >
-            To foster spaces within STEM where LGBTQ+ individuals are welcome
-            and empowered.
+            Financial Barriers text
           </h3>
         </div>
       </div>
@@ -198,7 +192,7 @@ export function Internal() {
           }}
         >
           <img
-            src="/mcgill/globe.png"
+            src="https://static.igem.wiki/teams/5556/inclusivity/globe.webp"
             alt="globe"
             style={{ width: "8rem", height: "8rem" }}
           />
@@ -212,8 +206,46 @@ export function Internal() {
               fontStyle: "normal",
             }}
           >
-            To encourage the scientific community to reflect on and address
-            research gaps in queer healthcare and well-being
+            Institutional Barriers text
+          </h3>
+        </div>
+      </div>
+      {/* Goal 1 */}
+      <div
+        style={{
+          display: "flex",
+          alignItems: "center",
+          marginBottom: "30px",
+          gap: "20px",
+        }}
+      >
+        <div
+          style={{
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            flexShrink: 0,
+            marginTop: "5px",
+          }}
+        >
+          <img
+            src="https://static.igem.wiki/teams/5556/inclusivity/language.webp"
+            alt="microscope"
+            style={{ width: "8rem", height: "8rem" }}
+          />
+        </div>
+        <div style={{ alignItems: "center", display: "flex" }}>
+          <h3
+            style={{
+              color: "#31373F",
+              fontFamily: "Open Sans",
+              fontSize: "1.5rem",
+              fontStyle: "normal",
+
+              lineHeight: "normal",
+            }}
+          >
+            language barriers text
           </h3>
         </div>
       </div>
@@ -235,7 +267,37 @@ export function Internal() {
             pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
             culpa qui officia deserunt mollit anim id est laborum.
           </p>
-          <img src="/mcgill/field1.png" alt="QueerCase" style={{ width: '54rem', height: '25rem', objectFit: 'fill', marginTop: '2rem', marginBottom: '5rem' }} />
+          {/* Heading Section */}
+          <div id="Study Results" style={styles.headingContainer}>
+            <h2 style={styles.heading}>
+            Study Results           </h2>
+          </div>
+          <div style={styles.separator}></div>
+            <p style={styles.paragraph}>
+            Blurb intoducing survey
+            </p>
+          {/* Heading Section */}
+          <div id="Calls To Action" style={styles.headingContainer}>
+            <h2 style={styles.heading}>
+            Calls To Action           </h2>
+          </div>
+          <div style={styles.separator}></div>
+            <p style={styles.paragraph}>
+            Blurb intoducing calls to action
+            </p>
+            <img src="https://static.igem.wiki/teams/5556/inclusivity/survey/call-to-action.webp" 
+            alt="Calls to action graphic" style={{ width: "60rem" }}>
+            </img>
+          {/* Heading Section */}
+          <div id="Guidlines to Conducting an Ethical Study" style={styles.headingContainer}>
+            <h2 style={styles.heading}>
+            Guidlines to Conducting an Ethical Study           </h2>
+          </div>
+          <div style={styles.separator}></div>
+            <p style={styles.paragraph}>
+            Blurb intoducing guidelines
+            </p>
+          
         </div>
       </div>
        <div style={{
