@@ -792,18 +792,29 @@ export function GastrointestinalTherapeutic() {
 
           {/* Subheading 1 using DropdownSection */}
           <DropdownSection title="Subheading">
-            <div id="subheading-1-section">
+            <div id="subheading-1-section" style={{ padding: "1em 0" }}>
               <p>
                 Content for the first subheading goes here. This demonstrates
-                the dropdown structure that matches the layout shown in the
-                image.
+                the dropdown structure that matches the layout shown in the image.
               </p>
+              {/* Centered Sample PDF embedding */}
+              <div style={{ display: "flex", flexDirection: "column", alignItems: "center", margin: "2em 0" }}>
+                <div style={{ width: "100%", maxWidth: "600px" }}>
+                  <embed
+                    src="https://static.igem.wiki/teams/5556/hp/hp-collab-infographic.pdf"
+                    type="application/pdf"
+                    width="100%"
+                    height="850px"
+                    style={{ border: "1px solid #ccc", borderRadius: "8px" }}
+                  />
+                </div>
+              
+              </div>
             </div>
           </DropdownSection>
-
           {/* Subheading 2 using DropdownSection */}
           <DropdownSection title="Subheading 2">
-            <div id="subheading-2-section">
+            <div id="subheading-2-section" style={{ padding: "1em 0" }}>
               <p>
                 Content for the second subheading goes here with additional
                 information and explanations in the dropdown section.
@@ -819,7 +830,7 @@ export function GastrointestinalTherapeutic() {
 
           {/* Heading 2 - Subheading 1 using DropdownSection */}
           <DropdownSection title="Subheading">
-            <div id="heading2-subheading-section">
+            <div id="heading2-subheading-section" style={{ padding: "1em 0" }}>
               <p>
                 Content for the first subheading under Heading 2. This shows how
                 nested content can be organized with the dropdown component.
@@ -829,7 +840,7 @@ export function GastrointestinalTherapeutic() {
 
           {/* Heading 2 - Subheading 2 using DropdownSection */}
           <DropdownSection title="Subheading 2">
-            <div id="heading2-subheading2-section">
+            <div id="heading2-subheading2-section" style={{ padding: "1em 0" }}>
               <p>
                 Final subheading content with detailed explanations and
                 comprehensive information in the dropdown section.
