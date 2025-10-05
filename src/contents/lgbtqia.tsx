@@ -255,7 +255,7 @@ export function LGBTQIA() {
            When discussing how to improve queer access to STEM, our team decided to take an integrated approach. We realized that our own experiences couldn’t speak for everyone, especially given that no one queer person’s experience is the same. That’s why we started by interviewing and documenting queer voices in STEM on our podcast, STEMcast. From there, we organized a case competition exploring the intersections of synthetic biology and queer healthcare to promote interest in synthetic biology and highlight how it can be used as a tool for positive societal impact. To further expand access to STEM, we collaborated with influencer OnlineKyne to bring synthetic biology to their 400k + platform, recording a podcast episode highlighting access to education in STEM, queerness in STEM, and an introduction to synthetic biology. 
 
           </p>
-          <img src="/mcgill/field1.png" alt="QueerCase" style={{ width: '54rem', height: '25rem', objectFit: 'fill', marginTop: '2rem', marginBottom: '5rem' }} />
+          
         {/* Heading Section */}
           <div id="Empowering Diverse Voices in STEM - a STEMcast Special" style={styles.headingContainer}>
             <h2 style={styles.heading}>

@@ -1,4 +1,5 @@
 import { DescriptionBox } from "../components";
+import { ImpactScrollImages } from "../components/ImpactScrollImages";
 
 
 export function Inclusivity() {
@@ -162,9 +163,9 @@ export function Inclusivity() {
           top: "50%",
           background: "rgba(255, 239, 204, 0.90)",
           borderRadius: "1rem",
-          padding: "16px 24px",
+          padding: "50px 60px",
           fontFamily: "Onest, sans-serif",
-          fontSize: "1.2rem",
+          fontSize: "1.5rem",
           fontWeight: 600,
           color: "#374D82",
           textAlign: "center",
@@ -182,9 +183,9 @@ export function Inclusivity() {
           top: "15%",
           background: "rgba(255, 239, 204, 0.90)",
           borderRadius: "1rem",
-          padding: "16px 24px",
+          padding: "50px 60px",
           fontFamily: "Onest, sans-serif",
-          fontSize: "1.2rem",
+          fontSize: "1.5rem",
           fontWeight: 600,
           color: "#374D82",
           textAlign: "center",
@@ -201,9 +202,9 @@ export function Inclusivity() {
           top: "30%",
           background: "rgba(255, 239, 204, 0.90)",
           borderRadius: "1rem",
-          padding: "16px 24px",
+          padding: "50px 60px",
           fontFamily: "Onest, sans-serif",
-          fontSize: "1.2rem",
+          fontSize: "1.5rem",
           fontWeight: 600,
           color: "#374D82",
           textAlign: "center",
@@ -238,15 +239,12 @@ export function Inclusivity() {
         }}>
           Our impact worldwide...
         </div>
-        <img
-          src="/mcgill/inclusivity-map.png"
-          alt="World map"
-          style={{
-            width: '100%',
-          
-            margin: '0 auto 32px auto',
-            display: 'block',
-          }}
+        <ImpactScrollImages
+                images={[
+                  "https://static.igem.wiki/teams/5556/project/description/desc-impact-1.webp",
+                  "https://static.igem.wiki/teams/5556/project/description/desc-impact-2.webp",
+                  "https://static.igem.wiki/teams/5556/project/description/desc-impact-3.webp",
+                ]}
         />
         <div style={{
           fontFamily: 'Onest, sans-serif',
