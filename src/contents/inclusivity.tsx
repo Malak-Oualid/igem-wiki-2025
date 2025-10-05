@@ -255,7 +255,7 @@ export function Inclusivity() {
           flexWrap: 'wrap',
         }}>
           <button 
-            onClick={() => window.location.href = '/mcgill/lgbtqia'}
+            onClick={() => window.location.href = '/mcgill/inclusivity-lgbtqia'}
             style={getButtonStyle('lgbtqia', '#FFD180')}
             onMouseEnter={(e) => {
               e.currentTarget.style.transform = 'translateY(-2px)';
@@ -267,7 +267,7 @@ export function Inclusivity() {
             }}
           >2SLGBTQIA+</button>
           <button 
-            onClick={() => window.location.href = '/mcgill/artsci'}
+            onClick={() => window.location.href = '/mcgill/inclusivity-artsci'}
             style={getButtonStyle('artsci', '#FFB6C1')}
             onMouseEnter={(e) => {
               e.currentTarget.style.transform = 'translateY(-2px)';
@@ -279,7 +279,7 @@ export function Inclusivity() {
             }}
           >ART & SCIENCE</button>
           <button 
-            onClick={() => window.location.href = '/mcgill/internal'}
+            onClick={() => window.location.href = '/mcgill/inclusivity-internal'}
             style={getButtonStyle('internal', '#B3D1FF')}
             onMouseEnter={(e) => {
               e.currentTarget.style.transform = 'translateY(-2px)';

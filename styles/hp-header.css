@@ -1,0 +1,30 @@
+/* Styles specific to the Human Practices header */
+
+.hp-header .human-practices-heading {
+  color: #374D82;
+  font-size: 4rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  margin-bottom: 1.5rem;
+  margin-top: 0;
+  text-shadow: 0 2px 8px rgba(55,77,130,0.08);
+}
+
+.hp-header .bubble-decoration-img {
+  width: 120px;
+  height: auto;
+  flex-shrink: 0;
+    margin-left: 1rem;
+  z-index: 1;
+  animation: floatBubble 4s ease-in-out infinite;
+}
+
+.hp-header .heading-content {
+  flex: 1;
+}
+
+.hp-header .bubble-content {
+  flex-shrink: 0;
+  margin-left: 3rem;
+  transform: translateX(10px);
+}

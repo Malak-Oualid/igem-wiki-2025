@@ -8,7 +8,6 @@ import {
   Home,
   HumanPractices,
   Results,
-  SafetyAndSecurity,
   Members,
   Education,
   Inclusivity,
@@ -18,7 +17,7 @@ import {
   Model,
   Plant,
   NaturalRubberManufacturing,
-  ColorectalCancerTherapeutic,
+  GastrointestinalTherapeutic,
   WastewaterTreatment,
   Judging,
 } from "./contents";
@@ -76,7 +75,7 @@ const Pages: (Page | Folder)[] = [
       },
       {
         name: "Judging",
-        title: "Medal Requirements",
+        title: "Judging",
         path: "/judging",
         component: Judging, 
         lead: "Information for judges about our project.",
@@ -128,13 +127,8 @@ const Pages: (Page | Folder)[] = [
         component: Results,
         lead: "Present the results of your project, along with a detailed analysis and discussion of their significance. Also outline future plans and reflections on the impact of your project.",
       },
-      {
-        name: "Safety",
-        title: "Safety and Security",
-        path: "/safety-and-security",
-        component: SafetyAndSecurity,
-        lead: "Detail the safety and security considerations of your project, addressing potential risks and outlining the measures taken to mitigate them.",
-      },
+    
+    
     ],
   },
   {
@@ -192,34 +186,28 @@ const Pages: (Page | Folder)[] = [
         component: Attributions,
         lead: "Accurate attribution is essential in the iGEM Competition. It ensures that the judges can properly assess your team's contributions and recognize the support provided by external collaborators. This page is dedicated to fulfilling the Attributions requirement for judging.",
       },
-      {
-        name: "Collaborations",
-        title: "Collaborations",
-        path: "/collaborations",
-        component: HumanPractices, // Using HumanPractices component temporarily
-        lead: "Document the various collaborations and partnerships established throughout the project development process.",
-      },
+    
     ],
   },
   // Hidden individual pages (accessible via URL but not in navbar)
   {
     name: undefined, // No name means it won't appear in navbar
     title: "Natural Rubber Manufacturing",
-    path: "/natural-rubber-manufacturing",
+    path: "/hp-natural-rubber-manufacturing",
     component: NaturalRubberManufacturing,
     lead: "Explore our innovative approach to natural rubber manufacturing and its applications.",
   },
   {
     name: undefined, // No name means it won't appear in navbar
-    title: "Colorectal Cancer Therapeutic",
-    path: "/colorectal-cancer-therapeutic",
-    component: ColorectalCancerTherapeutic,
-    lead: "Learn about our therapeutic approach to treating colorectal cancer.",
+    title: "Gastrointestinal Therapeutic",
+    path: "/hp-gastrointestinal-therapeutic",
+    component: GastrointestinalTherapeutic,
+    lead: "Learn about our therapeutic approach to treating gastrointestinal diseases.",
   },
   {
     name: undefined, // No name means it won't appear in navbar
     title: "Wastewater Treatment",
-    path: "/wastewater-treatment",
+    path: "/hp-wastewater-treatment",
     component: WastewaterTreatment,
     lead: "Discover our sustainable solutions for wastewater treatment.",
   },
@@ -227,7 +215,7 @@ const Pages: (Page | Folder)[] = [
   {
     name: undefined, // No name means it won't appear in navbar
     title: "2SLGBTQIA+",
-    path: "/lgbtqia",
+    path: "/inclusivity-lgbtqia",
     component: LGBTQIA,
     lead: "Present the results of your project, along with a detailed analysis and discussion of their significance. Also outline future plans and reflections on the impact of your project.",
   },
@@ -235,7 +223,7 @@ const Pages: (Page | Folder)[] = [
   {
     name: undefined, // No name means it won't appear in navbar
     title: "Art & Science",
-    path: "/artsci",
+    path: "/inclusivity-artsci",
     component: Artsci,
     lead: "Present the results of your project, along with a detailed analysis and discussion of their significance. Also outline future plans and reflections on the impact of your project.",
   },
@@ -243,7 +231,7 @@ const Pages: (Page | Folder)[] = [
   {
     name: undefined, // No name means it won't appear in navbar
     title: "iGEM Internal",
-    path: "/internal",
+    path: "/inclusivity-internal",
     component: Internal,
     lead: "Present the results of your project, along with a detailed analysis and discussion of their significance. Also outline future plans and reflections on the impact of your project.",
   },
