@@ -284,7 +284,7 @@ Following this methodology, we eventually got successful results for all of our 
     {
       id: 3,
       title: "Reversibility",
-      description: "Protein Purification description goes here.",
+      description: "",
       cycles: [
         {
           name: "Iteration 1 (Sample Health)",
@@ -907,7 +907,7 @@ Following this methodology, we eventually got successful results for all of our 
     {
       id: 4,
       title: "Inter-Species Adhesion",
-      description: "Protein Purification description goes here.",
+      description: "",
       cycles: [
         {
           name: (
@@ -1612,7 +1612,7 @@ Following this methodology, we eventually got successful results for all of our 
     {
       id: 5,
       title: "Coculturing",
-      description: "Protein Purification description goes here.",
+      description: "",
       cycles: [
         {
           name: "Iteration 1: Establishing Growth Conditions",
@@ -1817,14 +1817,9 @@ Following this methodology, we eventually got successful results for all of our 
               <>
                 Cocultures remained stable for longer than previous experiments
                 using xylose-based medium with supplementary salts and
-                micronutrients (<b>Figure 24</b>). However, the growth curve of
-                the coculture once again rose beyond the individual cultures,
-                which may have been caused by contamination of the cultures.
-                <br />
-                <b>
-                  Figure 24. Growth curves for DH5α–CEN.PK2 coculture using
-                  methods from Zhou et al. (2025).
-                </b>
+                micronutrients. However, the growth curve of the coculture once
+                again rose beyond the individual cultures, which may have been
+                caused by contamination of the cultures.
               </>
             ),
           },
