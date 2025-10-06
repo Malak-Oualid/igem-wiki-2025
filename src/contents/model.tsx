@@ -112,7 +112,7 @@ export function Model() {
       <img
         src="https://static.igem.wiki/teams/5556/model/3d-landscape-6.webp"
         alt="CoheraTune Pipeline"
-        style={{ width: '60rem', height: 'auto' }}
+        style={{ width: '60%', height: 'auto' }}
       />
     </div>
 
