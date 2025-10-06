@@ -88,12 +88,8 @@ export function Contribution() {
 
   return (
     <>
-      <div className="row">
-        {/* Sidebar Navigation */}
-        <PageNavigation headings={navigationHeadings} />
-
-        {/* Main Content */}
-        <div className="col-lg-9">
+    <div className="row">
+        <div className="col-12">
           {/* Initial Description Box */}
           <DescriptionBox>
             <p>
@@ -112,8 +108,16 @@ export function Contribution() {
               innovations.
             </p>
           </DescriptionBox>
+     </div>
+      </div>
 
-                    {/* Heading 4 Section */}
+      {/* Sidebar Navigation and Main Content */}
+      <div className="row">
+        {/* Sidebar Navigation */}
+        <PageNavigation headings={navigationHeadings} />
+        {/* Main Content */}
+        <div className="col-lg-9">
+          {/* Heading 4 Section */}
           <div id="miniGEM-section" style={styles.headingContainer}>
             <h2 style={styles.heading}>
               miniGEM Canadian High School Competition

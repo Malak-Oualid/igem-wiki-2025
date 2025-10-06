@@ -20,6 +20,7 @@ import {
   GastrointestinalTherapeutic,
   WastewaterTreatment,
   Judging,
+  ProofOfConcept,
 } from "./contents";
 import { Applications } from "./contents/applications";
 
@@ -93,10 +94,10 @@ const Pages: (Page | Folder)[] = [
         lead: "Our design approach and methodology.",
       },
       {
-        name: "Proof of Concepts",
-        title: "Proof of Concepts",
+        name: "Proof of Concept",
+        title: "Proof of Concept",
         path: "/proof-of-concepts",
-        component: Results, // Using Results component temporarily
+        component: ProofOfConcept,
         lead: "Demonstration of our proof of concepts.",
       },
       {
@@ -114,8 +115,8 @@ const Pages: (Page | Folder)[] = [
         lead: "Describe the research, experiments, and protocols you used in your project. It is designed to provide sufficient information for other teams to replicate our work.",
       },
       {
-        name: "Parts",
-        title: "Parts",
+        name: "Part Collection",
+        title: "Part Collection",
         path: "/parts",
         component: Parts, // Using Plant component temporarily
         lead: "BioBrick parts used and contributed to the Registry.",

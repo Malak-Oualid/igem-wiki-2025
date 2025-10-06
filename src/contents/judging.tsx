@@ -36,14 +36,17 @@ export function Judging() {
         },
         {
           category: 'Project Attributions',
+          text: 'Document all the work done by team members and external contributors.',
           learnMore: 'Attributions'
         },
         {
           category: 'Project Description',
+          text: 'Provide a clear summary of your project goals and approach.',
           learnMore: 'Project Description'
         },
         {
           category: 'Contribution',
+          text: 'Show how your work benefits the broader iGEM community.',
           learnMore: 'Contributions'
         }
       ]
@@ -51,25 +54,24 @@ export function Judging() {
     silver: {
       requirements: [
         {
-          category: 'Competition Deliverables',
+          category: 'Engineering Success',
           items: [
-            'Wiki',
-            'Project Promotion Video',
-            'Presentation Video',
-            'Judging Form',
-            'Judging Session'
+            'Wiki'
           ]
         },
         {
           category: 'Project Attributions',
+          text: 'Document all the work done by team members and external contributors.',
           learnMore: 'Attributions'
         },
         {
           category: 'Project Description',
+          text: 'Provide a clear summary of your project goals and approach.',
           learnMore: 'Project Description'
         },
         {
           category: 'Contribution',
+          text: 'Show how your work benefits the broader iGEM community.',
           learnMore: 'Contributions'
         }
       ]
@@ -88,14 +90,17 @@ export function Judging() {
         },
         {
           category: 'Project Attributions',
+          text: 'Document all the work done by team members and external contributors.',
           learnMore: 'Attributions'
         },
         {
           category: 'Project Description',
+          text: 'Provide a clear summary of your project goals and approach.',
           learnMore: 'Project Description'
         },
         {
           category: 'Contribution',
+          text: 'Show how your work benefits the broader iGEM community.',
           learnMore: 'Contributions'
         }
       ]
@@ -190,9 +195,18 @@ export function Judging() {
                   ))}
                 </ul>
               ) : (
-                <span>
-                  Learn more: <a href="#" style={styles.learnMoreLink}>{req.learnMore}</a>
-                </span>
+                <div>
+                  {req.text && (
+                    <p style={{margin: '0 0 0.5rem 0', color: '#374D82', lineHeight: '1.4'}}>
+                      {req.text}
+                    </p>
+                  )}
+                  {req.learnMore && (
+                    <span>
+                      Learn more: <a href="#" style={styles.learnMoreLink}>{req.learnMore}</a>
+                    </span>
+                  )}
+                </div>
               )}
             </td>
           </tr>
@@ -213,6 +227,7 @@ export function Judging() {
           <h2 style={styles.sectionHeading}>Bronze Medal Criteria</h2>
           {renderRequirementTable(medalData.bronze.requirements)}
         </div>
+        
 
         {/* Silver Medal Section */}
         <div id="silver-medal" style={styles.sectionContainer}>  

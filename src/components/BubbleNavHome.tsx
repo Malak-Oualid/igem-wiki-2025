@@ -134,8 +134,8 @@ export const BubbleNavHome: React.FC = () => {
           </defs>
         </svg>
         <div style={{position:'relative',zIndex:1,display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center'}}>
-          <img src="https://static.igem.wiki/teams/5556/home/parts.webp" alt="Parts" style={{width:40,height:40,marginBottom:4}} />
-          <span className="bubble-nav-home-label" style={{fontSize:'0.9rem'}}>Parts</span>
+          
+          <span className="bubble-nav-home-label" style={{fontSize:'1rem'}}>Parts</span>
         </div>
       </Link>
       {/* SVG lines connecting bubbles */}
@@ -156,10 +156,12 @@ export const BubbleNavHome: React.FC = () => {
   <line className={linesVisible ? "bubble-nav-home-line-animate" : ""} x1="54%" y1="68%" x2="74%" y2="62%" stroke="#b3c6f7" strokeWidth="4" opacity="1" />
   {/* Engineering to Parts */}
   <line className={linesVisible ? "bubble-nav-home-line-animate" : ""} x1="74%" y1="62%" x2="85%" y2="28%" stroke="#b3c6f7" strokeWidth="4" opacity="1" />
-  {/* Applications to Human Practices */}
-  <line className={linesVisible ? "bubble-nav-home-line-animate" : ""} x1="59%" y1="75%" x2="13%" y2="75%" stroke="#b3c6f7" strokeWidth="4" opacity="1" />
   {/* Results to Human Practices */}
   <line className={linesVisible ? "bubble-nav-home-line-animate" : ""} x1="20%" y1="22%" x2="18%" y2="65%" stroke="#b3c6f7" strokeWidth="4" opacity="1" />
+  {/* Human Practices to Model */}
+  <line className={linesVisible ? "bubble-nav-home-line-animate" : ""} x1="18%" y1="72%" x2="32%" y2="78%" stroke="#b3c6f7" strokeWidth="4" opacity="1" />
+  {/* Model to Applications */}
+  <line className={linesVisible ? "bubble-nav-home-line-animate" : ""} x1="38%" y1="80%" x2="52%" y2="70%" stroke="#b3c6f7" strokeWidth="4" opacity="1" />
       </svg>
     </div>
   </div>

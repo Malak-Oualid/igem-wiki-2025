@@ -1,6 +1,6 @@
 import { DescriptionBox } from "../components/DescriptionBox";
 import { PageNavigation } from "../components/PageNavigation";
-import { DropdownSection } from "../components/DropdownSection";
+
 
 export function Applications() {
   // Define the navigation structure
