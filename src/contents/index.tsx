@@ -1,4 +1,5 @@
 export { FadeInCoheraSection } from "../components/FadeInCoheraSection.tsx";
+//export { ProblemStatement } from "../components/ProblemStatement.tsx";
 export * from "./home.tsx";
 // Team
 export * from "./members.tsx";

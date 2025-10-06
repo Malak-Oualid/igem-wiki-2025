@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { FadeInCoheraSection } from "../components/FadeInCoheraSection";
 import { AdhesionGrid } from "../components/AdhesionGrid";
 import { AdhesionGridDuplicate } from "../components/AdhesionGridDuplicate";
+import { ProblemStatement } from "../components/ProblemStatement";
 import { NatureEngineeringSection } from "../components/NatureEngineeringSection";
 import { CellsBecomeBricksSection } from "../components/CellsBecomeBricksSection";
 import { BubbleNavHome } from "../components/BubbleNavHome";
@@ -34,7 +35,9 @@ export function Home() {
         <HomeSlider />
       </section>
       <EiffelSection />
-
+      <section style={{ scrollSnapAlign: "start", minHeight: "100vh", width: "100vw", background: "#FEFDF5", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center" }}>
+        <ProblemStatement />
+      </section>
       <section style={{ scrollSnapAlign: "start", minHeight: "100vh", width: "100vw", background: "#FEFDF5", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center" }}>
         <FadeInCoheraSection />
       </section>
