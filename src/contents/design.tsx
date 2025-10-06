@@ -82,6 +82,17 @@ export function Design() {
 
         {/* Main Content */}
         <div className="col-lg-9">
+          {/* Initial Description Box */}
+          <DescriptionBox>
+            <p>
+              <b>BOLD LOREM </b>Lorem ipsum dolor sit amet, consectetur
+              adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+              dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+              exercitation ullamco laboris nisi ut aliquip ex ea commodo
+              consequat.
+            </p>
+          </DescriptionBox>
+
           {/* Heading Section */}
           <div id="introduction-section" style={styles.headingContainer}>
             <h2 style={styles.heading}>Introduction</h2>

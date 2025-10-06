@@ -1,7 +1,7 @@
 /* Global Page Wrapper */
 .page-wrapper {
   min-height: 100vh;
-  background-color: #FEFDF5;
+  background-color: #fefdf5;
   width: 100%;
 }
 
@@ -29,7 +29,7 @@
   font-family: Onest, sans-serif;
   font-size: 28px;
   font-style: normal;
-  font-weight: 400;
+  /* font-weight: 400; */
   line-height: normal;
   text-align: left;
   display: flex;
@@ -107,8 +107,8 @@
 .navigation-text p {
   margin: 1.5em 1em;
   line-height: normal;
-  color: #374D82;
-  font-family: Onest;
+  color: #374d82;
+  font-family: "Onest", sans-serif;
   font-size: 1.75rem;
   font-style: normal;
   font-weight: 400;
@@ -117,7 +117,7 @@
 .navigation-link {
   color: #374d82;
   text-decoration: underline;
-  font-family: Onest, sans-serif;
+  font-family: "Onest", sans-serif;
   font-size: 16px;
   font-weight: 400;
 }
@@ -164,10 +164,6 @@
   text-align: center;
   margin: 30px 0;
 }
-
-
-
-
 
 .scroll-changing {
   transition: opacity 0.3s ease;
@@ -253,17 +249,13 @@
   }
 }
 
+.map-stats-below .map-numbers {
+  font-size: 60px;
+}
 
-
-  .map-stats-below .map-numbers {
-    font-size: 60px;
-  }
-
-  .map-stats-below .map-text {
-    font-size: 40px;
-  }
-
-
+.map-stats-below .map-text {
+  font-size: 40px;
+}
 
 @media (max-width: 480px) {
   .map-stats-below .map-numbers {
@@ -322,7 +314,7 @@
 .navigation-text p {
   margin: 1.5em 1em;
   line-height: normal;
-  color: #374D82;
+  color: #374d82;
   font-family: Onest;
   font-size: 1.75rem;
   font-style: normal;
@@ -451,14 +443,13 @@
 }
 
 .application-subtitle {
- color: #374D82;
-text-align: center;
-font-family: Onest;
-font-size: 32px;
-font-style: normal;
-font-weight: 600;
-line-height: normal;
-
+  color: #374d82;
+  text-align: center;
+  font-family: Onest;
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
 }
 
 .header-line {
@@ -481,7 +472,7 @@ line-height: normal;
 }
 
 .timeline-description {
-  color: #31373F;
+  color: #31373f;
   font-family: Onest;
   font-size: 28px;
   font-style: normal;
@@ -503,7 +494,6 @@ line-height: normal;
   cursor: pointer;
   transition: all 0.2s ease;
 }
-
 
 .timeline-filters-container {
   display: flex;
@@ -534,16 +524,6 @@ line-height: normal;
   background: rgba(0, 0, 0, 0.5);
 }
 
-
-
-
-
-
-
-
-
-
-
 .timeline-bubble-name {
   color: #121212;
   font-family: Onest;
@@ -567,12 +547,12 @@ line-height: normal;
 .timeline-bubble-more {
   background: #f5f5f5;
   border-radius: 9px;
-  border: 1px solid #755A5A;
+  border: 1px solid #755a5a;
   padding: 8px 20px;
   font-size: 16px;
   cursor: pointer;
   align-self: flex-end;
-  color: #755A5A;
+  color: #755a5a;
   margin-top: 15px;
 }
 
@@ -715,7 +695,7 @@ line-height: normal;
   border-radius: 50%;
   width: 30vw;
   height: 18vw;
-  box-shadow: 0 0.3em 1.5em 0 rgba(80, 0, 80, 0.10);
+  box-shadow: 0 0.3em 1.5em 0 rgba(80, 0, 80, 0.1);
   display: flex;
   flex-direction: row;
   align-items: center;
@@ -760,16 +740,18 @@ line-height: normal;
 
 .timeline-bubble-more {
   border-radius: 0.5em;
-  border: 1px solid #755A5A;
+  border: 1px solid #755a5a;
   padding: 0.3em 1em;
   background: #f5f5f5;
   font-weight: 400;
   font-size: 1em;
   cursor: pointer;
-  transition: background 0.2s, color 0.2s;
+  transition:
+    background 0.2s,
+    color 0.2s;
   outline: none;
   box-shadow: 0 0.08em 0.15em 0 rgba(0, 0, 0, 0.04);
-  color: #755A5A;
+  color: #755a5a;
   font-family: Onest, sans-serif;
   font-style: normal;
   line-height: normal;
@@ -787,17 +769,17 @@ line-height: normal;
     height: 18vw;
     gap: 0.8em;
   }
-  
+
   .timeline-bubble-image {
     width: 5em;
     height: 5em;
     object-fit: contain;
   }
-  
+
   .timeline-bubble-name {
     font-size: 1.2em;
   }
-  
+
   .timeline-bubble-description {
     font-size: 1em;
   }
@@ -812,20 +794,20 @@ line-height: normal;
     gap: 0.5em;
     padding: 0.8em 1.2em 0.8em 0.8em;
   }
-  
+
   .timeline-bubble-image {
     width: 4em;
     height: 4em;
   }
-  
+
   .timeline-bubble-name {
     font-size: 1.1em;
   }
-  
+
   .timeline-bubble-description {
     font-size: 0.9em;
   }
-  
+
   .timeline-bubble-more {
     font-size: 0.9em;
     padding: 0.25em 0.8em;
@@ -843,21 +825,19 @@ line-height: normal;
     gap: 0.5em;
     padding: 1em;
   }
-  
 
-  
   .timeline-bubble-content {
     align-items: center;
   }
-  
+
   .timeline-bubble-name {
     font-size: 1em;
   }
-  
+
   .timeline-bubble-description {
     font-size: 0.8em;
   }
-  
+
   .timeline-bubble-more {
     align-self: center;
     font-size: 0.8em;

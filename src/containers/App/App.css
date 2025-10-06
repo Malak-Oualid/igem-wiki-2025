@@ -12,8 +12,14 @@
 @font-face {
   font-display: swap;
   font-family: "Onest";
+<<<<<<< HEAD
   font-style: bold;
   font-weight: 1000;
+=======
+  font-style: normal;
+  /* Map the extra-bold TTF to the standard bold weight so <b>/<strong> render correctly */
+  font-weight: 700;
+>>>>>>> feat/engineering-content-fill
   src: url("https://static.igem.wiki/teams/5556/fonts/onest-extrabold.ttf")
     format("truetype");
 }
