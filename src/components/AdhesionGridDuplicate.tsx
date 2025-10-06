@@ -63,7 +63,7 @@ export const AdhesionGridDuplicate: React.FC = () => {
             title="McGill: home_flexibility_animation (2025)" 
             width="280" 
             height="157" 
-            src="https://video.igem.org/videos/embed/gugKv4EvjJQkjyE7arpzcu?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0" 
+            src="https://video.igem.org/videos/embed/stgEhTf17kuLJiuu4Fe8Hq?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0" 
             style={{border: "0px"}} 
             allow="fullscreen" 
             sandbox="allow-same-origin allow-scripts allow-popups allow-forms"

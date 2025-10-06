@@ -49,10 +49,10 @@ export const AdhesionGrid: React.FC = () => {
         {/* Top Right */}
         <div className={`adhesion-fade-row adhesion-fade-row-1${visible ? " adhesion-fade-in" : ""}`} style={{ display: "flex", alignItems: "center", justifyContent: "center" }}>
           <iframe 
-            title="McGill: home_flexibility_animation (2025)" 
+            title="McGill: stretch_animation_oscillator (2025)" 
             width="280" 
             height="157" 
-            src="https://video.igem.org/videos/embed/oLEPVWLZQf286q2jRktW1z?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0" 
+            src="https://video.igem.org/videos/embed/k7BD7PJwR4Yrm1fAKh2y1w?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0" 
             style={{border: "0px"}} 
             allow="fullscreen" 
             sandbox="allow-same-origin allow-scripts allow-popups allow-forms"

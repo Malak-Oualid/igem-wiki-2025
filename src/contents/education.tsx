@@ -69,12 +69,14 @@ export function Education() {
       marginBottom: '2rem'
     },
     highlight: {
-      backgroundColor: '#8BB6E8',
-      padding: '2px 4px'
+      //backgroundColor: '#8BB6E8',
+      color:'#8BB6E8'
+      //padding: '2px 4px'
     },
     highlightOrange: {
-      backgroundColor: '#F4A261',
-      padding: '2px 4px'
+      //backgroundColor: '#F4A261',
+      color: '#F4A261'
+      //padding: '2px 4px'
     }
   };
 
