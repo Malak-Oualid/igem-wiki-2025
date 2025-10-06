@@ -51,7 +51,7 @@ export function Inclusivity() {
       color: "#B3D1FF"
     }
   ];
-  <div></div>
+  
     
   return (
     
