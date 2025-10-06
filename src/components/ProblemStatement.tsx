@@ -44,7 +44,7 @@ export const ProblemStatement: React.FC = () => {
       >
         {/* Top */}
         <div className={`adhesion-fade-row adhesion-fade-row-1${visible ? " adhesion-fade-in" : ""}`} style={{ textAlign: "center", fontFamily: "Onest, Arial, sans-serif", fontWeight: 900, fontSize: 30, alignSelf: "center", lineHeight: 1.25 }}>
-          <b>Nature generates effective assemblies. Synthetic Biologists currently do not have the tools to engineer these cellular cooperations.</b>
+          <b>Nature generates amazingly effective assemblies&mdash;but synthetic biologists currently do not have the tools to engineer such cellular cooperation.</b>
         </div>
         {/* Bottom Right */}
         <div className={`adhesion-fade-row adhesion-fade-row-2${visible ? " adhesion-fade-in" : ""}`} style={{ textAlign: "center", fontFamily: "Onest, Arial, sans-serif", fontWeight: 700, fontSize: 30, alignSelf: "center", lineHeight: 1.25 }}>
