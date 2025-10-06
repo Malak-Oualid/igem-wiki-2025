@@ -1227,6 +1227,175 @@ export function GastrointestinalTherapeutic() {
               </p>
             </div>
           </DropdownSection>
+          {/* Heading Section */}
+          <div id="heading10-section" style={{
+              ...styles.headingContainer,
+              display: "flex",
+              alignItems: "center",
+              gap: "1em",
+            }}>
+              <img
+              src="https://static.igem.wiki/teams/5556/hp/agnes-klein.webp"
+              alt="Dr. Agnes Klein"
+              style={{
+                width: "112px",
+                height: "112px",
+                borderRadius: "50%",
+                objectFit: "cover",
+                border: "2px solid #8FA8D3",
+                marginRight: "0.5em",
+                flexShrink: 0,
+              }}
+            />
+            <h2 style={styles.heading}>Dr. Agnes Klein</h2>
+          </div>
+          <div style={styles.separator}></div>
+
+          <p style={styles.paragraph}>
+            Dr. Agnes Klein is the Senior Medical Advisor to the Biologics and Genetic Therapies Directorate in Health Canada and an expert in biomedical ethics, the development and regulation of therapeutics, and the appropriate design of clinical trials. We reached out to Dr. Klein to discuss the biosafety of Cohera and to learn more about the regulations that would impact its future implementation in medicine. <br></br><br></br>
+            “A kill switch… is almost like a fail-safe. I see, you’re thinking: what do you do if this doesn’t work and how do you reverse it?”<br></br><br></br>
+            Much of our consultation centred on ensuring the safe implementation of our project as a therapeutic. With Dr. Klein, we had an extensive discussion about the importance of being able to break up our adhesion system to ensure it’s safe in the body. This conversation highlighted the need for Cohera to be reversible — especially for a health-based application — and for us to obtain proof of concept validation of the membrane-bound TEV protease’s ability to cleave the Cohera cell-cell bond. <br></br><br></br>
+            “You have to balance benefit versus risk. Is this an acceptable risk because the benefit is very good? Or is this acceptable even if the benefit is so-so, because there are reasons why it’s worth the risk?”<br></br><br></br>
+            This quote served as a segue into our second topic of conversation: the considerations that review boards would have in approving our therapy for clinical use. To develop a concrete plan for implementing our tool as a therapeutic, we asked Dr. Klein to share some of her extensive knowledge on the clinical trial and therapeutic approval process. Here, Dr. Klein described the large gap between the initial ideation and design stages (where she would currently place our progress) and the translational stage we wished to discuss (where lab-backed research moves to clinical implementation or broader clinical use). She also described some of the challenges independent researchers face when trying to move into this translational stage. Finally, Dr. Klein spoke about the supports that exist (such as contract research organizations or meetings with regulatory bodies to benchmark progress) for when our team is ready to transition into this phase of our research. <br></br><br></br>
+          </p>
+          {/* Heading Section */}
+          <div id="heading11-section" style={{
+              ...styles.headingContainer,
+              display: "flex",
+              alignItems: "center",
+              gap: "1em",
+            }}>
+              <img
+              src="https://static.igem.wiki/teams/5556/hp/best-of-asco.webp"
+              alt="Best of ASCO"
+              style={{
+                width: "112px",
+                height: "112px",
+                borderRadius: "50%",
+                objectFit: "cover",
+                border: "2px solid #8FA8D3",
+                marginRight: "0.5em",
+                flexShrink: 0,
+              }}
+            />
+            <h2 style={styles.heading}>2025 Best of ASCO</h2>
+          </div>
+          <div style={styles.separator}></div>
+
+          <p style={styles.paragraph}>
+            This year, our team had the privilege of attending the 2025 Best of ASCO (the American Society of Clinical Oncology) conference in San Francisco. The two-day conference contained presentations from oncologic experts at the forefront of developments in clinical oncology and patient oncologic care. <br></br><br></br>
+            Dr. Syma Iqbal’s talk on current colorectal pharmaceutical advancements was particularly relevant to our work, highlighting how different treatments have varying efficacies depending on the genetic mutations causing the cancer. Additionally, this reminded us of the progress Dr. Wallace’s team has made in engineering yeast-based live microbial therapeutics that show promise in treating tumour cells typically resistant to standard immune-system modulating drugs.<br></br><br></br>
+            Throughout the conference, we also engaged in extensive dialogue with representatives from pharmaceutical companies. At the time, we were exploring the possibility of pursuing a startup model for Cohera after iGEM. We sought to gain a deeper understanding of the profitability of new therapeutics within the pharmaceutical industry. As Canadians and as a human-centred team, we found many of these conversations with drug representatives to be eye-opening. At ASCO, it became clear how strongly profit can shape decisions in some pharmaceutical companies, even at the expense of patient well-being. While we recognize that our experience represented only a small snapshot of a much larger and more complex industry, these discussions reinforced our commitment to prioritizing accessibility and equitable access in any therapeutic treatment we may one day develop and later factored into the decision to spin Cohera out of iGEM in a nonprofit or publication-focused model.<br></br><br></br>
+          </p>
+
+          {/* Heading Section */}
+          <div id="heading12-section" style={{
+              ...styles.headingContainer,
+              display: "flex",
+              alignItems: "center",
+              gap: "1em",
+            }}>
+              <img
+              src="https://static.igem.wiki/teams/5556/hp/corinne-maurice-0614.webp"
+              alt="Dr. Corinne Maurice"
+              style={{
+                width: "112px",
+                height: "112px",
+                borderRadius: "50%",
+                objectFit: "cover",
+                border: "2px solid #8FA8D3",
+                marginRight: "0.5em",
+                flexShrink: 0,
+              }}
+            />
+            <h2 style={styles.heading}>Dr. Corinne Maurice - Revisited </h2>
+          </div>
+          <div style={styles.separator}></div>
+
+          <p style={styles.paragraph}>
+            We reached out to Dr. Corinne Maurice in August for a follow-up consultation to further explore the feasibility of a microbiome-centred application of our system. Since we last spoke in February, we have solidified our adhesion mechanism, added a reversibility component to the system, and identified a concrete application in treating colorectal cancer and potentially other intestinal tract diseases. <br></br><br></br>
+            After presenting the plan for the system as it stands, Dr. Maurice's first topic was the <b>general efficacy issues </b>with probiotics. A major concern with probiotic microbes is that they can <b>exhibit varying success rates in different individuals.</b> Different patients often have specific levels of resistance to probiotics, making it very challenging for them to establish and settle in a gut that is already saturated with the normal gut microbiota. One workaround she presented was to <b>disrupt the gut microbiome before treatment with antibiotics.</b> However, in practice, this approach has had varying levels of success. Another option would be to explore the implementation of a prebiotic treatment for our system. A final consideration was that, potentially, our aim should not be for long-term gut colonization, but rather to provide <b>an incremental increase in the retention </b>of the yeast-based therapeutic. This reasoning is explained in the following quote:<br></br><br></br>“<b>So there may be something where if, for example. You can show that the retention of your yeast goes from, I don’t know, eight hours to twenty-four [and] that is enough to actually produce the metabolite that you want, it may already in itself be quite helpful.”</b><br></br><br></br>
+            The next conversation we had with Dr. Maurice was about selecting the right gut colonizing bacteria for our system. The first idea we had was to use a <b>strain of bacteria naturally found</b> in the gut. However, Dr. Maurice had concerns about these types of microbes being typically classified at Biosafety Level 2, and thus <b>not being safe for ingestion.</b> The second idea was to extract bacteria directly from patient samples and then engineer them. In contrast to the feedback we received from Dr. Roderer, <b>Dr. Maurice vouched strongly for this option.</b> She agreed that implementing it in practice would be <b>more challenging and would naturally involve more steps to tailor it to a patient.</b> Still, it could lead to the creation of a significantly more effective therapy. She gave us the following concrete suggestions for proceeding with this method:<br></br><br></br>
+            McGill has the facilities to take stool samples and use flow cytometry to sort out cells of interest. <br></br>
+            An antibody assay can be used to identify the cell of interest in a stool sample without destroying it.<br></br>
+            At McGill, we would have the resources to grow the bacteria if it were an anoxic strain. <br></br>
+            Competition assays would need to be done to ensure the engineered version of the bacteria doesn’t lose its fitness for gut colonization. <br></br>
+            We would need to select a bacterium that is easily amenable to engineering, wouldn’t be lost from the microbiome in the case of disease, and is widespread enough to be found across a diverse group of patients. <br></br>
+            In the long term, we would likely have to select an aerotolerant bacterium. This would make it vastly easier to implement the therapy in a probiotic pill, as strict anaerobes will be much trickier (if not impossible) to manufacture on a larger scale. <br></br><br></br>
+            <b>“The fact that you selectively create the bond and break it also works to your advantage because presumably, once the bond is broken, you are disrupting the biofilm*, so then one would imagine that one of your two biofilm* components then gets flushed out…The whole idea of turning on and off is something that’s really strong because you always want to be able to control things.”</b> <br></br><br></br>
+            *Dr. Maurice proceeded to describe the nuance that exists when using the term biofilm. We later agreed that our system could not technically be classified as an ‘engineered biofilm’ in the true sense of the word and to steer clear of this language when possible, as it may create unnecessary fear regarding the safety of our system. <br></br><br></br>
+            A consistent concern of our team has been the <b>safety of our tool in the body. </b>To conduct responsible research, our team has consistently prioritized ensuring that our tool does not cause more harm than good. When the biosafety concern was raised with Dr. Maurice, she raised two points. The first was that we’d be using <b>pre-existing strains</b> from the patient themselves, rather than adding a new microbe with the potential to take over the gut. The second point, as is represented by the quote above, was that the <b>reversibility</b> of Cohera may prove to be the key to creating a safe system. <br></br><br></br>
+            A final avenue of investigation that Dr. Maurice prompted us to explore is the potential for some of the bacteria in the gut or the bacteria we select to work with to <b>secrete antifungal compounds</b> that could interfere with the yeast probiotic. In this case, these antifungal compounds may serve as an explanation for why yeast therapeutics aren’t retained for a long time as it stands and could create a different sort of issue in the design of our project. See below under our consultation with Dr. Irah King, where this issue was addressed in greater detail.<br></br><br></br>
+          </p>
+
+           {/* Heading Section */}
+          <div id="heading13-section" style={{
+              ...styles.headingContainer,
+              display: "flex",
+              alignItems: "center",
+              gap: "1em",
+            }}>
+              <img
+              src="https://static.igem.wiki/teams/5556/hp/irah-king.webp"
+              alt="Dr. Irah King"
+              style={{
+                width: "112px",
+                height: "112px",
+                borderRadius: "50%",
+                objectFit: "cover",
+                border: "2px solid #8FA8D3",
+                marginRight: "0.5em",
+                flexShrink: 0,
+              }}
+            />
+            <h2 style={styles.heading}>Dr. Irah King </h2>
+          </div>
+          <div style={styles.separator}></div>
+
+          <p style={styles.paragraph}>
+            Dr. Irah King is a Professor in the Department of Microbiology and Immunology at McGill and the director of the McGill Centre for Microbiome Research. As our <b>final consultation within the therapeutic application of Cohera</b>, we spoke with Dr. King to receive <b>feedback on the project's feasibility</b> as it stands and to address concerns about the system that have been vocalized in the past.<br></br><br></br>
+            A central topic of discussion with Dr. King was how, as the project moves beyond system characterization to an application in the gut, one of the key challenges we’ll face is <b>ensuring the system has sufficient gut colonizing ability</b>. He reiterated that it is still unclear why probiotics establish successfully in some individuals but not in others, and how, even when patients are pre-treated with antibiotics to provide space for colonization, it does not always ensure that the probiotic remains in place long enough to be effective. Additionally, host inflammation adds another layer of complexity, as active disease can significantly alter the gut environment and influence the success of colonization. This conversation also touched on the idea of <b>addressing colonization concerns by extracting patient-specific microbes, which in turn raises additional worries about accessibility and scalability as therapies become personalized</b>. A possible future direction Dr. King suggested was directly editing commensal gut microbes within the patient themselves to express part of the Cohera system, creating a treatment that remains both personalized and more widely accessible.<br></br><br></br>
+            Despite having concerns about gut colonization, <b>Dr. King supported the work we had done so far and the promise of our project!</b> He said he found<b> the idea that our system could be modulated (by turning adhesion on or off) to be quite promising</b>, along with the idea of expanding live microbial therapies beyond bacteria to fungi. He spoke to a recent publication of his, where he identified a non-pathogenic fungal strain that appears to be a strong gut colonizer. <br></br><br></br>
+            Finally, when asked about the concern of antifungal compounds in the gut or antifungal compounds being secreted within the system, Dr. King recommended further investigation. As a potential solution to this problem, he noted that because patients would need to be screened before and after treatment anyway, such screening could be used to identify whether antifungal compounds are present and predict which patients may or may not respond to the therapy. Looking ahead, he suggested that collaboration with bioinformaticians would likely be essential to assessing patient-specific gut environments and determining which contexts are most suitable for a colonization-dependent treatment like Cohera.<br></br><br></br>
+          </p>
+
+
+          {/* Heading Section */}
+          <div id="heading14-section" style={{
+              ...styles.headingContainer,
+              display: "flex",
+              alignItems: "center",
+              gap: "1em",
+            }}>
+            <h2 style={styles.heading}>A Human Practices Collaboration </h2>
+          </div>
+          <div style={styles.separator}></div>
+
+          <p style={styles.paragraph}>
+            With less than a year to develop a synthetic biology project, validate it in the lab, and investigate whether the project meets the needs of real-world stakeholders, iGEM teams face a steep challenge. To help move one step closer to achieving real-world impact, <b>our two teams decided to pool our resources</b> and identify gaps in our systems, areas of overlap in our Human Practices work, and a <b>blueprint for how implementing our systems in tandem could create an even stronger project.</b>
+          </p>
+
+
+          {/* Heading Section */}
+          <div id="heading15-section" style={{
+              ...styles.headingContainer,
+              display: "flex",
+              alignItems: "center",
+              gap: "1em",
+            }}>
+            <h2 style={styles.heading}>Closing the Loop </h2>
+          </div>
+          <div style={styles.separator}></div>
+
+          <p style={styles.paragraph}>
+            <u>Safety:</u><br></br><br></br>
+
+Across consultations with a diverse group of stakeholders, the safety of Cohera in the human body was a primary concern. To address this issue, we first spoke to multiple experts in academia to obtain theoretical validation that the reversibility of our system could help mitigate safety concerns and then conducted proof of concept experiments in the wet lab, with inducible TEV-Protease bond cleavage results obtained on Wednesday, September 17th (see our experimental results here).<br></br><br></br>
+<u>Accessibility: </u><br></br><br></br>
+In developing an effective therapy, our Human Practices work highlighted the potential of using gut-colonizing microbes extracted directly from patients themselves. However, consultations with Dr. Jennifer Bell and Dr. Corinne Maurice emphasized that personalized therapeutics can significantly increase both costs and accessibility barriers. To anticipate future iterations of Cohera that address these challenges, Dr. Irah King suggested strategies to integrate the system directly into existing gut microbes. This approach could eliminate the need for extraction and laboratory engineering, enabling an ‘off-the-shelf’ therapeutic that retains the benefits of personalization while remaining more scalable and accessible.<br></br><br></br>
+<u>Transparency:</u><br></br><br></br>
+While Cohera offers a novel approach to enhance microbial therapeutics, it will never be a standalone cure for gastrointestinal cancers or disorders. It would therefore need to be used in conjunction with other treatment plans. Although it could provide an additional option for patients—many of whom may be seeking such alternatives—it will not address many of the broader challenges patients face while receiving gastrointestinal care. Finally, the progression of Cohera to clinical use would involve a lengthy validation process. Extensive preclinical testing in mice would need to precede any consideration of clinical trials, meaning that translation to patient use is a distant but worthwhile objective.<br></br><br></br>
+          </p>
         </div>
       </div>
     </div>
