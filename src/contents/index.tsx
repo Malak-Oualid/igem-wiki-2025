@@ -15,6 +15,7 @@ export * from "./experiments.tsx";
 export * from "./notebook.tsx";
 export * from "./measurement.tsx";
 export * from "./parts.tsx";
+export * from "./proof-of-concept.tsx";
 
 // Dry Lab
 export * from "./model.tsx";
