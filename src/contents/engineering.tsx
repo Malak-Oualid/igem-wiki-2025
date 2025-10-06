@@ -1642,14 +1642,6 @@ Following this methodology, we eventually got successful results for all of our 
                 hours. Replicate wells were used to assess measurement
                 variability, and OD<sub>600</sub> values were corrected against
                 blanks.
-              </>
-            ),
-            Learn: (
-              <>
-                Baseline growth of DH5α and CEN.PK2 were established in the
-                collected growth curves, from which we established that growth
-                of future cocultures at 30 °C (<b>Figure 22</b>).
-                <br />
                 <figure className="dbtl-media">
                   <img
                     src="https://static.igem.wiki/teams/5556/engineering/individual-growth-curves.webp"
@@ -1677,6 +1669,13 @@ Following this methodology, we eventually got successful results for all of our 
                     </b>
                   </figcaption>
                 </figure>
+              </>
+            ),
+            Learn: (
+              <>
+                Baseline growth of DH5a and CEN.PK2 were established using the
+                collected growth curves, from which we established that growth
+                of future cocultures should occur at 30 °C.
               </>
             ),
           },
@@ -1712,18 +1711,9 @@ Following this methodology, we eventually got successful results for all of our 
                 cultures before combination and after combination in co-culture,
                 measuring every approximate 1–2 hours, with a 16-hour break from
                 5 PM–9 AM on most days.
-              </>
-            ),
-            Learn: (
-              <>
-                Coculture demonstrated OD<sub>600</sub> measurements between
-                that of individual DH5α and CEN.PK2 cultures up until hour 44,
-                implying contamination of the cocultures between hour 24 and 44
-                (<b>Figure 23</b>).
-                <br />
                 <figure className="dbtl-media">
                   <img
-                    src="https://static.igem.wiki/teams/5556/engineering/individual-growth-curves.webp"
+                    src="https://static.igem.wiki/teams/5556/engineering/first-coculture.webp"
                     alt="Individual growth curves of E. coli and S. cerevisiae"
                     style={{
                       width: "60%",
@@ -1743,11 +1733,21 @@ Following this methodology, we eventually got successful results for all of our 
                     }}
                   >
                     <b>
-                      Figure 23. Growth curves for DH5α–CEN.PK2 coculture using
-                      methods from Zhou et al. (2015).
+                      {" "}
+                      Figure 23: Growth curves for DH5a-CEN.PK2 coculture using
+                      methods from Zhou et al. (2015).{" "}
                     </b>
                   </figcaption>
                 </figure>
+              </>
+            ),
+            Learn: (
+              <>
+                Coculture demonstrated OD<sub>600</sub> measurements between
+                that of individual DH5α and CEN.PK2 cultures up until hour 44,
+                implying contamination of the cocultures between hour 24 and 44
+                (<b>Figure 23</b>).
+                <br />
               </>
             ),
           },
@@ -1783,20 +1783,43 @@ Following this methodology, we eventually got successful results for all of our 
                 combination and after combination in co-culture, measuring every
                 approximate 1–2 hours, with a 16-hour break from 5 PM–9 AM most
                 days.
+                <figure className="dbtl-media">
+                  <img
+                    src="https://static.igem.wiki/teams/5556/results/coculture-growth-curve.webp"
+                    alt="Coculture growth curve"
+                    style={{
+                      width: "60%",
+                      height: "auto",
+                      borderRadius: 8,
+                      border: "1px dashed #ccd3e0",
+                      background: "#f7f9ff",
+                      padding: 8,
+                    }}
+                  />
+                  <figcaption
+                    style={{
+                      textAlign: "center",
+                      color: "#5a6b8a",
+                      fontSize: 14,
+                      marginTop: 8,
+                    }}
+                  >
+                    <b>
+                      {" "}
+                      Figure 24: Growth curves for DH5a-CEN.PK2 coculture using
+                      methods from Zhou et al. (2025).{" "}
+                    </b>
+                  </figcaption>
+                </figure>
               </>
             ),
             Learn: (
               <>
                 Cocultures remained stable for longer than previous experiments
                 using xylose-based medium with supplementary salts and
-                micronutrients (<b>Figure 24</b>). However, the growth curve of
-                the coculture once again rose beyond the individual cultures,
-                which may have been caused by contamination of the cultures.
-                <br />
-                <b>
-                  Figure 24. Growth curves for DH5α–CEN.PK2 coculture using
-                  methods from Zhou et al. (2025).
-                </b>
+                micronutrients. However, the growth curve of the coculture once
+                again rose beyond the individual cultures, which may have been
+                caused by contamination of the cultures.
               </>
             ),
           },
