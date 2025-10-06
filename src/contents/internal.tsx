@@ -297,7 +297,9 @@ export function Internal() {
               <li>The majority of teams listed more than one lab access limitation, and rated their lab environment as less than excellent.</li>
               <li>Only half of teams received institutional credit for iGEM work</li>
             </ul>
-            <span style={{ color: "#FF7D97", fontWeight: "bold", fontSize: 40 }}>Language</span>
+            <span style={{ color: "#FF7D97", fontWeight: "bold", fontSize: 35
+              
+             }}>Language</span>
             <ul>
               <li>Over half of the teams self-report language barriers impacting their performance</li>
               <li>Of the non-English first-language teams, over half of team members, on average, did not feel confident using English for iGEM tasks, such as wiki writing and presenting at Jamboree.</li>
