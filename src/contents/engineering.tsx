@@ -1793,10 +1793,33 @@ Following this methodology, we eventually got successful results for all of our 
                 the coculture once again rose beyond the individual cultures,
                 which may have been caused by contamination of the cultures.
                 <br />
-                <b>
-                  Figure 24. Growth curves for DH5α–CEN.PK2 coculture using
-                  methods from Zhou et al. (2025).
-                </b>
+                <figure className="dbtl-media">
+                  <img
+                    src="https://static.igem.wiki/teams/5556/results/coculture-growth-curve.webp"
+                    alt="Co-culture growth curve"
+                    style={{
+                      width: "60%",
+                      height: "auto",
+                      borderRadius: 8,
+                      border: "1px dashed #ccd3e0",
+                      background: "#f7f9ff",
+                      padding: 8,
+                    }}
+                  />
+                  <figcaption
+                    style={{
+                      textAlign: "center",
+                      color: "#5a6b8a",
+                      fontSize: 14,
+                      marginTop: 8,
+                    }}
+                  >
+                    <b>
+                      Figure 24. Growth curves for DH5α–CEN.PK2 coculture using
+                      methods from Zhou et al. (2025).
+                    </b>
+                  </figcaption>
+                </figure>
               </>
             ),
           },
