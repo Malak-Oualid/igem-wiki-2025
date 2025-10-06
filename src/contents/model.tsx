@@ -112,7 +112,7 @@ export function Model() {
       <img
         src="https://static.igem.wiki/teams/5556/model/3d-landscape-6.webp"
         alt="CoheraTune Pipeline"
-        style={{ width: "60%", height: "auto" }}
+        style={{ width: '60rem', height: 'auto' }}
       />
     </div>
 
@@ -522,7 +522,7 @@ From Tsuboyama’s Megascale Dataset, we extracted 605817 sequences. Our final r
 <br></br>Because the effect of insertion and deletion mutations cannot be captured by LLR, our model compares the PPPL of the entire original sequence compared to that of the mutated sequence. A positive change in PPPL from the mutated to the original sequence indicates that the mutated sequence is perceived as more fit, whereas a negative change indicates a decrease in fitness. This is calculated for every possible single insertion and deletion mutation across the entire protein sequence, allowing us to visualize the insertion and deletion mutation fitness landscapes. We emphasize that although we will be modelling SpyCatcher and SpyTag, our algorithm can be applied to any desired protein sequence.
 <br></br>
 <br></br>Below is the heatmap for the effect of substitution mutations on SpyCatcher.
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%"}}>
+                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%", paddingTop: "5%", paddingBottom: "5%" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/spycatcher-substitution-heatmap.webp"
     alt="heatmap"
@@ -533,7 +533,7 @@ Mutations to the N-terminal and C-terminal (the beginning and end segments of th
 <br></br>
 <br></br>Additionally, the lysine at position 31 and glutamic acid at position 77 are crucial to the formation of isopeptide bond between SpyCatcher and Spytag. Therefore, as evident in the heatmap, annotated below, mutations to these amino acids are detrimental regardless of the identity of the substituting amino acid.
 <br></br>
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%"}}>
+                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%", paddingTop: "5%", paddingBottom: "5%" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/spycatcher-heatmap-annotated.webp"
     alt="heatmap"
@@ -543,7 +543,7 @@ Mutations to the N-terminal and C-terminal (the beginning and end segments of th
 Nevertheless, this heatmap indicates to us that there exists a plethora of potentially beneficial substitution mutations (mutations with LLR greater than 0) in the mutation fitness landscape of SpyCatcher. However, given that there are mutations resulting in an LLR of up to -16, this indicates to us that SpyCatcher is not a protein forgiving to mutations.
 <br></br>
 <br></br>Below is the heatmap for the effect of substitution mutations on SpyTag.
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%"}}>
+                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%", paddingTop: "5%", paddingBottom: "5%" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/spytag-substitution-heatmap.webp"
     alt="heatmap"
