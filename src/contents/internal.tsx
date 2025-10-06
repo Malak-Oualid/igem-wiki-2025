@@ -29,14 +29,27 @@ export function Internal() {
   // Define the navigation structure
   const navigationHeadings = [
     {
-      id: "Study Results",
-      title: "Study Results",
+      id: "Study Report",
+      title: "Study Report",
       subHeadings: [],
     },
     {
       id: "Calls To Action",
       title: "Calls To Action",
-      subHeadings: [],
+      subHeadings: [
+        { id: 'Further Investigation of Financial Barriers by the iGEM Organization', title: 'Further Investigation of Financial Barriers by the iGEM Organization' },
+        { id: 'Providing Equitable Competition Fees', title: 'Providing Equitable Competition Fees' },
+        { id: 'Expanding Financial Aid Opportunities', title: 'Expanding Financial Aid Opportunities' },
+        { id: 'Introducing iGEM-wide Sponsorship Databases and Expanding Current Resources', title: 'Introducing iGEM-wide Sponsorship Databases and Expanding Current Resources' },
+        { id: 'Making Distribution Kit Resources Optional', title: 'Making Distribution Kit Resources Optional' },
+        { id: 'Introducing Opportunities for iGEM Course Credit', title: 'Introducing Opportunities for iGEM Course Credit' },
+        { id: 'Distributing PI Team Support Guidelines', title: 'Distributing PI Team Support Guidelines' },
+        { id: 'Introducing an iGEM Direct Team Communication System', title: 'Introducing an iGEM Direct Team Communication System' },
+        { id: 'Further Investigation of Language Barriers by the iGEM organization', title: 'Further Investigation of Language Barriers by the iGEM organization' },
+        { id: 'Providing Opportunities to Present Competition Deliverables in the UN Languages', title: 'Providing Opportunities to Present Competition Deliverables in the UN Languages' },
+        { id: 'Providing Judging Sessions in the UN Languages', title: 'Providing Judging Sessions in the UN Languages' },
+        { id: 'Translating the iGEM Website and Other Online Resources', title: 'Translating the iGEM Website and Other Online Resources' },
+      ],
     },
     {
       id: "Guidlines to Conducting an Ethical Study",
@@ -122,7 +135,10 @@ export function Internal() {
       </div>
 
       <DescriptionBox>
-      Stuff about survey
+      One of iGEM’s main goals is to ensure equitable access to synthetic biology— this is what the Inclusivity Special Prize is all about. However, our team began to realize an area where diversity, equity and inclusion in STEM may still be overlooked: within the iGEM community itself. Through our own personal experiences, anecdotes heard at Jamboree, and our preliminary research, we identified 3 key areas that need further investigation. 
+      <br/>
+      <br/>
+      This year, we conducted an iGEM-wide survey on financial, institutional, and language barriers within the iGEM community to determine their impact on team performance at the iGEM Grand Jamboree. Then, we analyzed our findings and wrote 12 Calls to Action for the iGEM community and organization to help address the barriers we uncovered. Finally, we documented our work and created a handbook for future iGEM teams looking to conduct their own iGEM-wide surveys in an ethical and impactful way.
       </DescriptionBox>
 
       {/* Goals Section */}
@@ -134,7 +150,7 @@ export function Internal() {
             marginBottom: "4rem",
           }}
         >
-          This is why at McGill iGEM, we set two critical goals:
+          We recognized three potential equity gaps relating to team performance:
         </h2>
       </div>
 
@@ -157,8 +173,8 @@ export function Internal() {
           }}
         >
           <img
-            src="https://static.igem.wiki/teams/5556/inclusivity/funding.webp"
-            alt="microscope"
+            src="https://static.igem.wiki/teams/5556/inclusivity/survey/money-hands.webp"
+            alt="money hands"
             style={{ width: "8rem", height: "8rem" }}
           />
         </div>
@@ -173,7 +189,7 @@ export function Internal() {
               lineHeight: "normal",
             }}
           >
-            Financial Barriers text
+            Financial barriers may play a large role in the scope of projects that iGEM teams can achieve, subsequently impacting competitiveness at Jamboree
           </h3>
         </div>
       </div>
@@ -211,7 +227,7 @@ export function Internal() {
               fontStyle: "normal",
             }}
           >
-            Institutional Barriers text
+            Institutional barriers, including internal funding, lab access and PI support, may further impact an iGEM team’s success
           </h3>
         </div>
       </div>
@@ -234,8 +250,8 @@ export function Internal() {
           }}
         >
           <img
-            src="https://static.igem.wiki/teams/5556/inclusivity/language.webp"
-            alt="microscope"
+            src="https://static.igem.wiki/teams/5556/inclusivity/survey/lang-boxes.webp"
+            alt="language bubbles"
             style={{ width: "8rem", height: "8rem" }}
           />
         </div>
@@ -250,11 +266,11 @@ export function Internal() {
               lineHeight: "normal",
             }}
           >
-            language barriers text
+            Language barriers may impact teams’ ability to communicate their findings at Jamboree, despite the impressiveness of their work
           </h3>
         </div>
       </div>
-      <DropdownSection title="Citations"> </DropdownSection>
+      
         <SectionHeader title="Our Initiatives" color="#121212" />
       
       <div className="row">
@@ -264,22 +280,38 @@ export function Internal() {
         {/* Main Content */}
         <div className="col-lg-9">
               <p style={styles.paragraph}>
-            Lorem ipsum <span style={styles.highlight}>dolor sit</span> amet, consectetur adipiscing elit, sed do
-            eiusmod tempor <span style={styles.highlightOrange}>incididunt</span> ut labore et dolore magna aliqua. Ut
-            enim ad minim veniam, quis nostrud exercitation ullamco laboris
-            nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
-            reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
-            pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
-            culpa qui officia deserunt mollit anim id est laborum.
+            <span style={{ color: "#374D82", fontWeight: "bold", fontSize: 35 }}>Key Findings:</span>
+            <br/>
+            <br/>
+            <span style={{ color: "#FF844F", fontWeight: "bold", fontSize: 35 }}>Financial</span>
+            <br/>
+            <ul>
+              <li>The primary source of team funding was internal, rather than from external sponsorship</li>
+              <li>Country GDP was not a conclusive indicator of iGEM team success</li>
+              <li>The average internal funding of teams that were nominated for at least one special prize was over $10 000 more than those who received no special prize nominations.</li>
+            </ul>
+            <span style={{ color: "#7A9EFB", fontWeight: "bold", fontSize: 35 }}>Institutional</span>
+            <br/>
+            <ul>
+              <li>Institutional financial support varied from $0 USD to $46000 USD, with three teams reporting zero internal funding, representing a clear financial inequity</li>
+              <li>The majority of teams listed more than one lab access limitation, and rated their lab environment as less than excellent.</li>
+              <li>Only half of teams received institutional credit for iGEM work</li>
+            </ul>
+            <span style={{ color: "#FF7D97", fontWeight: "bold", fontSize: 40 }}>Language</span>
+            <ul>
+              <li>Over half of the teams self-report language barriers impacting their performance</li>
+              <li>Of the non-English first-language teams, over half of team members, on average, did not feel confident using English for iGEM tasks, such as wiki writing and presenting at Jamboree.</li>
+              <li>On average, 33% of team members whose first language was not English reported the need for an external translator at the Grand Jamboree.</li>
+            </ul>
           </p>
           {/* Heading Section */}
-          <div id="Study Results" style={styles.headingContainer}>
+          <div id="Study Report" style={styles.headingContainer}>
             <h2 style={styles.heading}>
-            Study Results           </h2>
+            Study Report           </h2>
           </div>
           <div style={styles.separator}></div>
             <p style={styles.paragraph}>
-            Blurb intoducing survey
+            To learn more about the results of the study read the report below:
             </p>
           <embed src="https://static.igem.wiki/teams/5556/inclusivity/survey/inclusivity-wiki-2.pdf" type="application/pdf" width="100%" height="600px" title="Embedded PDF Document" />
           
@@ -290,7 +322,7 @@ export function Internal() {
           </div>
           <div style={styles.separator}></div>
             <p style={styles.paragraph}>
-            Blurb intoducing calls to action
+            Using the data collected above, we created 12 Calls to Action with concrete proposals and resources to make iGEM more inclusive for all.
             </p>
             <img src="https://static.igem.wiki/teams/5556/inclusivity/survey/call-to-action.webp" 
             alt="Calls to action graphic" style={{ width: "60rem" }}>
@@ -299,105 +331,101 @@ export function Internal() {
               <span style={{ color: "#FF844F", fontWeight: "bold", fontSize: 40 }}>Financial</span>
               <br/>
               <br/>
-              <span style={{ color: "#FF844F", fontWeight: "bold", fontSize: 30 }}>1. Further Investigation of Financial Barriers by the iGEM Organization</span>
-              <br/>
-              <br/>
-              A key preliminary trend shown by the study was that funding differs vastly across iGEM teams, namely due to institutional support, but also for a variety of other reasons that should be further explored, including country GDP and national educational investment. Another metric we weren’t able to explore fully was the relationship between geographical location and travel costs, which may also factor into financial inequity. There is only so much one iGEM team can elucidate on these issues through external research. To ensure all teams can participate fully in the iGEM competition and bring their ideas to life, we call upon iGEM HQ to explore these financial barriers from an internal standpoint.
-              <br/>
-              <br/>
-              <span style={{ color: "#FF844F", fontWeight: "bold", fontSize: 30 }}>2. Providing Equitable Competition Fees</span>
-              <br/>
-              <br/>
-              Our survey showed that 11 out of 24 teams received between $0 and $11,500 USD from their institutions, with three teams out of 24 reporting zero internal funding, representing a clear financial barrier. In fact, statements collected from the survey show that many iGEM teams consider competition fees to be outside their funding bandwidth. On the other side, 3 out of 24 teams received between $34500 and $46000 USD from their institutions, which puts them at a clear advantage competition-wise.
+              <DropdownSection title="Further Investigation of Financial Barriers by the iGEM Organization">
+            <div id="Further Investigation of Financial Barriers by the iGEM Organization">
+              <p>
+                A key preliminary trend shown by the study was that funding differs vastly across iGEM teams, namely due to institutional support, but also for a variety of other reasons that should be further explored, including country GDP and national educational investment. Another metric we weren’t able to explore fully was the relationship between geographical location and travel costs, which may also factor into financial inequity. There is only so much one iGEM team can elucidate on these issues through external research. To ensure all teams can participate fully in the iGEM competition and bring their ideas to life, we call upon iGEM HQ to explore these financial barriers from an internal standpoint.              </p>
+            </div>
+          </DropdownSection>
+          <DropdownSection title="Providing Equitable Competition Fees">
+            <div id="Providing Equitable Competition Fees">
+              <p>
+                Our survey showed that 11 out of 24 teams received between $0 and $11,500 USD from their institutions, with three teams out of 24 reporting zero internal funding, representing a clear financial barrier. In fact, statements collected from the survey show that many iGEM teams consider competition fees to be outside their funding bandwidth. On the other side, 3 out of 24 teams received between $34500 and $46000 USD from their institutions, which puts them at a clear advantage competition-wise.
               <br/>
               <br/>
               Teams that receive less funding may have to devote more of their time to securing funding before they can begin lab work. If they cannot secure sufficient funding from external sources, the scope of their project may be significantly limited, or they may have to limit team participation at Jamboree, as opposed to teams that receive more funding. Our results also show a preliminary trend between internal funding and performance. The average internal funding of teams that were nominated for at least one special prize was over $10 000 more than those who received no special prize nominations. While conclusions can’t be directly drawn without surveying a larger sample size, these findings provide sufficient evidence of financial inequity that should be further addressed. To the best of the organization’s abilities, we call upon iGEM to consider implementing equitable competition fees to iGEM teams on the basis of financial need.
-              <br/>
-              <br/>
-              <span style={{ color: "#FF844F", fontWeight: "bold", fontSize: 30 }}>3. Expanding Financial Aid Opportunities</span>
-              <br/>
-              <br/>
-              iGEM does not currently provide any financial aid opportunities to teams facing financial disparities. As of 2024, they are no longer providing opportunities to apply for the Team Impact Grant (link), which gave 90 $2500 scholarships to iGEM teams with impactful but technically ambitious projects requiring more financial support. To the best of the organization’s abilities, we call upon iGEM to consider expanding financial aid opportunities, including reimplementing the Impact Grant and providing other opportunities to receive funding on the basis of financial need.
-              <br/>
-              <br/>
-              <span style={{ color: "#FF844F", fontWeight: "bold", fontSize: 30 }}>4. Introducing iGEM-wide Sponsorship Databases and Expanding Current Resources
-              </span>
-              <br/>
-              <br/>
-              Currently, iGEM provides a budgeting and fundraising guide for iGEM teams (link) to consult throughout the iGEM competition cycle. They recommend seeking sponsorship from academic institutions, local or state government, corporations, iGEM alumni groups and crowdfunding. They further provide resources for securing funding from iGEM-associated sponsors. We think this is a great start, especially for teams who receive little to no funding from their institutions and must rely on external funding. As such, we call upon the iGEM community work together to build a more extensive list of grants and sponsors, on a regional and national basis.
-              <br/>
-              <br/>
-              <span style={{ color: "#FF844F", fontWeight: "bold", fontSize: 30 }}> 
-              5. Making Distribution Kit Resources Optional
-              </span>
-              <br/>
-              <br/>
-              We recognize that the distribution kits given to each team represent large costs for the iGEM organization, as covered by registration fees. However, while these kits are useful to an extent, they contain a lot of DNA and other synthetic biology resources that may not all be used by iGEM teams. To prevent the waste of resources and reduce overall registration costs, it could be beneficial to implement an option for teams to select and deselect any of the distribution kit resources as needed for each project. While this may introduce more work for the iGEM organization, it may help reduce costs overall, especially for individual teams who can’t necessarily afford the high registration fees, as highlighted by the survey. As such, we call upon iGEM to consider allowing teams to opt-out of certain distribution kit resources in order to reduce their registration fees. 
-              <br/>
-              <br/>
+              </p>
+            </div>
+          </DropdownSection>
+          <DropdownSection title="Expanding Financial Aid Opportunities">
+            <div id="Expanding Financial Aid Opportunities">
+              <p>
+                iGEM does not currently provide any financial aid opportunities to teams facing financial disparities. As of 2024, they are no longer providing opportunities to apply for the Team Impact Grant (link), which gave 90 $2500 scholarships to iGEM teams with impactful but technically ambitious projects requiring more financial support. To the best of the organization’s abilities, we call upon iGEM to consider expanding financial aid opportunities, including reimplementing the Impact Grant and providing other opportunities to receive funding on the basis of financial need.
+              </p>
+            </div>
+          </DropdownSection>
+          <DropdownSection title="Introducing iGEM-wide Sponsorship Databases and Expanding Current Resources">
+            <div id="Introducing iGEM-wide Sponsorship Databases and Expanding Current Resources">
+              <p>
+                Currently, iGEM provides a budgeting and fundraising guide for iGEM teams (link) to consult throughout the iGEM competition cycle. They recommend seeking sponsorship from academic institutions, local or state government, corporations, iGEM alumni groups and crowdfunding. They further provide resources for securing funding from iGEM-associated sponsors. We think this is a great start, especially for teams who receive little to no funding from their institutions and must rely on external funding. As such, we call upon the iGEM community to work together to build a more extensive list of grants and sponsors, on a regional and national basis.
+              </p>
+            </div>
+          </DropdownSection>
+          <DropdownSection title="Making Distribution Kit Resources Optional">
+            <div id="Making Distribution Kit Resources Optional">
+              <p>
+                We recognize that the distribution kits given to each team represent large costs for the iGEM organization, as covered by registration fees. However, while these kits are useful to an extent, they contain a lot of DNA and other synthetic biology resources that may not all be used by iGEM teams. To prevent the waste of resources and reduce overall registration costs, it could be beneficial to implement an option for teams to select and deselect any of the distribution kit resources as needed for each project. While this may introduce more work for the iGEM organization, it may help reduce costs overall, especially for individual teams who can’t necessarily afford the high registration fees, as highlighted by the survey. As such, we call upon iGEM to consider allowing teams to opt-out of certain distribution kit resources in order to reduce their registration fees. 
+              </p>
+            </div>
+          </DropdownSection>
               <span style={{ color: "#7A9EFB", fontWeight: "bold", fontSize: 40 }}>Institutional/ Opportunity</span>
               <br/>
               <br/>
-              <span style={{ color: "#7A9EFB", fontWeight: "bold", fontSize: 30 }}> 
-              6. Introducing Opportunities for iGEM Course Credit
-              </span> 
-              <br/>
-              <br/>
-              One major finding of our survey was that many teams—almost half of the teams surveyed—receive course credit for their work with iGEM. While future work needs to be done to correlate this institutional benefit with iGEM performance, we reasonably expect this to be an advantage, given that it is incentive for students to stay involved and put their best work into their iGEM project. While we are not certain what relationship the iGEM organization holds with the institutions represented at competition, we hope to explore this connection further. We call upon the iGEM community to investigate opportunities to implement credit for iGEM, whether this be through institutional outreach, or by providing resources for students on how to start these discussions at their own institutions. 
-              <br/>
-              <br/>
-              <span style={{ color: "#7A9EFB", fontWeight: "bold", fontSize: 30 }}> 
-              7. Distributing PI Team Support Guidelines
-              </span> 
-              <br/>
-              <br/>
-              Some of the testimonies collected in the survey highlighted the importance of PI support in an iGEM project. Often, PIs want to provide support, but are unaware of how best to get involved or how best to mentor their iGEM team. As of now, iGEM has a global PI network (link), that serves as a hub for iGEM PIs to come together and share resources and experiences on running an iGEM team. We believe that this initiative can be further expanded. We call upon iGEM to compile these resources and experiences into a handbook that can be sent to PIs upon registering their iGEM team. 
-              <br/>
-              <br/>
+              <DropdownSection title="Introducing Opportunities for iGEM Course Credit">
+            <div id="Introducing Opportunities for iGEM Course Credit">
+              <p>
+                One major finding of our survey was that many teams—almost half of the teams surveyed—receive course credit for their work with iGEM. While future work needs to be done to correlate this institutional benefit with iGEM performance, we reasonably expect this to be an advantage, given that it is an incentive for students to stay involved and put their best work into their iGEM project. While we are not certain what relationship the iGEM organization holds with the institutions represented at competition, we hope to explore this connection further. We call upon the iGEM community to investigate opportunities to implement credit for iGEM, whether this be through institutional outreach, or by providing resources for students on how to start these discussions at their own institutions. 
+              </p>
+            </div>
+          </DropdownSection>
+          <DropdownSection title="Distributing PI Team Support Guidelines">
+            <div id="Distributing PI Team Support Guidelines">
+              <p>
+              Some of the testimonies collected in the survey highlighted the importance of PI support in an iGEM project. Often, PIs want to provide support, but are unaware of how best to get involved or how best to mentor their iGEM team. As of now, iGEM has a global PI network (link), that serves as a hub for iGEM PIs to come together and share resources and experiences on running an iGEM team. We believe that this initiative can be further expanded. We call upon iGEM to compile these resources and experiences into a handbook that can be sent to PIs upon registering their iGEM team.              </p>
+            </div>
+          </DropdownSection>
+    
               <span style={{ color: "#FFB940", fontWeight: "bold",fontSize: 40}}>iGEM Outreach</span>
               <br/>
               <br/>
-              <span style={{ color: "#FFB940", fontWeight: "bold", fontSize: 30 }}> 
-              8. Introducing an iGEM Direct Team Communication System
-              </span>
-              <br/>
-              <br/>
-              One of the issues we had when reaching out to iGEM teams for our study was a lack of a standard team communication system. While many teams had emails provided on their wikis from past years, many of these emails were no longer valid (due to shifts in leadership, etc.), and many teams did not provide an email whatsoever, given that email is not frequently used in many regions where iGEM teams are located. We then turned to the official iGEM Slack. However, we received little participation in this way due to the sheer volume of messages sent out through these channels and the lack of a direct messaging system that could reach iGEM team leads. Thus, we call upon the iGEM organization to implement, to the best of their abilities, an up-to-date, direct messaging platform where current iGEM leads can communicate effectively.
-              <br/>
-              <br/>
+              <DropdownSection title="Introducing an iGEM Direct Team Communication System">
+            <div id="Introducing an iGEM Direct Team Communication System">
+              <p>
+                One of the issues we had when reaching out to iGEM teams for our study was a lack of a standard team communication system. While many teams had emails provided on their wikis from past years, many of these emails were no longer valid (due to shifts in leadership, etc.), and many teams did not provide an email whatsoever, given that email is not frequently used in many regions where iGEM teams are located. We then turned to the official iGEM Slack. However, we received little participation in this way due to the sheer volume of messages sent out through these channels and the lack of a direct messaging system that could reach iGEM team leads. Thus, we call upon the iGEM organization to implement, to the best of their abilities, an up-to-date, direct messaging platform where current iGEM leads can communicate effectively.
+              </p>
+              </div>
+              </DropdownSection>
               <span style={{ color: "#FF7D97", fontWeight: "bold", fontSize: 40 }}>Language</span>
               <br/>
               <br/>
-              <span style={{ color: "#FF7D97", fontWeight: "bold", fontSize: 30 }}> 
-              9. Further Investigation of Language Barriers by the iGEM organization
-              </span>
-              <br/>
-              <br/>
-              Given that our survey sample was quite small, there remains much work to be done in identifying language barriers within the iGEM community. Our study shows some preliminary results, which are strengthened by testimonials from iGEM teams of diverse backgrounds; however, more research should be conducted to determine the extent to which language barriers impact team performance at the Jamboree, as our results were not throughout enough to provide conclusive evidence. Thus, we call upon the iGEM organization to further investigate language barriers and their relation to team performance at the Grand Jamboree, to ensure the equitable judging of iGEM projects. 
-              <br/>
-              <br/>
-              <span style={{ color: "#FF7D97", fontWeight: "bold", fontSize: 30 }}> 
-              10. Providing Opportunities to Present Competition Deliverables in the UN Languages
-              </span>
-              <br/>
-              <br/>
-              Another key finding of our study was the presence of language barriers within the iGEM community, as expected in an international competition. With more than half of the study participants reporting language barriers throughout the iGEM competition that may affect team performance, the all-English nature of the competition remains a DEI issue. Many teams reported being unable to communicate effectively with other iGEM teams because of language differences, which may impact their ability to collaborate on initiatives and projects throughout the competition cycle. Equally, out of the non-English first-language teams, on average, over half of team members did not feel confident in their abilities to contribute to iGEM work, such as wiki writing and presenting, in English. Because all iGEM deliverables are required to be presented and submitted in English, this creates a significant potential inequity for teams whose first language is not English. Our findings further show that 91.7% of iGEM teams reported using one of the six official UN languages (Arabic, Chinese, English, French, Russian, or Spanish) as their primary working language. Thus, we call upon the iGEM organization to consider providing opportunities for competition deliverables to be presented in UN languages beyond English.
-              <br/>
-              <br/>
-              <span style={{ color: "#FF7D97", fontWeight: "bold", fontSize: 30 }}> 
-              11. Providing Judging Sessions in the UN Languages              </span>
-              <br/>
-              <br/>
-              We recognize that the iGEM judges all participate in the Jamboree voluntarily. However, since iGEM is an international competition, there remains potential for the selection of judges of multilingual and diverse language backgrounds, who could host judging sessions in non-English languages. Given the previous survey results, we call upon the iGEM organization to provide judging sessions in the UN languages (Arabic, Chinese, English, French, Russian, or Spanish), to the best of their hiring abilities. 
-              <br/>
-              <br/>
-              <span style={{ color: "#FF7D97", fontWeight: "bold", fontSize: 30 }}> 
-              12. Translating the iGEM Website and Other Online Resources              </span>
-              <br/>
-              <br/>
-              We came upon the Translation Initiative (link) in our research for this study. This initiative includes a synthetic biology glossary translated into English, French, Spanish, Portuguese, Italian, German and Mandarin, containing key terms meant to homogenize the terminology used in synthetic biology. We think this is a great start in bridging language barriers within the scientific community, and that it should be expanded and promoted to more teams. Equally, we think it would be beneficial to translate the iGEM website, or at least important parts of it, to be accessible to more teams. One of the testimonies we received from our survey explained that the iGEM competition guidelines are confusing, and we think this confusion could be exacerbated by language barriers. Thus, we call upon the iGEM organization to translate key iGEM resources into non-English languages, or employ the help of online software/ AI to do so.
-              <br/>
-              <br/>
+            <DropdownSection title="Further Investigation of Language Barriers by the iGEM organization">
+            <div id="Further Investigation of Language Barriers by the iGEM organization">
+              <p>
+                Given that our survey sample was quite small, there remains much work to be done in identifying language barriers within the iGEM community. Our study shows some preliminary results, which are strengthened by testimonials from iGEM teams of diverse backgrounds; however, more research should be conducted to determine the extent to which language barriers impact team performance at the Jamboree, as our results were not throughout enough to provide conclusive evidence. Thus, we call upon the iGEM organization to further investigate language barriers and their relation to team performance at the Grand Jamboree, to ensure the equitable judging of iGEM projects.
+              </p>
+            </div>
+          </DropdownSection>
+          <DropdownSection title="Providing Opportunities to Present Competition Deliverables in the UN Languages">
+            <div id="Providing Opportunities to Present Competition Deliverables in the UN Languages">
+              <p>
+                Another key finding of our study was the presence of language barriers within the iGEM community, as expected in an international competition. With more than half of the study participants reporting language barriers throughout the iGEM competition that may affect team performance, the all-English nature of the competition remains a DEI issue. Many teams reported being unable to communicate effectively with other iGEM teams because of language differences, which may impact their ability to collaborate on initiatives and projects throughout the competition cycle. Equally, out of the non-English first-language teams, on average, over half of team members did not feel confident in their abilities to contribute to iGEM work, such as wiki writing and presenting, in English. Because all iGEM deliverables are required to be presented and submitted in English, this creates a significant potential inequity for teams whose first language is not English. Our findings further show that 91.7% of iGEM teams reported using one of the six official UN languages (Arabic, Chinese, English, French, Russian, or Spanish) as their primary working language. Thus, we call upon the iGEM organization to consider providing opportunities for competition deliverables to be presented in UN languages beyond English.
+              </p>
+            </div>
+          </DropdownSection>
+          <DropdownSection title="Providing Judging Sessions in the UN Languages">
+            <div id="Providing Judging Sessions in the UN Languages">
+              <p>
+                We recognize that the iGEM judges all participate in the Jamboree voluntarily. However, since iGEM is an international competition, there remains potential for the selection of judges of multilingual and diverse language backgrounds, who could host judging sessions in non-English languages. Given the previous survey results, we call upon the iGEM organization to provide judging sessions in the UN languages (Arabic, Chinese, English, French, Russian, or Spanish), to the best of their hiring abilities. 
+              </p>
+            </div>
+          </DropdownSection>
+          <DropdownSection title="Translating the iGEM Website and Other Online Resources ">
+            <div id="Translating the iGEM Website and Other Online Resources ">
+              <p>
+                We came upon the Translation Initiative (link) in our research for this study. This initiative includes a synthetic biology glossary translated into English, French, Spanish, Portuguese, Italian, German and Mandarin, containing key terms meant to homogenize the terminology used in synthetic biology. We think this is a great start in bridging language barriers within the scientific community, and that it should be expanded and promoted to more teams. Equally, we think it would be beneficial to translate the iGEM website, or at least important parts of it, to be accessible to more teams. One of the testimonies we received from our survey explained that the iGEM competition guidelines are confusing, and we think this confusion could be exacerbated by language barriers. Thus, we call upon the iGEM organization to translate key iGEM resources into non-English languages, or employ the help of online software/ AI to do so. 
+              </p>
+            </div>
+          </DropdownSection>
             </p>
           {/* Heading Section */}
           <div id="Guidlines to Conducting an Ethical Study" style={styles.headingContainer}>
@@ -406,7 +434,7 @@ export function Internal() {
           </div>
           <div style={styles.separator}></div>
             <p style={styles.paragraph}>
-            Blurb intoducing guidelines
+            Throughout the process of conducting a study on iGEM teams we learned a lot about how to conduct an impactful and ethical study. We created guidlines other teams can follow to conduct a study similar to ours in the future.
             </p>
             <embed src="https://static.igem.wiki/teams/5556/inclusivity/survey/handbook-ethical-survey.pdf" type="application/pdf" width="100%" height="600px" title="Embedded PDF Document" />
           {/* Heading Section */}
@@ -416,11 +444,12 @@ export function Internal() {
           </div>
           <div style={styles.separator}></div>
             <p style={styles.paragraph}>
-            Blurb intoducing Supplementary Materials
+            Here you can find the survey we sent out to iGEM teams and the responses to the open ended question.
             </p>
+            <embed src="https://static.igem.wiki/teams/5556/inclusivity/survey/inclusivity-wiki-5.pdf" type="application/pdf" width="100%" height="600px" title="Embedded PDF Document" />
+
             <embed src="https://static.igem.wiki/teams/5556/inclusivity/survey/inclusivity-wiki-4.pdf" type="application/pdf" width="100%" height="600px" title="Embedded PDF Document" />
             <p style={styles.paragraph}>
-            <embed src="https://static.igem.wiki/teams/5556/inclusivity/survey/inclusivity-wiki-5.pdf" type="application/pdf" width="100%" height="600px" title="Embedded PDF Document" />
 
             </p>
           
