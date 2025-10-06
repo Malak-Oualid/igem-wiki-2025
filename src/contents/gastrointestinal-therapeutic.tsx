@@ -468,7 +468,7 @@ export function GastrointestinalTherapeutic() {
 
           <p style={styles.paragraph}>
             Dr. Andrew Blackadar is a rural family medicine physician working in Nova Scotia, Canada. We consulted with Dr. Blackadar to explore a preliminary idea of <b> a cancer-based application </b> of our system in the body. <br></br><br></br>
-            Our initial proposal was to use an adhesion system for <b> targeted oncologic microbial therapy </b> in either the uterus or the bladder. Dr. Blackadar helped steer us away from either of these two applications by providing us with descriptions of current treatment options and patient experience. <br></br><br></br>
+            Our initial proposal was to use an adhesion system for <b> targeted oncologic microbial therapy in either the uterus or the bladder. </b> Dr. Blackadar helped steer us away from either of these two applications by providing us with descriptions of current treatment options and patient experience. <br></br><br></br>
             In terms of developing an alternative treatment for uterine cancer, Dr. Blackadar described the <b> high effectiveness of current surgical options </b> and the concerns a doctor would have down the line of <b> prescribing a microbial therapy </b>as an alternative to relatively low-risk surgeries.<br></br><br></br>
             Regarding a bladder cancer therapeutic, Dr. Blackadar spoke to the current treatability of bladder cancers and a <b> diminished need for alternative options.</b> <br></br><br></br>
             While we initially viewed this as a roadblock to applying our system in an oncologic context, this consultation later proved critical in identifying <b> a niche in oncology </b> where our system will be needed. <br></br><br></br>
@@ -646,6 +646,19 @@ export function GastrointestinalTherapeutic() {
             2. If students are engaging with this population, they must possess the maturity, compassion, and interviewing skills needed to handle potentially difficult conversations. <br></br><br></br>
             3. Online training modules do exist for developing some of these skills. <br></br><br></br>
             An alternative option may be to go through an ‘honest broker’ (a clinician or patient representative) who could provide knowledge on behalf of patients or help facilitate conversations.   <br></br><br></br>
+          </p>
+
+{/* Heading9 Section */}
+          <div id="heading9-section" style={styles.headingContainer}>
+            <h2 style={styles.heading}>Patient Engagement</h2>
+          </div>
+          <div style={styles.separator}></div>
+
+          <p style={styles.paragraph}>
+            In developing a new platform for gastrointestinal therapeutics, <b> we have made it a priority to consistently engage with the individuals for whom we have created this tool.</b> This approach has enabled us to <b>prioritize patient needs throughout the design process</b>, with the <b>ultimate goal of creating a treatment that directly addresses patient-identified needs.</b><br></br><br></br>
+            At the same time, <b>placing patient perspectives at the core of our work raised critical ethical questions.</b> We recognized that we would be engaging with a population we considered to be vulnerable, yet found few existing resources that offered practical guidance for navigating this responsibility in our specific context.<br></br><br></br>
+            Inspired by our discussion with Dr. Jennifer Bell, <b>we developed the following framework</b> to guide and assess our work, as well as the work of future iGEM teams. <br></br><br></br>
+            You can access the full report, titled <i>"Integrating the Perspectives of Vulnerable Populations in iGEM Research</i> on our central Human Practices page. This report breaks down our solution-based model for responsibly navigating such consultations. Alternatively, read below to see our documented work using this framework. <br></br><br></br>
           </p>
 
           {/* Interactive Circular Diagram */}
@@ -836,12 +849,10 @@ export function GastrointestinalTherapeutic() {
                         marginBottom: "0.5em",
                       }}
                     >
-                      Overview
+                      The Honest Broker
                     </h2>
                     <p style={{ margin: 0, marginBottom: "1em" }}>
-                      Central hub for gastrointestinal therapeutic research.
-                      This comprehensive approach integrates all aspects of
-                      treatment development and implementation.
+                      PLACEHOLDER TEXT
                     </p>
                   </div>
                 )}
@@ -856,11 +867,25 @@ export function GastrointestinalTherapeutic() {
                         marginBottom: "0.5em",
                       }}
                     >
-                      Targeted Therapy
+                      <b>Identity</b>
                     </h2>
+                    <img
+                    src="https://static.igem.wiki/teams/5556/hp/paitent-framework.webp"
+                    alt="Dr. Rania Hamza"
+                    style={{
+                    display: "flex",
+                    alignItems: "center",
+                    gap: "1em",
+                    width: "112px",
+                    height: "112px",
+                    objectFit: "cover",
+                    border: "2px solid #8FA8D3",
+                    marginRight: "0.5em",
+                    flexShrink: 0,
+                    }}
+                    />
                     <p style={{ margin: 0, marginBottom: "1em" }}>
-                      Advanced targeted therapy approaches for precision
-                      treatment of gastrointestinal cancer cells.
+                      To identify key stakeholders for this application of our system, we used sticky notes at a team meeting to categorize groups that would provide key input to the project. 
                     </p>
                   </div>
                 )}
@@ -875,11 +900,10 @@ export function GastrointestinalTherapeutic() {
                         marginBottom: "0.5em",
                       }}
                     >
-                      Drug Delivery
+                      Prioritize
                     </h2>
                     <p style={{ margin: 0, marginBottom: "1em" }}>
-                      Innovative drug delivery systems to maximize therapeutic
-                      efficacy while minimizing side effects.
+                      PLACEHOLDER FOR GOAL
                     </p>
                   </div>
                 )}
@@ -894,11 +918,11 @@ export function GastrointestinalTherapeutic() {
                         marginBottom: "0.5em",
                       }}
                     >
-                      Biomarkers
+                      Seek Guidance
                     </h2>
                     <p style={{ margin: 0, marginBottom: "1em" }}>
-                      Identification and utilization of biomarkers for
-                      personalized treatment strategies.
+                      <u>Goal</u>: To rely on external supports to build the skills needed for engaging in dialogue with vulnerable populations.
+
                     </p>
                   </div>
                 )}
@@ -913,11 +937,10 @@ export function GastrointestinalTherapeutic() {
                         marginBottom: "0.5em",
                       }}
                     >
-                      Immunotherapy
+                      Review
                     </h2>
                     <p style={{ margin: 0, marginBottom: "1em" }}>
-                      Harnessing the immune system to fight gastrointestinal cancer
-                      through innovative approaches.
+                      <u>Goal</u>: To finalize the course of action and identify individuals to initiate contact with.
                     </p>
                   </div>
                 )}
@@ -932,11 +955,10 @@ export function GastrointestinalTherapeutic() {
                         marginBottom: "0.5em",
                       }}
                     >
-                      Clinical Trials
+                      Consult
                     </h2>
                     <p style={{ margin: 0, marginBottom: "1em" }}>
-                      Latest clinical trial results and their implications for
-                      treatment protocols.
+                      <u>Goal</u>: to facilitate meaningful dialogue that benefits the iGEM team while centering the needs of the vulnerable population.
                     </p>
                   </div>
                 )}
@@ -951,11 +973,10 @@ export function GastrointestinalTherapeutic() {
                         marginBottom: "0.5em",
                       }}
                     >
-                      Resistance Mechanisms
+                      Implement
                     </h2>
                     <p style={{ margin: 0, marginBottom: "1em" }}>
-                      Understanding and overcoming drug resistance in gastrointestinal
-                      cancer treatment.
+                      <u>Goal</u>: to close the loop and create opportunities for stakeholder empowerment. 
                     </p>
                   </div>
                 )}
@@ -970,11 +991,10 @@ export function GastrointestinalTherapeutic() {
                         marginBottom: "0.5em",
                       }}
                     >
-                      Future Directions
+                      Reflect
                     </h2>
                     <p style={{ margin: 0, marginBottom: "1em" }}>
-                      Emerging technologies and future prospects in gastrointestinal
-                      cancer therapeutics.
+                      PLACEHOLDER GOALS
                     </p>
                   </div>
                 )}
@@ -1058,48 +1078,38 @@ export function GastrointestinalTherapeutic() {
           </div>
 
           {/* Subheading 1 using DropdownSection */}
-          <DropdownSection title="Subheading">
-            <div id="subheading-1-section">
+          <DropdownSection title="Identity">
+            <div id="heading9-subheading-section">
               <p>
-                Content for the first subheading goes here. This demonstrates
-                the dropdown structure that matches the layout shown in the
-                image.
+                To identify key stakeholders for this application of our system, we used sticky notes at a team meeting to categorize groups that would provide key input to the project. <br></br>
+                <b> Multiple team members identified patients as a critical stakeholder.</b> However, we also discussed how <b>patients are at a high risk for having negative or traumatizing prior experiences with our area of research</b> and thus identified them as a vulnerable population. 
               </p>
             </div>
           </DropdownSection>
 
           {/* Subheading 2 using DropdownSection */}
-          <DropdownSection title="Subheading 2">
-            <div id="subheading-2-section">
+          <DropdownSection title="Prioritize">
+            <div id="heading9-subheading-2-section">
               <p>
-                Content for the second subheading goes here with additional
-                information and explanations in the dropdown section.
+                Our team set the following priorities to govern our interactions with patients:
+                <ul>
+                  <li>We will minimize harm while doing outreach with vulnerable populations.</li>
+                  <li>We will prioritize the needs of the vulnerable stakeholder over our team’s personal gain.</li>
+                  <li>We will consider alternative options when they deliver us to the same outcome.</li>
+                  </ul>
               </p>
             </div>
           </DropdownSection>
-
-          {/* Heading 2 Section */}
-          <div id="heading2-section" style={styles.headingContainer}>
-            <h2 style={styles.heading}>Heading 2</h2>
-          </div>
-          <div style={styles.separator}></div>
-
-          {/* Heading 2 - Subheading 1 using DropdownSection */}
-          <DropdownSection title="Subheading">
-            <div id="heading2-subheading-section">
+           {/* Subheading 2 using DropdownSection */}
+          <DropdownSection title="Prioritize">
+            <div id="heading9-subheading-2-section">
               <p>
-                Content for the first subheading under Heading 2. This shows how
-                nested content can be organized with the dropdown component.
-              </p>
-            </div>
-          </DropdownSection>
-
-          {/* Heading 2 - Subheading 2 using DropdownSection */}
-          <DropdownSection title="Subheading 2">
-            <div id="heading2-subheading2-section">
-              <p>
-                Final subheading content with detailed explanations and
-                comprehensive information in the dropdown section.
+                Our team set the following priorities to govern our interactions with patients:
+                <ul>
+                  <li>We will minimize harm while doing outreach with vulnerable populations.</li>
+                  <li>We will prioritize the needs of the vulnerable stakeholder over our team’s personal gain.</li>
+                  <li>We will consider alternative options when they deliver us to the same outcome.</li>
+                  </ul>
               </p>
             </div>
           </DropdownSection>
