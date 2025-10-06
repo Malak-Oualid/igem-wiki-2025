@@ -1387,7 +1387,7 @@ Following this methodology, we eventually got successful results for all of our 
                 In addition to fractionated yeast cell lysate, the media the
                 cells were incubated in was also analyzed via Western blot
                 (Figure 19).
-                <figure className="dcbl-media">
+                <figure className="dbtl-media">
                   {/* NOTE: The src below is updated to your provided image link */}
                   <img
                     src="https://static.igem.wiki/teams/5556/results/sc-649-tev-westernblot.webp"

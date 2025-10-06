@@ -4,24 +4,19 @@
   font-display: swap;
   font-family: "Onest";
   font-style: normal;
-  font-weight: 700;
-  src:
-    url("https://static.igem.wiki/teams/5556/fonts/onest-regular.ttf")
-      format("woff2"),
-    url("https://static.igem.wiki/teams/5556/fonts/onest-regular.ttf")
-      format("truetype");
+  font-weight: 400;
+  src: url("https://static.igem.wiki/teams/5556/fonts/onest-regular.ttf")
+    format("truetype");
 }
 
 @font-face {
   font-display: swap;
   font-family: "Onest";
-  font-style: bold;
+  font-style: normal;
+  /* Map the extra-bold TTF to the standard bold weight so <b>/<strong> render correctly */
   font-weight: 700;
-  src:
-    url("https://static.igem.wiki/teams/5556/fonts/onest-regular.ttf")
-      format("woff2"),
-    url("https://static.igem.wiki/teams/5556/fonts/onest-regular.ttf")
-      format("truetype");
+  src: url("https://static.igem.wiki/teams/5556/fonts/onest-extrabold.ttf")
+    format("truetype");
 }
 
 /* Hide scrollbars and prevent horizontal scroll for snap container */
