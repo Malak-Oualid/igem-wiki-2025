@@ -150,7 +150,7 @@ export const BubbleNavHome: React.FC = () => {
           </defs>
         </svg>
         <div style={{position:'relative',zIndex:1,display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center'}}>
-          <img src="https://static.igem.wiki/teams/5556/home/model.webp" alt="Model" style={{width:64,height:64,marginBottom:8}} />
+          <img src="https://static.igem.wiki/teams/5556/home/model1git.webp" alt="Model1" style={{width:64,height:64,marginBottom:8}} />
           <span className="bubble-nav-home-label" style={{fontSize:'1rem'}}>Model</span>
         </div>
       </Link>

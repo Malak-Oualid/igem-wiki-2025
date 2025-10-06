@@ -172,7 +172,7 @@ export const EiffelSection: React.FC = () => {
             ...(showText2 ? fadeInStyle : { opacity: 0 }),
           }}
         >
-          however,<span style={{ fontWeight: 700 }}> current methods fall short </span>of the standard nature sets.
+          However,<span style={{ fontWeight: 700 }}> current synthetic adhesion methods fall short </span>of the standard nature sets.
         </p>
         <div style={{ margin: "2em 0" }}>
           <iframe 
