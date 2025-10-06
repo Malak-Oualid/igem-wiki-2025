@@ -221,7 +221,7 @@ export function Model() {
 <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/pppl-equation.webp"
-    alt="coheratune pipeline"
+    alt="pppl equation"
     style={{ width: "30rem", height: "10rem", objectFit: "contain" }}
   />
 </div>
@@ -248,7 +248,7 @@ We sought to improve ESM-2’s understanding of the structure of SpyCatcher and 
 <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/mscramm-dataset.webp"
-    alt="coheratune pipeline"
+    alt="datasets diagram"
     style={{ width: "70rem", height: "35rem", objectFit: "contain" }}
   />
 </div>
@@ -268,7 +268,7 @@ For this, we used MMseqs2 (Many-against-Many sequence searching version 2), a so
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/datasets-table.webp"
-    alt="coheratune pipeline"
+    alt="datasets table"
     style={{ width: "75rem", height: "60rem", objectFit: "contain" }}
   />
 </div>
@@ -334,7 +334,7 @@ The target dataset was then matched against the query dataset to produce our res
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/fine-tune-1-1.webp"
-    alt="coheratune pipeline"
+    alt="fine-tuning graph"
     style={{ width: "75rem", height: "35rem", objectFit: "contain" }}
   />
 </div>
@@ -345,7 +345,7 @@ With regards to the PPPL scores given by the model for SpyTag and SpyCatcher, a 
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/fine-tune-1-2.webp"
-    alt="coheratune pipeline"
+    alt="fine-tuning graph"
     style={{ width: "75rem", height: "30rem", objectFit: "contain" }}
   />
 </div>
@@ -361,7 +361,7 @@ With regards to the PPPL scores given by the model for SpyTag and SpyCatcher, a 
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/fine-tune-1-3.webp"
-    alt="coheratune pipeline"
+    alt="fine-tuning graph"
     style={{ width: "75rem", height: "35rem", objectFit: "contain" }}
   />
 </div>
@@ -386,7 +386,7 @@ However, the PPPL scores outputted by ESM-1v were considerably higher than those
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/ddg-formula.webp"
-    alt="coheratune pipeline"
+    alt="fine-tuning graph"
     style={{ width: "35rem", height: "8rem", objectFit: "contain" }}
   />
 </div>
@@ -477,21 +477,21 @@ From Tsuboyama’s Megascale Dataset, we extracted 605817 sequences. Our final r
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/fine-tune-2-1.webp"
-    alt="coheratune pipeline"
+    alt="fine-tuning graph"
     style={{ width: "75rem", height: "40rem", objectFit: "contain" }}
   />
 </div>
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/fine-tune-2-2.webp"
-    alt="coheratune pipeline"
+    alt="fine-tuning graph"
     style={{ width: "75rem", height: "35rem", objectFit: "contain" }}
   />
 </div>
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/fine-tune-2-3.webp"
-    alt="coheratune pipeline"
+    alt="fine-tuning graph"
     style={{ width: "75rem", height: "40rem", objectFit: "contain" }}
   />
 </div>
@@ -524,7 +524,7 @@ From Tsuboyama’s Megascale Dataset, we extracted 605817 sequences. Our final r
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/spycatcher-substitution-heatmap.webp"
-    alt="coheratune pipeline"
+    alt="heatmap"
     style={{ width: "75rem", height: "35rem", objectFit: "contain" }}
   />
 </div>
@@ -535,7 +535,7 @@ Mutations to the N-terminal and C-terminal (the beginning and end segments of th
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/spycatcher-heatmap-annotated.webp"
-    alt="coheratune pipeline"
+    alt="heatmap"
     style={{ width: "75rem", height: "35rem", objectFit: "contain" }}
   />
 </div>
@@ -545,7 +545,7 @@ Nevertheless, this heatmap indicates to us that there exists a plethora of poten
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/spytag-substitution-heatmap.webp"
-    alt="coheratune pipeline"
+    alt="heatmap"
     style={{ width: "75rem", height: "35rem", objectFit: "contain" }}
   />
 </div>
@@ -555,7 +555,7 @@ Nevertheless, this heatmap indicates to us that there exists a plethora of poten
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/spycatcher-insertions.webp"
-    alt="coheratune pipeline"
+    alt="heatmap"
     style={{ width: "75rem", height: "35rem", objectFit: "contain" }}
   />
 </div>
@@ -565,7 +565,7 @@ Nevertheless, this heatmap indicates to us that there exists a plethora of poten
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/spytag-insertions.webp"
-    alt="coheratune pipeline"
+    alt="heatmap"
     style={{ width: "75rem", height: "35rem", objectFit: "contain" }}
   />
 </div>
@@ -575,7 +575,7 @@ Compared to SpyCatcher, SpyTag also exhibits greater potential for insertion mut
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/spycatcher-deletions.webp"
-    alt="coheratune pipeline"
+    alt="heatmap"
     style={{ width: "75rem", height: "20rem", objectFit: "contain" }}
   />
 </div>
@@ -585,7 +585,7 @@ The insertion fitness landscape of SpyCatcher is also precarious - all mutations
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/spytag-deletion-heatmap.webp"
-    alt="coheratune pipeline"
+    alt="heatmap"
     style={{ width: "75rem", height: "20rem", objectFit: "contain" }}
   />
 </div>
@@ -609,7 +609,7 @@ Equipped with a stronger understanding of the substitution, insertion and deleti
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/minimum-formula.webp"
-    alt="coheratune pipeline"
+    alt="minimum formula"
     style={{ width: "15rem", height: "8rem", objectFit: "contain" }}
   />
 </div>
@@ -686,7 +686,7 @@ We used Bayesian optimization to generate 8 mutated proteins, each with a differ
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/convergence-1.webp"
-    alt="coheratune pipeline"
+    alt="convergence plot"
     style={{ width: "75rem", height: "55rem", objectFit: "contain" }}
   />
 </div>
@@ -694,7 +694,7 @@ Below is the convergence plot for SpyCatcher with a mutation strategy of 6 mutat
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/convergence-2.webp"
-    alt="coheratune pipeline"
+    alt="convergence plot"
     style={{ width: "75rem", height: "55rem", objectFit: "contain" }}
   />
 </div>
@@ -702,7 +702,7 @@ Below is the convergence plot for SpyCatcher with a mutation strategy of 6 mutat
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/convergence-3.webp"
-    alt="coheratune pipeline"
+    alt="convergence plot"
     style={{ width: "75rem", height: "55rem", objectFit: "contain" }}
   />
 </div>
@@ -710,7 +710,7 @@ Below is the convergence plot for SpyTag with a mutation strategy of 2 mutation 
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/convergence-4.webp"
-    alt="coheratune pipeline"
+    alt="convergence plot"
     style={{ width: "75rem", height: "55rem", objectFit: "contain" }}
   />
 </div>
@@ -718,7 +718,7 @@ Below is the convergence plot for SpyTag with a mutation strategy of 2 mutations
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/convergence-5.webp"
-    alt="coheratune pipeline"
+    alt="convergence plot"
     style={{ width: "75rem", height: "55rem", objectFit: "contain" }}
   />
 </div>
@@ -797,7 +797,7 @@ Below is the convergence plot for SpyTag with a mutation strategy of 2 mutations
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/plddt.webp"
-    alt="coheratune pipeline"
+    alt="plddt"
     style={{ width: "75rem", height: "55rem", objectFit: "contain" }}
   />
 </div>
@@ -811,7 +811,7 @@ Below is the convergence plot for SpyTag with a mutation strategy of 2 mutations
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/modeller.webp"
-    alt="coheratune pipeline"
+    alt="modeller"
     style={{ width: "75rem", height: "35rem", objectFit: "contain" }}
   />
 </div>
@@ -830,7 +830,7 @@ Below is the convergence plot for SpyTag with a mutation strategy of 2 mutations
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/md-pipeline.webp"
-    alt="coheratune pipeline"
+    alt="MD pipeline"
     style={{ width: "75rem", height: "75rem", objectFit: "contain" }}
   />
 </div>
@@ -847,15 +847,15 @@ Below is the convergence plot for SpyTag with a mutation strategy of 2 mutations
 <br></br>
 <br></br>The steepest descent algorithm was used for EM with a maximum force of 1000 kJ mol-1 nm-1. This step removes steric clashes and relaxes the system into a stable starting configuration. Then, the system was equilibrated in two stages: NVT and NPT. NVT equilibration was performed for 0.1 ns using a modified Berendsen thermostat at 300 K, and NPT equilibration was performed in two subphases: the initial Berendsen barostat phase, lasting 5 ns, to aid in quick pressure stabilization, and the final Parrinello-Rahman barostat phase, lasting 10 ns, which maintained a target pressure of 1 bar and a compressibility of 4.5x10^-5bar^-1 for accurate density equilibration.
 <br></br>
-<br></br>Once the pre-processing was complete, we ran the production simulation for 200 ns. We determined this number by looking at whether the root mean square deviation (RMSD) graph of the original SpyTag/SpyCatcher converged within that time frame, indicating that the model had arrived at a stable conformation. RMSD is a standard stability diagnostic in molecular dynamics that measures the average distance between atoms in a protein over the course of the simulation, with a low or stable RMSD over time indicating a structure that remains stable while a high or fluctuating RMSD indicates potential instability (GROMACS Development Team, 2025).
+<br></br>Once the pre-processing was complete, we ran the production simulation for 200 ns. We determined this number by looking at whether the root mean square deviation (RMSD) graph of the original SpyTag/SpyCatcher converged within that time frame, indicating that the model had arrived at a stable conformation. RMSD is a standard stability diagnostic in molecular dynamics that measures the average distance between atoms in a protein over the course of the simulation, with a low or stable RMSD over time indicating a structure that remains stable while a high or fluctuating RMSD indicates potential instability (GROMACS Development Team, 2025). In addition to RMSD, we also compared root mean square fluctuation (RMSF), and solvent-accessible surface area (SASA) of hydrophobic residues. RMSF is a measure of the average displacement of atoms from their average position during a molecular dynamics simulation; in other words, it measures local instability (GROMACS Development Team, 2025). If a mutation increases the RMSF around its location in the protein, we know that we’ve introduced a local instability in the structure. The SASA of hydrophobic residues is a standard proxy for the hydrophobic effect of proteins and can relate structural changes to folding propensity (Durham et al., 2009).
 <br></br>
-<br></br>Once all of the variants had been simulated, we compared the final RMSD between each structure to determine the most stable SpyTag and SpyCatcher mutants.
+<br></br>Once all of the variants had been simulated, we compared the final RMSD, RMSF and SASA between each structure to determine the most stable SpyTag and SpyCatcher mutants.
 <br></br>
 <br></br>Below are the molecular dynamics simulation results of the original SpyTag/SpyCatcher complex.
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/md-r1-og-sc-st.webp"
-    alt="coheratune pipeline"
+    alt="md simulation"
     style={{ width: "75rem", height: "65rem", objectFit: "contain" }}
   />
 </div>
@@ -863,7 +863,7 @@ Below is the convergence plot for SpyTag with a mutation strategy of 2 mutations
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/md-r1-best-sc.webp"
-    alt="coheratune pipeline"
+    alt="md simulation"
     style={{ width: "75rem", height: "65rem", objectFit: "contain" }}
   />
 </div>
@@ -871,7 +871,7 @@ Below is the convergence plot for SpyTag with a mutation strategy of 2 mutations
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/md-r1-best-st.webp"
-    alt="coheratune pipeline"
+    alt="md simulation"
     style={{ width: "75rem", height: "65rem", objectFit: "contain" }}
   />
 </div>
@@ -896,7 +896,9 @@ Below is the convergence plot for SpyTag with a mutation strategy of 2 mutations
 <br></br>
 <br></br>We ran the natural rubber synthesis simulation with a pH of 4, salt concentration of 0.150 M, and temperature of 25 °C (298.15 K); the CRC simulation with a pH of 7.5, salt concentration of 0.130 M, and temperature of 37.2 °C (310.35 K); and the wastewater treatment simulation with a pH of 8.5, salt concentration of 0.821 M, and temperature of 15 °C (288.15 K).
 <br></br>
-<br></br>We then compared each variant’s stability, this time using more detailed metrics. In addition to RMSD, we also compared root mean square fluctuation (RMSF), and solvent-accessible surface area (SASA) of hydrophobic residues. RMSF is a measure of the average displacement of atoms from their average position during a molecular dynamics simulation; in other words, it measures local instability (GROMACS Development Team, 2025). If a mutation increases the RMSF around its location in the protein, we know that we’ve introduced a local instability in the structure. The SASA of hydrophobic residues is a standard proxy for the hydrophobic effect of proteins and can relate structural changes to folding propensity (Durham et al., 2009).
+<br></br>We then compared each variant’s stability using RMSD, RMSF and SASA.
+<br></br>
+<br></br>Due to time constraints, we are still in the process of running our second round of simulations. Talk to us at the Jamboree to discuss our final results!
 
               </p>
             </div>
