@@ -413,7 +413,25 @@ export function GastrointestinalTherapeutic() {
           </DescriptionBox>
 
           {/* Heading Section */}
-          <div id="heading-section" style={styles.headingContainer}>
+          <div id="heading-section" style={{
+              ...styles.headingContainer,
+              display: "flex",
+              alignItems: "center",
+              gap: "1em",
+            }}>
+              <img
+              src="https://static.igem.wiki/teams/5556/hp/rania-hamza.webp"
+              alt="Dr. Rania Hamza"
+              style={{
+                width: "112px",
+                height: "112px",
+                borderRadius: "50%",
+                objectFit: "cover",
+                border: "2px solid #8FA8D3",
+                marginRight: "0.5em",
+                flexShrink: 0,
+              }}
+            />
             <h2 style={styles.heading}>Dr. Corinne Maurice - Initial</h2>
           </div>
           <div style={styles.separator}></div>
@@ -425,7 +443,25 @@ export function GastrointestinalTherapeutic() {
 
           </p>
            {/* Heading2 Section */}
-          <div id="heading2-section" style={styles.headingContainer}>
+          <div id="heading2-section" style={{
+            ...styles.headingContainer,
+              display: "flex",
+              alignItems: "center",
+              gap: "1em",}}>
+
+              <img
+              src="https://static.igem.wiki/teams/5556/hp/rania-hamza.webp"
+              alt="Dr. Rania Hamza"
+              style={{
+                width: "112px",
+                height: "112px",
+                borderRadius: "50%",
+                objectFit: "cover",
+                border: "2px solid #8FA8D3",
+                marginRight: "0.5em",
+                flexShrink: 0,
+              }}
+            />
             <h2 style={styles.heading}>Dr. Andrew Blackadar</h2>
           </div>
           <div style={styles.separator}></div>
@@ -451,7 +487,25 @@ export function GastrointestinalTherapeutic() {
 
           </p>
            {/* Heading4 Section */}
-          <div id="heading4-section" style={styles.headingContainer}>
+          <div id="heading4-section" style={{
+            ...styles.headingContainer,
+              display: "flex",
+              alignItems: "center",
+              gap: "1em",}}>
+                
+              <img
+              src="https://static.igem.wiki/teams/5556/hp/rania-hamza.webp"
+              alt="Dr. Rania Hamza"
+              style={{
+                width: "112px",
+                height: "112px",
+                borderRadius: "50%",
+                objectFit: "cover",
+                border: "2px solid #8FA8D3",
+                marginRight: "0.5em",
+                flexShrink: 0,
+              }}
+            />
             <h2 style={styles.heading}>Dr. Shuaiqi Guo</h2>
           </div>
           <div style={styles.separator}></div>
@@ -462,7 +516,25 @@ export function GastrointestinalTherapeutic() {
             Finally, during our consultation, Dr. Guo raised an important point about the <b> safety of the system <i>in vivo.</i></b> He described how, in naturally forming biofilms, microbes can aggregate and then dissipate as nutrients are depleted. However, in our hypothetical covalently bonded system, this dispersion stage would not occur, and could create the <b> opportunity for pathogenic microbes to accumulate in the network. </b>This discussion raised <b> a key biosafety concern  </b>for our team to consider: the possibility that our system might unintentionally <b> recruit and incorporate pathogenic microbes. </b> Following this consultation, our team bookmarked the biosafety component of the system in the human body as a future area of investigation. <br></br> <br></br>
           </p>
           {/* Heading5 Section */}
-          <div id="heading5-section" style={styles.headingContainer}>
+          <div id="heading5-section" style={{
+            ...styles.headingContainer,
+              display: "flex",
+              alignItems: "center",
+              gap: "1em",}}>
+                
+              <img
+              src="https://static.igem.wiki/teams/5556/hp/rania-hamza.webp"
+              alt="Dr. Rania Hamza"
+              style={{
+                width: "112px",
+                height: "112px",
+                borderRadius: "50%",
+                objectFit: "cover",
+                border: "2px solid #8FA8D3",
+                marginRight: "0.5em",
+                flexShrink: 0,
+              }}
+            />
             <h2 style={styles.heading}>Dr. Christian Zalai</h2>
           </div>
           <div style={styles.separator}></div>
@@ -478,7 +550,25 @@ export function GastrointestinalTherapeutic() {
 
           </p>
            {/* Heading6 Section */}
-          <div id="heading6-section" style={styles.headingContainer}>
+          <div id="heading6-section" style={{
+            ...styles.headingContainer,
+              display: "flex",
+              alignItems: "center",
+              gap: "1em",}}>
+                
+              <img
+              src="https://static.igem.wiki/teams/5556/hp/rania-hamza.webp"
+              alt="Dr. Rania Hamza"
+              style={{
+                width: "112px",
+                height: "112px",
+                borderRadius: "50%",
+                objectFit: "cover",
+                border: "2px solid #8FA8D3",
+                marginRight: "0.5em",
+                flexShrink: 0,
+              }}
+            />
             <h2 style={styles.heading}>Dr. Miranda Wallace</h2>
           </div>
           <div style={styles.separator}></div>
@@ -491,7 +581,25 @@ export function GastrointestinalTherapeutic() {
             To wrap up our consultation, Dr. Wallace described how she shared our perspective that gut retention work is vital, as it creates a platform for customizable and responsive therapeutics down the line. This foundation can lead to more patient-specific therapies or general advances in treating a much wider host of diseases. We ended our call by thanking Dr. Wallace for her time and were thrilled when she asked to be kept informed about any major project developments.
           </p>
           {/* Heading7 Section */}
-          <div id="heading7-section" style={styles.headingContainer}>
+          <div id="heading7-section" style={{
+            ...styles.headingContainer,
+              display: "flex",
+              alignItems: "center",
+              gap: "1em",}}>
+                
+              <img
+              src="https://static.igem.wiki/teams/5556/hp/rania-hamza.webp"
+              alt="Dr. Rania Hamza"
+              style={{
+                width: "112px",
+                height: "112px",
+                borderRadius: "50%",
+                objectFit: "cover",
+                border: "2px solid #8FA8D3",
+                marginRight: "0.5em",
+                flexShrink: 0,
+              }}
+            />
             <h2 style={styles.heading}>Dr. Daniel Roderer</h2>
           </div>
           <div style={styles.separator}></div>
@@ -504,7 +612,25 @@ export function GastrointestinalTherapeutic() {
             Overall, our call with Dr. Roderer helped identify potential limitations, alternatives to our work, and areas for improvement in our design. 
           </p>
            {/* Heading8 Section */}
-          <div id="heading8-section" style={styles.headingContainer}>
+          <div id="heading8-section" style={{
+            ...styles.headingContainer,
+              display: "flex",
+              alignItems: "center",
+              gap: "1em",}}>
+                
+              <img
+              src="https://static.igem.wiki/teams/5556/hp/rania-hamza.webp"
+              alt="Dr. Rania Hamza"
+              style={{
+                width: "112px",
+                height: "112px",
+                borderRadius: "50%",
+                objectFit: "cover",
+                border: "2px solid #8FA8D3",
+                marginRight: "0.5em",
+                flexShrink: 0,
+              }}
+            />
             <h2 style={styles.heading}>Dr. Jennifer Bell</h2>
           </div>
           <div style={styles.separator}></div>
