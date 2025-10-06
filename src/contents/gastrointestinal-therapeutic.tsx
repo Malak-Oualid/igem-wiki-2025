@@ -8,19 +8,63 @@ export function GastrointestinalTherapeutic() {
   const navigationHeadings = [
     {
       id: "heading-section",
-      title: "Heading 1",
-      subHeadings: [
-        { id: "subheading-1-section", title: "Subheading" },
-        { id: "subheading-2-section", title: "Subheading 2" },
-      ],
+      title: "Dr. Corinne Maurice - Initial",
+    },
+     {
+      id: "heading2-section",
+      title: "Dr. Andrew Blackadar",
+    },
+     {
+      id: "heading3-section",
+      title: "Project Milestone",
+    },
+     {
+      id: "heading4-section",
+      title: "Dr. Shuaiqi Guo",
+    },
+     {
+      id: "heading5-section",
+      title: "Dr. Christian Zalai",
+    },
+     {
+      id: "heading6-section",
+      title: "Dr. Miranda Wallace",
     },
     {
-      id: "heading2-section",
-      title: "Heading 2",
-      subHeadings: [
-        { id: "heading2-subheading-section", title: "Subheading" },
-        { id: "heading2-subheading2-section", title: "Subheading 2" },
-      ],
+      id: "heading7-section",
+      title: "Dr. Daniel Roderer",
+    },
+    {
+      id: "heading8-section",
+      title: "Dr. Jennifer Bell",
+    },
+    {
+      id: "heading9-section",
+      title: "Patient Engagement",
+    },
+    {
+      id: "heading10-section",
+      title: "Dr. Agnes Klein",
+    },
+     {
+      id: "heading11-section",
+      title: "Best of ASCO Conference",
+    },
+     {
+      id: "heading12-section",
+      title: "Dr. Corinne Maurice - Revisiting",
+    },
+    {
+      id: "heading13-section",
+      title: "Dr. Irah King",
+    },
+    {
+      id: "heading14-section",
+      title: "A Human Practices Collaboration",
+    },
+    {
+      id: "heading15-section",
+      title: "Closing the Loop",
     },
   ];
 
@@ -43,7 +87,12 @@ export function GastrointestinalTherapeutic() {
       marginBottom: "30px",
     },
     paragraph: {
-      marginBottom: "20px",
+      color: '#31373F',
+      fontFamily: 'Onest, sans-serif',
+      fontSize: '1.75rem',
+      fontStyle: 'normal',
+      fontWeight: 400,
+      lineHeight: 'normal'
     },
     highlight: {
       backgroundColor: "#8BB6E8",
@@ -254,14 +303,14 @@ export function GastrointestinalTherapeutic() {
               style={{
                 color: "#31373F",
                 fontFamily: "Open Sans, Arial, sans-serif",
-                fontSize: "1.5em",
+                fontSize: "2.20em",
                 fontStyle: "normal",
                 fontWeight: 600,
                 lineHeight: "normal",
               }}
             >
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+             <i> Critical Academic Consultation </i> <br></br> Dr. Miranda Wallace
+
             </span>
           </div>
           {/* Row 2 */}
@@ -295,14 +344,13 @@ export function GastrointestinalTherapeutic() {
               style={{
                 color: "#31373F",
                 fontFamily: "Open Sans, Arial, sans-serif",
-                fontSize: "1.5em",
+                fontSize: "2.20em",
                 fontStyle: "normal",
                 fontWeight: 600,
                 lineHeight: "normal",
               }}
             >
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                <i>Creating a Responsible Project – Best Practices Report </i><br></br> Integrating the Perspectives of Vulnerable Populations in iGEM Research
             </span>
           </div>
           {/* Row 3 */}
@@ -336,14 +384,14 @@ export function GastrointestinalTherapeutic() {
               style={{
                 color: "#31373F",
                 fontFamily: "Open Sans, Arial, sans-serif",
-                fontSize: "1.5em",
+                fontSize: "2.20em",
                 fontStyle: "normal",
                 fontWeight: 600,
                 lineHeight: "normal",
               }}
             >
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+              <i>Where One Project Ends, the Next Begins</i><br></br> A Collaboration Between McGill iGEM and iGEM Concordia
+
             </span>
           </div>
         </div>
@@ -357,29 +405,121 @@ export function GastrointestinalTherapeutic() {
           {/* Initial Description Box */}
           <DescriptionBox>
             <p>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
-              enim ad minim veniam, quis nostrud exercitation ullamco laboris
-              nisi ut aliquip ex ea commodo consequat.
+              Within the sphere of human health, the Cohera tool can be leveraged to enhance the retention of live microbial therapies in the gut. <a href="http://2025.igem.wiki/mcgill/applications" className="custom-link">Click here</a> to learn more about the design of this application. <br></br><br></br>
+              To ensure that we are applying our tool in a technically sound, safe, and patient-centred manner, we have conducted 14 application-specific consultations throughout the design process.
+              Scroll to learn more about our health-based Human Practices work.
+
             </p>
           </DescriptionBox>
 
           {/* Heading Section */}
           <div id="heading-section" style={styles.headingContainer}>
-            <h2 style={styles.heading}>Heading</h2>
+            <h2 style={styles.heading}>Dr. Corinne Maurice - Initial</h2>
           </div>
           <div style={styles.separator}></div>
 
           <p style={styles.paragraph}>
-            Lorem ipsum <span style={styles.highlight}>dolor sit</span> amet,
-            consectetur adipiscing elit, sed do eiusmod tempor{" "}
-            <span style={styles.highlightOrange}>incididunt</span> ut labore et
-            dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
-            exercitation ullamco laboris nisi ut aliquip ex ea commodo
-            consequat. Duis aute irure dolor in reprehenderit in voluptate velit
-            esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
-            cupidatat non proident, sunt in culpa qui officia deserunt mollit
-            anim id est laborum.
+            Dr. Corinne Maurice is an expert in microbiology, with a focus on the human gut microbiota and bacteriophages. She currently works as an assistant professor in the Department of Microbiology and Immunology at McGill. <br></br><br></br>
+            During our first consultation with Dr. Maurice back at Cohera’s early stages, she helped plant the seed of applying our system to a use case within the human body. While the consultation primarily focused on the feasibility of using click chemistry (initially through non-canonical amino acid integration) to covalently adhere microbes, Dr. Maurice also raised the idea of a potential application in human health.<br></br><br></br>
+            She explained how we would need to iron out a use case for any ‘clicking system’ we develop, and that there could be options for such an <b> application within the gut microbiome. </b>However, our team would first need to find a compelling reason for doing so, as regulations are strict for introducing any new type of live microbe (or microbial system) into the body. <br></br>
+
+          </p>
+           {/* Heading2 Section */}
+          <div id="heading2-section" style={styles.headingContainer}>
+            <h2 style={styles.heading}>Dr. Andrew Blackadar</h2>
+          </div>
+          <div style={styles.separator}></div>
+
+          <p style={styles.paragraph}>
+            Dr. Andrew Blackadar is a rural family medicine physician working in Nova Scotia, Canada. We consulted with Dr. Blackadar to explore a preliminary idea of <b> a cancer-based application </b> of our system in the body. <br></br><br></br>
+            Our initial proposal was to use an adhesion system for <b> targeted oncologic microbial therapy </b> in either the uterus or the bladder. Dr. Blackadar helped steer us away from either of these two applications by providing us with descriptions of current treatment options and patient experience. <br></br><br></br>
+            In terms of developing an alternative treatment for uterine cancer, Dr. Blackadar described the <b> high effectiveness of current surgical options </b> and the concerns a doctor would have down the line of <b> prescribing a microbial therapy </b>as an alternative to relatively low-risk surgeries.<br></br><br></br>
+            Regarding a bladder cancer therapeutic, Dr. Blackadar spoke to the current treatability of bladder cancers and a <b> diminished need for alternative options.</b> <br></br><br></br>
+            While we initially viewed this as a roadblock to applying our system in an oncologic context, this consultation later proved critical in identifying <b> a niche in oncology </b> where our system will be needed. <br></br><br></br>
+          </p>
+          {/* Heading3 Section */}
+          <div id="heading3-section" style={styles.headingContainer}>
+            <h2 style={styles.heading}>Project Milestone</h2>
+          </div>
+          <div style={styles.separator}></div>
+
+          <p style={styles.paragraph}>
+            A turning point in our journey was the discovery of the paper, <i> "A yeast-based oral therapeutic delivers immune checkpoint inhibitors to reduce intestinal tumor burden" </i>[1]. This paper, published at Washington University in St. Louis in January 2025, outlines advancements in utilizing engineered yeast-based live microbial therapies to shrink and potentially eliminate gastrointestinal tumours. <br></br><br></br>
+            This paper piqued our curiosity as a team planning on working with both yeast and bacteria. In particular, we began to see a clear need for the use of our system in gastrointestinal applications after reading the line, <i> “<b>Increasing the GI transit time </b>and enhancing the localization [of the probiotic strain] to the tumor microenvironment <b> could improve its efficacy </b>in future optimizations of this therapeutic delivery platform. Additionally, <b> the incorporation of kill switches </b> and auxotrophic mechanisms <b> could alleviate biocontainment concerns </b> in future design iterations” </i> [1]. <br></br><br></br>
+            After reading about these gaps in current research (retention, localization, and the need for a kill switch), we began investigating how we could best implement Cohera to meet the <b> need for improved yeast-based live microbial therapies. </b><br></br><br></br>
+
+
+          </p>
+           {/* Heading4 Section */}
+          <div id="heading4-section" style={styles.headingContainer}>
+            <h2 style={styles.heading}>Dr. Shuaiqi Guo</h2>
+          </div>
+          <div style={styles.separator}></div>
+
+          <p style={styles.paragraph}>
+            As a McGill researcher specializing in cell-cell adhesion and cryo-electron microscopy, Dr. Shuaiqi Guo provided valuable insights into the validation of our yeast-bacteria adhesion system and its potential application in treating gastrointestinal cancers. <b> He affirmed the novelty of our approach,</b> noting that, from his understanding, while bacteria-based probiotics have been thoroughly explored for treating diseases such as colorectal cancer, yeast-based systems are comparatively underdeveloped. <br></br><br></br>
+            For proof-of-concept validation in the wet lab, Dr. Guo provided suggestions for methods to conduct assays at both the cellular adhesion and gut retention stages of the project. In response to our questions about microscopy methods, he <b> advised prioritizing light microscopy over electron microscopy, </b> given potential access and resource limitations here at McGill.<br></br><br></br>
+            Finally, during our consultation, Dr. Guo raised an important point about the <b> safety of the system <i>in vivo.</i></b> He described how, in naturally forming biofilms, microbes can aggregate and then dissipate as nutrients are depleted. However, in our hypothetical covalently bonded system, this dispersion stage would not occur, and could create the <b> opportunity for pathogenic microbes to accumulate in the network. </b>This discussion raised <b> a key biosafety concern  </b>for our team to consider: the possibility that our system might unintentionally <b> recruit and incorporate pathogenic microbes. </b> Following this consultation, our team bookmarked the biosafety component of the system in the human body as a future area of investigation. <br></br> <br></br>
+          </p>
+          {/* Heading5 Section */}
+          <div id="heading5-section" style={styles.headingContainer}>
+            <h2 style={styles.heading}>Dr. Christian Zalai</h2>
+          </div>
+          <div style={styles.separator}></div>
+
+          <p style={styles.paragraph}>
+            Dr. Christian Zalai is a colorectal surgeon based in the Montreal area. He treats a diverse range of patients in his clinic, including young adults and seniors. Additionally, he has experience in both the public and private sides of healthcare and is board-certified in both Canada and the United States. We visited his clinic to gain a deeper understanding of current treatments for colorectal cancer, general access to care, typical patient experiences, and the validity of our system in a clinical context.<br></br><br></br>
+            <b><i>“Surgical resection of colorectal cancer is like getting hit by a truck."</i></b><br></br>
+            In this consultation, we learned that current colorectal cancer treatments are <b> highly invasive and often challenging for patients to endure. </b> Dr. Zalai provided a condensed overview of surgical options and explained how treatment depends highly on the stage at which the cancer is detected. This conversation helped our team realize that while our system could someday provide a new option for some stages of treatment, <b>we must be honest and transparent about our inability to create a ‘total cure.’</b><br></br><br></br>
+            Additionally, this overview of treatment options was helpful in allowing us to reflect on the stages of treatment where Cohera could someday be implemented. During our conversation with Dr. Zalai, we discussed the potential for live microbial systems to be <b> prescribed following surgical resection to prevent remission </b> or to help <b> reduce general postoperative discomfort. </b>Through this line of discussion we were encouraged to consider <b> expanding the scope of the project to include other digestive disorders such as Crohn's disease or Inflammatory Bowel Disease (IBD). </b><br></br><br></br>
+            Beyond discussing current treatment methods, our team aimed to gain a deeper understanding of general access to colorectal cancer care. Dr. Zalai described that while colorectal cancer treatment falls under the public healthcare system in Canada, <b> excessive wait times </b>for screening procedures (up to 1.5 years for a colonoscopy) might push patients toward private options where they are available. Additionally, Dr. Zalai described some of the ways the Quebec system could be better equipped to provide timely screening and care to colorectal cancer patients, highlighting <b> a second gap that our project cannot address: the need for timely diagnoses for all in a public healthcare system. </b> <br></br><br></br>
+            Lastly, a few of the American students on our team had a question about the differences in access to care in the United States. Dr. Zalai described how this access varies more significantly depending on socioeconomic status in the USA. He explained how patients unable to afford more costly treatment options become reliant on public coverage of only emergency-level care, with minimal follow-up post-treatment. This conversation motivated us to continue our work in developing <b> a cost-effective system for colorectal cancer treatment that could improve access not only at the local community level, but also globally. </b><br></br><br></br>
+
+
+          </p>
+           {/* Heading6 Section */}
+          <div id="heading6-section" style={styles.headingContainer}>
+            <h2 style={styles.heading}>Dr. Miranda Wallace</h2>
+          </div>
+          <div style={styles.separator}></div>
+
+          <p style={styles.paragraph}>
+            Dr. Miranda Wallace works as a researcher and educator at Washington University of Medicine in St. Louis. She is an expert in the field of yeast-based live microbial therapies and a co-first author on the paper, A yeast-based oral therapeutic delivers immune checkpoint inhibitors to reduce intestinal tumor burden, which was an initial source used to develop our interest in multi-species live microbial therapeutics (as opposed to the more extensively researched bacterial therapies). We reached out to Dr. Wallace to receive general feedback on our project, inquire about potential challenges that may arise when increasing the retention of engineered yeast-based therapeutics, and request suggestions for validation without the use of mouse models. <br></br><br></br>
+            In terms of general feedback on our project, Dr. Wallace noted that there's promise and a clear need for the improved retention of non-native probiotics. However, she expressed concerns about our timeline and emphasized the time-consuming nature of cloning and functional validation. With this in mind, we discussed the importance of prioritizing the validation of our adhesion and reversibility system over any direct probiotic-specific validation. Additionally, Dr. Wallace emphasized the benefits of the reversibility aspect of our project, noting that a reversible adhesion-based system may offer a safer off-switch than lytic kill switches. Specifically, this system would have the advantage of allowing the yeast-based probiotic to be naturally flushed from the body, thereby avoiding the widespread release of microbial components that could trigger the immune system or disrupt the microbiome. However, she flagged a key concern about the TEV-protease cleavage site specifically, as the gut is rich in proteases, and there may be issues down the line with the specificity of our system in the digestive tract. We were also advised that, as we refine our system, we must keep in mind that the small molecule inducer of protease expression should be non-disruptive to the gut microbiome and orally accessible.<br></br><br></br>
+            After reading about long-term plasmid stability issues in vivo (where blasticidin, which is toxic, cannot be used as a selection marker), we wanted to discuss this concern with Dr. Wallace. She agreed that without selective pressures to retain the plasmid, it may be lost over time and that down the line, we could consider genomic integration to mitigate this issue. Our next concern was regarding the secretion efficiency of a probiotic that has an increased time in an anaerobic environment. Upon initial consideration, Dr. Wallace said she didn’t believe this would pose extensive concern, citing some of Dr. Morten Sommer’s work on promoters in <i> S. boulardii </i>and gene expression in low oxygen environments.<br></br><br></br>
+            Finally, given Dr. Wallace’s extensive work in obtaining proof-of-concept validation for yeast-based probiotic systems, we had a few questions regarding wet-lab workflows for when we move forward to application-based validation. Dr. Wallace stated that our team would eventually need to investigate validation in mouse models. However, given our limitations in terms of time, institutional approval, and resources, Dr. Wallace was extremely helpful in brainstorming potential in vitro validation methods. She provided details surrounding an assay we discussed with Dr. Guo in a previous consultation and suggested that we look into gut-like media, tissue cultures, or an anaerobic chamber to enhance the translatability of our validation.<br></br><br></br>
+            To wrap up our consultation, Dr. Wallace described how she shared our perspective that gut retention work is vital, as it creates a platform for customizable and responsive therapeutics down the line. This foundation can lead to more patient-specific therapies or general advances in treating a much wider host of diseases. We ended our call by thanking Dr. Wallace for her time and were thrilled when she asked to be kept informed about any major project developments.
+          </p>
+          {/* Heading7 Section */}
+          <div id="heading7-section" style={styles.headingContainer}>
+            <h2 style={styles.heading}>Dr. Daniel Roderer</h2>
+          </div>
+          <div style={styles.separator}></div>
+
+          <p style={styles.paragraph}>
+            We consulted Dr. Daniel Roderer, a researcher at the Leibniz Forschungsinstitut für Molekulare Pharmakologie (Leibniz Research Institute for Molecular Pharmacology), following a recommendation from a previous stakeholder, Dr. Guo. Dr. Roderer is an expert in adhesion proteins within the gut microbiome, particularly those associated with colorectal cancer.
+            Before speaking to Dr. Roderer, our understanding of how a retention mechanism for the system could occur was that the colonizing bacteria would adhere to the gut itself, thus creating a physical anchor for the live microbial therapy. However, during our conversation, Dr. Roderer emphasized that biofilms generally do not adhere to healthy colon mucosa but rather to inflamed regions. As such, he expressed skepticism about using artificial biofilms as the retention strategy in our system. Instead, he recommended exploring probiotic bacteria alone, engineered with receptors that bind directly to tumour or immune cells. This critique prompted us to reflect on our system and underscored the need for further research into how our gut-colonizing bacteria would remain near the tumour site. To address this concern, we followed Dr. Roderer's recommendation to reach out to other microbiologists with research backgrounds in the colonization efficiency of free-floating bacteria, to consider how these bacteria could contribute to retaining a probiotic strain. 
+            Dr. Roderer also supported a concern we had raised regarding competition in the tumour microenvironment, noting that bacteria associated with colorectal cancer may outcompete probiotic strains near tumour sites. 
+            In terms of our idea to extract specific bacterial strains from the gut to use as our colonizing microbe, he explained that while genome sequencing could identify what was isolated, he would personally prefer to work with a well-characterized strain and engineer it, rather than attempting to isolate and identify the correct strain from a patient sample.
+            Overall, our call with Dr. Roderer helped identify potential limitations, alternatives to our work, and areas for improvement in our design. 
+          </p>
+           {/* Heading8 Section */}
+          <div id="heading8-section" style={styles.headingContainer}>
+            <h2 style={styles.heading}>Dr. Jennifer Bell</h2>
+          </div>
+          <div style={styles.separator}></div>
+
+          <p style={styles.paragraph}>
+            Dr. Jennifer Bell is a researcher and clinical bioethicist working at the University of Toronto and the Princess Margaret Cancer Centre. She specializes in the ethics surrounding novel therapeutics, has served on the Canadian Drug Review Board, and has conducted extensive work on the ethical allocation of CAR T-cell therapy, an oncologic therapeutic currently being explored for the treatment of solid tumours, such as those that our system aims to target in the gut.<br></br><br></br>
+            We reached out to Dr. Bell to gain a better understanding of the issues with existing alternatives to our proposed system and the ethical concerns we might encounter as our project progresses.<br></br><br></br>
+            Regarding CAR-T cell therapy, Dr. Bell was able to describe some of the limitations of this treatment. While researchers are investigating CAR-T cell therapy for treating solid tumours, some of these efforts have stalled recently due to concerns about efficacy. Additionally, there are significant resource limitations across Canada (and globally) for access to CAR-T cell therapy, with treatment (including pre- and post-treatment care) for a single patient costing upwards of C$600,000 [2]. These accessibility concerns prompted a discussion about the importance of designing therapeutics with accessibility and cost reduction in mind. In our case, a live microbial therapeutic system, such as Cohera, could prove to be a significant advancement — even if it came with slightly lower treatment efficacies — as it could have lower associated costs and thus greater accessibility. <br></br><br></br>
+            The next topic we discussed with Dr. Bell was the potential progression of our tool into clinical trial stages. Here, we learned that access to clinical trials can be deeply inequitable. Diversity gaps are not uncommon in Canadian clinical trials, with specific demographics being underrepresented, and rural patients often having fewer opportunities for access to these trials. As we learned more about this process, we realized that this would be a gap we’d be unable to address as iGEM researchers, but that is being tackled by others in the field, such as Dr. Bell.<br></br><br></br>
+            Our final area of discussion with Dr. Bell was about integrating patient perspectives into our research. We shared some of the concerns we’ve had about speaking with patients (a group we’ve identified as a vulnerable population), as well as the need we see for incorporating these perspectives into our work and the lack of resources we’ve been able to find to guide us in this endeavour. Dr. Bell shared some valuable insights here that we later incorporated into the framework we developed for both ourselves and as a resource for other iGEM teams. <br></br><br></br>
+            The advice Dr. Bell gave us:<br></br><br></br>
+            1. Undergraduate teams should not directly engage with vulnerable patients without training and/or support.<br></br><br></br>
+            2. If students are engaging with this population, they must possess the maturity, compassion, and interviewing skills needed to handle potentially difficult conversations. <br></br><br></br>
+            3. Online training modules do exist for developing some of these skills. <br></br><br></br>
+            An alternative option may be to go through an ‘honest broker’ (a clinician or patient representative) who could provide knowledge on behalf of patients or help facilitate conversations.   <br></br><br></br>
           </p>
 
           {/* Interactive Circular Diagram */}
@@ -403,13 +543,14 @@ export function GastrointestinalTherapeutic() {
                 {(() => {
                   // Color palette (excluding yellow for star):
                   const colors = [
-                    "#FFC3C3", // 1
-                    "#A45757", // 2
-                    "#CB6464", // 3
-                    "#F17979", // 4
-                    "#FF9090", // 5
-                    "#FFA6A6", // 6
+                    "#A45757", // 1
+                    "#CB6464", // 2
+                    "#F17979", // 3
+                    "#FF9090", // 4
+                    "#FFA6A6", // 5
+                    "#FFC3C3", // 6
                     "#FFE8E8", // 7
+                    
                   ];
                   const sectors = [];
                   const cx = 200,
@@ -792,29 +933,18 @@ export function GastrointestinalTherapeutic() {
 
           {/* Subheading 1 using DropdownSection */}
           <DropdownSection title="Subheading">
-            <div id="subheading-1-section" style={{ padding: "1em 0" }}>
+            <div id="subheading-1-section">
               <p>
                 Content for the first subheading goes here. This demonstrates
-                the dropdown structure that matches the layout shown in the image.
+                the dropdown structure that matches the layout shown in the
+                image.
               </p>
-              {/* Centered Sample PDF embedding */}
-              <div style={{ display: "flex", flexDirection: "column", alignItems: "center", margin: "2em 0" }}>
-                <div style={{ width: "100%", maxWidth: "600px" }}>
-                  <embed
-                    src="https://static.igem.wiki/teams/5556/hp/hp-collab-infographic.pdf"
-                    type="application/pdf"
-                    width="100%"
-                    height="850px"
-                    style={{ border: "1px solid #ccc", borderRadius: "8px" }}
-                  />
-                </div>
-              
-              </div>
             </div>
           </DropdownSection>
+
           {/* Subheading 2 using DropdownSection */}
           <DropdownSection title="Subheading 2">
-            <div id="subheading-2-section" style={{ padding: "1em 0" }}>
+            <div id="subheading-2-section">
               <p>
                 Content for the second subheading goes here with additional
                 information and explanations in the dropdown section.
@@ -830,7 +960,7 @@ export function GastrointestinalTherapeutic() {
 
           {/* Heading 2 - Subheading 1 using DropdownSection */}
           <DropdownSection title="Subheading">
-            <div id="heading2-subheading-section" style={{ padding: "1em 0" }}>
+            <div id="heading2-subheading-section">
               <p>
                 Content for the first subheading under Heading 2. This shows how
                 nested content can be organized with the dropdown component.
@@ -840,7 +970,7 @@ export function GastrointestinalTherapeutic() {
 
           {/* Heading 2 - Subheading 2 using DropdownSection */}
           <DropdownSection title="Subheading 2">
-            <div id="heading2-subheading2-section" style={{ padding: "1em 0" }}>
+            <div id="heading2-subheading2-section">
               <p>
                 Final subheading content with detailed explanations and
                 comprehensive information in the dropdown section.
