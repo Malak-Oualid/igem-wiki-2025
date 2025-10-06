@@ -3,6 +3,7 @@ import { DescriptionBox } from "../components/DescriptionBox";
 import { DropdownSection } from "../components/DropdownSection";
 import { PageNavigation } from "../components/PageNavigation";
 import { SectionHeader } from "../components/SectionHeader";
+import { ImpactScrollImages } from "../components/ImpactScrollImages";
 
 export function Artsci() {
   // Get current path to determine active button
@@ -32,12 +33,16 @@ export function Artsci() {
     {
       id: "Synbiosis– An Art Gallery",
       title: "Synbiosis– An Art Gallery",
-      subHeadings: [],
+      subHeadings: [
+      ],
     },
     {
       id: "Barriers to participating in both art and science",
       title: "Barriers to participating in both art and science",
-      subHeadings: [],
+      subHeadings: [
+         { id: 'What drew you away from pursuing an art career?', title: 'What drew you away from pursuing an art career?' },
+        { id: 'Do you feel you have experienced barriers in pursuing your passion for both art and science?', title: 'Do you feel you have experienced barriers in pursuing your passion for both art and science?' }
+      ],
     },
     {
       id: "Microbial Art Workshops",
@@ -162,9 +167,9 @@ export function Artsci() {
 
 
           <img
-            src="https://static.igem.wiki/teams/5556/inclusivity/paint-min.webp"
+            src="https://static.igem.wiki/teams/5556/inclusivity/artscience/art-palet-better.webp"
             alt="Art-palet"
-            style={{ width: "12rem", height: "12rem" }}
+            style={{ width: "8rem", height: "8rem" }}
           />
         </div>
         <div style={{ alignItems: "center", display: "flex" }}>
@@ -204,7 +209,7 @@ export function Artsci() {
           <img
             src="https://static.igem.wiki/teams/5556/inclusivity/globe.webp"
             alt="globe"
-            style={{ width: "12rem", height: "12rem" }}
+            style={{ width: "8rem", height: "8rem" }}
           />
         </div>
         <div>
@@ -239,15 +244,23 @@ export function Artsci() {
           <div style={styles.separator}></div>
           
           <p style={styles.paragraph}>
-            With Synbiosis, we wanted to create a space where both artists and scientists could engage with each other, and importantly, invite artists into the seemingly exclusive world of synthetic biology. Our art gallery displayed the intersection between art and synthetic biology, showcasing paintings, microscopy prints, pottery and more. We reached out to artists and scientists across Montreal, bringing in local talent across both the art and science fields. On opening night, we recruited local musicians and the gallery was flooded with visitors— the perfect mix of both worlds. Some of our favourite pieces, and their descriptions, are shown below:             <br></br>
+            With Synbiosis, we wanted to create a space where both artists and scientists could engage with each other, and importantly, invite artists into the seemingly exclusive world of synthetic biology. Our art gallery displayed the intersection between art and synthetic biology, showcasing paintings, microscopy prints, pottery and more. We reached out to artists and scientists across Montreal, bringing in local talent across both the art and science fields. On opening night, we recruited local musicians and the gallery was flooded with visitors— the perfect mix of both worlds. The photos below highlight the event!             <br></br>
             <br/>
             <br/>
              </p>
-          <img src="https://static.igem.wiki/teams/5556/inclusivity/artscience/artgallery1-3.webp" 
-            alt="art gallery photo" style={{ width: "50rem" }}>
-            </img>
+          <div>
+            <ImpactScrollImages
+              images={[
+               "https://static.igem.wiki/teams/5556/inclusivity/artscience/artgallery1-3.webp",
+                "https://static.igem.wiki/teams/5556/inclusivity/artscience/img-9792.webp",
+                "https://static.igem.wiki/teams/5556/inclusivity/artscience/art-gal-music.webp",
+                "https://static.igem.wiki/teams/5556/inclusivity/artscience/img-9762.webp",
+                 ]}
+               />
+             </div> 
           <p style={styles.paragraph}>
             <br/>
+            There were many beautiful pieces on display at the gallery, read about them in the catalogue below:
             <br/>
              </p>
             <embed src="https://static.igem.wiki/teams/5556/inclusivity/synbiosis-2025-catalogue-small-1-1.pdf" type="application/pdf" width="100%" height="600px" title="Embedded PDF Document" />
@@ -282,12 +295,21 @@ export function Artsci() {
             <br/>
             <br/>
             <ul>
-            <li>The gallery really reinforced my belief that art and science are deeply connected. Seeing how scientific ideas were expressed visually made me realize how powerful art can be in communicating complex concepts. It didn’t feel like two separate worlds at all, more like two different languages telling the same story.</li>
+            <li>"The gallery really reinforced my belief that art and science are deeply connected. Seeing how scientific ideas were expressed visually made me realize how powerful art can be in communicating complex concepts. It didn’t feel like two separate worlds at all, more like two different languages telling the same story."</li>
             <br/>
-            <li>Part of appreciating art is habitually appreciating beautiful and interesting things. For example, nematodes are very common model organisms, and fluorescence is a really common technique. The C. elegans piece could probably be a figure in a paper demonstrating some discovery, but in the gallery the purpose was to appreciate how beautiful it was. I liked that idea a lot, that science is so beautiful, and art helps wire our brain to enjoy science in that manner.</li>
+            <li>"Part of appreciating art is habitually appreciating beautiful and interesting things. For example, nematodes are very common model organisms, and fluorescence is a really common technique. The C. elegans piece could probably be a figure in a paper demonstrating some discovery, but in the gallery the purpose was to appreciate how beautiful it was. I liked that idea a lot, that science is so beautiful, and art helps wire our brain to enjoy science in that manner."</li>
 
             </ul>
              </p>
+             <div>
+            <ImpactScrollImages
+              images={[
+               "https://static.igem.wiki/teams/5556/inclusivity/artscience/image-6.webp",
+                "https://static.igem.wiki/teams/5556/inclusivity/artscience/image-5.webp",
+                "https://static.igem.wiki/teams/5556/inclusivity/artscience/image-4.webp",
+                 ]}
+               />
+             </div> 
 
           
            {/* Heading Section */}
@@ -299,20 +321,31 @@ export function Artsci() {
             <p style={styles.paragraph}>
             As a follow-up to Synbiosis, we interviewed the artists and scientists who submitted their work to gauge how society limits or promotes engagement in both fields. Notably, many artistic individuals currently pursuing scientific careers felt drawn away from a career in the arts. The scientific community often propagates the idea that art is a less intelligent or meaningful pursuit, and this stigma is what we aim to dismantle. We asked our participants several questions, and here are some of their responses, which elucidate the barriers at hand:             <br></br>
             <br/>
-            What drew you away from pursuing an art career?
-            <ul>
+            <DropdownSection title="What drew you away from pursuing an art career?">
+            <div id="What drew you away from pursuing an art career?">
+              <p>
+                <ul>
               <li>“I had to think of my future financially.”</li>
               <li>“Influence from my family, who generally studied STEM and emphasized the importance of STEM.”</li>
               <li>“The fact that STEM jobs tend to be better compensated and recognized.”</li>
               <li>“I always want to stay involved in art, though sadly I don’t have much time for it.”</li>
               <li>“A lack of understanding of how to be ‘successful' in art / how to make a career out of it, a lack of job security and steady pay.”</li>
             </ul>
-            <br/>
-            Do you feel you have experienced barriers in pursuing your passion for both art and science?
-           <ul>
-            <li>Yes, I was discouraged from pursuing a career in art due to a lack of respect in society for artists - I was told I would be "wasting my intelligence"</li>
-            <li>Time/energy commitment--sometimes it feels like a zero-sum game to balance my career aspirations in science, my hobbies in arts (e.g. origami, reading, wood carving, etc.), living, and resting. I would say I'm a career-oriented person due to influence from the environment I grew up in (fairly academically competitive school, expectations of academic excellence from parents, value of academic achievements and getting into "good schools" by community), so sometimes I give my career/education a bigger slice of my attention than I would if I valued my health or short-term contentment more.</li>
+              </p>
+            </div>
+          </DropdownSection>
+          <DropdownSection title="Do you feel you have experienced barriers in pursuing your passion for both art and science?">
+            <div id="Do you feel you have experienced barriers in pursuing your passion for both art and science?">
+              <p>
+                <ul>
+            <li>"Yes, I was discouraged from pursuing a career in art due to a lack of respect in society for artists - I was told I would be 'wasting my intelligence'"</li>
+            <li>"Time/energy commitment--sometimes it feels like a zero-sum game to balance my career aspirations in science, my hobbies in arts, living, and resting. I would say I'm a career-oriented person due to influence from the environment I grew up in, so sometimes I give my career/education a bigger slice of my attention than I would if I valued my health or short-term contentment more."</li>
             </ul> 
+              </p>
+            </div>
+          </DropdownSection>
+            
+           
             <br/>
             Overall, we recognized that many individuals share passions in both fields, but society pulls them in one way or another. With our art gallery, we were able to provide a space for scientists and artists to combine their passions, and we hope to continue and expand this initiative in the coming years.
             </p>
@@ -322,7 +355,6 @@ export function Artsci() {
             Microbial Art Workshops           </h2>
           </div>
           <div style={styles.separator}></div>
-          <embed src="https://static.igem.wiki/teams/5556/inclusivity/artscience/two-eyed-microbial-painting-infosheet-merged.pdf" type="application/pdf" width="100%" height="600px" title="Embedded PDF Document" />
           
           <p style={styles.paragraph}>
           Though this initiative will not be realized by the end of Wiki Freeze, we are planning to launch a series of Microbial Painting workshops, inspired by the Mi’kmaq principles of Etuaptmumk or Two-Eyed Seeing. Two-Eyed Seeing encourages learning through both Indigenous and Western perspectives, integrating their respective strengths. Much like the overlap between art and science, this initiative highlights how different ways of knowing can inform and enrich each other.            <br></br>
@@ -330,7 +362,7 @@ export function Artsci() {
             The workshop will bring together Indigenous art and synthetic biology as a way to spark curiosity, creativity, and dialogue. In collaboration with local Indigenous artists, students will first learn about artistic traditions within their communities. They will then be introduced to basic concepts in synthetic biology, including bacteria, DNA, plasmids, and fluorescent proteins. Finally, these two ideas will be woven together in a hands-on activity, where students create microbial paintings— using fluorescence-expressing bacteria— inspired by the art forms they have explored.
             <br/>
             <br/>
-            Through this initiative, we aim to expand interest in synthetic biology, celebrate Indigenous creativity, and open space for conversations about how art, science, and Indigenous knowledge systems intersect.
+            <embed src="https://static.igem.wiki/teams/5556/inclusivity/artscience/two-eyed-microbial-painting-infosheet-merged.pdf" type="application/pdf" width="100%" height="600px" title="Embedded PDF Document" />
             <br/>
             <br/>
             Currently, we are going through the approval process to work with students at elementary schools and high schools in some of the Indigenous communities in the Montreal area. We are working with the Kahnawake and Kanehsatake communities to deliver the workshops in two different schools after the Jamboree. Additionally, we’ve been able to speak and connect with local artists from each of these communities to develop the artistic and cultural background of the workshops, including templates for students to use in their microbial paintings.
@@ -338,9 +370,13 @@ export function Artsci() {
             <br/>
             We have also put in orders for E. coli strains containing GFP, mCHERRY and YFP, and are currently developing kits for our upcoming workshops.
             </p>
-            <img src="https://static.igem.wiki/teams/5556/inclusivity/artscience/microbe-kit.webp" 
+            <img src="https://static.igem.wiki/teams/5556/inclusivity/artscience/microbial-art-kits-min.webp" 
             alt="microbe kit" style={{ width: "55rem" }}>
             </img>
+            <p style={styles.paragraph}>
+            Through this initiative, we aim to expand interest in synthetic biology, celebrate Indigenous creativity, and open space for conversations about how art, science, and Indigenous knowledge systems intersect.
+
+            </p>
 
         </div>
       </div>
