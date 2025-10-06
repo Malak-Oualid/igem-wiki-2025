@@ -59,7 +59,7 @@ export function Home() {
 function HomeHero() {
   const [showLogo, setShowLogo] = useState(false);
   const [showTagline, setShowTagline] = useState(false);
-  const [showMultiText, setShowMultiText] = useState(false);
+ 
   
 
   useEffect(() => {
@@ -67,12 +67,10 @@ function HomeHero() {
     const logoTimeout = setTimeout(() => setShowLogo(true), 100);
     // Show tagline after logo appears
     const taglineTimeout = setTimeout(() => setShowTagline(true), 600);
-    // Show rest of content after tagline appears
-    const multiTimeout = setTimeout(() => setShowMultiText(true), 1400);
     return () => {
       clearTimeout(logoTimeout);
       clearTimeout(taglineTimeout);
-      clearTimeout(multiTimeout);
+ 
     };
   }, []);
   
