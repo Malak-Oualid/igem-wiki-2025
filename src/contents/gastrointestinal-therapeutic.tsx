@@ -41,6 +41,16 @@ export function GastrointestinalTherapeutic() {
     {
       id: "heading9-section",
       title: "Patient Engagement",
+      subHeadings: [
+        {id: "heading9-subheading-section", title: "Identity"},
+        {id: "heading9-subheading-2-section", title: "Prioritize"},
+        {id: "heading9-subheading-3-section", title: "Seek Guidance"},
+        {id: "heading9-subheading-4-section", title: "Review"},
+        {id: "heading9-subheading-5-section", title: "Consult"},
+        {id: "heading9-subheading-6section", title: "Implement"},
+        {id: "heading9-subheading-7-section", title: "Reflect"},
+        {id: "heading9-subheading-8-section", title: "The Honest Broker"}
+      ],
     },
     {
       id: "heading10-section",
@@ -420,8 +430,8 @@ export function GastrointestinalTherapeutic() {
               gap: "1em",
             }}>
               <img
-              src="https://static.igem.wiki/teams/5556/hp/rania-hamza.webp"
-              alt="Dr. Rania Hamza"
+              src="https://static.igem.wiki/teams/5556/hp/corinne-maurice-0614.webp"
+              alt="Dr. Corinne Maurice"
               style={{
                 width: "112px",
                 height: "112px",
@@ -450,12 +460,12 @@ export function GastrointestinalTherapeutic() {
               gap: "1em",}}>
 
               <img
-              src="https://static.igem.wiki/teams/5556/hp/rania-hamza.webp"
-              alt="Dr. Rania Hamza"
+              src="https://static.igem.wiki/teams/5556/hp/blackadar.webp"
+              alt="Dr. Andrew Blackadar"
               style={{
                 width: "112px",
                 height: "112px",
-                borderRadius: "50%",
+                borderRadius: "25%",
                 objectFit: "cover",
                 border: "2px solid #8FA8D3",
                 marginRight: "0.5em",
@@ -494,8 +504,8 @@ export function GastrointestinalTherapeutic() {
               gap: "1em",}}>
                 
               <img
-              src="https://static.igem.wiki/teams/5556/hp/rania-hamza.webp"
-              alt="Dr. Rania Hamza"
+              src="https://static.igem.wiki/teams/5556/hp/shyju-john.webp"
+              alt="Dr. Shuiaiqi Guo"
               style={{
                 width: "112px",
                 height: "112px",
@@ -523,8 +533,8 @@ export function GastrointestinalTherapeutic() {
               gap: "1em",}}>
                 
               <img
-              src="https://static.igem.wiki/teams/5556/hp/rania-hamza.webp"
-              alt="Dr. Rania Hamza"
+              src="https://static.igem.wiki/teams/5556/hp/zalai.webp"
+              alt="Dr. Christian Zalai"
               style={{
                 width: "112px",
                 height: "112px",
@@ -557,8 +567,8 @@ export function GastrointestinalTherapeutic() {
               gap: "1em",}}>
                 
               <img
-              src="https://static.igem.wiki/teams/5556/hp/rania-hamza.webp"
-              alt="Dr. Rania Hamza"
+              src="https://static.igem.wiki/teams/5556/hp/wallace.webp"
+              alt="Dr. Miranda Wallace"
               style={{
                 width: "112px",
                 height: "112px",
@@ -588,8 +598,8 @@ export function GastrointestinalTherapeutic() {
               gap: "1em",}}>
                 
               <img
-              src="https://static.igem.wiki/teams/5556/hp/rania-hamza.webp"
-              alt="Dr. Rania Hamza"
+              src="https://static.igem.wiki/teams/5556/hp/roderer.webp"
+              alt="Dr. Daniel Roderer"
               style={{
                 width: "112px",
                 height: "112px",
@@ -619,8 +629,8 @@ export function GastrointestinalTherapeutic() {
               gap: "1em",}}>
                 
               <img
-              src="https://static.igem.wiki/teams/5556/hp/rania-hamza.webp"
-              alt="Dr. Rania Hamza"
+              src="https://static.igem.wiki/teams/5556/hp/jennifer-bell.webp"
+              alt="Dr. Jennifer"
               style={{
                 width: "112px",
                 height: "112px",
@@ -1101,15 +1111,119 @@ export function GastrointestinalTherapeutic() {
             </div>
           </DropdownSection>
            {/* Subheading 2 using DropdownSection */}
-          <DropdownSection title="Prioritize">
-            <div id="heading9-subheading-2-section">
+          <DropdownSection title="Seek Guidance">
+            <div id="heading9-subheading-3-section">
               <p>
-                Our team set the following priorities to govern our interactions with patients:
+                After defining our priorities for patient engagement, we realized that no one on our Human Practices team had professional interviewing experience or experience navigating emotional conversations in an interview context. We noted that this could prevent us from meeting the priority we set around minimizing harm during patient interviews, and <b>we sought external help to strengthen these skills. </b><br></br><br></br>
+                Our consultation with Dr. Bell (see full consultation summary here) led us to consider formal training to properly center patient perspectives in our research and facilitate sensitive conversations. She also provided us with advice that influenced the development of this framework as a resource for other iGEM teams. <br></br><br></br>
+                <b>“People seeking to conduct and use patient-oriented research want to ensure that patients’ voices are heard, make sure that the research produced is relevant to patients, and ultimately improve the health of patients. Having patients engaged in research helps ensure that the outcomes that matter most to people living with health conditions are captured and programs that are created meet patients’ needs.”</b><br></br>
+                -PORTL-PHC training modules <br></br><br></br>
+                <img
+              src="https://static.igem.wiki/teams/5556/hp/adrian-certificate.webp"
+              alt="Adrian Yehia Patiient Certification"
+              style={{
+                width: "430px",
+                height: "315px",
+                borderRadius: "0%",
+                objectFit: "cover",
+                border: "2px solid #8FA8D3",
+                marginRight: "0.5em",}}/>
+                <img
+                src="https://static.igem.wiki/teams/5556/hp/naomi-certificate.webp"
+                alt="Naomi Blackadar Patiient Certification"
+                style={{
+                width: "430px",
+                height: "315px",
+                borderRadius: "0%",
+                objectFit: "cover",
+                border: "2px solid #8FA8D3",
+                marginRight: "0.5em",}}/>
+                <br></br><br></br>
+                In August, two of our Human Practices team members completed the Patient-Oriented Research Training & Learning – Primary Health Care (PORTL-PHC) learning modules. This self-directed, online training program, created by experts in Patient-Oriented Research at the Shulich School of Medicine and Dentistry at Western University, <b>guides researchers and healthcare providers through the conduct of responsible Patient-Oriented Research. </b> <br></br><br></br>
+                The training consisted of four modules:  <br></br>
+                Patient Priorities and Patient Engagement in Primary Health Care <br></br>
+                Methods and Examples of Patient Engagement in Primary Health Care Research <br></br>
+                Skills Development in Patient Engagement and Patient-Oriented Research  <br></br>
+                Applying Patient-Oriented Research in the Learner’s Own Context <br></br><br></br>
+                Modules 3 and 4 were most helpful for our team members, as they provided resources and exercises on facilitating difficult conversations with patients and on applying the concepts covered in all the other modules to our specific project.
+              </p>
+            </div>
+          </DropdownSection>
+          {/* Subheading 2 using DropdownSection */}
+          <DropdownSection title="Review">
+            <div id="heading9-subheading-4-section">
+              <p>
+                Before initiating contact with any stakeholders, our team had a meeting to finalize our plan for doing so. <b>We reaffirmed our position that patient feedback would be critical to our project</b> and decided that, having completed the Patient-Oriented Research training, we could proceed with collecting this feedback ourselves (instead of going through a third party). <br></br><br></br>
+              We selected our three patient stakeholders to minimize harm by choosing two public advocates with lived experience and one family member of the McGill iGEM team. 
+              </p>
+            </div>
+          </DropdownSection>
+          {/* Subheading 2 using DropdownSection */}
+          <DropdownSection title="Consult">
+            <div id="heading9-subheading-5-section">
+              <p>
+                Consultations were facilitated remotely by Zoom, and we obtained informed consent for each of the three interviews. <br></br><br></br>
+                Read below for summaries of the discussions we had with patients and the feedback they provided, which helped shape the therapeutic application of <span style={styles.highlightOrange}>Cohera.</span> <br></br><br></br>
+                <u>Paula Sojo</u><br></br><br></br>
+                Paula is a patient, advocate, and entrepreneur in the colorectal care space. While staying in the hospital following her permanent ostomy placement due to Crohn’s disease, she began to envision a business that creates fashionable covers for ostomy bags. In the years since, her business (osto.me) has grown, along with a community of people behind her. 
+                According to Paula, the most significant milestone she believes she has reached has been making such an impact on so many others in their individual journeys. She was also recently featured on BNN Bloomberg and had an exhibition booth at the United States National Conference of Ostomies. <br></br><br></br>
+                Paula was <b>able to speak extensively about her experiences in the healthcare system while receiving colorectal care.</b> Her insights here prompted us to <b>reflect on the extensive gaps in care that our project will never be able to address.</b> She urged the <b>need for more holistic approaches</b> that improve care, from screening to in-hospital mental health support and outpatient care following discharge.
+                We have noted here the <b>importance for our team to be transparent about what Cohera can and cannot do</b>, as well as the position we may someday have to advocate for positive change in other areas of care should we progress as a nonprofit research entity. <br></br><br></br>
+                Finally, Paula spoke about <b>her vision for novel treatment options for her condition and any safety concerns she’d have instinctively that would push her away from choosing a treatment option like Cohera.</b> Here, she emphasized her desire for <b>less invasive options</b> and for <b>more biological options.</b> She described how certain drugs she took during treatment were highly aggressive and ended up making her sicker at times.
+                She said that she believes that <b>the more options there are for people with her condition, the better.</b> That way, for patients like her who are resistant or more sensitive to certain medications, they have other treatment approaches they can try. Finally, we asked Paula to share any concerns she might have with our project from a patient's perspective. After listening to an in-depth description of the Cohera system applied in the gut, Paula said she was “<b>all for it!</b>" and <b>didn’t have any initial safety concerns with our research at our current preliminary stage. </b><br></br><br></br>
+                <u>Sara Leavitt</u><br></br><br></br>
+                Sara Levitt is a patient, influencer, and advocate within the colorectal care space. She was diagnosed with ulcerative colitis at age three and then Crohn’s disease at age eleven, before she underwent emergency ostomy surgery at age thirteen. Having had few role models with her condition in the media to look up to growing up, she began sharing her story on social media in 2023 and has since gone on to participate in photo shoots, pageants, and short content videos that highlight what it's like to live with an ostomy bag and her condition. <br></br><br></br>
+                Similar to the insights we received from our first patient consultation, when asked about gaps in the current care options available, Sara discussed <b>the need to integrate social or mental health support within the care provided for colorectal diseases.</b><br></br><br></br>
+                She provided us with a new consideration for how different delivery methods of therapeutics are perceived by patients. She highlighted how pill options can actually be unfavourable for patients, depending on <b>pill size</b> and <b>how many they are required to take. </b><br></br><br></br>
+                Finally, we discussed our system with Sarah and asked for her initial thoughts about applying it in the human body to treat gastrointestinal disorders. She immediately described how <b>she would have huge concerns about the side effects of a Cohera treatment and how safe it would be in the body.</b> She explained how ostomies are well-established options for her condition and how, with the advocacy work she and others are doing in the space, she hopes that more people will be comfortable living with ostomies and less likely to express the need for alternative options.
+                However, she still expressed interest in our research — provided we properly evaluate and address safety concerns — and suggested we <b>consider the different age demographics we could target our treatment towards,</b> as risk (and willingness to accept such a therapy) may vary. <br></br><br></br>
+                <u>Anonymous Patient Perspective</u><br></br><br></br>
+                Our final patient consultation was with an emergency room physician who was diagnosed with ulcerative colitis around 30 years ago, leaving him at high risk for colorectal cancer. In 2019, following a routine colonoscopy, he received the news that precancerous cells had been detected throughout his colon. This doctor was presented with two options: a bisection procedure, where he would retain partial function of the colon but still be at risk for developing cancer, or a complete removal of the colon and subsequent ostomy placement. He ultimately opted for the latter option. <br></br><br></br>
+                This doctor was able to <b>identify gaps in the current care available for patients with gastrointestinal disorders from both patient and physician perspectives.</b> Similar to our consultation with Dr. Christian Zalai, he highlighted the need for improved detection and surveillance methods (an area that the Cohera project cannot address in its current form), as well as the <b>scarcity of minimally invasive treatment options</b> available for his condition. He described how, for patients, having more non-surgical or non-chemotherapeutic options would be ideal and was specifically interested in the promise of effective immunotherapeutic treatments for colon cancers. <br></br><br></br>
+                Finally, we discussed concerns this patient had regarding the safety of a treatment made using the Cohera system. His primary concern was with the yeast-based immunomodulatory therapeutic itself, not the adhesion mechanism we’re proposing; however, he noted that <b>having an incomplete reversibility switch could be detrimental, potentially causing more inflammation or gastrointestinal blockage.</b> This highlights the importance of ensuring that whatever therapeutic we retain using Cohera is safe in and of itself, and that the reversibility component of Cohera is fully characterized before moving on to apply the system to a human health application. <br></br><br></br>
+              </p>
+            </div>
+          </DropdownSection>
+          {/* Subheading 2 using DropdownSection */}
+          <DropdownSection title="Implement">
+            <div id="heading9-subheading-6-section">
+              <p>
+                5 key areas of our project have been directly impacted by the feedback we received through patient consultation (and later through our conversation with a third-party honest broker):
                 <ul>
-                  <li>We will minimize harm while doing outreach with vulnerable populations.</li>
-                  <li>We will prioritize the needs of the vulnerable stakeholder over our team’s personal gain.</li>
-                  <li>We will consider alternative options when they deliver us to the same outcome.</li>
-                  </ul>
+                <li><b>Minimizing the number of pills in a Cohera therapeutic:</b><br></br>
+                Both patient Sara Levitt and oncology nurse Simba Zaffino emphasized that pill size and dosage frequency are significant barriers to the use of oral medications. After confirming with microbiologist Dr. Irah King in a subsequent consultation that it would be scientifically sound to incorporate the probiotic and gut colonizing microbe during capsule manufacturing rather than in the gut itself, we determined that Cohera could better meet real-world needs by delivering the combined system as a single capsule instead of two separate pills.</li>
+                <li><b>Project transparency:</b><br></br>
+                After listening to stories about extensive gaps in colorectal care — which extend far beyond the need for alternative treatment options — we realized the importance of our team being honest when presenting our research on the scope and limitations of our project. As such, we added a ‘closing the loop & transparency’ section to our human practices write-ups for each core application of our system. </li>
+                <li><b>Characterizing the safety of our system in vivo:</b><br></br>
+                During our conversations with patients, we were reminded of the importance of rigorously testing any therapeutic agent that enters the human body for potential side effects and the risk of harm. At this stage of our research, it is still too early to test our system in the human body or in mouse models. However, following our conversations with patients, we prioritized speaking to experts about the safety of Cohera as a therapeutic and how Cohera’s reversibility component could mitigate safety concerns. </li>
+                <li><b>Addressing perceived safety concerns from patients:</b><br></br>
+                Our conversation with Sara Levitt helped us understand that many patients may have instinctive concerns about Cohera’s safety, even if we can obtain results showing it is comparably safe to other treatment options. When we later spoke with Dr. Corinne Maurice about the nuances of the word biofilm, we remembered our conversation with Sara and decided to steer clear of this language to avoid unnecessary fear. </li>
+               <li> <b>The importance of continuing our research into a therapeutic Cohera application:</b><br></br>
+                Through dialogue with patients (and those able to speak on their behalf), we reaffirmed the importance of the work we are doing for this application of our system. The conversations we had highlighted the need for accessible and minimally invasive options that could give patients hope for novel treatments or improvements in the quality of life for the conditions they are facing. </li>
+                </ul>
+              </p>
+            </div>
+          </DropdownSection>
+          {/* Subheading 2 using DropdownSection */}
+          <DropdownSection title="Reflect">
+            <div id="heading9-subheading-7-section">
+              <p>
+                After conducting our three initial patient consultations, our team held a meeting to reflect and discuss our next steps forward. Here, we realized we still had a few questions (specifically surrounding the application of our system in the context of gastrointestinal cancer) that we believed could be addressed by those with lived experience. We decided at this stage to facilitate these conversations through a third party (nurse and researcher Simba Zaffino), who we believed could effectively convey the experiences of patients on a larger scale. 
+              </p>
+            </div>
+          </DropdownSection>
+
+          {/* Subheading 2 using DropdownSection */}
+          <DropdownSection title="Honest Broker">
+            <div id="heading9-subheading-8-section">
+              <p>
+                <u>Simba Zaffino</u><br></br><br></br>
+                Our team was fortunate to have the opportunity to speak with Simba Zaffino, an oncology-certified nurse based in Pennsylvania with <b>extensive experience in both clinical and research settings.</b> Since beginning her career caring for cancer patients in 1993, Simba has transitioned to her current role as an oncology researcher. We reached out to her to deepen our understanding of current care for gastrointestinal cancers, explore potential challenges in implementing our therapy in clinical practice, and gain a nursing perspective on the therapeutic application of Cohera.<br></br><br></br>
+                Throughout her career, Simba described substantial experience treating colorectal cancer patients, <b>“In an outpatient setting, you see lung, breast in females, prostate in males, and you see colorectal [cancer] in everybody.”</b> She described how patients with gastrointestinal cancer tend to be very symptomatic, with some common symptoms being nausea, bloating, and difficulty eating. She was also able to address the challenges these patients may face beyond problems with their physical health. For example, <b>in rural areas, access to care can be a significant issue. As a Canadian team — a country with many residents living in rural or remote communities — this concern resonated with us.</b>We were thus excited to hear Simba explain that <b>oral medications for oncology treatment can be an ideal option, requiring less frequent trips to a clinic. </b><br></br><br></br>
+                However, Simba was also extremely <b>helpful in describing some of the challenges with oral therapeutics.</b> One issue, she said, is that, unlike with intravenously administered drugs, the care team cannot control whether a patient is taking a medication as prescribed or not. Additionally, when the medication is taken at home, the care team must trust that if a patient experiences side effects, they will report them to their physician. Next, with oral medications, it can be hard to titrate the drug and find the proper dosage for a given patient. <br></br><br></br>
+                Simba also suggested we think about <b>the role that pill size can play in a patient being willing or unwilling to take an oral medication, which was echoed in our patient consultation with Sara Levitt. </b>Depending on the size, frequency of their dosage, and complexity of the instructions for taking the pill, patients may flat out refuse to add a new medication to their drug regimen and ask instead for other options. Finally, Simba was able to explain the role that cost can play, particularly in the United States, to any new oral medication reaching patients. While the regulations and coverage options for pharmaceuticals differ significantly here in Canada, this helped us further understand the challenges of implementing a new therapeutic into widespread use, not just locally but also internationally, and <b>reaffirmed our team’s commitment to advancing public research into more cost-effective treatment options for gastrointestinal cancers. </b><br></br><br></br>
+                <b>“My thoughts are that when it comes to cancer, everything's worth a shot.”</b><br></br><br></br>
+                Our last question for Simba was to ask for her honest opinion, given her extensive oncologic background, of our system. She described how recently she has seen a trend for gastrointestinal cancer cases to occur in younger and younger patients and how <b>treatments tried in the past</b> (such as live bacterial therapies) that may not have had excellent efficacy, <b>can be retried with newer information or research methods.</b> She did caution us that with oncology treatment, it can be <b>challenging to find treatments that work across the board</b>, describing how in a cohort of seemingly alike patients, the reaction to any given treatment can range drastically across the group. As such, we would need rigorous testing to measure side effects and efficacy across different patient groups, and we would have <b>a long road ahead of us to implement Cohera into clinical use. </b>
               </p>
             </div>
           </DropdownSection>
