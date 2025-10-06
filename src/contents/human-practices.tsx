@@ -8,10 +8,15 @@ import { PageNavigation } from "../components";
 
 export function HumanPractices() {
   const [isMapHovered, setIsMapHovered] = useState(false);
-  const [statsVisible, setStatsVisible] = useState([false, false, false, false]);
+  const [statsVisible, setStatsVisible] = useState([
+    false,
+    false,
+    false,
+    false,
+  ]);
   const statsRowRef = useRef<HTMLDivElement>(null);
   const statRefs = useRef<(HTMLDivElement | null)[]>([]);
-  const mapSectionRef = useRef<HTMLDivElement>(null);
+
   const animTimeouts = useRef<NodeJS.Timeout[]>([]);
 
   const mapImages = [
@@ -147,7 +152,9 @@ export function HumanPractices() {
         setStatsVisible([false, false, false, false]);
       }
     };
-    observer = new window.IntersectionObserver(handleIntersect, { threshold: 0.2 });
+    observer = new window.IntersectionObserver(handleIntersect, {
+      threshold: 0.2,
+    });
     observer.observe(statsEl);
     return () => {
       observer && observer.disconnect();
@@ -185,139 +192,102 @@ export function HumanPractices() {
             </div>
           </div>
           {/* World Map Section */}
-          <div className="row mb-5" ref={mapSectionRef}>
-            <div className="col-12">
-              <div className="world-map-section">
-                <div
-                  className="map-image-container"
-                  style={{
-                    perspective: "1000px",
-                    cursor: "pointer",
-                    display: "flex",
-                    justifyContent: "center",
-                    alignItems: "center",
-                    width: '100%',
-                    minHeight: '1px',
-                  }}
-                  onMouseEnter={() => setIsMapHovered(true)}
-                  onMouseLeave={() => setIsMapHovered(false)}
-                >
-                  <div
-                    style={{
-                      position: "relative",
-                      width: "100%",
-                      maxWidth: "1200px",
-                      aspectRatio: '3/2',
-                 
-                      borderRadius: '16px',
-                      overflow: 'hidden',
-                      boxShadow: '0 2px 16px rgba(55,77,130,0.08)',
-                      transformStyle: "preserve-3d",
-                      transition: "transform 0.6s",
-                      transform: isMapHovered ? "rotateY(180deg)" : "rotateY(0deg)",
-                      transformOrigin: "center center",
-                      margin: '0 auto',
-                      display: 'block',
-                    }}
-                  >
-                    {/* Front Image */}
-                    <div
-                      style={{
-                        position: 'absolute',
-                        top: 0,
-                        left: 0,
-                        width: '100%',
-                        height: '100%',
-                        backfaceVisibility: 'hidden',
-                        zIndex: 2,
-                        transform: 'rotateY(0deg)',
-                      }}
-                    >
-                      <img
-                        src={mapImages[0]}
-                        alt="World Map"
-                       
-                        style={{
-                          width: '100%',
-                          height: '100%',
-                          objectFit: 'cover',
-                          objectPosition: 'center',
-                          display: 'block',
-                        }}
-                      />
-                    </div>
-                    {/* Back Image */}
-                    <div
-                      style={{
-                        position: 'absolute',
-                        top: 0,
-                        left: 0,
-                        width: '100%',
-                        height: '100%',
-                        backfaceVisibility: 'visible',
-                        zIndex: 1,
-                        transform: 'rotateY(180deg)',
-                      }}
-                    >
-                      <img
-                        src={mapImages[1]}
-                        alt="World Map Alternative"
-                      
-                        style={{
-                          width: '100%',
-                          height: '100%',
-                          objectFit: 'cover',
-                          objectPosition: 'center',
-                          display: 'block',
-                        }}
-                      />
-                    </div>
-                  </div>
-                </div>
-              </div>
+
+          <div
+            style={{
+              width: "100%",
+              height: "50rem",
+              perspective: "1000px",
+            }}
+            onMouseEnter={() => setIsMapHovered(true)}
+            onMouseLeave={() => setIsMapHovered(false)}
+          >
+            <div
+              style={{
+                position: "relative",
+                width: "100%",
+                height: "100%",
+                transformStyle: "preserve-3d",
+                transition: "transform 0.6s",
+                transform: isMapHovered ? "rotateY(180deg)" : "rotateY(0deg)",
+                cursor: "pointer",
+              }}
+            >
+              {/* Front Image */}
+              <div
+                style={{
+                  position: "absolute",
+                  width: "100%",
+                  height: "100%",
+                  backgroundImage: `url(${mapImages[0]})`,
+                  backgroundSize: "cover",
+                  backgroundPosition: "center",
+
+                  backfaceVisibility: "hidden",
+                }}
+              />
+
+              {/* Back Image */}
+              <div
+                style={{
+                  position: "absolute",
+                  width: "100%",
+                  height: "100%",
+
+                  backgroundImage: `url(${mapImages[1]})`,
+                  backgroundSize: "cover",
+                  backgroundPosition: "center",
+
+                  backfaceVisibility: "hidden",
+                  transform: "rotateY(180deg)",
+                }}
+              />
             </div>
           </div>
-          
+
           {/* Static Stats Row with Fade-in */}
           <div
             ref={statsRowRef}
             style={{
-              display: 'flex',
-              flexDirection: 'column',
-              justifyContent: 'center',
-              alignItems: 'center',
-              gap: '2.2rem',
-              margin: '2.5rem 0 3.5rem 0',
+              display: "flex",
+              flexDirection: "column",
+              justifyContent: "center",
+              alignItems: "center",
+              gap: "2.2rem",
+              margin: "2.5rem 0 3.5rem 0",
             }}
           >
             {mapStats.map((stat, idx) => (
               <div
                 key={idx}
-                ref={el => (statRefs.current[idx] = el)}
+                ref={(el) => (statRefs.current[idx] = el)}
                 style={{
-                  textAlign: 'center',
+                  textAlign: "center",
                   opacity: statsVisible[idx] ? 1 : 0,
-                  transform: statsVisible[idx] ? 'translateY(0)' : 'translateY(40px)',
-                  transition: 'opacity 1.6s cubic-bezier(.4,0,.2,1), transform 1.6s cubic-bezier(.4,0,.2,1)',
+                  transform: statsVisible[idx]
+                    ? "translateY(0)"
+                    : "translateY(40px)",
+                  transition:
+                    "opacity 1.6s cubic-bezier(.4,0,.2,1), transform 1.6s cubic-bezier(.4,0,.2,1)",
                 }}
               >
                 <div
                   style={{
-                    fontSize: '3.5rem',
+                    fontSize: "3.5rem",
                     fontWeight: 800,
-                    color: '#374D82',
-                    fontFamily: 'Onest, sans-serif',
-                    marginBottom: '0.7rem',
+                    color: "#374D82",
+                    fontFamily: "Onest, sans-serif",
+                    marginBottom: "0.7rem",
                   }}
                 >
                   {stat.number}
                 </div>
                 <div
                   style={{
-                    fontSize: '1.7rem',
+                    fontSize: "1.7rem",
                     fontWeight: 500,
-                    color: '#F29807',
-                    fontFamily: 'Onest, sans-serif',
+                    color: "#F29807",
+                    fontFamily: "Onest, sans-serif",
                   }}
                 >
                   {stat.text}

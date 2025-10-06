@@ -521,18 +521,6 @@ export function GastrointestinalTherapeutic() {
             3. Online training modules do exist for developing some of these skills. <br></br><br></br>
             An alternative option may be to go through an ‘honest broker’ (a clinician or patient representative) who could provide knowledge on behalf of patients or help facilitate conversations.   <br></br><br></br>
           </p>
-          {/* Heading9 Section */}
-          <div id="heading9-section" style={styles.headingContainer}>
-            <h2 style={styles.heading}>Patient Engagement</h2>
-          </div>
-          <div style={styles.separator}></div>
-
-          <p style={styles.paragraph}>
-            In developing a new platform for gastrointestinal therapeutics, we have made it a priority to consistently engage with the individuals for whom we have created this tool. This approach has enabled us to prioritize patient needs throughout the design process, with the ultimate goal of creating a treatment that directly addresses patient-identified needs.<br></br><br></br>
-            At the same time, placing patient perspectives at the core of our work raised critical ethical questions. We recognized that we would be engaging with a population we considered to be vulnerable, yet found few existing resources that offered practical guidance for navigating this responsibility in our specific context.<br></br><br></br>
-            Inspired by our discussion with Dr. Jennifer Bell, we developed the following framework to guide and assess our work, as well as the work of future iGEM teams. <br></br><br></br>
-            Read the full report titled <i> Integrating the Perspectives of Vulnerable Populations in iGEM Research</i>, which breaks down our solution-based model for responsibly navigating such consultations, under the "Safety Outside the Lab" section of our <a href="http://2025.igem.wiki/mcgill/human-practices" className="custom-link">Human Practices Page.</a>  Alternatively, read below to see our documented work using this framework.  <br></br><br></br>
-          </p>
 
           {/* Interactive Circular Diagram */}
           <div
@@ -725,7 +713,9 @@ export function GastrointestinalTherapeutic() {
                       Honest Broker
                     </h2>
                     <p style={{ margin: 0, marginBottom: "1em" }}>
-                      <u><b>Goal:</b></u> To facilitate feedback integration from a vulnerable population by way of a third-party honest broker.
+                      Central hub for gastrointestinal therapeutic research.
+                      This comprehensive approach integrates all aspects of
+                      treatment development and implementation.
                     </p>
                   </div>
                 )}
@@ -743,7 +733,8 @@ export function GastrointestinalTherapeutic() {
                       Identify
                     </h2>
                     <p style={{ margin: 0, marginBottom: "1em" }}>
-                      <b><u>Goal:</u></b> to identify relevant stakeholders belonging to a vulnerable population and any substitute stakeholders
+                      Advanced targeted therapy approaches for precision
+                      treatment of gastrointestinal cancer cells.
                     </p>
                   </div>
                 )}

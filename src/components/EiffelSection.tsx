@@ -80,30 +80,47 @@ export const EiffelSection: React.FC = () => {
           scrollSnapStop: "always",
         }}
       >
+        <div
+          style={{
+            color: "#274F89",
+            textAlign: "center",
+            fontFamily: "Onest",
+            fontSize: "2rem",
+            fontStyle: "normal",
+            fontWeight: 600,
+            lineHeight: "1.2",
+            marginBottom: "1em",
+            maxWidth: 900,
+            padding: "0 1em",
+            ...(showText1 ? fadeInStyle : { opacity: 0 }),
+          }}
+        >
+          In nature, cell-cell adhesion is a prerequisite for many key biological interactions.
+        </div>
         <p
           style={{
             color: "#000",
             fontFamily: "Onest",
-            fontSize: 32,
+            fontSize: 24,
             fontWeight: 500,
             textAlign: "left",
-            marginBottom: "1em",
-            
+            marginBottom: "0.5em",
             maxWidth: 900,
+            padding: "0 1em",
             ...(showText1 ? fadeInStyle : { opacity: 0 }),
           }}
         >
           Cellular networks exhibit <span style={{ fontWeight: 700 }}>stability </span> to retain function...
         </p>
-        <div style={{ margin: "1em 0" }}>
+        <div style={{ margin: "0.5em 0" }}>
           <iframe
             ref={eifellRef}
             src="https://video.igem.org/videos/embed/fz3cDTv5BSUBSDgfuxJgTN?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0"
             allow="fullscreen"
             sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
             style={{
-              width: 390,
-              height: 415,
+              width: 300,
+              height: 320,
               objectFit: "contain",
               border: "0px",
             }}
@@ -113,11 +130,12 @@ export const EiffelSection: React.FC = () => {
           style={{
             color: "#000",
             fontFamily: "Onest",
-            fontSize: 32,
+            fontSize: 24,
             fontWeight: 500,
             textAlign: "right",
-            marginTop: "1em",
+            marginTop: "0.5em",
             maxWidth: 900,
+            padding: "0 1em",
             ...(showText1 ? fadeInStyle : { opacity: 0 }),
           }}
         >
@@ -146,7 +164,7 @@ export const EiffelSection: React.FC = () => {
           style={{
             color: "#000",
             fontFamily: "Onest",
-            fontSize: 36,
+            fontSize: 24,
             fontWeight: 500,
             textAlign: "center",
             

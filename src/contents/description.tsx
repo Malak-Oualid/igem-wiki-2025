@@ -143,12 +143,14 @@ export function Description() {
               <p style={{
                 fontSize: "2.5rem"
               }}>
+                <br></br>
                 Specifically, Cohera aims to:
                 <ul>  
-                <li> <span style={styles.highlightOrange}>Create </span> inter-cell bonds that are mechanically resilient; </li> 
-                <li> <span style={styles.highlightOrange}>Control </span>  the formation and dissociation of bonds between organisms; </li> 
-                <li> <span style={styles.highlightOrange}>Expand </span>  the range of inter-organismal interactions.</li> 
+                <li> <span style={styles.highlightOrange}><b>Create</b> </span> inter-cell bonds that are mechanically resilient; </li> 
+                <li> <span style={styles.highlightOrange}><b>Control</b> </span>  the formation and dissociation of bonds between organisms; </li> 
+                <li> <span style={styles.highlightOrange}><b>Expand</b> </span>  the range of inter-organismal interactions.</li> 
                 </ul>
+                <br></br>
               </p> 
               To achieve our goals, we engineered <b>a set of complementary fusion proteins</b> for expression in each of our proof-of-concept organisms.
 
@@ -242,7 +244,7 @@ export function Description() {
             endeavor. <br></br><br></br>
             With <span style={styles.highlightOrange}><b>Cohera</b></span>, we have turned one of the basic tricks used
             by nature—cell-cell adhesion—into a tunable parameter to be
-            engineered with precision and ease. Our work opens doors for new,
+            engineered with precision and ease, both in vitro and in silico. Our work opens doors for new,
             creative solutions to emerge, addressing problems across all iGEM
             Villages. <br></br><br></br>
             We see endless potential in <span style={styles.highlightOrange}><b>Cohera</b></span>. To showcase its
@@ -302,7 +304,7 @@ export function Description() {
         <img src="https://static.igem.wiki/teams/5556/description/rubber-pathway-1.webp" alt="Natural Rubber Biosynthesis Pathway" style={{ objectFit: "contain"}}></img>
         </div>
         <p style ={{
-          fontSize: "2.2rem",
+          fontSize: "1.6rem",
         }}>
           <b>Figure 4: A Projection of The Pathway for Natural Rubber Production in Co-Culture </b>
           <br></br><i> Enzymes of interest identified in recent natural rubber biosynthesis review papers.</i>
@@ -310,9 +312,8 @@ export function Description() {
       
             <div style={styles.separator}></div>
               <p style={styles.paragraph}>
-                Finally, in <span style={styles.highlight}><b>the environment</b></span>, Cohera has the potential to amplify symbiotic relationships used in wastewater treatment to never-before-seen efficiencies. Micro-algal Bacterial Granular Sludge (MBGS) is a technology that uses multicellular structures composed of microalgae and bacteria to purify water. In these structures, a layer of microalgae surrounds a core of bacteria, forming spherical biofilms. The different species trade oxygen and carbon dioxide while metabolizing organic pollutants in wastewater, thereby acting as a self-sustaining treatment system [X+8]. The catch: existing technology is limited by lengthy assembly times, ranging from weeks to several months, as well as a high risk of structural disruption from environmental stressors [X+9].<br></br><br></br>
+                Finally, in <span style={styles.highlight}><b>the environment</b></span>, Cohera has the potential to amplify symbiotic relationships used in wastewater treatment to never-before-seen efficiencies. Micro-algal Bacterial Granular Sludge (MBGS) is a technology that uses multicellular structures composed of microalgae and bacteria to purify water. In these structures, a layer of microalgae surrounds a core of bacteria, forming spherical biofilms. The different species trade oxygen and carbon dioxide while metabolizing organic pollutants in wastewater, thereby acting as a self-sustaining treatment system <a href="https://doi.org/10.3390/ijerph192113950"className="custom-link">[10]</a>. The catch: existing technology is limited by lengthy assembly times, ranging from weeks to several months, as well as a high risk of structural disruption from environmental stressors <a href="https://doi.org/10.1016/j.biortech.2022.127089"className="custom-link">[11]</a>.<br></br><br></br>
                 With <span style={styles.highlightOrange}><b>Cohera</b></span>, these symbiotic granules can be assembled in a fraction of the time and sustain significant environmental stress without dissociation. Granule size can also be modulated via selective bond cleavage, thus enabling the consistent maintenance of optimal geometry for efficient purification. By optimizing MBGS wastewater treatment, Cohera paves the way for greater bio-based environmental remediation.<br></br><br></br>
-                To learn more about the challenges we have selected as case studies and how exactly Cohera can solve them, please consult our <a href="http://2025.igem.wiki/mcgill/applications"className="custom-link">Applications</a> page.<br></br><br></br>
               </p>
               <div style={{
         width: "55vw",
@@ -331,6 +332,9 @@ export function Description() {
         }}>
           <b>Figure 5: An Illustrated Diagram of the Assembly of Microalgal-Bacterial Granular Sludge </b>
           <br></br><i> Microbial zones approximated for understanding.</i>
+        </p>
+        <p style={styles.paragraph}>
+          To learn more about the challenges we have selected as case studies and how exactly Cohera can solve them, please consult our <a href="http://2025.igem.wiki/mcgill/applications"className="custom-link">Applications</a> page.<br></br><br></br>
         </p>
           {/* Heading Section */}
           <div id="heading4-section" style={styles.headingContainer}>

@@ -34,11 +34,11 @@ export const AdhesionGrid: React.FC = () => {
         style={{
           display: "grid",
           gridTemplateColumns: "1fr 1fr",
-          gridTemplateRows: "1fr 1fr 1fr",
+          gridTemplateRows: "1fr 1fr",
           rowGap: "3em",
           columnGap: "4em",
           width: "min(1000px, 90vw)",
-          height: "min(700px, 85vh)",
+          height: "min(600px, 80vh)",
           background: "#fefdf5",
         }}
       >
@@ -52,7 +52,7 @@ export const AdhesionGrid: React.FC = () => {
             title="McGill: home_flexibility_animation (2025)" 
             width="280" 
             height="157" 
-            src="https://video.igem.org/videos/embed/gugKv4EvjJQkjyE7arpzcu?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0" 
+            src="https://video.igem.org/videos/embed/oLEPVWLZQf286q2jRktW1z?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0" 
             style={{border: "0px"}} 
             allow="fullscreen" 
             sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
@@ -74,22 +74,7 @@ export const AdhesionGrid: React.FC = () => {
         <div className={`adhesion-fade-row adhesion-fade-row-2${visible ? " adhesion-fade-in" : ""}`} style={{ textAlign: "center", fontFamily: "Onest, Arial, sans-serif", fontWeight: 700, fontSize: 24, alignSelf: "center", lineHeight: 1.25 }}>
           Fine-tuned control<br />and flexibility
         </div>
-        {/* Lower Left Text */}
-        <div className={`adhesion-fade-row adhesion-fade-row-3${visible ? " adhesion-fade-in" : ""}`} style={{ textAlign: "center", fontFamily: "Onest, Arial, sans-serif", fontWeight: 700, fontSize: 24, alignSelf: "center", lineHeight: 1.25 }}>
-          Diversity of<br />organisms
-        </div>
-        {/* Lower Right Icon */}
-        <div className={`adhesion-fade-row adhesion-fade-row-3${visible ? " adhesion-fade-in" : ""}`} style={{ display: "flex", alignItems: "center", justifyContent: "center" }}>
-          <iframe 
-            title="McGill: home_diversity (2025)" 
-            width="280" 
-            height="157" 
-            src="https://video.igem.org/videos/embed/452c7tA2KB9NameFq1SU53?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0" 
-            style={{border: "0px"}} 
-            allow="fullscreen" 
-            sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
-          />
-        </div>
+       
       </div>
     </div>
   );
