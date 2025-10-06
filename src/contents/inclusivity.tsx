@@ -31,12 +31,15 @@ export function Inclusivity() {
     };
   };
 
+
   const cards = [
     {
       img: "https://static.igem.wiki/teams/5556/inclusivity/queercase/queercase-2.webp",
       label: "2SLGBTQIA+",
-      color: "#FFD180"
+      color: "#FFD180",
+      
     },
+    
     {
       img: "https://static.igem.wiki/teams/5556/inclusivity/artscience/artgallery1-3.webp",
       label: "ART & SCIENCE",
@@ -48,6 +51,7 @@ export function Inclusivity() {
       color: "#B3D1FF"
     }
   ];
+  <div></div>
     
   return (
     
@@ -89,6 +93,7 @@ export function Inclusivity() {
                 }}
               />
               <div
+              
                 style={{
                   position: "absolute",
                   left: 0,
@@ -98,9 +103,12 @@ export function Inclusivity() {
                   background: card.color,
                   opacity: 0.5,
                 }}
+                
               />
             </div>
+            
             <div
+              
               style={{
                 background: card.color,
                 padding: "18px 0 14px 0",
@@ -116,10 +124,12 @@ export function Inclusivity() {
               }}
             >
               {card.label}
+              
             </div>
           </div>
         ))}
       </div>
+
         <DescriptionBox> 
           At McGill iGEM, we believe that true scientific progress is only possible when it reflects the voices and experiences of all people. Diversity brings people into the room, but inclusion ensures that everyone can contribute meaningfully, access opportunities equitably, and actively shape the future of science and technology.
           <br/>

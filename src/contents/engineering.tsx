@@ -7,11 +7,22 @@ export function Engineering() {
     {
       id: 1,
       title: "Cloning",
-      description:
-        "The full implementation of Cohera required a plethora of proteins to be expressed in our microbial chassis at different times. Each of these proteins required its own vector, which meant we had a significant amount of cloning work to do over the summer. This work culminated in the successful construction of 9 plasmids, with many lessons learnt along the way that would allow us to now reclone the same number of constructs in a fraction of the time. This series of DBTL cycles highlights the main cloning challenges we faced and the solutions that we designed to overcome them.",
+      description: (
+        <>
+          The full implementation of Cohera required a plethora of proteins to
+          be expressed in our microbial chassis at different times. Each of
+          these proteins required its own vector, which meant we had a
+          significant amount of cloning work to do over the summer. This work
+          culminated in the successful construction of 9 plasmids, with many
+          lessons learnt along the way that would allow us to now reclone the
+          same number of constructs in a fraction of the time. This series of
+          DBTL cycles highlights the main cloning challenges we faced and the
+          solutions that we designed to overcome them.
+        </>
+      ),
       cycles: [
         {
-          name: "Iteration 1: DNA Yield Troubleshooting",
+          name: <> Iteration 1: DNA Yield Troubleshooting</>,
           key: "cloning-iter-1",
           dbtl: {
             Design:
@@ -33,10 +44,27 @@ Finally, a key learning for minipreps was that the size of the culture grown ove
           ),
           key: "cloning-iter-2",
           dbtl: {
-            Design:
-              "A key step of any cloning workflow is transformation of the cloning products into <i>E. coli</i>. Due to the large number of constructs we were planning on assembling, we could not afford to purchase competent cells from a vendor such as NEB for all of our reactions, and therefore looked into ways to make our own competent cells from scratch. Of all the methods that were available to us, two stood out: CaCl2-based competization, and a method used by a graduate student in one of our PI’s labs which made use of the CCMB80 buffer.",
-            Build:
-              "We made batches of competent <i>E. coli</i> DH5a using both methods at different points throughout the early summer and flash-froze them in a dry ice-ethanol bath for long term storage.",
+            Design: (
+              <>
+                A key step of any cloning workflow is transformation of the
+                cloning products into <i>E. coli</i>. Due to the large number of
+                constructs we were planning on assembling, we could not afford
+                to purchase competent cells from a vendor such as NEB for all of
+                our reactions, and therefore looked into ways to make our own
+                competent cells from scratch. Of all the methods that were
+                available to us, two stood out: CaCl2-based competization, and a
+                method used by a graduate student in one of our PI’s labs which
+                made use of the CCMB80 buffer.
+              </>
+            ),
+            Build: (
+              <>
+                We made batches of competent <i>E. coli</i> DH5a using both
+                methods at different points throughout the early summer and
+                flash-froze them in a dry ice-ethanol bath for long term
+                storage.
+              </>
+            ),
             Test: `The competency of different competent cell batches was tested by transforming them with a set amount of a standard purified plasmid backbone, plating the cells, and comparing colony counts. Some representative results are presented below.
 [ test transfo of CaCl2 cells (mid), test transfo of ccmb80 cells (good) ] // cant find plates, if we find add, if not just delete.
 `,
@@ -64,7 +92,7 @@ Finally, a key learning for minipreps was that the size of the culture grown ove
                 <figure className="dbtl-media">
                   {/* NOTE: Replace the src below with your actual asset path (e.g., put a file in /public and reference it as /images/..., or import a file and use that variable) */}
                   <img
-                    src="/images/engineering/cloning/iteration-3-placeholder.png"
+                    src="https://static.igem.wiki/teams/5556/engineering/sc-649-colpcr.webp"
                     alt="Positive colony screening (placeholder) — replace later"
                     style={{
                       width: "100%",
@@ -83,10 +111,12 @@ Finally, a key learning for minipreps was that the size of the culture grown ove
                       marginTop: 8,
                     }}
                   >
-                    Figure ZZ: Colony PCR of <i>E. coli</i> BL21 transformed
-                    with a pESC-W-SpyCatcher-649 ligation. Run using
-                    insert-specific primers (left) and backbone-specific primers
-                    (right).
+                    <b>
+                      Figure 1: Colony PCR of <i>E. coli</i> BL21 transformed
+                      with a pESC-W-SpyCatcher-649 ligation.
+                    </b>{" "}
+                    Run using (a) insert-specific primers and (b)
+                    backbone-specific primers.
                   </figcaption>
                 </figure>
               </>
@@ -138,7 +168,7 @@ Following this methodology, we eventually got successful results for all of our 
                 <figure className="dbtl-media">
                   {/* NOTE: Replace the src below with your actual asset path (e.g., put a file in /public and reference it as /images/..., or import a file and use that variable) */}
                   <img
-                    src="/images/engineering/cloning/iteration-3-placeholder.png"
+                    src="https://static.igem.wiki/teams/5556/engineering/poor-quality-sds-page.webp"
                     alt="Positive colony screening (placeholder) — replace later"
                     style={{
                       width: "100%",
@@ -157,17 +187,19 @@ Following this methodology, we eventually got successful results for all of our 
                       marginTop: 8,
                     }}
                   >
-                    Figure X. Inconclusive protein expression Coomassie assay
-                    for SpyTag-GFP. Cell lysates of SpyTag-GFP in BL21 grown at
-                    37°C, induced with 0mM or induced with 0.5mM IPTF, and
-                    pelleted at 0 hours, 1 hour, 2 hours, or one day after
-                    induction were loaded onto the SDS-PAGE. Bands possibly
-                    corresponding to SpyTag-GFP are visible in the samples
-                    induced with 0.5mM IPTG and pelleted after 1 hour, 2 hours,
-                    and one day after induction, but are too faint to determine
-                    with confidence.
+                    <b>
+                      Figure 2. Inconclusive protein expression Coomassie assay
+                      for SpyTag-GFP.
+                    </b>
                   </figcaption>
                 </figure>
+                Cell lysates of SpyTag-GFP in BL21 grown at 37 °C, induced with
+                0 mM or induced with 0.5 mM IPTF, and pelleted at 0 hours, 1
+                hour, 2 hours, or one day after induction were loaded onto the
+                SDS-PAGE. Bands possibly corresponding to SpyTag-GFP are visible
+                in the samples induced with 0.5 mM IPTG and pelleted after 1
+                hour, 2 hours, and one day after induction, but are too faint to
+                determine with confidence.
               </>
             ),
             Learn:
@@ -207,7 +239,7 @@ Following this methodology, we eventually got successful results for all of our 
                 <figure className="dbtl-media">
                   {/* NOTE: Replace the src below with your actual asset path (e.g., put a file in /public and reference it as /images/..., or import a file and use that variable) */}
                   <img
-                    src="/images/engineering/cloning/iteration-3-placeholder.png"
+                    src="https://static.igem.wiki/teams/5556/results/st-gfp-protein-expr-test.webp"
                     alt="(placeholder) — replace later"
                     style={{
                       width: "100%",
@@ -226,17 +258,20 @@ Following this methodology, we eventually got successful results for all of our 
                       marginTop: 8,
                     }}
                   >
-                    Figure X. Protein expression Coomassie assay of SpyTag-GFP.
-                    SpyTag-GFP in BL21 grown at 37°C induced with 0mM, 0.1mM, or
-                    0.5mM IPTG, collected and lysed at 0 hours or one day after
-                    induction, and separated into whole cell and soluble
-                    fractions were loaded onto this SDS-PAGE gel. At the
-                    expected size of SpyTag-GFP, a concentrated band of protein
-                    was present in our induced overnight samples that was not
-                    present in the control 0 hour or 0mM iPTG samples,
-                    indicating successful protein expression.
+                    <b>
+                      Figure 2. Protein expression Coomassie assay of
+                      SpyTag-GFP.
+                    </b>
                   </figcaption>
                 </figure>
+                SpyTag-GFP in BL21 grown at 37 °C induced with 0 mM, 0.1 mM, or
+                0.5 mM IPTG, collected and lysed at 0 hours or one day after
+                induction, and separated into whole cell and soluble fractions
+                were loaded onto this SDS-PAGE gel. At the expected size of
+                SpyTag-GFP, a concentrated band of protein was present in our
+                induced overnight samples that was not present in the control 0
+                hour or 0 mM iPTG samples, indicating successful protein
+                expression.
               </>
             ),
             Learn:
@@ -824,7 +859,7 @@ Following this methodology, we eventually got successful results for all of our 
                 <figure className="dbtl-media">
                   {/* NOTE: The src below is updated to your provided image link */}
                   <img
-                    src="https://static.igem.wiki/teams/5556/engineering/tev-ehaa-induction-time-assay.webp"
+                    src="https://static.igem.wiki/teams/5556/results/reformation-microscopy.webp"
                     alt="TEV–EhaA induction time course assay"
                     style={{
                       width: "60%",
@@ -871,17 +906,704 @@ Following this methodology, we eventually got successful results for all of our 
     // 4th category
     {
       id: 4,
-      title: "Interspecies Adhesion",
+      title: "Inter-Species Adhesion",
       description: "Protein Purification description goes here.",
       cycles: [
         {
-          name: "Cycle 1",
+          name: (
+            <>
+              Iteration 1: Initial <i>E. coli</i>-<i>S. cerevisiae</i> Mixing
+            </>
+          ),
           key: "clicking-cycle-1",
           dbtl: {
-            Design: "Design phase content for Protein Purification Cycle 1.",
-            Build: "Build phase content for Protein Purification Cycle 1.",
-            Test: "Test phase content for Protein Purification Cycle 1.",
-            Learn: "Learn phase content for Protein Purification Cycle 1.",
+            Design: (
+              <>
+                After cloning of the constructs necessary for adhesion in{" "}
+                <i>S. cerevisiae</i>, an experiment very similar to the one in
+                which <i>E. coli</i>-only assemblies were formed was designed to
+                assay for the formation of inter-species aggregates. We decided
+                to replicate the exact same experimental conditions as for the{" "}
+                <i>E. coli</i> assays for this initial trial, only replacing the
+                SpyCatcher-containing <i>E. coli</i> strain with a strain of{" "}
+                <i>S. cerevisiae</i> displaying the same protein.
+              </>
+            ),
+            Build: (
+              <>
+                <i>E. coli</i> cultures were induced with 0.1 mM IPTG and grown
+                independently for 1 h after induction. Protein expression was
+                induced in <i>S. cerevisiae</i> cultures containing the
+                pESC-W-SpyCatcher-649 plasmid by transferring the cells from
+                glucose media into galactose media and growing overnight. The
+                two microbes were then mixed in equal volumes and incubated
+                before imaging.
+              </>
+            ),
+            Test: (
+              <>
+                Confocal imaging revealed that the concentrations of our
+                microbes in solution was much too high to allow proper
+                conclusions to be reached. There were too many <i>E. coli</i>{" "}
+                cells to tell whether any of them were adhered to any of our
+                yeast, and there were so many yeast cells in the field of view
+                that they seemed to be forming aggregates with themselves
+                (Figure 13).
+                <figure className="dbtl-media">
+                  {/* NOTE: The src below is updated to your provided image link */}
+                  <img
+                    src="https://static.igem.wiki/teams/5556/results/st-ehaa-sc-649-microsccopy.webp"
+                    alt="SpyTag-EhaA / SpyCatcher-EhaA microscopy — SC649"
+                    style={{
+                      width: "60%",
+                      height: "auto",
+                      borderRadius: 8,
+                      border: "1px dashed #ccd3e0",
+                      background: "#f7f9ff",
+                      padding: 8,
+                    }}
+                  />
+                  <figcaption
+                    style={{
+                      textAlign: "center",
+                      color: "#5a6b8a",
+                      fontSize: 14,
+                      marginTop: 8,
+                    }}
+                  >
+                    <b>
+                      Figure 13: Fluorescence and bright-field microscopy image
+                      for <i>S. cerevisiae</i>-<i>E. coli</i> clicking assay;
+                      100× magnification.
+                    </b>
+                  </figcaption>
+                </figure>
+                <i>S. cerevisiae</i> was induced in SC/galactose media for 1 day
+                and mixed with <i>E. coli</i> induced with 0.1 mM IPTG. No
+                adhesion between members of different microbial species was
+                observed, and <i>S. cerevisiae</i> cells exhibited
+                self-aggregation.
+              </>
+            ),
+            Learn: (
+              <>
+                As was the case when we first tested <i>E. coli</i>-only
+                aggregates, this initial experiment flagged several issues that
+                needed to be addressed before being able to properly experiment
+                with mixed species aggregates. Our microbes definitely needed to
+                be diluted before mixing. In addition, although it was hard to
+                tell because of the density of cells in the field of view, our
+                results raised concerns about our yeast aggregating to itself.
+              </>
+            ),
+          },
+        },
+        {
+          name: (
+            <>
+              Iteration 2: Assaying for <i>S. cerevisiae</i> Aggregation
+            </>
+          ),
+          key: "clicking-cycle-2",
+          dbtl: {
+            Design:
+              "To determine whether the aggregation between yeast observed in our first iteration was caused by the expression of our protein, we decided to grow and image different strains of yeast under similar conditions, and see if our modified strain showed any notable differences in terms of aggregation.",
+            Build: (
+              <>
+                An unmodified CEN.PK2 strain of <i>S. cerevisiae</i> was grown
+                in YPD media, while our modified strain containing both the
+                pESC-W-SpyCatcher-649 plasmid and the pESC-L-GFP plasmid was
+                grown in both YPD and selective media.{" "}
+              </>
+            ),
+            Test: (
+              <>
+                Undiluted samples of all yeast cultures and diluted samples of
+                our modified yeast strain were imaged (Figure 14).
+                <figure className="dbtl-media">
+                  {/* NOTE: The src below is updated to your provided image link */}
+                  <img
+                    src="https://static.igem.wiki/teams/5556/engineering/diluted-undiluted-yeast.webp"
+                    alt="Diluted vs Undiluted Yeast Microscopy"
+                    style={{
+                      width: "60%",
+                      height: "auto",
+                      borderRadius: 8,
+                      border: "1px dashed #ccd3e0",
+                      background: "#f7f9ff",
+                      padding: 8,
+                    }}
+                  />
+                  <figcaption
+                    style={{
+                      textAlign: "center",
+                      color: "#5a6b8a",
+                      fontSize: 14,
+                      marginTop: 8,
+                    }}
+                  >
+                    Figure 14: Dilutions of modified and unmodified{" "}
+                    <i>S. cerevisiae</i>.
+                  </figcaption>
+                </figure>
+                (a) Modified, undiluted. (b) Modified, diluted. (c) Unmodified,
+                undiluted. (d) Unmodified, diluted.
+              </>
+            ),
+            Learn:
+              "Comparing images of different yeast strains revealed that the aggregation did not seem to be a phenomenon occurring only in our modified yeast. In addition, the aggregates were smaller in both size and number in the dilutions we imaged. This led us to conclude that aggregation was simply induced by the great cell density of our yeast rather than any interactions caused by our proteins. ",
+          },
+        },
+        {
+          name: (
+            <>
+              Iteration 3: Initial <i>S. cerevisiae</i>-<i>E. coli</i> Mixing,
+              Take 2
+            </>
+          ),
+          key: "clicking-cycle-3",
+          dbtl: {
+            Design: (
+              <>
+                The experiment described in Iteration 1 was re-run, this time
+                with dilutions of both our <i>E. coli</i> and our{" "}
+                <i>S. cerevisiae</i>. Our objective was to see if we could
+                observe the formation of assemblies using a more dilute sample.
+                In addition, different induction conditions for our yeast were
+                attempted, changing both induction media and induction duration.
+              </>
+            ),
+            Build: (
+              <>
+                <i>E. coli</i> cultures were induced as described in previous
+                iterations. <i>S. cerevisiae</i> cultures were induced using
+                either galactose or galactose-raffinose media, and induction was
+                allowed to proceed for up to 96 h.{" "}
+              </>
+            ),
+            Test: (
+              <>
+                Samples were imaged via confocal microscopy (Figure 15).
+                <figure className="dbtl-media">
+                  {/* NOTE: The src below is updated to your provided image link */}
+                  <img
+                    src="https://static.igem.wiki/teams/5556/engineering/bacteria-yeast-ratios.webp"
+                    alt="Bacteria to Yeast Ratio Microscopy"
+                    style={{
+                      width: "60%",
+                      height: "auto",
+                      borderRadius: 8,
+                      border: "1px dashed #ccd3e0",
+                      background: "#f7f9ff",
+                      padding: 8,
+                    }}
+                  />
+                  <figcaption
+                    style={{
+                      textAlign: "center",
+                      color: "#5a6b8a",
+                      fontSize: 14,
+                      marginTop: 8,
+                    }}
+                  >
+                    <b>Figure 15. Fluorescence microscopy images</b> of (a) 1:1
+                    induced <i>S. cerevisiae</i> to induced <i>E. coli</i>, (b)
+                    1:1 induced <i>S. cerevisiae</i> to uninduced <i>E. coli</i>
+                    , (c) 5:1 induced <i>S. cerevisiae</i> to induced{" "}
+                    <i>E. coli</i>, (d) 5:1 induced <i>S. cerevisiae</i> to
+                    uninduced <i>E. coli</i>. All conditions lacked evidence of
+                    intercellular adhesion between <i>E. coli</i> and{" "}
+                    <i>S. cerevisiae</i>.
+                  </figcaption>
+                </figure>
+              </>
+            ),
+            Learn: (
+              <>
+                Dilutions significantly aided in the analysis of the images we
+                collected. Unfortunately, we were unable to unambiguously
+                confirm adhesion between our microbes in any of our experiments.
+                We determined that we needed a way to confirm proper expression
+                and functionality of the SpyCatcher displayed on our yeast, as
+                we knew the SpyTag displayed on <i>E. coli</i> worked from
+                previous bacteria-only aggregation experiments.
+              </>
+            ),
+          },
+        },
+        {
+          name: (
+            <>
+              Iteration 4: Confirming Protein Expression in <i>S. cerevisiae</i>
+            </>
+          ),
+          key: "clicking-cycle-4",
+          dbtl: {
+            Design:
+              "Before proceeding any further, we decided to check for proper protein expression in our yeast via Western blot using the FLAG tag we included in the design of our fusion protein. Since our protein is covalently anchored to the cell wall, we decided to analyze all fractions resulting from yeast cell lysis, reasoning that our protein might only be found in the insoluble fraction.",
+
+            Build: (
+              <>
+                <i>S. cerevisiae</i> cultures were grown and protein expression
+                was induced using galactose-raffinose media. Cells were grown
+                for 3 days before being mechanically lysed with glass beads. The
+                lysate was fractionated by centrifugation, and the insoluble
+                fraction was resuspended in 8M urea.
+              </>
+            ),
+            Test: (
+              <>
+                The different lysate fractions were run in an SDS-PAGE gel
+                before being transferred onto a nitrocellulose membrane for
+                Western blot analysis (Figure 16).
+                <figure className="dbtl-media">
+                  {/* NOTE: The src below has been updated to your provided image link */}
+                  <img
+                    src="https://static.igem.wiki/teams/5556/results/sc-649-western-blot.webp"
+                    alt="Western blot for SC-649 samples"
+                    style={{
+                      width: "60%",
+                      height: "auto",
+                      borderRadius: 8,
+                      border: "1px dashed #ccd3e0",
+                      background: "#f7f9ff",
+                      padding: 8,
+                    }}
+                  />
+                  <figcaption
+                    style={{
+                      textAlign: "center",
+                      color: "#5a6b8a",
+                      fontSize: 14,
+                      marginTop: 8,
+                    }}
+                  >
+                    <b>
+                      Figure 16: Western blot nitrocellulose membrane loaded
+                      with samples of lysed SpyCatcher-649 in CEN.PK2 and lysed
+                      pESC-W in CEN.PK2 and anti-FLAG antibodies.{" "}
+                    </b>
+                  </figcaption>
+                </figure>
+                Anti-FLAG antibodies on the membrane should adhere to the FLAG
+                tag present on SpyCatcher-649, however, all samples presented
+                bands around 100 kDa regardless of whether pESC-W-SpyCatcher-649
+                was transformed into the cell samples.
+              </>
+            ),
+            Learn: (
+              <>
+                The Western blot revealed that our protein was in fact being
+                expressed in our yeast, removing lack of expression as a
+                possible variable influencing the success of our assays.
+                Unexpectedly, our protein was quite visible in the soluble
+                fraction of our cell lysate. This suggested possible issues with
+                membrane localization, as if our protein was properly anchored
+                to the cell wall it should be found predominantly in the
+                insoluble fraction. However, it is to be expected that some of
+                our protein is found in the cell, so this experiment did not
+                provide definitive proof that localization was the issue. We
+                needed further assays to determine whether or not this was the
+                problem preventing adhesion between our microbes. Even more
+                strangely, there was a band present at the height of our desired
+                protein in our negative control, which consisted of{" "}
+                <i>S. cerevisiae</i> transformed with the empty pESC-W backbone.
+                We hypothesized that the negative control might have been
+                contaminated at some point with our transformed sample, and
+                decided to proceed for now with investigating the issue of
+                surface display.
+              </>
+            ),
+          },
+        },
+        {
+          name: (
+            <>
+              Iteration 5: SpyTag-GFP on <i>E. coli</i>
+            </>
+          ),
+          key: "clicking-cycle-5",
+          dbtl: {
+            Design: (
+              <>
+                A SpyTag-GFP fusion protein was previously developed and used in
+                the laboratory of Dr. Mark Howarth to quantify the binding
+                kinetics of the original SpyTag and SpyCatcher proteins with
+                each other. We decided to make use of this protein to test the
+                activity of our membrane-displayed SpyCatcher proteins. We first
+                tested the validity of this method on SpyCatcher displayed on{" "}
+                <i>E. coli</i> as a positive control, since we were confident
+                that this protein was properly displayed from our work forming{" "}
+                <i>E. coli</i>-only assemblies.
+              </>
+            ),
+            Build: (
+              <>
+                A vector containing SpyTag-GFP was cloned into <i>E. coli</i>{" "}
+                BL21, and the protein was recombinantly expressed and purified.{" "}
+                <i>E. coli</i> expressing SpyCatcher-EhaA was then grown and
+                induced with IPTG. After induction, the cells were incubated
+                with purified SpyTag-GFP for up to 2 h before being harvested
+                and washed to remove unbound protein.{" "}
+              </>
+            ),
+            Test: (
+              <>
+                The microbes were imaged using fluorescent confocal microscopy
+                to try and detect a fluorescent signal from SpyTag-GFP adhered
+                to the cells (Figure 17).
+                <figure className="dbtl-media">
+                  {/* NOTE: The src below is replaced by your image link */}
+                  <img
+                    src="https://static.igem.wiki/teams/5556/results/sc-ehaa-st-gfp.webp"
+                    alt="SC EhaA, SpyTag-GFP microscopy"
+                    style={{
+                      width: "60%",
+                      height: "auto",
+                      borderRadius: 8,
+                      border: "1px dashed #ccd3e0",
+                      background: "#f7f9ff",
+                      padding: 8,
+                    }}
+                  />
+                  <figcaption
+                    style={{
+                      textAlign: "center",
+                      color: "#5a6b8a",
+                      fontSize: 14,
+                      marginTop: 8,
+                    }}
+                  >
+                    <b>
+                      Figure 17. Composite green fluorescence and bright-field
+                      microscopy images; 100× magnification.
+                    </b>{" "}
+                    (a) SpyCatcher-EhaA in BL21 induced with IPTG which has
+                    formed bonds with SpyTag-GFP. SpyTag-GFP, the location of
+                    which is identified by green fluorescence, was only present
+                    where E. coli is located. (b) SpyCatcher-EhaA in BL21
+                    induced with IPTG without SpyTag-GFP added. (c)
+                    SpyCatcher-EhaA in BL21 not induced with IPTG with
+                    SpyTag-GFP added.
+                  </figcaption>
+                </figure>
+              </>
+            ),
+            Learn: (
+              <>
+                A relatively faint but clear signal was detected in samples
+                incubated with SpyTag-GFP, and the signal was not present in the
+                negative controls. This confirmed that our assay worked and
+                could be used to assay for functional surface-displayed
+                SpyCatcher.
+              </>
+            ),
+          },
+        },
+        {
+          name: (
+            <>
+              Iteration 6: SpyTag-GFP on <i>S. cerevisiae</i>
+            </>
+          ),
+          key: "clicking-cycle-6",
+          dbtl: {
+            Design: (
+              <>
+                Following successful validation of the SpyTag-GFP assay on{" "}
+                <i>E. coli</i>, we proceeded to apply the same experimental
+                procedure to our modified <i>S. cerevisiae</i> cells to test for
+                the presence of SpyCatcher on the cell surface.{" "}
+              </>
+            ),
+            Build: (
+              <>
+                Our modified <i>S. cerevisiae</i> was grown and protein
+                expression was induced using galactose-raffinose media over a
+                period of 48-72 h. A similar cell:SpyTag-GFP protein ratio as
+                used in the <i>E. coli</i> experiment was used with the{" "}
+                <i>S. cerevisiae</i> cells. After up to 2 h of incubation with
+                the purified protein, the yeast cells were harvested and washed
+                before imaging.
+              </>
+            ),
+            Test: (
+              <>
+                The microbes were imaged using fluorescent confocal microscopy
+                to try and detect a fluorescent signal from SpyTag-GFP adhered
+                to the cells (Figure 18).
+                <figure className="dbtl-media">
+                  {/* NOTE: The src below is updated to your provided image link */}
+                  <img
+                    src="https://static.igem.wiki/teams/5556/results/sc-649-st-gfp.webp"
+                    alt="SC-649 + SpyTag-GFP microscopy"
+                    style={{
+                      height: "auto",
+                      borderRadius: 8,
+                      border: "1px dashed #ccd3e0",
+                      background: "#f7f9ff",
+                      padding: 8,
+                    }}
+                  />
+                  <figcaption
+                    style={{
+                      textAlign: "center",
+                      color: "#5a6b8a",
+                      fontSize: 14,
+                      marginTop: 8,
+                    }}
+                  >
+                    <b>
+                      Figure 18: Fluorescence and bright-field microscopy image
+                      for SpyCatcher-649 in CEN.PK2 and ST-GFP clicking assay;
+                      100× magnification.
+                    </b>{" "}
+                    (a) SpyCatcher-649 in CEN.PK2 induced in SC/galactose media
+                    and (b) SpyCatcher-649 in CEN.PK2 without galactose
+                    induction were incubated for 2 days.
+                  </figcaption>
+                </figure>
+              </>
+            ),
+            Learn: (
+              <>
+                The lack of signal from our yeast cells under confocal
+                microscopy further cemented our suspicion that something was
+                going wrong with the surface localization of our protein.
+                However, given that the signal in the positive control we
+                previously ran with <i>E. coli</i> cells was relatively faint,
+                we reasoned that it was still possible that other factors were
+                influencing the success of the assay, such as insufficient
+                amounts of purified protein. We decided to try and develop a
+                different kind of assay to provide more evidence for our
+                hypothesis.{" "}
+              </>
+            ),
+          },
+        },
+        {
+          name: <>Iteration 7: TEV Cleavage Assay</>,
+          key: "clicking-cycle-7",
+          dbtl: {
+            Design: (
+              <>
+                As an additional test for surface-localization of our SpyCatcher
+                protein, we decided to incubate <i>S. cerevisiae</i> expressing
+                SpyCatcher with pure TEV protease. Given that we modified our
+                fusion protein to include a TEV cleavage site between the
+                membrane anchor domain and the Spy protein, we should be able to
+                cleave off just the SpyCatcher portion with TEV protease.
+                Conveniently, this is also the section of the protein that
+                contains the FLAG tag. The results of this assay can then be
+                studied by immunoblotting to see if there is a shift in the size
+                of the detected protein indicating successful cleavage.
+              </>
+            ),
+            Build: (
+              <>
+                Our modified <i>S. cerevisiae</i> was grown and protein
+                expression was induced using galactose-raffinose media over a
+                period of 48-72 h. The cells were then harvested and resuspended
+                in TEV protease buffer. Pure TEV protease was added to part of
+                the sample, and the rest was conserved as a negative control.
+                The samples were then incubated for several hours with mild
+                agitation.
+              </>
+            ),
+            Test: (
+              <>
+                In addition to fractionated yeast cell lysate, the media the
+                cells were incubated in was also analyzed via Western blot
+                (Figure 19).
+                <figure className="dcbl-media">
+                  {/* NOTE: The src below is updated to your provided image link */}
+                  <img
+                    src="https://static.igem.wiki/teams/5556/results/sc-649-tev-westernblot.webp"
+                    alt="SC-649 TEV Western Blot"
+                    style={{
+                      width: "60%",
+                      height: "auto",
+                      borderRadius: 8,
+                      border: "1px dashed #ccd3e0",
+                      background: "#f7f9ff",
+                      padding: 8,
+                    }}
+                  />
+                  <figcaption
+                    style={{
+                      textAlign: "center",
+                      color: "#5a6b8a",
+                      fontSize: 14,
+                      marginTop: 8,
+                    }}
+                  >
+                    <b>
+                      Figure 19: Western Blot nitrocellulose membrane with
+                      anti-FLAG antibodies loaded with samples of lysed
+                      SpyCatcher-649 in CEN.PK2 with and without TEV protease
+                      from NEB added.
+                    </b>{" "}
+                    Samples of SpyCatcher-649 in CEN.PK2 in which TEV protease
+                    were added presented bands at 100 kDa, around the size of
+                    negative controls without TEV protease, instead of at the
+                    expected size of SpyCatcher cleaved from the 649 stalk at 12
+                    kDa.
+                  </figcaption>
+                </figure>
+              </>
+            ),
+            Learn: (
+              <>
+                The lack of a downshifted band in any of the lanes corresponding
+                to our experimental sample further suggested that there was a
+                problem with the surface display of our protein. Since we were
+                out of simple tools to troubleshoot this issue further, we opted
+                to switch our focus to attempting adhesion using the Aga-based
+                membrane display system instead.
+              </>
+            ),
+          },
+        },
+        {
+          name: <>Iteration 8: Cloning of Aga-based Constructs</>,
+          key: "clicking-cycle-8",
+          dbtl: {
+            Design: (
+              <>
+                As the assays we ran using our pESC-W-SpyCatcher-649 construct
+                were unsuccessful, we designed and assembled a vector using the
+                Aga display system to present SpyCatcher as an alternative
+                option.
+              </>
+            ),
+            Build: (
+              <>
+                The pYD1 backbone containing the Aga2 protein necessary for
+                surface display was graciously donated to us by Dr. Cestari of
+                McGill University. SpyTag and SpyCatcher inserts were ordered as
+                gBlocks from IDT and amplified via PCR. Our final construct was
+                then assembled via restriction-ligation cloning.
+              </>
+            ),
+            Test: (
+              <>
+                Our transformations were screened via colony PCR and diagnostic
+                digest before being sent for sequencing.
+              </>
+            ),
+            Learn: (
+              <>
+                Whole-plasmid sequencing confirmed that we successfully cloned
+                our desired plasmid. With our new construct assembled and
+                validated, we were ready to transform it into{" "}
+                <i>S. cerevisiae</i> to make a new attempt at our adhesion
+                assays.
+              </>
+            ),
+          },
+        },
+        {
+          name: (
+            <>
+              Iteration 9: Aga-based <i>S. cerevisiae</i>-<i>S. cerevisiae</i>{" "}
+              Adhesion Assay
+            </>
+          ),
+          key: "clicking-cycle-9",
+          dbtl: {
+            Design: (
+              <>
+                After successful cloning of the new constructs encoding SpyTag
+                and SpyCatcher surface-displayed via the Aga system, we decided
+                to run an intermediate test consisting in creating{" "}
+                <i>S. cerevisiae</i>-only aggregates before jumping in to
+                yeast-bacteria adhesion.
+              </>
+            ),
+            Build: (
+              <>
+                <i>S. cerevisiae</i> EBY100 cultures were grown and protein
+                expression was induced using galactose-raffinose media. Samples
+                expressing complementary SpyTag and SpyCatcher fusion proteins
+                were then mixed and incubated together for 1h30min.
+              </>
+            ),
+            Test: (
+              <>
+                Samples were imaged via confocal microscopy.
+                <figure className="dbtl-media">
+                  <img
+                    src="https://static.igem.wiki/teams/5556/results/yeast-aga-microscopy.webp"
+                    alt="Yeast Aga display microscopy"
+                    style={{
+                      width: "60%",
+                      height: "auto",
+                      borderRadius: 8,
+                      border: "1px dashed #ccd3e0",
+                      background: "#f7f9ff",
+                      padding: 8,
+                    }}
+                  />
+                  <figcaption
+                    style={{
+                      textAlign: "center",
+                      color: "#5a6b8a",
+                      fontSize: 14,
+                      marginTop: 8,
+                    }}
+                  >
+                    <b>
+                      Figure 20. Bright field microscopy image for SpyTag-Aga2
+                      and SpyCatcher-Aga2 in <i>S. cerevisiae</i>; 100x
+                      magnification.{" "}
+                    </b>
+                    (a) (b) Uninduced SpyTag-Aga2 and SpyCatcher-Aga2 in{" "}
+                    <i>S. cerevisiae</i> demonstrated little aggregation.
+                  </figcaption>
+                </figure>
+              </>
+            ),
+            Learn: (
+              <>
+                We were very excited to observe significant aggregates in our
+                experimental samples, and next to none in our negative control.
+                This was a clear result indicating that our proteins were
+                successfully expressed, membrane localized, and functional! We
+                were ready to return to mixed species aggregation experiments.
+              </>
+            ),
+          },
+        },
+        {
+          name: <>Iteration 10: Aga-based Adhesion Assay</>,
+          key: "clicking-cycle-10",
+          dbtl: {
+            Design: (
+              <>
+                We returned to the previously attempted <i>E. coli</i>-
+                <i>S. cerevisiae</i> mixing experiment described in previous
+                iterations, but this time with our newly validated strains of
+                EBY100 containing the SpyTag/SpyCatcher-Aga2p constructs.
+              </>
+            ),
+            Build: (
+              <>
+                <i>E. coli</i> cultures were grown and induced as described in
+                previous iterations. <i>S. cerevisiae</i> EBY100 cultures were
+                grown and protein expression was induced using
+                galactose-raffinose media. Samples of bacteria and yeast were
+                mixed and allowed to incubate for 1h30min.
+              </>
+            ),
+            Test: <>Samples were imaged via confocal microscopy.</>,
+            Learn: (
+              <>
+                We finally managed to make mixed species aggregates! After many
+                weeks of failed trials, our newly modified strains of yeast were
+                able to form assemblies with our engineered <i>E. coli</i>,
+                completing proof of concept for this goal of our project.
+              </>
+            ),
           },
         },
       ],
