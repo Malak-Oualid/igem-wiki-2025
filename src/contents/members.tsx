@@ -219,8 +219,8 @@ export function Members() {
       major: "BSc. Microbiology and Immunology, ‘29",
       bio: "To Kai, iGEM is a chance to see how biology isn’t just about textbooks, but a toolkit to change the world, even on ideas we haven’t dreamed up yet. iGEM feels like a creative playground, where ideas can grow into real change in all aspect, not just in lab. Outside the lab, you’ll probably find him on a snowboard, playing basketball, playing & enjoying music, or simply sleeping and daydreaming.",
       igem: "iGEM Fuel: Diet Coke",
-      image: "",
-      hoverImage: "",
+      image: "https://static.igem.wiki/teams/5556/team/kev-headshot.webp",
+      hoverImage: "https://static.igem.wiki/teams/5556/team/kev-headshot.webp",
       linkedin: ""
     },
     {
@@ -409,6 +409,8 @@ export function Members() {
               position: "relative",
               display: "flex",
               flexDirection: "column",
+              paddingTop: "2.5rem",
+              paddingBottom: "2.5rem",
             }}
           >
             <div
@@ -637,11 +639,14 @@ export function Members() {
                 </div>
 
                 {/* Bio */}
-                <div
+               <div
                   style={{
-                    fontSize: "1rem",
-                    color: "#333",
-                    lineHeight: "1.6",
+                    color: "#31373F",
+                    fontFamily: "Onest",
+                    fontSize: "1.25rem",
+                    fontStyle: "normal",
+                    fontWeight: 400,
+                    lineHeight: "136.8%",
                   }}
                 >
                   {teamMembers[currentMemberIndex].bio}
@@ -663,9 +668,14 @@ export function Members() {
                   </span>
                   <span
                     style={{
-                      fontSize: "1rem",
-                      color: "#333",
-                      lineHeight: "1.6",
+                 
+                    color: "#31373F",
+                    fontFamily: "Onest",
+                    fontSize: "1.25rem",
+                    fontStyle: "normal",
+                    fontWeight: 400,
+                    lineHeight: "136.8%",
+                
                     }}
                   >
                     {" " + teamMembers[currentMemberIndex].igem.split(": ")[1]}

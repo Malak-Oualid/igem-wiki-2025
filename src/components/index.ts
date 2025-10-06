@@ -1,3 +1,5 @@
+export { AdhesionGrid } from './AdhesionGrid';
+export { AdhesionGridDuplicate } from './AdhesionGridDuplicate';
 export { DescriptionBox } from './DescriptionBox';
 export { DropdownSection } from './DropdownSection';
 export { Footer } from './Footer';
