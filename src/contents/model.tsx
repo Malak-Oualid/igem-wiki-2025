@@ -332,7 +332,7 @@ The target dataset was then matched against the query dataset to produce our res
 <br></br>
 <br></br>The model showed satisfying performance with respect to its evaluation PPPL scores resulting from the evaluation split. A visible, negative slope indicates that the model’s PPPL, which can be thought of as a measure of confusion, decreased as the training process went through topics.
 
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%", paddingTop: "5%", paddingBottom: "5%", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%"}}>
   <img
     src="https://static.igem.wiki/teams/5556/model/fine-tune-1-1.webp"
     alt="fine-tuning graph"
@@ -343,7 +343,7 @@ The target dataset was then matched against the query dataset to produce our res
 With regards to the PPPL scores given by the model for SpyTag and SpyCatcher, a comparison between ESM-2 650M and our fine-tuned version revealed that the model’s confusion of the two proteins decreased. This tells us that the model successfully learned patterns that apply to them. The resulting PPPL scores were 5.1, 22.5 and 2.6 respectively for SpyCatcher, SpyTag, and the evaluation split of our data.
 <br></br>
 <br></br>However, our training loss graph show instability in that, rather than displaying a smooth learning curve, its error greatly fluctuated between logs throughout the epochs.
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%"}}>
   <img
     src="https://static.igem.wiki/teams/5556/model/fine-tune-1-2.webp"
     alt="fine-tuning graph"
@@ -359,7 +359,7 @@ Learn: The unstable training loss graph is a sign of either an excessively large
 <br></br>Build: We applied the same dataset of 100K MSCRAMM protein sequences. To reduce the instability of the training loss, we increased the batch size to 8 samples per device while decreasing the learning rate by a power of ten, bringing it down to 4e-6.t. All other parameters were maintained.
 <br></br>
 <br></br>Test: Our training loss graph continued to show instability, but to a lesser extent.
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%"}}>
   <img
     src="https://static.igem.wiki/teams/5556/model/fine-tune-1-3.webp"
     alt="fine-tuning graph"
@@ -384,7 +384,7 @@ However, the PPPL scores outputted by ESM-1v were considerably higher than those
           <p style={styles.paragraph}>
             <br></br>
             Thermodynamic protein stability is measured by the change in free energy caused by the protein folding from its denatured state to its native state (Ahmad, 2022). The ability of a mutation to stabilize a protein can thus be measured by:
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/ddg-formula.webp"
     alt="fine-tuning graph"
@@ -475,21 +475,21 @@ From Tsuboyama’s Megascale Dataset, we extracted 605817 sequences. Our final r
 <br></br>Build: The model was thus built using the procedures and trained to predict changes in gibbs free energies based on differences of embeddings from mutations.
 <br></br>
 <br></br>Test: The model’s performance was assessed using the graphs of the three relevant metrics in DDG regression: MSE, RMSE and PCC. In addition, the model was evaluated against a popular test dataset, the S669 dataset, to make meaningful comparisons with other solutions for predicting the effects of mutations.
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%"}}>
   <img
     src="https://static.igem.wiki/teams/5556/model/fine-tune-2-1.webp"
     alt="fine-tuning graph"
     style={{ width: "100%", height: "auto", objectFit: "contain" }}
   />
 </div>
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%"}}>
   <img
     src="https://static.igem.wiki/teams/5556/model/fine-tune-2-2.webp"
     alt="fine-tuning graph"
     style={{ width: "100%", height: "auto", objectFit: "contain" }}
   />
 </div>
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%"}}>
   <img
     src="https://static.igem.wiki/teams/5556/model/fine-tune-2-3.webp"
     alt="fine-tuning graph"
@@ -522,7 +522,7 @@ From Tsuboyama’s Megascale Dataset, we extracted 605817 sequences. Our final r
 <br></br>Because the effect of insertion and deletion mutations cannot be captured by LLR, our model compares the PPPL of the entire original sequence compared to that of the mutated sequence. A positive change in PPPL from the mutated to the original sequence indicates that the mutated sequence is perceived as more fit, whereas a negative change indicates a decrease in fitness. This is calculated for every possible single insertion and deletion mutation across the entire protein sequence, allowing us to visualize the insertion and deletion mutation fitness landscapes. We emphasize that although we will be modelling SpyCatcher and SpyTag, our algorithm can be applied to any desired protein sequence.
 <br></br>
 <br></br>Below is the heatmap for the effect of substitution mutations on SpyCatcher.
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/spycatcher-substitution-heatmap.webp"
     alt="heatmap"
@@ -533,7 +533,7 @@ Mutations to the N-terminal and C-terminal (the beginning and end segments of th
 <br></br>
 <br></br>Additionally, the lysine at position 31 and glutamic acid at position 77 are crucial to the formation of isopeptide bond between SpyCatcher and Spytag. Therefore, as evident in the heatmap, annotated below, mutations to these amino acids are detrimental regardless of the identity of the substituting amino acid.
 <br></br>
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%"}}>
   <img
     src="https://static.igem.wiki/teams/5556/model/spycatcher-heatmap-annotated.webp"
     alt="heatmap"
@@ -543,7 +543,7 @@ Mutations to the N-terminal and C-terminal (the beginning and end segments of th
 Nevertheless, this heatmap indicates to us that there exists a plethora of potentially beneficial substitution mutations (mutations with LLR greater than 0) in the mutation fitness landscape of SpyCatcher. However, given that there are mutations resulting in an LLR of up to -16, this indicates to us that SpyCatcher is not a protein forgiving to mutations.
 <br></br>
 <br></br>Below is the heatmap for the effect of substitution mutations on SpyTag.
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/spytag-substitution-heatmap.webp"
     alt="heatmap"
