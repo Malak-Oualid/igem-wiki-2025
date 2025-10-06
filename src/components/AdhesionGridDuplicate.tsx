@@ -43,7 +43,7 @@ export const AdhesionGridDuplicate: React.FC = () => {
       >
         {/* Top Left */}
         <div className={`adhesion-duplicate-fade-row adhesion-duplicate-fade-row-1${visible ? " adhesion-duplicate-fade-in" : ""}`} style={{ textAlign: "center", fontFamily: "Onest, Arial, sans-serif", fontWeight: 700, fontSize: 24, alignSelf: "center", lineHeight: 1.25 }}>
-          Bonds strong <br />enough to withstand<br />agitation
+          Diversity <br />of organisms<br />
         </div>
         {/* Top Right */}
         <div className={`adhesion-duplicate-fade-row adhesion-duplicate-fade-row-1${visible ? " adhesion-duplicate-fade-in" : ""}`} style={{ display: "flex", alignItems: "center", justifyContent: "center" }}>
@@ -51,7 +51,7 @@ export const AdhesionGridDuplicate: React.FC = () => {
             title="McGill: home_flexibility_animation (2025)" 
             width="280" 
             height="157" 
-            src="https://video.igem.org/videos/embed/gugKv4EvjJQkjyE7arpzcu?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0" 
+            src="https://video.igem.org/videos/embed/1qPCASgH2yTMFTPtihRyUV?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0" 
             style={{border: "0px"}} 
             allow="fullscreen" 
             sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
@@ -71,7 +71,7 @@ export const AdhesionGridDuplicate: React.FC = () => {
         </div>
         {/* Bottom Right */}
         <div className={`adhesion-duplicate-fade-row adhesion-duplicate-fade-row-2${visible ? " adhesion-duplicate-fade-in" : ""}`} style={{ textAlign: "center", fontFamily: "Onest, Arial, sans-serif", fontWeight: 700, fontSize: 24, alignSelf: "center", lineHeight: 1.25 }}>
-          Fine-tuned control<br />and flexibility
+          Improved adhesion<br />foundations
         </div>
       </div>
     </div>
