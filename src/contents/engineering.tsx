@@ -64,7 +64,7 @@ Finally, a key learning for minipreps was that the size of the culture grown ove
                 <figure className="dbtl-media">
                   {/* NOTE: Replace the src below with your actual asset path (e.g., put a file in /public and reference it as /images/..., or import a file and use that variable) */}
                   <img
-                    src="/images/engineering/cloning/iteration-3-placeholder.png"
+                    src="https://static.igem.wiki/teams/5556/engineering/sc-649-colpcr.webp"
                     alt="Positive colony screening (placeholder) — replace later"
                     style={{
                       width: "100%",
@@ -83,10 +83,12 @@ Finally, a key learning for minipreps was that the size of the culture grown ove
                       marginTop: 8,
                     }}
                   >
-                    Figure ZZ: Colony PCR of <i>E. coli</i> BL21 transformed
-                    with a pESC-W-SpyCatcher-649 ligation. Run using
-                    insert-specific primers (left) and backbone-specific primers
-                    (right).
+                    <b>
+                      Figure 1: Colony PCR of <i>E. coli</i> BL21 transformed
+                      with a pESC-W-SpyCatcher-649 ligation.
+                    </b>{" "}
+                    Run using (a) insert-specific primers and (b)
+                    backbone-specific primers.
                   </figcaption>
                 </figure>
               </>
@@ -138,7 +140,7 @@ Following this methodology, we eventually got successful results for all of our 
                 <figure className="dbtl-media">
                   {/* NOTE: Replace the src below with your actual asset path (e.g., put a file in /public and reference it as /images/..., or import a file and use that variable) */}
                   <img
-                    src="/images/engineering/cloning/iteration-3-placeholder.png"
+                    src="https://static.igem.wiki/teams/5556/engineering/poor-quality-sds-page.webp"
                     alt="Positive colony screening (placeholder) — replace later"
                     style={{
                       width: "100%",
@@ -157,17 +159,19 @@ Following this methodology, we eventually got successful results for all of our 
                       marginTop: 8,
                     }}
                   >
-                    Figure X. Inconclusive protein expression Coomassie assay
-                    for SpyTag-GFP. Cell lysates of SpyTag-GFP in BL21 grown at
-                    37°C, induced with 0mM or induced with 0.5mM IPTF, and
-                    pelleted at 0 hours, 1 hour, 2 hours, or one day after
-                    induction were loaded onto the SDS-PAGE. Bands possibly
-                    corresponding to SpyTag-GFP are visible in the samples
-                    induced with 0.5mM IPTG and pelleted after 1 hour, 2 hours,
-                    and one day after induction, but are too faint to determine
-                    with confidence.
+                    <b>
+                      Figure 2. Inconclusive protein expression Coomassie assay
+                      for SpyTag-GFP.
+                    </b>
                   </figcaption>
                 </figure>
+                Cell lysates of SpyTag-GFP in BL21 grown at 37 °C, induced with
+                0 mM or induced with 0.5 mM IPTF, and pelleted at 0 hours, 1
+                hour, 2 hours, or one day after induction were loaded onto the
+                SDS-PAGE. Bands possibly corresponding to SpyTag-GFP are visible
+                in the samples induced with 0.5 mM IPTG and pelleted after 1
+                hour, 2 hours, and one day after induction, but are too faint to
+                determine with confidence.
               </>
             ),
             Learn:
@@ -207,7 +211,7 @@ Following this methodology, we eventually got successful results for all of our 
                 <figure className="dbtl-media">
                   {/* NOTE: Replace the src below with your actual asset path (e.g., put a file in /public and reference it as /images/..., or import a file and use that variable) */}
                   <img
-                    src="/images/engineering/cloning/iteration-3-placeholder.png"
+                    src="https://static.igem.wiki/teams/5556/results/st-gfp-protein-expr-test.webp"
                     alt="(placeholder) — replace later"
                     style={{
                       width: "100%",
@@ -226,17 +230,20 @@ Following this methodology, we eventually got successful results for all of our 
                       marginTop: 8,
                     }}
                   >
-                    Figure X. Protein expression Coomassie assay of SpyTag-GFP.
-                    SpyTag-GFP in BL21 grown at 37°C induced with 0mM, 0.1mM, or
-                    0.5mM IPTG, collected and lysed at 0 hours or one day after
-                    induction, and separated into whole cell and soluble
-                    fractions were loaded onto this SDS-PAGE gel. At the
-                    expected size of SpyTag-GFP, a concentrated band of protein
-                    was present in our induced overnight samples that was not
-                    present in the control 0 hour or 0mM iPTG samples,
-                    indicating successful protein expression.
+                    <b>
+                      Figure 2. Protein expression Coomassie assay of
+                      SpyTag-GFP.
+                    </b>
                   </figcaption>
                 </figure>
+                SpyTag-GFP in BL21 grown at 37 °C induced with 0 mM, 0.1 mM, or
+                0.5 mM IPTG, collected and lysed at 0 hours or one day after
+                induction, and separated into whole cell and soluble fractions
+                were loaded onto this SDS-PAGE gel. At the expected size of
+                SpyTag-GFP, a concentrated band of protein was present in our
+                induced overnight samples that was not present in the control 0
+                hour or 0 mM iPTG samples, indicating successful protein
+                expression.
               </>
             ),
             Learn:
@@ -824,7 +831,7 @@ Following this methodology, we eventually got successful results for all of our 
                 <figure className="dbtl-media">
                   {/* NOTE: The src below is updated to your provided image link */}
                   <img
-                    src="https://static.igem.wiki/teams/5556/engineering/tev-ehaa-induction-time-assay.webp"
+                    src="https://static.igem.wiki/teams/5556/results/reformation-microscopy.webp"
                     alt="TEV–EhaA induction time course assay"
                     style={{
                       width: "60%",
