@@ -1587,13 +1587,190 @@ Following this methodology, we eventually got successful results for all of our 
       description: "Protein Purification description goes here.",
       cycles: [
         {
-          name: "Cycle 1",
-          key: "coculturing-cycle-1",
+          name: "Iteration 1: Establishing Growth Conditions",
+          key: "growth-conditions-iter-1",
           dbtl: {
-            Design: "Design phase content for Protein Purification Cycle 1.",
-            Build: "Build phase content for Protein Purification Cycle 1.",
-            Test: "Test phase content for Protein Purification Cycle 1.",
-            Learn: "Learn phase content for Protein Purification Cycle 1.",
+            Design: (
+              <>
+                Before attempting co-culture, we first optimized the independent
+                growth of <i>E. coli</i> and <i>S. cerevisiae</i>. Our goal was
+                to establish baseline growth conditions that could later serve
+                as a reference point for mixed cultures.
+              </>
+            ),
+            Build: (
+              <>
+                We cultured <i>E. coli</i> in LB media at 25 °C, 32 °C, and 37
+                °C, while yeast was grown in YPD media at 25 °C and 30 °C. For
+                each condition, we standardized inoculum preparation by diluting
+                overnight cultures 1% in LB for bacterial cultures and 2% in YPD
+                for yeast cultures.
+              </>
+            ),
+            Test: (
+              <>
+                Growth curves were obtained using a plate reader in
+                approximately 1–2 hour intervals, with breaks outside of work
+                hours. Replicate wells were used to assess measurement
+                variability, and OD<sub>600</sub> values were corrected against
+                blanks.
+              </>
+            ),
+            Learn: (
+              <>
+                Baseline growth of DH5α and CEN.PK2 were established in the
+                collected growth curves, from which we established that growth
+                of future cocultures at 30 °C (<b>Figure 22</b>).
+                <br />
+                <figure className="dbtl-media">
+                  <img
+                    src="https://static.igem.wiki/teams/5556/engineering/individual-growth-curves.webp"
+                    alt="Individual growth curves for E. coli and S. cerevisiae"
+                    style={{
+                      width: "60%",
+                      height: "auto",
+                      borderRadius: 8,
+                      border: "1px dashed #ccd3e0",
+                      background: "#f7f9ff",
+                      padding: 8,
+                    }}
+                  />
+                  <figcaption
+                    style={{
+                      textAlign: "center",
+                      color: "#5a6b8a",
+                      fontSize: 14,
+                      marginTop: 8,
+                    }}
+                  >
+                    <b>
+                      Figure 22. Growth curves for CEN.PK2 and DH5α in
+                      individual cultures.
+                    </b>
+                  </figcaption>
+                </figure>
+              </>
+            ),
+          },
+        },
+        {
+          name: "Iteration 2: First Co-Culture Attempts",
+          key: "coculture-iter-2",
+          dbtl: {
+            Design: (
+              <>
+                With baseline growth conditions established, we implemented the
+                mixing ratios reported in literature with XY media, which
+                established the carbon source of the medium as xylose instead of
+                glucose to enforce mutualism between <i>E. coli</i> and{" "}
+                <i>S. cerevisiae</i> — only <i>E. coli</i> can metabolize xylose
+                and thereby secretes acetate as a byproduct, which is inhibitory
+                to its own growth and which <i>S. cerevisiae</i> can metabolize
+                into ethanol. The aim was to evaluate whether this
+                straightforward approach could support balanced growth of both
+                species together.
+              </>
+            ),
+            Build: (
+              <>
+                Overnight cultures of yeast and bacteria were prepared
+                separately, then diluted and directly combined. The co-cultures
+                were incubated in the xylose-based medium at 30 °C.
+              </>
+            ),
+            Test: (
+              <>
+                Growth curves were constructed for the growth of the individual
+                cultures before combination and after combination in co-culture,
+                measuring every approximate 1–2 hours, with a 16-hour break from
+                5 PM–9 AM on most days.
+              </>
+            ),
+            Learn: (
+              <>
+                Coculture demonstrated OD<sub>600</sub> measurements between
+                that of individual DH5α and CEN.PK2 cultures up until hour 44,
+                implying contamination of the cocultures between hour 24 and 44
+                (<b>Figure 23</b>).
+                <br />
+                <figure className="dbtl-media">
+                  <img
+                    src="https://static.igem.wiki/teams/5556/engineering/individual-growth-curves.webp"
+                    alt="Individual growth curves of E. coli and S. cerevisiae"
+                    style={{
+                      width: "60%",
+                      height: "auto",
+                      borderRadius: 8,
+                      border: "1px dashed #ccd3e0",
+                      background: "#f7f9ff",
+                      padding: 8,
+                    }}
+                  />
+                  <figcaption
+                    style={{
+                      textAlign: "center",
+                      color: "#5a6b8a",
+                      fontSize: 14,
+                      marginTop: 8,
+                    }}
+                  >
+                    <b>
+                      Figure 23. Growth curves for DH5α–CEN.PK2 coculture using
+                      methods from Zhou et al. (2015).
+                    </b>
+                  </figcaption>
+                </figure>
+              </>
+            ),
+          },
+        },
+        {
+          name: "Iteration 3: Optimized Co-Culture Attempts",
+          key: "coculture-iter-3",
+          dbtl: {
+            Design: (
+              <>
+                Building on the limitations of DBTL 2, we implemented the more
+                refined Zhou et al. (2025) method, which involved a two-stage{" "}
+                <i>E. coli</i>–<i>S. cerevisiae</i> fermentation followed by
+                co-culture in a defined xylose-based medium supplemented with
+                precise mineral salts and micronutrients, enabling stable growth
+                of both partners and efficient cross-species metabolite
+                transfer. Additionally, we worked on optimizing the
+                centrifugation parameters for the obtention of distinct pellets
+                (2000 rpm, spin up to speed and down yielding yeast pellet
+                only).
+              </>
+            ),
+            Build: (
+              <>
+                Yeast and bacteria were grown overnight, centrifuged, washed,
+                and resuspended in xylose-based medium. Cells were then mixed at
+                ratios recommended in Zhou (2025) and incubated at 30 °C.
+              </>
+            ),
+            Test: (
+              <>
+                Growth curves were constructed for individual cultures before
+                combination and after combination in co-culture, measuring every
+                approximate 1–2 hours, with a 16-hour break from 5 PM–9 AM most
+                days.
+              </>
+            ),
+            Learn: (
+              <>
+                Cocultures remained stable for longer than previous experiments
+                using xylose-based medium with supplementary salts and
+                micronutrients (<b>Figure 24</b>). However, the growth curve of
+                the coculture once again rose beyond the individual cultures,
+                which may have been caused by contamination of the cultures.
+                <br />
+                <b>
+                  Figure 24. Growth curves for DH5α–CEN.PK2 coculture using
+                  methods from Zhou et al. (2025).
+                </b>
+              </>
+            ),
           },
         },
       ],
