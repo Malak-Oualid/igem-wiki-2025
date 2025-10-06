@@ -54,8 +54,7 @@ export function Experiments() {
       title: 'Week 7: June 16-22',
       subHeadings: [
         { id: 'Cloning', title: 'Cloning' },
-        { id: 'Protein Purification', title: 'Protein Purification' },
-        { id: 'Coculturing (TO-DO)', title: 'Coculturing (TO-DO)' }
+        { id: 'Protein Purification', title: 'Protein Purification' }
       ]
     },
     {
@@ -63,8 +62,7 @@ export function Experiments() {
       title: 'Week 8: June 23-29',
       subHeadings: [
         { id: 'Cloning', title: 'Cloning' },
-        { id: 'Protein Purification', title: 'Protein Purification' },
-        { id: 'Coculturing (TO-DO)', title: 'Coculturing (TO-DO)' }
+        { id: 'Protein Purification', title: 'Protein Purification' }
       ]
     },
     {
@@ -72,8 +70,7 @@ export function Experiments() {
       title: 'Week 9: June 30-July 6',
       subHeadings: [
         { id: 'Cloning', title: 'Cloning' },
-        { id: 'Protein Purification', title: 'Protein Purification' },
-        { id: 'Coculturing (TO-DO)', title: 'Coculturing (TO-DO)' }
+        { id: 'Protein Purification', title: 'Protein Purification' }
       ]
     },
         {
@@ -83,7 +80,6 @@ export function Experiments() {
         { id: 'Cloning', title: 'Cloning' },
         { id: 'Membrane Protein Assays', title: 'Membrane Protein Assays' },
         { id: 'Protein Purification', title: 'Protein Purification' },
-        { id: 'Coculturing (TO-DO)', title: 'Coculturing (TO-DO)' },
         { id: 'Microscopy', title: 'Microscopy' }
       ]
     },
@@ -93,8 +89,7 @@ export function Experiments() {
       subHeadings: [
         { id: 'Cloning', title: 'Cloning' },
         { id: 'Membrane Protein Assays', title: 'Membrane Protein Assays' },
-        { id: 'Protein Purification', title: 'Protein Purification' },
-        { id: 'Coculturing (TO-DO)', title: 'Coculturing (TO-DO)' }
+        { id: 'Protein Purification', title: 'Protein Purification' }
       ]
     },
     {
@@ -104,7 +99,6 @@ export function Experiments() {
         { id: 'Cloning', title: 'Cloning' },
         { id: 'Membrane Protein Assays', title: 'Membrane Protein Assays' },
         { id: 'Protein Purification', title: 'Protein Purification' },
-        { id: 'Coculturing (TO-DO)', title: 'Coculturing (TO-DO)' },
         { id: 'Microscopy', title: 'Microscopy' }
       ]
     },
@@ -650,15 +644,6 @@ export function Experiments() {
             </div>
           </DropdownSection>
 
-          {/* Heading 3 - Subheading 3 using DropdownSection */}
-          <DropdownSection title="Coculturing (TO-DO)">
-            <div id="heading2-subheading2-section">
-              <p>
-                To-do 
-              </p>
-            </div>
-          </DropdownSection>
-
           <div id="heading-section" style={styles.headingContainer}>
             <h2 style={styles.heading}>
               Week 8: June 23-29
@@ -738,15 +723,6 @@ export function Experiments() {
             </div>
           </DropdownSection>
 
-          {/* Heading 3 - Subheading 3 using DropdownSection */}
-          <DropdownSection title="Coculturing (TO-DO)">
-            <div id="heading2-subheading2-section">
-              <p>
-                To-do 
-              </p>
-            </div>
-          </DropdownSection>
-
           <div id="heading-section" style={styles.headingContainer}>
             <h2 style={styles.heading}>
               Week 9: June 30-July 6
@@ -796,15 +772,6 @@ export function Experiments() {
                   <br></br> <br></br>
                   Protein expression trials were conducted to find the optimal growth conditions in preparation for protein purification. Different induction parameters were tested: growth at 25 °C vs. 37 °C; IPTG concentration at 0.1 mM vs. 0.5 mM vs. 1 mM. Aliquots of the culture were taken at the time of induction (zero-hour), after a few hours of growth at the end of the work day, and the next morning—all aliquots were pelleted and resuspended in laemmli buffer in preparation of loading in SDS-PAGE.
                 </div>
-              </p>
-            </div>
-          </DropdownSection>
-
-          {/* Heading 3 - Subheading 3 using DropdownSection */}
-          <DropdownSection title="Coculturing (TO-DO)">
-            <div id="heading2-subheading2-section">
-              <p>
-                To-do 
               </p>
             </div>
           </DropdownSection>
@@ -873,15 +840,6 @@ export function Experiments() {
                   <br></br>
                   Last week’s extraction samples were run in SDS-PAGE, however the gel bands were too faint to properly analyze. More expression trials were performed as SDS-PAGE and Coomassie staining protocols were refined in an effort to ascertain the optimal growth conditions for protein expression. As our sample volumes were too small for the sonicator, we pursued a new cell lysis method involving freeze-thaw cycles in a dry ice/ethanol bath.
                 </div>
-              </p>
-            </div>
-          </DropdownSection>
-
-          {/* Heading 4 - Subheading 4 using DropdownSection */}
-          <DropdownSection title="Coculturing (TO-DO)">
-            <div id="heading2-subheading2-section">
-              <p>
-                To-do 
               </p>
             </div>
           </DropdownSection>
@@ -973,15 +931,6 @@ export function Experiments() {
             </div>
           </DropdownSection>
 
-          {/* Heading 4 - Subheading 4 using DropdownSection */}
-          <DropdownSection title="Coculturing (TO-DO)">
-            <div id="heading2-subheading2-section">
-              <p>
-                To-do 
-              </p>
-            </div>
-          </DropdownSection>
-
         <div id="heading-section" style={styles.headingContainer}>
             <h2 style={styles.heading}>
               Week 12: July 21-27
@@ -1068,15 +1017,6 @@ export function Experiments() {
                   <br></br>
                   Expression trials were performed again after resolving issues with poor SDS-PAGE gel quality and having optimized our testing protocol. We reasoned that an intermediate aliquot was unnecessary and omitted it in the interest of time: samples incubated overnight were compared only to samples taken at the time of induction. The optimal expression conditions for  SpyTag003-sfGFP were finally found to be incubation at 37 °C, while induction at an IPTG concentration of between 0.1-1 mM IPTG produced similar amounts of protein.
                 </div>
-              </p>
-            </div>
-          </DropdownSection>
-
-          {/* Heading 4 - Subheading 4 using DropdownSection */}
-          <DropdownSection title="Coculturing (TO-DO)">
-            <div id="heading2-subheading2-section">
-              <p>
-                To-do 
               </p>
             </div>
           </DropdownSection>
