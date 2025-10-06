@@ -240,11 +240,35 @@ export function Experiments() {
               We have also included our lab protocols below.              
             </p>
           </DescriptionBox>
+
+        <br></br><br></br>
+          {/* Subheading 1 using DropdownSection */}
+          <DropdownSection title="Lab Protocols">
+            <div id="subheading-1-section" style={{ padding: "1em 0" }}>
+              {/* Centered Sample PDF embedding */}
+              <div style={{ display: "flex", flexDirection: "column", alignItems: "center", margin: "2em 0" }}>
+                <div style={{ width: "100%", maxWidth: "600px" }}>
+                  <embed
+                    src="https://static.igem.wiki/teams/5556/experiments/lab-protocols-2.pdf"
+                    type="application/pdf"
+                    width="100%"
+                    height="850px"
+                    style={{ border: "1px solid #ccc", borderRadius: "8px" }}
+                  />
+                </div>
+              
+              </div>
+            </div>
+            </DropdownSection>
+            <br></br><br></br>
+
           <div className="row">
         {/* Sidebar Navigation */}
         <PageNavigation headings={navigationHeadings} />
         {/* Main Content */}
         <div className="col-lg-9">
+
+      
 
           {/* Heading Section */}
 
@@ -1559,27 +1583,6 @@ export function Experiments() {
 
         </div>
         </div>
-
-        <br></br><br></br>
-
-          {/* Subheading 1 using DropdownSection */}
-          <DropdownSection title="Lab Protocols">
-            <div id="subheading-1-section" style={{ padding: "1em 0" }}>
-              {/* Centered Sample PDF embedding */}
-              <div style={{ display: "flex", flexDirection: "column", alignItems: "center", margin: "2em 0" }}>
-                <div style={{ width: "100%", maxWidth: "600px" }}>
-                  <embed
-                    src="https://static.igem.wiki/teams/5556/experiments/lab-protocols-2.pdf"
-                    type="application/pdf"
-                    width="100%"
-                    height="850px"
-                    style={{ border: "1px solid #ccc", borderRadius: "8px" }}
-                  />
-                </div>
-              
-              </div>
-            </div>
-            </DropdownSection>
  
     </>
   );
