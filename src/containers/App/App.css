@@ -1,3 +1,16 @@
+/* VALID FONT STYLING */
+@font-face {
+  font-display: swap;
+  font-family: "Onest";
+  font-style: normal;
+  font-weight: 700;
+  src:
+    url("https://static.igem.wiki/teams/5556/fonts/onest-regular.ttf")
+      format("woff2"),
+    url("https://static.igem.wiki/teams/5556/fonts/onest-regular.ttf")
+      format("truetype");
+}
+
 /* Hide scrollbars and prevent horizontal scroll for snap container */
 .snap-y-container {
   height: 100vh;
@@ -22,7 +35,6 @@
   display: none; /* Chrome, Safari */
 }
 
-@import url("https://fonts.googleapis.com/css2?family=Onest:wght@100;200;300;400;500;600;700;800;900&display=swap");
 @import "../../../styles/hp.css";
 
 @keyframes floatBubble {
@@ -95,7 +107,6 @@ main .container-fluid,
   z-index: 3;
 }
 
-
 .heading-container {
   position: relative;
   display: flex;
@@ -121,18 +132,15 @@ header .container {
 }
 
 .bubble-decoration-img {
- 
   width: 500px;
   height: 500px;
   top: 50%;
-  
+
   z-index: 1;
   object-fit: cover;
 
   /* Make it look like a bubble */
   border-radius: 50%; /* Make it perfectly round */
-
- 
 }
 
 @media (max-width: 768px) {
