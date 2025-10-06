@@ -25,37 +25,6 @@
 }
 
 /*
-  Shared media styling for DBTL figures/images
-  Ensures consistent width (70%), spacing, and typography
-*/
-.dbtl-media {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  margin: 1.5em auto;
-  gap: 0.5em;
-}
-
-.dbtl-media img {
-  width: 70% !important;
-  height: auto;
-  border-radius: 8px;
-  border: 1px dashed #ccd3e0;
-  background: #f7f9ff;
-  padding: 8px;
-  display: block;
-}
-
-.dbtl-media figcaption {
-  text-align: center;
-  color: #5a6b8a;
-  font-family: "Onest", sans-serif;
-  font-size: 1.4rem; /* ~14px at 62.5% root */
-  margin-top: 0.5em;
-}
-
-/*
 ============================
 Dynamic Category Header with Lines
 ============================

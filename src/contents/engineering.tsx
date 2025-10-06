@@ -7,11 +7,22 @@ export function Engineering() {
     {
       id: 1,
       title: "Cloning",
-      description:
-        "The full implementation of Cohera required a plethora of proteins to be expressed in our microbial chassis at different times. Each of these proteins required its own vector, which meant we had a significant amount of cloning work to do over the summer. This work culminated in the successful construction of 9 plasmids, with many lessons learnt along the way that would allow us to now reclone the same number of constructs in a fraction of the time. This series of DBTL cycles highlights the main cloning challenges we faced and the solutions that we designed to overcome them.",
+      description: (
+        <>
+          The full implementation of Cohera required a plethora of proteins to
+          be expressed in our microbial chassis at different times. Each of
+          these proteins required its own vector, which meant we had a
+          significant amount of cloning work to do over the summer. This work
+          culminated in the successful construction of 9 plasmids, with many
+          lessons learnt along the way that would allow us to now reclone the
+          same number of constructs in a fraction of the time. This series of
+          DBTL cycles highlights the main cloning challenges we faced and the
+          solutions that we designed to overcome them.
+        </>
+      ),
       cycles: [
         {
-          name: "Iteration 1: DNA Yield Troubleshooting",
+          name: <> Iteration 1: DNA Yield Troubleshooting</>,
           key: "cloning-iter-1",
           dbtl: {
             Design:
@@ -33,10 +44,27 @@ Finally, a key learning for minipreps was that the size of the culture grown ove
           ),
           key: "cloning-iter-2",
           dbtl: {
-            Design:
-              "A key step of any cloning workflow is transformation of the cloning products into <i>E. coli</i>. Due to the large number of constructs we were planning on assembling, we could not afford to purchase competent cells from a vendor such as NEB for all of our reactions, and therefore looked into ways to make our own competent cells from scratch. Of all the methods that were available to us, two stood out: CaCl2-based competization, and a method used by a graduate student in one of our PI’s labs which made use of the CCMB80 buffer.",
-            Build:
-              "We made batches of competent <i>E. coli</i> DH5a using both methods at different points throughout the early summer and flash-froze them in a dry ice-ethanol bath for long term storage.",
+            Design: (
+              <>
+                A key step of any cloning workflow is transformation of the
+                cloning products into <i>E. coli</i>. Due to the large number of
+                constructs we were planning on assembling, we could not afford
+                to purchase competent cells from a vendor such as NEB for all of
+                our reactions, and therefore looked into ways to make our own
+                competent cells from scratch. Of all the methods that were
+                available to us, two stood out: CaCl2-based competization, and a
+                method used by a graduate student in one of our PI’s labs which
+                made use of the CCMB80 buffer.
+              </>
+            ),
+            Build: (
+              <>
+                We made batches of competent <i>E. coli</i> DH5a using both
+                methods at different points throughout the early summer and
+                flash-froze them in a dry ice-ethanol bath for long term
+                storage.
+              </>
+            ),
             Test: `The competency of different competent cell batches was tested by transforming them with a set amount of a standard purified plasmid backbone, plating the cells, and comparing colony counts. Some representative results are presented below.
 [ test transfo of CaCl2 cells (mid), test transfo of ccmb80 cells (good) ] // cant find plates, if we find add, if not just delete.
 `,
@@ -1354,7 +1382,7 @@ Following this methodology, we eventually got successful results for all of our 
           },
         },
         {
-          name: <>TEV Cleavage Assay</>,
+          name: <>Iteration 7: TEV Cleavage Assay</>,
           key: "clicking-cycle-7",
           dbtl: {
             Design: (
