@@ -12,6 +12,7 @@ export function Engineering() {
       cycles: [
         {
           name: "Iteration 1: DNA Yield Troubleshooting",
+          key: "cloning-iter-1",
           dbtl: {
             Design:
               "The cloning method we selected for our project was classic restriction-ligation cloning. This workflow contains several steps during which DNA is purified to remove contaminants, the main ones being purification of PCR products, agarose gel extraction, and bacterial miniprep. We struggled with obtaining satisfactory yields of pure DNA from each of these steps at different times throughout the first months of summer, which forced us to develop strategies to ensure greater consistency in our yields.",
@@ -25,7 +26,12 @@ Finally, a key learning for minipreps was that the size of the culture grown ove
           },
         },
         {
-          name: "Iteration 2: DH5a <i>E. coli</i> Competency",
+          name: (
+            <>
+              Iteration 2: DH5a <em>E. coli</em> Competency
+            </>
+          ),
+          key: "cloning-iter-2",
           dbtl: {
             Design:
               "A key step of any cloning workflow is transformation of the cloning products into <i>E. coli</i>. Due to the large number of constructs we were planning on assembling, we could not afford to purchase competent cells from a vendor such as NEB for all of our reactions, and therefore looked into ways to make our own competent cells from scratch. Of all the methods that were available to us, two stood out: CaCl2-based competization, and a method used by a graduate student in one of our PI’s labs which made use of the CCMB80 buffer.",
@@ -40,6 +46,7 @@ Finally, a key learning for minipreps was that the size of the culture grown ove
         },
         {
           name: "Iteration 3: Positive Colony Screening",
+          key: "cloning-iter-3",
           dbtl: {
             Design:
               "All cloning workflows end with screening of colonies following transformation to identify successfully built constructs. Our method of choice for this task was colony PCR. For this purpose, we initially made use of the same insert-specific primers as we used for amplification of our inserts for regular PCR. However, we also decided to experiment with using backbone-specific sequencing primers.",
@@ -90,6 +97,7 @@ Finally, a key learning for minipreps was that the size of the culture grown ove
         },
         {
           name: "Iteration 4: Construction of Core Cohera Plasmids",
+          key: "cloning-iter-4",
           dbtl: {
             Design:
               "The cloning troubleshooting described in previous iterations was completed throughout the time during which we were assembling the core constructs required for Cohera to function: pET-28-SpyTag-EhaA, pET-28-SpyCatcher-EhaA, pTwist-Tet-mRuby-TEV-EhaA, pESC-W-SpyCatcher-649, and pESC-L-GFP. Consequently, the construction of these plasmids is described together in this final iteration of our cloning cycles. ",
@@ -112,6 +120,7 @@ Following this methodology, we eventually got successful results for all of our 
       cycles: [
         {
           name: "Iteration 1: Protein Expression Trials for SpyTag-GFP",
+          key: "protein-purification-iter-1",
           dbtl: {
             Design:
               "As the SpyTag-GFP plasmid was the first construct between SpyTag-GFP and GFP-RFP to be successfully cloned, small-scale protein expression tests were first conducted for SpyTag-GFP expression. For these expression tests, growth conditions varied by three different factors – incubator temperature, concentration of the inducer molecule IPTG, and time after induction before samples were pelleted – to find the combination of factors which best promoted protein expression of SpyTag-GFP. ",
@@ -167,6 +176,7 @@ Following this methodology, we eventually got successful results for all of our 
         },
         {
           name: "Iteration 2: SDS-PAGE Staining Method Tests",
+          key: "protein-purification-iter-2",
           dbtl: {
             Design:
               "Next, we aimed to observe whether the Coomassie brilliant blue R-250 dye improved staining of protein compared to Coomassie brilliant blue G-250. In addition, we also tested if destaining with water or Coomassie destaining solution would improve the appearance of our gels.",
@@ -179,6 +189,7 @@ Following this methodology, we eventually got successful results for all of our 
         },
         {
           name: "Iteration 3: Cell Lysis Tests",
+          key: "protein-purification-iter-3",
           dbtl: {
             Design:
               "In subsequent protein expression trials, pelleted cells were lysed using freeze-thaw lysis in liquid nitrogen instead of a dry ice ethanol bath, and samples were fractionated into whole cell and soluble fractions. In addition, for increased time efficiency, samples were only collected at 0 hours and one day after induction.",
@@ -242,6 +253,7 @@ Following this methodology, we eventually got successful results for all of our 
       cycles: [
         {
           name: "Cycle 1",
+          key: "cocolturing-cycle-1",
           dbtl: {
             Design: "Design phase content for Protein Purification Cycle 1.",
             Build: "Build phase content for Protein Purification Cycle 1.",
@@ -259,6 +271,7 @@ Following this methodology, we eventually got successful results for all of our 
       cycles: [
         {
           name: "Cycle 1",
+          key: "clicking-cycle-1",
           dbtl: {
             Design: "Design phase content for Protein Purification Cycle 1.",
             Build: "Build phase content for Protein Purification Cycle 1.",
@@ -276,6 +289,7 @@ Following this methodology, we eventually got successful results for all of our 
       cycles: [
         {
           name: "Cycle 1",
+          key: "reversibility-cycle-1",
           dbtl: {
             Design: "Design phase content for Protein Purification Cycle 1.",
             Build: "Build phase content for Protein Purification Cycle 1.",
@@ -295,13 +309,7 @@ Following this methodology, we eventually got successful results for all of our 
   const currentCycle = selectedCategory.cycles[cycleIdx];
 
   // Compute clean display title like: "Cycle X: Name of cycle"
-  const cycleTitle = (() => {
-    const raw = (currentCycle?.name || "").trim();
-    const onlyNumbered = /^cycle\s*\d+$/i.test(raw);
-    const cleaned = raw.replace(/^cycle\s*\d+\s*:*/i, "").trim();
-    if (onlyNumbered || !cleaned) return `Cycle ${cycleIdx + 1}`;
-    return `${cleaned}`;
-  })();
+  const cycleTitle = currentCycle?.name || `Cycle ${cycleIdx + 1}`;
 
   // Handlers
   const handleCategoryClick = (cat: (typeof categories)[0]) => {
@@ -569,16 +577,10 @@ Following this methodology, we eventually got successful results for all of our 
           {/*  Cycle Navbar below the DBTL content box */}
           <nav className="cycle-navbar" aria-label="All cycles">
             {selectedCategory.cycles.map((cycle, idx) => {
-              const label = (() => {
-                const raw = (cycle?.name || "").trim();
-                const onlyNumbered = /^cycle\s*\d+$/i.test(raw);
-                const cleaned = raw.replace(/^cycle\s*\d+\s*:*/i, "").trim();
-                if (onlyNumbered || !cleaned) return `Cycle ${idx + 1}`;
-                return `${cleaned}`;
-              })();
+              const label = cycle?.name || `Cycle ${idx + 1}`;
               return (
                 <button
-                  key={`${cycle.name}-${idx}`}
+                  key={cycle.key}
                   className={`cycle-badge${cycleIdx === idx ? " active" : ""}`}
                   onClick={() => setCycleIdx(idx)}
                   aria-current={cycleIdx === idx ? "true" : undefined}
