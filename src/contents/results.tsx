@@ -26,7 +26,12 @@ export function Results() {
     },
     {
       id: 'goal-2',
-      title: 'Goal 2: '
+      title: 'Goal 2: Bond Cleavage via Membrane-Bound TEV Protease',
+      subHeadings: [
+        {id: 'goal-2-1', title: 'Confirming Accessibility of TEV Site on Membrane-Bound SpyTag and SpyCatcher'},
+        {id: 'goal-2-2', title: 'Validating Activity of TEV-EhaA'},
+        {id: 'goal-2-3', title: 'Manipulation of Adhesion State'}
+      ]
     }
   ];
 
@@ -86,7 +91,7 @@ export function Results() {
               </div>
               <div style={styles.separator}></div>
               
-              
+
               <p style={styles.paragraph}>
                   The validation of our cell-cell adhesion system started with the cloning of the constructs that compose the system into our proof-of-concept species: <i>E. coli</i> and <i>S. cerevisiae</i>. We followed standard restriction-ligation cloning procedures: PCR, PCR purification, restriction digest, gel electrophoresis, gel extraction or column-based purification of digest products, ligation, and transformation into competent DH5ɑ. Cloning success was validated by colony PCR, diagnostic digest, and whole-plasmid sequencing.
               </p>
@@ -293,7 +298,7 @@ export function Results() {
               <div id="goal-1-discussion">
                   <p style={styles.paragraph}>
                       <h3>
-                          Discussion of Results
+                          Discussion of Goal 1 Results
                       </h3>
 
                       The first goal for the validation of our toolbox, the formation of isopeptide bonds between membrane-bound SpyTag and SpyCatcher, started with the cotransformation of BL21 with pTwist-Tet-mRuby-TEV-EhaA and SpyTag-EhaA, in addition to cotranformation of BL21 with pTwist-Tet-mRuby-TEV-EhaA and SpyCatcher-EhaA. The transformations for both pairs of constructs were successful, and colonies of SpyTag-EhaA + TEV-EhaA in BL21 and SpyCatcher-EhaA + TEV-EhaA in BL21 were harvested for downstream characterization of the activity of SpyTag-EhaA and SpyCatcher-EhaA <i>in vivo</i>.
@@ -316,8 +321,124 @@ export function Results() {
                       Finally, the aggregates formed by E .coli lacking the RFP plasmid could be compared with aggregates formed by cotransformed <i>E. coli</i> to investigate the effect of carrying the pTwist-Tet-mRuby-TEV-EhaA construct on aggregation.
                   </p>
               </div>
-              {/*new content goes here*/}
+              <div id="goal-2" style={styles.headingContainer}>
+                <h2 style={styles.heading}>
+                    Goal 2: Bond Cleavage via Membrane-Bound TEV Protease
+                </h2>
+              </div>
+              <div style={styles.separator}></div>
+              
+              <DropdownSection title="Confirming Accessibility of TEV Site on Membrane-Bound SpyTag and SpyCatcher">
+                <div id="goal-2-1">
+                  <p style={styles.paragraph}>
+                    <h3>Soluble TEV Cleavage of <i>E. coli</i> Aggregates</h3>
+                    The first step of validation for the ability of membrane-bound TEV protease to cleave the bond formed between membrane-bound SpyTag and SpyCatcher was to confirm the ability of soluble TEV to recognize and cleave the TEV recognition site on our fusion proteins. Since this TEV was known to be functional and was not limited by interactions with the membrane, it served as a strong positive control for our design.
+                    <br></br>
+                    Samples of BL21 containing SpyTag-EhaA + TEV-EhaA or SpyCatcher-EhaA + TEV-EhaA were separately induced with 0.1 mM IPTG and incubated for 1 h. <i>E. coli</i> samples were then washed and resuspended in TEV buffer before being mixed together in order to form <i>E. coli</i> aggregates. Part of the samples was kept in LB broth as a control to study whether resuspension in TEV buffer had any influence on aggregate size. The similar size and shape of the aggregates in the two samples indicated that the use of TEV buffer instead of LB broth had no impact on aggregation formation (Figure 15).
+                    <br></br>
+                    <img src="https://static.igem.wiki/teams/5556/results/e-coli-aggregates-resuspended.webp" width="700px"></img>
+                    <br></br>
+                    <b>Figure 15: Composite red fluorescence and bright-field microscopy image; 100x magnification.</b> SpyCatcher-EhaA in BL21 mixed with SpyTag-EhaA in BL21 with no soluble TEV added after the incubation. The effect of resuspension in (a) TEV buffer on the aggregation is compared with (b) the aggregation in LB broth. 
+                    <br></br>
+                    5 uL of soluble TEV protease from NEB was added into samples of SpyCatcher-EhaA and SpyTag-EhaA in <i>E. coli</i> as they were being mixed to observe whether the TEV recognition site in the linker sequence of SpyTag-EhaA was accessible. Incubation lasted for 2 hours before imaging with red fluorescence microscopy. 
+                    <br></br>
+                    <i>E. coli</i> samples which had been induced to express SpyTag-EhaA and SpyCatcher-EhaA and mixed with TEV protease contained no bacterial aggregates, implying successful cleavage of the inter-organismal bond by the protease (Figure 16).
+                    <br></br>
+                    <img src='https://static.igem.wiki/teams/5556/results/soluble-tev-microscopy.webp' width='700px'></img>
 
+                    <br></br>
+                    <b>Figure 16: Composite red fluorescence and bright-field microscopy image of soluble TEV incubation assay; 100x magnification.</b> A volume of 5 uL of TEV protease from NEB was mixed  with<i>E. coli</i> induced with 0.1 mM IPTG SpyCatcher-EhaA and SpyTag-EhaA expression. No aggregation of cells were observed. 
+                    <br></br>
+
+                    <h3>Soluble TEV Cleavage of <i>E. coli</i> Aggregates of Different Sizes</h3>
+
+                    We further characterized the extent to which soluble TEV is able to cleave aggregates apart by varying the incubation time before the addition of the TEV protease, thus allowing for the formation of larger and denser assemblies pre-cleavage.
+                    <br></br>
+                    To do so, we prepared samples containing BL21 expressing our adhesion proteins. The samples were induced with 0.1 mM IPTG and incubated independently for one hour, before being mixed for either 1 hour and 45 minutes or 2 hours and 45 minutes to form aggregates. 5 uL of TEV protease from NEB was then added, and incubation was allowed to proceed for 1 hour before imaging.
+                    <br></br>
+                    Under red fluorescence microscopy, we noted that cellular aggregation was present in the <i>E. coli</i> sample in which TEV protease was not added, but not in the samples which had been incubated with TEV protease. This was independent of the incubation time before adding protease, showing that even large aggregates could be disbanded by cleavage (Figure 17). 
+                    <br></br>
+                    <img src="https://static.igem.wiki/teams/5556/results/soluble-tev-microscopy-time-variation.webp" width="700px"></img>
+                    <br></br>
+                    <b>Figure 17: Composite red fluorescence and bright-field microscopy image of soluble TEV protease incubation assay; 100× magnification.</b> (a) Mixture of <i>E. coli</i> expressing SpyTag-EhaA and SpyCatcher-EhaA which was incubated for 2 hours 45 minutes, then subsequently mixed with 5 μL soluble TEV protease. (b) Mixture of <i>E. coli</i> expressing SpyTag-EhaA and SpyCatcher-EhaA which was incubated for 1 hour 45 minutes, then subsequently mixed with 5 μL soluble TEV protease. (c) Mixture of <i>E. coli</i> expressing SpyTag-EhaA and SpyCatcher-EhaA which was not incubated with soluble TEV protease. No significant difference was found between samples which were incubated with TEV protease for different amounts of time. 
+                  </p>
+                </div>
+              </DropdownSection>
+              <DropdownSection title="Validating Activity of TEV-EhaA">
+                <div id="goal-2-2">
+                  <p style={styles.paragraph}>
+                    <h3>GFP-RFP Cleavage with Soluble TEV</h3>
+                    GFP-RFP serves as a useful protein for intermediate assays testing the activity of membrane-bound TEV, as cleavage of GFP-RFP by TEV protease is detectable by both change in protein sizes in a sample and changes in fluorescent readouts. Both GFP and RFP are roughly 27 kDa, while the GFP-RFP fusion protein is 56 kDa. By testing for the presence and concentration of proteins at masses corresponding to cleaved or uncleaved GFP-RFP, cleavage at the TEV recognition sequence in the linker is easily observable in SDS-PAGE gels.
+                    <br></br>
+                    Due to the importance of GFP-RFP for validating and characterizing our fusion TEV protease, initial experiments seeking to cleave GFP-RFP with soluble TEV were performed to serve as positive controls for downstream assays involving membrane-bound TEV protease. Varying volumes of NEB TEV protease (0 uL, 0.01 uL, 0.1 uL, 1 uL) were added to samples of purified GFP-RFP and incubated, and the products of the reaction were run in an SDS-PAGE gel. Successful cleavage was observed in the 0.1 uL and 1.0 uL samples, which contain distinct bands at 27 kDa, indicating that GFP and RFP were cleaved apart at high volumes of soluble TEV. The bands present at 56 kDa in the 0 uL and 0.01 uL wells confirmed that GFP-RFP was present and uncleaved in the samples at low volumes of soluble TEV (Figure 18).
+                    <br></br>
+                    <img src="https://static.igem.wiki/teams/5556/results/gfp-rfp-soluble-tev.webp" width="700px"></img>
+                    <br></br>
+                    <b>Figure 18. An SDS-PAGE gel loaded with GFP-RFP samples with varying volumes of soluble TEV ordered from NEB.</b> The mass of GFP-RFP is 56 kDa, while the mass of both GFP and RFP are approximately 27 kDa. Samples of GFP-RFP with TEV protease demonstrated successful recognition and cleavage of TEV recognition sites at TEV protease at volumes as low as 0.1uL. 
+                    <br></br>
+                    <h3>GFP-RFP Cleavage with TEV-EhaA</h3>
+                    After confirming that the cleavage assay using our purified GFP-RFP and soluble TEV protease was successful, the next step towards our goal was to use the same assay to evaluate the activity of our TEV-EhaA fusion expressed in <i>E. coli</i>. Liquid cultures of TEV-EhaA in BL21 were induced with 100 ng/mL aTc and incubated for one hour, then pelleted. Pellets were resuspended in TEV buffer to a final OD of 0.1, 0.5, or 1.0. Finally, 10 uL of GFP-RFP was added to each reaction, incubated overnight, and the products were run on an SDS-PAGE gel.
+                    <br></br>
+                    The lanes corresponding to our negative control samples which contained uninduced <i>E. coli</i> exhibited the same bands as our purified GFP-RFP samples, meaning our controls behaved as expected and did not cleave GFP-RFP. For GFP-RFP samples added to induced <i>E. coli</i>, concentrated bands at 27 kDa were present, corresponding to the size of GFP and RFP cleaved from GFP-RFP. The darkness of the band at 27 kDa increased as the concentration of cells in the mixture increased, indicating that TEV-EhaA was able to successfully cleave TEV recognition sites and that the concentration of cells expressing TEV-EhaA was positively correlated with the amount of TEV recognition site cleavage (Figure 19).
+                    <br></br>
+                    <img src="https://static.igem.wiki/teams/5556/results/gfp-rfp-tev-ehaa-sds-page.webp" width="700px"></img>
+                    <br></br>
+                    <b>Figure 19. An SDS-PAGE gel loaded with GFP-RFP samples cleaved by induced TEV-EhaA.</b> TEV-EhaA in BL21 cultures were either induced with 100 ng/mL aTc or not induced, then incubated for 1 hour and diluted to OD 0.1, OD 0.5, or OD 1.0. GFP-RFP were added into all TEV-EhaA in BL21 cultures and run through an SDS-PAGE gel in addition to pure GFP-RFP. Bands at 27 kDa corresponding to the size of cleaved GFP-RFP were observed for GFP-RFP added to TEV-EhaA in BL21 with OD 0.5 and OD 1.0.  
+                    <br></br>
+                    <h3>GFP-RFP Cleavage Assay in LB vs TEV Buffer</h3>
+                    Although we confirmed the ability of GFP-RFP to be cleaved by membrane-bound TEV protease in TEV buffer, we were concerned by our system's applications being limited if our fusion protein was inactive when in a more general non-reducing solution. To compare the activity of soluble TEV and membrane-bound TEV in reducing and non-reducing environments, we prepared samples of GFP-RFP, which were subsequently added to soluble TEV in TEV buffer, soluble TEV in LB broth, <i>E. coli</i> expressing TEV-EhaA in TEV buffer, and <i>E. coli</i> expressing TEV-EhaA in LB broth. We also prepared a sample of pure GFP-RFP to compare the concentration of uncleaved and cleaved GFP-RFP between the samples. 
+                    <br></br>
+                    Comparing the brightness of the 56 kDa bands, where we expected the uncleaved GFP-RFP to be located, and the 27 kDa bands, where we expected the cleaved GFP-RFP to be located, between each sample and the negative control, we find that TEV-EhaA in LB broth is able to effectively recognize and cleave TEV recognition sites despite the non-reducing environment (Figure 20). Though TEV-EhaA in TEV buffer seems to cleave sites more effectively than in LB broth, the cleavage ability of TEV-EhaA in LB broth is still acceptable for LB to be used in future cleavage and microscopy assays.
+                    <br></br> 
+                    <img src="https://static.igem.wiki/teams/5556/results/gfp-rfp-tev-lb-cleavage-sds-page.webp" width="700px"></img>
+                    <br></br>
+                    <b>Figure 20. An SDS-PAGE gel loaded with GFP-RFP samples cleaved in TEV buffer or LB broth.</b> GFP-RFP cleaved with membrane-bound TEV protease in LB broth and in TEV buffer show significant amounts of proteins at 27 kDa compared with GFP-RFP samples that were not cleaved with TEV protease, indicating successful cleavage of GFP-RFP by membrane-bound TEV protease in both reducing and non-reducing environments.
+                    <br></br>
+                    <h3>TEV-EhaA Cleavage of <i>E. coli</i> Aggregates</h3>
+                    <br></br>
+                    <h3>TEV-EhaA Cleavage of <i>E. coli</i> Aggregates</h3>
+                    After validating that our protease was functional in the membrane via a cleavage assay, we proceeded to confirm its ability to sever the bonds between our microbes.
+                    <br></br>
+                    SpyTag-EhaA and SpyCatcher-EhaA in BL21 were induced with IPTG, and samples were mixed to form aggregates. aTc was subsequently added to induce expression of TEV-EhaA, and samples were incubated for 1 hour.
+                    <br></br>
+                    Under the fluorescence microscope, samples expressing TEV-EhaA after expression of SpyTag-EhaA and SpyCatcher-EhaA demonstrated a lack of cell aggregation similar to the lack of aggregation present in uninduced samples. However, samples that were induced to express SpyTag-EhaA and SpyCatcher-EhaA but not TEV-EhaA still demonstrated cell aggregation, indicating that the lack of aggregates in our experimental sample was due to successful cleavage of the intercellular link when TEV-EhaA was induced (Figure 21). 
+                    <br></br>
+                    <img src="https://static.igem.wiki/teams/5556/results/gfp-rfp-inducible-tev-microscopy.webp" width="700px"></img>
+                    <br></br>
+                    <b>Figure 21: Composite red fluorescence and bright-field microscopy image of the cleavage assay between the cotransformed SpyCatcher-EhaA and TEV-EhaA BL21 mixed with SpyTag-EhaA BL21; 100× magnification.</b> (a) TEV-EhaA in <i>E. coli</i> was induced with 0.1 mM aTc, resulting in no aggregation. (b) TEV-EhaA in <i>E. coli</i> in which no aTc was added for TEV-EhaA induction presented aggregation of <i>E. coli</i>. (c) For samples in which expression of SpyTag-EhaA and SpyCatcher-EhaA were not induced by IPTG, no aggregation was shown.
+                  </p>
+                </div>
+              </DropdownSection>
+              <DropdownSection title="Manipulation of Adhesion State">
+                <div id="goal-2-3">
+                  <p style={styles.paragraph}>
+                    <h3>
+                      Reformation of <i>E. coli</i>-<i>E. coli</i> Aggregates After Cleavage with TEV-EhaA
+                    </h3>
+                    After observing that the inter-organismal link formed by SpyTag-EhaA and SpyCatcher-EhaA could be cleaved by TEV-EhaA, we wished to validate the ability of our system to fully control the adhesion state of our microbes via reformation of the inter-organismal link after cleavage. 
+                    <br></br>
+                    Cultures of SpyTag-EhaA and SpyCatcher-EhaA in BL21 were induced to protein expression, and then mixed together. After incubation for bond formation, TEV-EhaA expression in the mixed <i>E. coli</i> samples was induced with aTc. After another incubation to allow bonds to be severed, IPTG was added once again to induce SpyTag-EhaA and SpyCatcher-EhaA a second time. Samples which were not reinduced with IPTG after cleavage by TEV-EhaA were also imaged to serve as a positive control for proper bond cleavage. 
+                    <br></br>
+                    Using red fluorescence microscopy, <i>E. coli</i>-<i>E. coli</i> aggregates were observed to have reformed in samples reinduced with IPTG after cleavage by TEV-EhaA. These aggregates were not present in samples which were not induced with IPTG after cleavage by TEV-EhaA, indicating that inter-organismal bonds had successfully been reformed after cleavage (Figure 22).
+                    <br></br>
+                    <img src="https://static.igem.wiki/teams/5556/results/reformation-microscopy.webp" width="700px"></img>
+                    <br></br>
+                    <b>Figure 22. Composite red fluorescence and bright-field microscopy image of aggregate reformation; 100× magnification.</b> <i>E. coli</i> BL21 were co-transformed with SpyTag-EhaA or SpyCatcher-EhaA under an IPTG-inducible promoter and TEV-EhaA under an anhydrotetracycline (aTc) promoter. (a) <i>E. coli</i> which were not induced with IPTG exhibited no aggregation. (b) <i>E. coli</i> which were induced with IPTG formed <i>E. coli</i> aggregations. (c) <i>E. coli</i> which were induced with IPTG and subsequently induced with aTc to express TEV-EhaA exhibited no <i>E. coli</i> aggregation. (d) <i>E. coli</i> which were induced with IPTG, induced with aTc to express TEV-EhaA, and then reinduced with IPTG exhibited <i>E. coli</i> aggregation similar to pre-aTc induction. 
+                    <br></br>
+                  </p>
+                </div>
+              </DropdownSection>
+              <p style={styles.paragraph}>
+                <h3>
+                  Discussion of Goal 2 Results
+                </h3>
+                The soluble TEV cleavage assay provided a reference for what GFP-RFP cleavage looks like on SDS-PAGE gel. Based on that reference, we moved on to test the cleavage ability of TEV-EhaA when expressed in BL21. As the band corresponding to cleaved GFP-RFP was present in the soluble TEV cleavage assay as well as the TEV-EhaA cleavage assay, we concluded that the TEV recognition sequence on GFP-RFP was cleavable by TEV protease, and that TEV-EhaA was functional in the membrane and capable of cleaving its recognition site. 
+                <br></br>
+                We then showed that TEV-EhaA was also able to sever the inter-organismal connections produced by our adhesion proteins in both the reducing environment of an optimized TEV protease buffer as well as simple LB broth. 
+                <br></br>
+                Finally, we established the fine control that Cohera grants over cell-cell assemblies by showing that we could reform <i>E. coli</i> aggregates after dissolution by TEV protease by re-inducing expression of our SpyTag and SpyCatcher fusion proteins.
+
+              </p>
           </div>
       </div>
     </>
