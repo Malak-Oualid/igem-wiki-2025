@@ -114,6 +114,22 @@ export function Model() {
 
   return (
     <>
+      {/* Title image */}
+
+      <div
+        style={{
+          textAlign: "center",
+          marginTop: "-100px",
+          marginBottom: "60px",
+        }}
+      >
+        <img
+          src="https://static.igem.wiki/teams/5556/model/3d-landscape-6.webp"
+          alt="CoheraTune Pipeline"
+          style={{ width: "60rem", height: "auto" }}
+        />
+      </div>
+
       {/*Description Box */}
       <DescriptionBox>
         <p>
@@ -185,6 +201,33 @@ export function Model() {
             performance in these environmental conditions.
           </p>
 
+          {/* Subheading using DropdownSection */}
+          <DropdownSection title="User manual">
+            <div id="User manual">
+              <p>
+                {/* Centered Sample PDF embedding */}
+                <div
+                  style={{
+                    display: "flex",
+                    flexDirection: "column",
+                    alignItems: "center",
+                    margin: "2em 0",
+                  }}
+                >
+                  <div style={{ width: "100%", maxWidth: "600px" }}>
+                    <embed
+                      src="https://static.igem.wiki/teams/5556/model/user-manual.pdf"
+                      type="application/pdf"
+                      width="100%"
+                      height="850px"
+                      style={{ border: "1px solid #ccc", borderRadius: "8px" }}
+                    />
+                  </div>
+                </div>
+              </p>
+            </div>
+          </DropdownSection>
+
           {/* Heading Section */}
           <div id="Method" style={styles.headingContainer}>
             <h2 style={styles.heading}>Method</h2>
@@ -223,6 +266,23 @@ export function Model() {
             <br></br>
             <br></br>5. This was measured using scores called RSMD, RMSF and
             SASA.
+          </p>
+
+          <img
+            src="https://static.igem.wiki/teams/5556/model/coheratune-pipeline.webp"
+            alt="coheratune pipeline"
+            style={{ width: "80rem", height: "100rem", objectFit: "contain" }}
+          ></img>
+
+          <p style={styles.paragraph}>
+            <br></br>All code can be found on our{" "}
+            <a
+              href="https://gitlab.igem.org/2025/software-tools/mcgill"
+              className="custom-link"
+            >
+              Gitlab
+            </a>
+            .
           </p>
 
           {/* Heading Section */}
@@ -1223,6 +1283,18 @@ export function Model() {
           <DropdownSection title="Running simulations">
             <div id="Running simulations">
               <p>
+                <div style={{ textAlign: "center" }}>
+                  <img
+                    src="https://static.igem.wiki/teams/5556/model/md-pipeline.webp"
+                    alt="MD pipeline"
+                    style={{
+                      width: "75rem",
+                      height: "75rem",
+                      objectFit: "contain",
+                    }}
+                  />
+                </div>
+                <br></br>
                 <b>First round of simulations</b>
                 <br></br>
                 <br></br>The first round of simulations was conducted on the

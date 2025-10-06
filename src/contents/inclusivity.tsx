@@ -1,3 +1,5 @@
+import { DescriptionBox } from "../components";
+import { ImpactScrollImages } from "../components/ImpactScrollImages";
 
 
 export function Inclusivity() {
@@ -31,23 +33,24 @@ export function Inclusivity() {
 
   const cards = [
     {
-      img: "/mcgill/inclusivity2.png",
+      img: "https://static.igem.wiki/teams/5556/inclusivity/queercase/queercase-2.webp",
       label: "2SLGBTQIA+",
       color: "#FFD180"
     },
     {
-      img: "/mcgill/inclusivity3.png",
+      img: "https://static.igem.wiki/teams/5556/inclusivity/artscience/artgallery1-3.webp",
       label: "ART & SCIENCE",
       color: "#FFB6C1"
     },
     {
-      img: "/mcgill/inclusivity1.png",
+      img: "https://static.igem.wiki/teams/5556/inclusivity/artscience/igem-internal-photo.webp",
       label: "iGEM INTERNAL",
       color: "#B3D1FF"
     }
   ];
-
+    
   return (
+    
     <>
       {/* Card grid (existing) */}
       <div style={{
@@ -116,7 +119,16 @@ export function Inclusivity() {
           </div>
         ))}
       </div>
-
+        <DescriptionBox> 
+          At McGill iGEM, we believe that true scientific progress is only possible when it reflects the voices and experiences of all people. Diversity brings people into the room, but inclusion ensures that everyone can contribute meaningfully, access opportunities equitably, and actively shape the future of science and technology.
+          <br/>
+          <br/>
+          STEM has historically excluded many communities, and we are committed to dismantling these barriers at their systemic roots. This year, we expanded access for 2SLGBTQIA+ individuals in STEM, bridged gaps between artistic and scientific communities, and looked inwards at financial, institutional and language barriers within iGEM itself. 
+          <br/>
+          <br/>
+          Our mission is to centre inclusivity in all the work that we do, ensuring that advancements in synthetic biology benefit—and are built by—people from all walks of life.
+           <br/>
+           </DescriptionBox>
       {/* Hands + floating stats section */}
       <div style={{
         position: "relative",
@@ -131,7 +143,7 @@ export function Inclusivity() {
       }}>
         {/* Background hand illustration */}
         <img
-          src="/mcgill/hands.png"
+          src="https://static.igem.wiki/teams/5556/inclusivity/handspng-min.webp"
           alt="hands"
           style={{
             position: "absolute",
@@ -151,9 +163,9 @@ export function Inclusivity() {
           top: "50%",
           background: "rgba(255, 239, 204, 0.90)",
           borderRadius: "1rem",
-          padding: "16px 24px",
+          padding: "50px 60px",
           fontFamily: "Onest, sans-serif",
-          fontSize: "1.2rem",
+          fontSize: "1.5rem",
           fontWeight: 600,
           color: "#374D82",
           textAlign: "center",
@@ -163,7 +175,7 @@ export function Inclusivity() {
           zIndex: 2,
    
         }}>
-          Surveyed <span style={{ color: '#F29807', fontWeight: 600 }}>35+ iGEM teams</span> on barriers within iGEM
+          Surveyed <span style={{ color: '#F29807', fontWeight: 600 }}>40+ iGEM teams</span> on barriers within iGEM
         </div>
         <div style={{
           position: "absolute",
@@ -171,9 +183,9 @@ export function Inclusivity() {
           top: "15%",
           background: "rgba(255, 239, 204, 0.90)",
           borderRadius: "1rem",
-          padding: "16px 24px",
+          padding: "50px 60px",
           fontFamily: "Onest, sans-serif",
-          fontSize: "1.2rem",
+          fontSize: "1.5rem",
           fontWeight: 600,
           color: "#374D82",
           textAlign: "center",
@@ -190,9 +202,9 @@ export function Inclusivity() {
           top: "30%",
           background: "rgba(255, 239, 204, 0.90)",
           borderRadius: "1rem",
-          padding: "16px 24px",
+          padding: "50px 60px",
           fontFamily: "Onest, sans-serif",
-          fontSize: "1.2rem",
+          fontSize: "1.5rem",
           fontWeight: 600,
           color: "#374D82",
           textAlign: "center",
@@ -227,15 +239,12 @@ export function Inclusivity() {
         }}>
           Our impact worldwide...
         </div>
-        <img
-          src="/mcgill/inclusivity-map.png"
-          alt="World map"
-          style={{
-            width: '100%',
-          
-            margin: '0 auto 32px auto',
-            display: 'block',
-          }}
+        <ImpactScrollImages
+                images={[
+                  "https://static.igem.wiki/teams/5556/inclusivity/group-32.webp",
+                  "https://static.igem.wiki/teams/5556/inclusivity/group-33.webp",
+                  "https://static.igem.wiki/teams/5556/inclusivity/group-34.webp",
+                ]}
         />
         <div style={{
           fontFamily: 'Onest, sans-serif',

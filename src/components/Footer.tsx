@@ -69,19 +69,19 @@ export function Footer() {
           {/* Right side - Social media icons */}
           <div className="col-md-4 text-end">
             <div className="social-icons">
-              <a href="#" className="me-3">
+              <a href="https://www.youtube.com/@mcgilligem8261/videos" className="me-3">
                 <i className="fab fa-youtube"></i>
               </a>
-              <a href="#" className="me-3">
+              <a href="https://open.spotify.com/show/566xfBOfyIhNnNVNsjVHjz" className="me-3">
                 <i className="fab fa-spotify"></i>
               </a>
-              <a href="#" className="me-3">
+              <a href="https://www.linkedin.com/company/igem-mcgill/posts/?feedView=all" className="me-3">
                 <i className="fab fa-linkedin"></i>
               </a>
-              <a href="#" className="me-3">
+              <a href="https://www.instagram.com/igem.mcgill?utm_source=ig_web_button_share_sheet&igsh=MW1laDZsdHRrMTZyaw==" className="me-3">
                 <i className="fab fa-instagram"></i>
               </a>
-              <a href="#">
+              <a href="https://igem.org.mcgill.ca/">
                 <i className="fas fa-globe"></i>
               </a>
             </div>

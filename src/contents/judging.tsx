@@ -54,13 +54,9 @@ export function Judging() {
     silver: {
       requirements: [
         {
-          category: 'Competition Deliverables',
+          category: 'Engineering Success',
           items: [
-            'Wiki',
-            'Project Promotion Video',
-            'Presentation Video',
-            'Judging Form',
-            'Judging Session'
+            'Wiki'
           ]
         },
         {
@@ -231,6 +227,7 @@ export function Judging() {
           <h2 style={styles.sectionHeading}>Bronze Medal Criteria</h2>
           {renderRequirementTable(medalData.bronze.requirements)}
         </div>
+        
 
         {/* Silver Medal Section */}
         <div id="silver-medal" style={styles.sectionContainer}>  
