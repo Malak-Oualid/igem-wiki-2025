@@ -1817,9 +1817,14 @@ Following this methodology, we eventually got successful results for all of our 
               <>
                 Cocultures remained stable for longer than previous experiments
                 using xylose-based medium with supplementary salts and
-                micronutrients. However, the growth curve of the coculture once
-                again rose beyond the individual cultures, which may have been
-                caused by contamination of the cultures.
+                micronutrients (<b>Figure 24</b>). However, the growth curve of
+                the coculture once again rose beyond the individual cultures,
+                which may have been caused by contamination of the cultures.
+                <br />
+                <b>
+                  Figure 24. Growth curves for DH5α–CEN.PK2 coculture using
+                  methods from Zhou et al. (2025).
+                </b>
               </>
             ),
           },
