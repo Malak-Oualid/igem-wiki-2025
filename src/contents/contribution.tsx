@@ -1,7 +1,7 @@
 import { DescriptionBox } from "../components/DescriptionBox";
 import { DropdownSection } from "../components/DropdownSection";
 import { PageNavigation } from "../components/PageNavigation";
-import "../styles/global-links.css";
+
 
 export function Contribution() {
   // Define the navigation structure
@@ -156,7 +156,7 @@ export function Contribution() {
             performance, Entrepreneurship, and Sustainability.
             <br></br><br></br>
             For more details on how miniGEM was run and our impact on Canada’s young synthetic 
-            biology community, please visit our <a href="http://2025.igem.wiki/mcgill/education">Education page</a>.
+            biology community, please visit our <a href="http://2025.igem.wiki/mcgill/education" className="custom-link">Education page</a>.
           </p>
 
           {/* Heading Section */}
@@ -179,22 +179,22 @@ export function Contribution() {
             training workshops or to onboard new members into their own projects. 
             <br></br><br></br>
             For further information on running the SynBio Collective workshops, 
-            please visit our <a href="http://2025.igem.wiki/mcgill/education">Education page</a>.
+            please visit our <a href="http://2025.igem.wiki/mcgill/education"className="custom-link">Education page</a>.
           </p>
 
           {/* Subheading 1 using DropdownSection */}
           <DropdownSection title="Links to SBC Workshop Manuals">
             <div id="sub-sbc-section">
               <h4>
-                <a href="https://static.igem.wiki/teams/5556/contributions/sbc-2025-lab-manual-1.pdf">Week One SBC Manual</a>
+                <a href="https://static.igem.wiki/teams/5556/contributions/sbc-2025-lab-manual-1.pdf"className="custom-link">Week One SBC Manual</a>
                 <br></br><br></br>
-                <a href="https://static.igem.wiki/teams/5556/contributions/sbc-2025-lab-manual-2.pdf">Week Two SBC Manual</a>
+                <a href="https://static.igem.wiki/teams/5556/contributions/sbc-2025-lab-manual-2.pdf"className="custom-link">Week Two SBC Manual</a>
                 <br></br><br></br>
-                <a href="https://static.igem.wiki/teams/5556/contributions/sbc-2025-lab-manual-3.pdf">Week Three SBC Manual</a>
+                <a href="https://static.igem.wiki/teams/5556/contributions/sbc-2025-lab-manual-3.pdf"className="custom-link">Week Three SBC Manual</a>
                 <br></br><br></br>
-                <a href="https://static.igem.wiki/teams/5556/contributions/sbc-2025-lab-manual-4.pdf">Week Four SBC Manual</a>
+                <a href="https://static.igem.wiki/teams/5556/contributions/sbc-2025-lab-manual-4.pdf"className="custom-link">Week Four SBC Manual</a>
                 <br></br><br></br>
-                <a href="https://static.igem.wiki/teams/5556/contributions/sbc-2025-lab-manual-5.pdf">Week Five SBC Manual</a>
+                <a href="https://static.igem.wiki/teams/5556/contributions/sbc-2025-lab-manual-5.pdf"className="custom-link">Week Five SBC Manual</a>
               </h4>
             </div>
           </DropdownSection>
@@ -222,7 +222,7 @@ export function Contribution() {
             bioethics and entrepreneurship. Keynote speeches highlighted the future of synthetic biology,
             while workshops, networking events, and an industry showcase created space for more 
             interactive engagement with the biotech community.
-            <img src="https://static.igem.wiki/teams/5556/contributions/ontheverge-networking.webp" alt="lunch-and-learn" style={{width: "60rem", height: "50rem", objectFit: "contain"}}></img>
+            <img src="https://static.igem.wiki/teams/5556/contributions/ontheverge-networking.webp" alt="lunch-and-learn" style={{alignItems: "justified", width: "60rem", height: "50rem", objectFit: "contain"}}></img>
             <br></br><br></br>
             Some of our notable speakers include Andrew Hessel, one of the first iGEM ambassadors, 
             Nathan Hillson, Head of Synthetic Biology research and Biodesign at the Lawrence Berkeley 
@@ -244,9 +244,9 @@ export function Contribution() {
           <DropdownSection title="Links to OnTheVerge Resources">
             <div id="sub-otv-section">
               <h4>
-                <a href="https://static.igem.wiki/teams/5556/contributions/ontheverge-2025-invitation-package.pdf">OnTheVerge Invitation Package</a>
+                <a href="https://static.igem.wiki/teams/5556/contributions/ontheverge-2025-invitation-package.pdf"className="custom-link">OnTheVerge Invitation Package</a>
                 <br></br><br></br>
-                <a href="https://static.igem.wiki/teams/5556/contributions/ontheverge-2025-sponsorship-package.pdf">OnTheVerge Sponsorship Package</a>
+                <a href="https://static.igem.wiki/teams/5556/contributions/ontheverge-2025-sponsorship-package.pdf"className="custom-link">OnTheVerge Sponsorship Package</a>
               </h4>
             </div>
           </DropdownSection>
@@ -306,7 +306,7 @@ export function Contribution() {
             discussion across the selection of pieces.
             <br></br><br></br>
             For more information about our conversations about the intersection between art and 
-            science, please visit our <a href="http://2025.igem.wiki/mcgill/inclusivity">Inclusivity page</a>.
+            science, please visit our <a href="http://2025.igem.wiki/mcgill/inclusivity"className="custom-link">Inclusivity page</a>.
           </p>
 
           {/* Heading 5 Section */}
@@ -337,7 +337,7 @@ export function Contribution() {
             larger scale, we have created a handbook for future teams to run 
             their own surveys in an ethical, socially responsible, and inclusive manner.
             <br></br><br></br>
-            For more information on our findings, please visit our <a href="http://2025.igem.wiki/mcgill/inclusivity">Inclusivity page</a>.
+            For more information on our findings, please visit our <a href="http://2025.igem.wiki/mcgill/inclusivity"className="custom-link">Inclusivity page</a>.
             <br></br><br></br>
           </p>
 
@@ -374,7 +374,7 @@ export function Contribution() {
             fun manner for students everywhere.
             <br></br><br></br>
             For more information on our Two-Eyed Seeing Microbial Workshops, 
-            please visit our <a href="http://2025.igem.wiki/mcgill/education">Education page</a>.
+            please visit our <a href="http://2025.igem.wiki/mcgill/education"className="custom-link">Education page</a>.
           </p>
 
           {/* Heading 7 Section */}
@@ -406,7 +406,7 @@ export function Contribution() {
             the ability for TEV protease to cleave GFP-RFP and for SpyTag-GFP to bond 
             with SpyCatcher.
             <br></br><br></br>
-            For more about our part collection, visit our <a href="https://2025.igem.wiki/mcgill/parts">Part Collection page</a>.
+            For more about our part collection, visit our <a href="https://2025.igem.wiki/mcgill/parts"className="custom-link">Part Collection page</a>.
           </p>
 
           {/* Heading 7 Section */}
@@ -442,7 +442,7 @@ export function Contribution() {
             adhesins crucial for microbial adhesion to extracellular 
             matrix proteins and plasma proteins. 
             <br></br><br></br>
-            For further information on our model design, please visit our <a href="http://2025.igem.wiki/mcgill/model">Model page</a>.
+            For further information on our model design, please visit our <a href="http://2025.igem.wiki/mcgill/model"className="custom-link">Model page</a>.
           </p>
 
           <div id="heading9-section" style={styles.headingContainer}>
@@ -472,8 +472,8 @@ export function Contribution() {
             molecular dynamics modeling. 
             <br></br><br></br>
             For further detail into our DTBL cycles, 
-            please visit our <a href="http://2025.igem.wiki/mcgill/engineering">
-            Engineering page</a> and <a href="https://2025.igem.wiki/mcgill.model">
+            please visit our <a href="http://2025.igem.wiki/mcgill/engineering"className="custom-link">
+            Engineering page</a> and <a href="https://2025.igem.wiki/mcgill.model"className="custom-link">
             Model page</a> for wet lab and dry lab, respectively.
           </p>
         </div>

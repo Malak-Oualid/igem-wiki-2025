@@ -1,3 +1,29 @@
+/* FONTS */
+/* =============================
+   Team Fonts via tools.igem.org
+   Replace file names with your actual ones under:
+   https://tools.igem.org/uploads/teams/3984/fonts
+   ============================= */
+/* Onest bold – latin */
+@font-face {
+  font-display: swap;
+  font-family: "Onest";
+  font-style: normal;
+  font-weight: 700;
+  src:
+    url("https://static.igem.wiki/teams/5556/fonts/onest-700.woff2")
+      format("woff2"),
+    url("https://static.igem.wiki/teams/5556/fonts/onest-700.ttf")
+      format("truetype");
+}
+
+/* Apply to Engineering scope by default; adjust globally if desired */
+.engineering-container {
+  font-family: "Onest", sans-serif;
+  font-size: 62.5%;
+  margin-bottom: 5em;
+}
+
 /*
 ============================
 Dynamic Category Header with Lines
@@ -29,8 +55,8 @@ Dynamic Category Header with Lines
   display: flex;
   flex-direction: column;
   align-items: center;
-  min-width: 320px;
-  max-width: 600px;
+  min-width: 32em;
+  max-width: 60em;
 }
 .category-header-title {
   font-size: 5em;
@@ -47,46 +73,6 @@ Dynamic Category Header with Lines
   text-align: center;
   opacity: 0.85;
 }
-/* DBTL Phase Tabs and Content */
-.dbtl-phase-tabs {
-  display: flex;
-  gap: 1em;
-  margin: 1.5em 0 1em 0;
-}
-
-.dbtl-phase-tab {
-  background: #f3f6fa;
-  border: none;
-  border-radius: 2em;
-  padding: 0.6em 1.6em;
-  font-size: 1.2em;
-  color: #29457a;
-  font-weight: 600;
-  cursor: pointer;
-  transition:
-    background 0.2s,
-    color 0.2s;
-  box-shadow: 0 1px 4px rgba(41, 69, 122, 0.07);
-}
-.dbtl-phase-tab.active,
-.dbtl-phase-tab:focus {
-  background: #29457a;
-  color: #fff;
-  outline: none;
-  box-shadow: 0 2px 8px rgba(41, 69, 122, 0.13);
-}
-
-.dbtl-phase-content {
-  background: #fff;
-  border-radius: 1.2em;
-  box-shadow: 0 2px 8px rgba(41, 69, 122, 0.08);
-  padding: 1.5em 2em;
-  font-size: 1.15em;
-  color: #29457a;
-  margin-bottom: 1.5em;
-  min-height: 5em;
-  border: 1.5px solid #e6eaf3;
-}
 /* =====================================
 📱 Common Responsive Breakpoints
 =====================================
@@ -97,9 +83,7 @@ Tablets:         max-width: 1024px
 Small laptops:   max-width: 1280px
 Large desktops:  max-width: 1440px */
 
-.engineering-container {
-  font-size: 62.5%;
-}
+/* .engineering-container consolidated above with font-family */
 
 /* 
 ===========================
@@ -318,6 +302,9 @@ CYCLES SECTION
   transform: scale(1.08);
 }
 
+/* =============================
+   DBTL Phase Tabs and Content
+   ============================= */
 .dbtl-wheel-content {
   flex: 1;
   display: flex;
@@ -325,11 +312,54 @@ CYCLES SECTION
   gap: 2.5em;
   width: 100%;
 }
+.dbtl-phase-tabs {
+  display: flex;
+  gap: 1em;
+  margin: 1.5em 0 1em 0;
+}
+
+.dbtl-phase-tab {
+  background: #f3f6fa;
+  border: none;
+  border-radius: 2em;
+  padding: 0.6em 1.6em;
+  font-size: 1.2em;
+  color: #29457a;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    color 0.2s;
+  box-shadow: 0 1px 4px rgba(41, 69, 122, 0.07);
+}
+.dbtl-phase-tab.active,
+.dbtl-phase-tab:focus {
+  background: #29457a;
+  color: #fff;
+  outline: none;
+  box-shadow: 0 2px 8px rgba(41, 69, 122, 0.13);
+}
+
+.dbtl-phase-content {
+  background: #fff;
+  border-radius: 1.2em;
+  box-shadow: 0 2px 8px rgba(41, 69, 122, 0.08);
+  padding: 1.5em 2em;
+  font-size: 2.2em;
+  color: #29457a;
+  margin-bottom: 1.5em;
+  min-height: 5em;
+  border: 1.5px solid #e6eaf3;
+  /* Preserve newlines and spacing from pasted text */
+  white-space: pre-wrap;
+  /* Allow the white content box to fill its column */
+  max-width: 100%;
+}
 
 .dbtl-wheel-and-content-box {
   display: flex;
   flex-direction: row;
-  gap: 2.5em;
+  gap: 6em;
   align-items: start;
   justify-content: center;
   width: 100%;
@@ -351,7 +381,8 @@ CYCLES SECTION
 .dbtl-content-box {
   flex: 1 1 0;
   min-width: 26em;
-  max-width: 48em;
+  /* Widen the content column so the phase content can be larger */
+  max-width: 72em;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
@@ -386,7 +417,8 @@ CYCLES SECTION
 .cycle-info {
   text-align: left;
   width: 100%;
-  max-width: 40em;
+  /* Match the content column width */
+  max-width: 72em;
   margin: 0 auto 1em auto;
 }
 
@@ -398,8 +430,9 @@ CYCLES SECTION
   justify-content: space-between;
   gap: 1em;
   margin-top: 2em;
-  max-width: 40em;
-  min-width: 32em;
+  /* Keep navigation line width consistent with content column */
+  max-width: 72em;
+  min-width: 40em;
   position: relative;
   left: 50%;
   transform: translateX(-50%);

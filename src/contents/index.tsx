@@ -14,8 +14,8 @@ export * from "./contribution.tsx";
 export * from "./experiments.tsx";
 export * from "./notebook.tsx";
 export * from "./measurement.tsx";
-export * from "./plant.tsx";
-export * from "./safety-and-security.tsx";
+export * from "./parts.tsx";
+
 // Dry Lab
 export * from "./model.tsx";
 export * from "./software.tsx";
@@ -32,5 +32,5 @@ export * from "./artsci.tsx";
 export * from "./sustainability.tsx";
 // Human Practices Applications
 export * from "./natural-rubber-manufacturing.tsx";
-export * from "./colorectal-cancer-therapeutic.tsx";
+export * from "./gastrointestinal-therapeutic.tsx";
 export * from "./wastewater-treatment.tsx";

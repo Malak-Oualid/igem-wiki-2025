@@ -1,41 +1,73 @@
 import React, { useState } from "react";
 
 const FILTER_TAGS = [
-  { label: "All", color: "#f5f5f5", activeColor: "#e0e0e0" },
-  { label: "Academia", color: "#f8d6ef", activeColor: "#e1bee7" },
-  { label: "Industry", color: "#d6eaf8", activeColor: "#bbdefb" },
-  { label: "Healthcare Provider", color: "#e0f7e9", activeColor: "#c8e6c9" },
-  { label: "NGO", color: "#e6f7d6", activeColor: "#dcedc8" },
-  { label: "Public", color: "#fff9d6", activeColor: "#fff59d" },
-  { label: "Government", color: "#fbe9e7", activeColor: "#ffccbc" },
-  { label: "Presentation", color: "#e8f4fd", activeColor: "#b3d9f2" },
-  { label: "Milestone", color: "#f0e6ff", activeColor: "#d4b3ff" },
+  { label: "All" },
+  { label: "Academia" },
+  { label: "Industry" },
+  { label: "Healthcare Provider" },
+  { label: "NGO" },
+  { label: "Public" },
+  { label: "Government" },
+  { label: "Presentation" },
+  { label: "Milestone" },
 ];
 
 const TIMELINE_ITEMS = [
   {
     id: 1,
-    name: "Name",
-    description: "exercitation dolor sit amet",
-    category: "Industry",
-    color: "#2176ae",
+    name: "Team Onboarding",
+    description: "Nov General System",
+    category: "Milestone",
+    color: "#d4b3ff",
     position: "top" as const,
+    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
+    modalContent: (
+      <>
+        <p>Welcome to the team! This is the onboarding modal content.</p>
+      </>
+    ),
   },
   {
     id: 2,
-    name: "Name",
+    name: "Healthcare Meeting",
     description: "exercitation dolor sit amet",
     category: "Healthcare Provider",
     color: "#4caf50",
     position: "top" as const,
+    image: "https://static.igem.wiki/teams/5556/vscodepublic/healthcare.webp",
+    modalContent: (
+      <>
+        <p>Details about the healthcare provider meeting go here.</p>
+      </>
+    ),
   },
   {
     id: 3,
-    name: "Name",
+    name: "Academic Event",
     description: "exercitation dolor sit amet",
     category: "Academia",
     color: "#8e24aa",
     position: "top" as const,
+    image: "https://static.igem.wiki/teams/5556/vscodepublic/academia.webp",
+    modalContent: (
+      <>
+        <p>Information about the academic event.</p>
+      </>
+    ),
+  },
+  {
+    id: 4,
+    name: "Research Milestone",
+    description: "exercitation dolor sit amet",
+    category: "Academia",
+    color: "#ff9800",
+    position: "top" as const,
+    image: "https://static.igem.wiki/teams/5556/vscodepublic/research.webp",
+    modalContent: (
+      <>
+        <p>Details about the research milestone.</p>
+      </>
+    ),
   },
 ];
 
@@ -44,13 +76,15 @@ const TimelineEgg: React.FC<{
   color: string;
   name: string;
   description: string;
-}> = ({ color, name, description }) => {
+  image: string;
+  modalContent: React.ReactNode;
+  onOpenModal: (modalData: { name: string; description: string; color: string; image: string; modalContent: React.ReactNode }) => void;
+}> = ({ color, name, description, image, modalContent, onOpenModal }) => {
   return (
     <div className="timeline-egg">
       {/* Bubble (oval) */}
       <div className="timeline-bubble" style={{ borderColor: color, background: color + "20" }}>
-        <div className="timeline-bubble-image" />
-
+        <img className="timeline-bubble-image" src={image} alt={name} />
         <div className="timeline-bubble-content">
           <div className="timeline-bubble-name">
             {name}
@@ -64,13 +98,13 @@ const TimelineEgg: React.FC<{
               borderColor: color,
               color: color,
             }}
+            onClick={() => onOpenModal({ name, description, color, image, modalContent })}
             onMouseOver={(e) => {
               (e.currentTarget as HTMLButtonElement).style.background = color;
               (e.currentTarget as HTMLButtonElement).style.color = "#fff";
             }}
             onMouseOut={(e) => {
-              (e.currentTarget as HTMLButtonElement).style.background =
-                "#f5f5f5";
+              (e.currentTarget as HTMLButtonElement).style.background = "#f5f5f5";
               (e.currentTarget as HTMLButtonElement).style.color = color;
             }}
           >
@@ -78,11 +112,10 @@ const TimelineEgg: React.FC<{
           </button>
         </div>
       </div>
-
       {/* Connector below bubble, orange part always touches the orange timeline */}
       <svg
         width="31"
-        height="72"
+        height="90"
         viewBox="0 0 31 72"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
@@ -119,6 +152,22 @@ const TimelineEgg: React.FC<{
 
 export const TimelineSection: React.FC = () => {
   const [activeFilter, setActiveFilter] = useState("All");
+  const [modalData, setModalData] = useState<{
+    isOpen: boolean;
+    name: string;
+    description: string;
+    color: string;
+    image: string;
+    modalContent: React.ReactNode;
+  }>({ isOpen: false, name: "", description: "", color: "", image: "", modalContent: null });
+
+  const openModal = (data: { name: string; description: string; color: string; image: string; modalContent: React.ReactNode }) => {
+    setModalData({ isOpen: true, ...data });
+  };
+
+  const closeModal = () => {
+    setModalData({ isOpen: false, name: "", description: "", color: "", image: "", modalContent: null });
+  };
 
   const filteredItems =
     activeFilter === "All"
@@ -126,7 +175,7 @@ export const TimelineSection: React.FC = () => {
       : TIMELINE_ITEMS.filter((item) => item.category === activeFilter);
 
   return (
-    <div style={{ margin: "48px 0", padding: "0 20px" }}>
+    <div >
       {/* Description */}
       <p className="timeline-description">
         Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
@@ -134,14 +183,27 @@ export const TimelineSection: React.FC = () => {
       </p>
 
       {/* Filter Tags */}
-      <div className="timeline-filters-container">
+      <div className="timeline-filters-container" style={{ display: 'flex', gap: '0.5rem', marginBottom: '1.5rem' }}>
         {FILTER_TAGS.map((tag) => {
-          const tagClass = tag.label.toLowerCase().replace(/\s+/g, "-");
+          const isActive = activeFilter === tag.label;
           return (
             <button
               key={tag.label}
               onClick={() => setActiveFilter(tag.label)}
-              className={`timeline-tag ${tagClass} ${activeFilter === tag.label ? "active" : ""}`}
+              style={{
+                border: isActive ? '2.5px solid #ff9800' : '2.5px solid #1976d2',
+                background: isActive ? '#ff9800' : '#e3f2fd',
+                color: isActive ? '#fff' : '#1976d2',
+                fontWeight: isActive ? 700 : 500,
+                borderRadius: '14px',
+                padding: '0.85rem 2.2rem',
+                fontFamily: 'Onest, sans-serif',
+                fontSize: '1.25rem',
+                cursor: 'pointer',
+                boxShadow: isActive ? '0 4px 16px rgba(255, 152, 0, 0.14)' : 'none',
+                transition: 'background 0.2s, color 0.2s, box-shadow 0.2s',
+                outline: isActive ? '2px solid #ff9800' : 'none',
+              }}
             >
               {tag.label}
             </button>
@@ -155,7 +217,7 @@ export const TimelineSection: React.FC = () => {
           position: "relative",
           width: "100%",
           minHeight: "260px",
-          margin: "0 auto",
+          margin: "2rem auto",
           display: "flex",
           flexDirection: "column",
           justifyContent: "center",
@@ -178,23 +240,150 @@ export const TimelineSection: React.FC = () => {
         {/* Timeline Items (bubbles and connectors) */}
         <div
           style={{
-            display: "flex",
-            justifyContent: "space-around",
+            overflowX: "auto",
+            whiteSpace: "nowrap",
             width: "100%",
             position: "relative",
             zIndex: 2,
           }}
         >
-          {filteredItems.map((item) => (
-            <TimelineEgg
-              key={item.id}
-              color={item.color}
-              name={item.name}
-              description={item.description}
-            />
-          ))}
+          <div
+            style={{
+              display: "flex",
+              justifyContent: "flex-start",
+              minWidth: "fit-content",
+              gap: "2em",
+              margin: "1rem 0 0 0",
+            }}
+          >
+            {filteredItems.map((item) => (
+              <TimelineEgg
+                key={item.id}
+                color={item.color}
+                name={item.name}
+                description={item.description}
+                image={item.image}
+                modalContent={item.modalContent}
+                onOpenModal={openModal}
+              />
+            ))}
+          </div>
         </div>
       </div>
+      
+      {/* Modal rendered at top level */}
+      {modalData.isOpen && (
+        <div
+          style={{
+            position: "fixed",
+            top: 0,
+            left: 0,
+            width: "100vw",
+            height: "100vh",
+            backgroundColor: "rgba(0, 0, 0, 0.5)",
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            zIndex: 9999,
+          }}
+          onClick={closeModal}
+        >
+          <div
+            style={{
+              backgroundColor: "#F5F5F5",
+              borderRadius: "12px",
+              padding: "2rem",
+              maxWidth: "600px",
+              width: "90%",
+              maxHeight: "80vh",
+              overflowY: "auto",
+              position: "relative",
+              boxShadow: "0 20px 60px rgba(0, 0, 0, 0.3)",
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+            }}
+            onClick={(e) => e.stopPropagation()}
+          >
+            {/* Close button */}
+            <button
+              onClick={closeModal}
+              style={{
+                position: "absolute",
+                top: "1rem",
+                right: "1rem",
+                background: "none",
+                border: "none",
+                fontSize: "1.5rem",
+                cursor: "pointer",
+                color: "#666",
+                width: "32px",
+                height: "32px",
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "center",
+                borderRadius: "50%",
+                transition: "background-color 0.2s",
+              }}
+              onMouseOver={(e) => {
+                (e.currentTarget as HTMLButtonElement).style.backgroundColor = "#f0f0f0";
+              }}
+              onMouseOut={(e) => {
+                (e.currentTarget as HTMLButtonElement).style.backgroundColor = "transparent";
+              }}
+            >
+              ×
+            </button>
+            {/* Colored title bar, description, and custom content */}
+            <div
+              style={{
+                width: '100%',
+                color: modalData.color,
+                fontFamily: "Onest, sans-serif",
+                fontSize: "1.5rem",
+                fontWeight: 700,
+                padding: '0.75rem 1rem',
+                borderRadius: '8px 8px 0 0',
+                marginBottom: '0.5rem',
+                textAlign: 'center',
+                letterSpacing: '0.01em',
+              }}
+            >
+              {modalData.name}
+            </div>
+            <div
+              style={{
+                color: "#333",
+                fontFamily: "Onest, sans-serif",
+                fontSize: "1.1rem",
+                lineHeight: "1.6",
+                marginBottom: "1.5rem",
+                textAlign: 'center',
+                width: '100%',
+                borderBottom: `2px solid ${modalData.color}`,
+                paddingBottom: '0.5rem',
+              }}
+            >
+            
+            </div>
+            <div
+              style={{
+                color: "#333",
+                fontFamily: "Onest, sans-serif",
+                fontSize: "1.1rem",
+                lineHeight: "1.6",
+                marginBottom: "1.5rem",
+                textAlign: 'center',
+                width: '100%',
+              }}
+            >
+                {modalData.description}
+            </div>
+            {/* Custom content for this egg, if any */}
+            <div style={{ width: '100%' }}>{modalData.modalContent}</div>
+          </div>
+        </div>
+      )}
     </div>
   );
 };

@@ -103,18 +103,17 @@ export function Model() {
 
   return (
     <>
+      {/*Description Box */}
+      <DescriptionBox>
+        <p>
+          The diversity of applications of a fundamental research advancement such as Cohera necessitates its cell-adhering agents, SpyCatcher and SpyTag, to be able to withstand a variety of environmental conditions. The dry lab team presents CoheraTune, a modular pipeline that uses machine learning and molecular dynamics to produce and validate mutant SpyCatcher and SpyTag proteins with optimized fitness and stability.
+        </p>
+      </DescriptionBox>
       <div className="row">
         {/* Sidebar Navigation */}
         <PageNavigation headings={navigationHeadings} />
-
         {/* Main Content */}
         <div className="col-lg-9">
-          {/* Initial Description Box */}
-          <DescriptionBox>
-            <p>
-              The diversity of applications of a fundamental research advancement such as Cohera necessitates its cell-adhering agents, SpyCatcher and SpyTag, to be able to withstand a variety of environmental conditions. The dry lab team presents CoheraTune, a modular pipeline that uses machine learning and molecular dynamics to produce and validate mutant SpyCatcher and SpyTag proteins with optimized fitness and stability.
-            </p>
-          </DescriptionBox>
 
           {/* Heading Section */}
           <div id="Introduction" style={styles.headingContainer}>
