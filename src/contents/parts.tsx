@@ -1,6 +1,6 @@
 import { Inspirations, InspirationLink } from "../components/Inspirations";
 
-export function Plant() {
+export function Parts() {
   const links: InspirationLink[] = [
     { year: 2024, teamName: "Marburg", pageName: "plant" },
     { year: 2024, teamName: "SCU-China", pageName: "plant" },
