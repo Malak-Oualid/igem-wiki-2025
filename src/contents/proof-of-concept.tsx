@@ -96,16 +96,46 @@ See our Design page, Engineering page, and Results page for more details on how 
 
 <img src="https://static.igem.wiki/teams/5556/results/reformation-microscopy.webp" alt="microbial-bullseye" style={{ objectFit: "contain"}}></img>
 
+<p style ={{
+            fontSize: "1.0rem",
+          }}><b>Figure 4. Composite red fluorescence and bright-field microscopy image of aggregate reformation; 100× magnification.</b> <i>E. coli</i> BL21 were co-transformed with SpyTag-EhaA or SpyCatcher-EhaA under an IPTG-inducible promoter and TEV-EhaA under an anhydrotetracycline (aTc) promoter. (a) <i>E. coli</i> which were not induced with IPTG exhibited no aggregation. (b) <i>E. coli</i> which were induced with IPTG formed <i>E. coli</i> aggregations. (c) <i>E. coli</i> which were induced with IPTG and subsequently induced with aTc to express TEV-EhaA exhibited no <i>E. coli</i> aggregation. (d) <i>E. coli</i> which were induced with IPTG, induced with aTc to express TEV-EhaA, and then reinduced with IPTG exhibited <i>E. coli</i> aggregation similar to pre-aTc induction
 
+</p>
 
+<h1>Inter-organismal Adhesion</h1>
 
+<p style ={{
+            fontSize: "1.2rem",
+          }}>Samples of <i>S. cerevisiae</i> EBY100 transformed with either pYD1-SpyCatcher-Aga2 or pYD1-SpyTag-Aga2 were induced in SC/galactose media and subsequently mixed with samples of <i>E. coli</i> expressing the complementary adhesion protein.
 
+</p>
+<p style ={{
+            fontSize: "1.2rem",
+          }}>Confocal microscopy revealed sizable aggregates in our induced samples that were lacking in the controls (Figure 5).
+</p>
 
+<img src="https://static.igem.wiki/teams/5556/engineering/aga2-yeast-st-bacteria.webp" alt="microbial-bullseye" style={{ objectFit: "contain"}}></img>
 
+<p style ={{
+            fontSize: "1.0rem",
+          }}><b>Figure 5. Composite red fluorescence and bright field microscopy image for SpyTag-Aga2 in <i>S. cerevisiae</i> and SpyCatcher-EhaA in <i>E. coli</i>; 100x magnification.</b> (a) The mixed uninduced species show no sign of assembly formation. (b) Induced SpyTag and SpyCatcher create aggregates in the experimental sample.
 
+</p>
+<p style ={{
+            fontSize: "1.2rem",
+          }}>We conducted a Welch’s two-sample <i>t</i>-test on the captured images to quantitatively analyze this result. This test confirmed that the size of aggregates in our experimental sample was significantly larger than in our controls (p &lt; 0.005).
 
+</p>
 
-
+<h1>Discussion: Beyond Proof of Concept</h1>
+<p style ={{
+            fontSize: "1.2rem",
+          }}>Through our experimentation, we have shown that Cohera is capable of creating strong, inter-species systems where adhesion can be controlled and tuned at will. Just like the cells it adheres together, Cohera lays a <b>strong and flexible foundation for multicellular engineering</b>. We see Cohera as a versatile toolbox that synthetic biologists can use to construct solutions by bringing cells together like pieces in a puzzle.
+</p>
+<p style ={{
+            fontSize: "1.2rem",
+          }}>See our Part Collection page for how Cohera can be modified and expanded beyond its proof of concept and our Applications page for more detail on how Cohera can tackle real-world issues.
+</p>
     </div>
     
   );
