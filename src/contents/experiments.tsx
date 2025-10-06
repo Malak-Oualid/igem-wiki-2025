@@ -184,7 +184,7 @@ export function Experiments() {
       subHeadings: [
         { id: 'Cloning', title: 'Cloning' },
         { id: 'Membrane Protein Assays', title: 'Membrane Protein Assays' },
-        { id: 'Microscopy (NOT FINISHED)', title: 'Microscopy (NOT FINISHED)' }
+        { id: 'Microscopy', title: 'Microscopy' }
       ]
     }
   ];
@@ -230,10 +230,14 @@ export function Experiments() {
    
           <DescriptionBox>
             <p>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
-              tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
-              veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
-              commodo consequat.
+              Wet lab work for Cohera started at the beginning of May 2025. The activities that took place 
+              have been divided on a weekly basis and further categorized into four main sub-sections: 
+              cloning, membrane protein assays, protein purification, and microscopy. At times, only one workflow 
+              was being developed while at other moments, our team was investigating all four at once.
+              The following weekly descriptions of the activities we completed can be used to understand our wet 
+              lab timeline. 
+              <br></br><br></br>
+              We have also included our lab protocols below.              
             </p>
           </DescriptionBox>
           <div className="row">
@@ -1541,10 +1545,14 @@ export function Experiments() {
           </DropdownSection>
 
           {/* Heading 2 - Subheading 3 using DropdownSection */}
-          <DropdownSection title="Microscopy (NOT FINISHED)">
+          <DropdownSection title="Microscopy">
             <div id="heading2-subheading2-section">
               <p>
-                NOT FINISHED
+                Upon more literature review on membrane protein expression in S. cerevisiae, we speculated that perhaps a “strong” induction with a higher percentage of galactose and a long incubation time may actually cause the cells to begin intaking the surface-displayed proteins into the endoplasmic reticulum. We tested a lighter induction method: cells were grown overnight in a 4% raffinose pre-culture and 1-3% galactose was added to culture aliquots at different time points during the following day before mixing with E. coli and/or SpyTag003-sfGFP. Sadly, no adhesion was observed.
+                <br></br><br></br>  
+                EBY100 expressing Aga2p-SpyTag and Aga2p-SpyCatcher were grown in a raffinose pre-culture overnight and induced with 3% galactose at different time points throughout the day. Samples were allowed to mix for 1 hour 30 minutes—SpyTag003-sfGFP mixes were additionally washed to remove unbound protein—before imaging under a confocal microscope. Formation of yeast-yeast aggregates was observed with reasonable confidence compared to negative controls containing uninduced yeast or yeast expressing only one protein of the binding pair. See our <a href = "http://localhost:5173/mcgill/results"> Results page</a> for more details.
+                <br></br><br></br>    
+                Following successful yeast-yeast adhesion, we attempted E. coli-S. cerevisiae clicking with the Aga2p constructs. Unfortunately, results were inconclusive as samples were mixed at cell densities too low to confidently assess aggregate formation. This experiment was repeated and E. coli and S. cerevisiae were mixed at higher concentrations and diluted at the time of microscopy to maximise cell collision probability. Various mixing conditions were tested: shaking at 250 rpm, pelleting at 3000 xg before resuspension and shaking at 250 rpm, and no agitation. The formation of bacteria-yeast aggregates was observed under confocal microscopy! See our <a href = "http://localhost:5173/mcgill/results"> Results page</a> for more details.
               </p>
             </div>
           </DropdownSection>
