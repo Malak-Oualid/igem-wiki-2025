@@ -894,11 +894,11 @@ Below is the convergence plot for SpyTag with a mutation strategy of 2 mutations
 <br></br>
 <br></br>CpHMD is designed to work with the CHARMM36m force field, which is in turn parameterized in line with the TIP3P water model, so we modified our job script to run with these parameters (Sajadi & Rowley, 2018). To accommodate for the different force field, our process for adding the isopeptide bond was slightly different, with additional dihedral-type parameters having to be added. There were several parameters, namely Van der Waals interactions and electrostatics, that were CHARMM36-optimized, thus deviating slightly from the AMBER-optimized parameters. Other than these modifications and the different pHs, salt concentrations, and temperatures, all other parameterizations remained the same.
 <br></br>
-<br></br>We ran the natural rubber synthesis simulation with a pH of 4, salt concentration of 0.150 M, and temperature of 25 °C (298.15 K); the CRC simulation with a pH of 7.5, salt concentration of 0.130 M, and temperature of 37.2 °C (310.35 K); and the wastewater treatment simulation with a pH of 8.5, salt concentration of 0.821 M, and temperature of 15 °C (288.15 K).
+<br></br>Currently, we are running the natural rubber synthesis simulation with a pH of 4, salt concentration of 0.150 M, and temperature of 25 °C (298.15 K); the CRC simulation with a pH of 7.5, salt concentration of 0.130 M, and temperature of 37.2 °C (310.35 K); and the wastewater treatment simulation with a pH of 8.5, salt concentration of 0.821 M, and temperature of 15 °C (288.15 K).
 <br></br>
-<br></br>We then compared each variant’s stability using RMSD, RMSF and SASA.
+<br></br>We will then compare each variant’s stability using RMSD, RMSF and SASA.
 <br></br>
-<br></br>Due to time constraints, we are still in the process of running our second round of simulations. Talk to us at the Jamboree to discuss our final results!
+<br></br><b>Due to time constraints, we are still in the process of running our second round of simulations. Talk to us at the Jamboree to discuss our final results!</b>
 
               </p>
             </div>
