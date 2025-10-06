@@ -248,17 +248,622 @@ Following this methodology, we eventually got successful results for all of our 
     // 3rd Category
     {
       id: 3,
-      title: "Cocolturing",
+      title: "Reversibility",
       description: "Protein Purification description goes here.",
       cycles: [
         {
-          name: "Cycle 1",
-          key: "cocolturing-cycle-1",
+          name: "Iteration 1 (Sample Health)",
+          key: "reversibility-cycle-1",
           dbtl: {
-            Design: "Design phase content for Protein Purification Cycle 1.",
-            Build: "Build phase content for Protein Purification Cycle 1.",
-            Test: "Test phase content for Protein Purification Cycle 1.",
-            Learn: "Learn phase content for Protein Purification Cycle 1.",
+            Design:
+              "After cloning of the constructs necessary for adhesion in <i>E. coli</i>, an initial assay for same-species adhesion between strains expressing SpyTag-EhaA and SpyCatcher-EhaA was designed based on past literature. The goal of the assay was to provide initial confirmation that we were able to successfully create same-species aggregates, and to get a feel for testing adhesion experiments via confocal microscopy. ",
+            Build:
+              "Fresh cultures of our modified <i>E. coli</i> were inoculated from overnight cultures, grown to OD<sub>600</sub> = 0.5, and induced with 0.1 mM IPTG. The complementary SpyTag and SpyCatcher strains were grown independently for 1 hour post-induction to allow time for the proteins to be expressed. The cultures were subsequently mixed and incubated for another hour to allow for aggregate formation, before being visualized under confocal microscopy.",
+            Test: (
+              <>
+                <p>
+                  Fluorescent confocal microscopy results revealed several gaps
+                  in our experimental procedure, as there was significant
+                  variability in appearance between samples treated identically.
+                </p>
+                <p>
+                  First, some samples contained <i>E. coli</i> that appeared to
+                  be highly stressed, as noticeable by deformed morphology or
+                  the formation of clumpy aggregates even in negative control
+                  samples not expressing SpyTag and SpyCatcher (Figure 3).
+                </p>
+                <figure className="dbtl-media">
+                  {/* NOTE: Replace the src below with your actual asset path (e.g., put a file in /public and reference it as /images/..., or import a file and use that variable) */}
+                  <img
+                    src="https://static.igem.wiki/teams/5556/engineering/unexpected-aggregates.webp"
+                    alt="(placeholder) — replace later"
+                    style={{
+                      width: "60%",
+                      height: "auto",
+                      borderRadius: 8,
+                      border: "1px dashed #ccd3e0",
+                      background: "#f7f9ff",
+                      padding: 8,
+                    }}
+                  />
+                  <figcaption
+                    style={{
+                      textAlign: "center",
+                      color: "#5a6b8a",
+                      fontSize: 14,
+                      marginTop: 8,
+                    }}
+                  >
+                    Figure 3: Uninduced <i>E. coli</i> displaying aggregation
+                    and strange morphology. Careful examination of our samples
+                    revealed that this was due to the drying of the sample on
+                    the slide over time. This was evidenced by the accumulation
+                    of microbes at the very edges of the sample caused by rapid
+                    contraction of the sample post-spreading on the slide.
+                  </figcaption>
+                </figure>
+                <p>
+                  Second, we noticed that not all of the samples containing
+                  microbes expressing SpyTag and SpyCatcher formed aggregates,
+                  with some forming many less assemblies than others. After
+                  scanning the entirety of the slide, we realized that the cover
+                  slips that we were placing on top of of our samples to
+                  compress them into a narrower field of view had the effect of
+                  pushing many of the larger bacterial aggregates to the very
+                  edges of the slide while leaving individual microbes in the
+                  interior of the sample (Figure 4).
+                </p>
+                {/* https://static.igem.wiki/teams/5556/engineering/cover-slip-microscopy.webp */}
+                <figure className="dbtl-media">
+                  {/* NOTE: Replace the src below with your actual asset path (e.g., put a file in /public and reference it as /images/..., or import a file and use that variable) */}
+                  <img
+                    src="https://static.igem.wiki/teams/5556/engineering/cover-slip-microscopy.webp"
+                    alt="(placeholder) — replace later"
+                    style={{
+                      width: "60%",
+                      height: "auto",
+                      borderRadius: 8,
+                      border: "1px dashed #ccd3e0",
+                      background: "#f7f9ff",
+                      padding: 8,
+                    }}
+                  />
+                  <figcaption
+                    style={{
+                      textAlign: "center",
+                      color: "#5a6b8a",
+                      fontSize: 14,
+                      marginTop: 8,
+                    }}
+                  >
+                    Figure 4: <i>E. coli</i> aggregates visualized on (a) the
+                    inside of the cover slip and on (b) the outside of the cover
+                    slip.
+                  </figcaption>
+                </figure>
+              </>
+            ),
+            Learn: (
+              <>
+                <p>
+                  Following these initial observations, we made two major
+                  changes to our experimental procedure:
+                </p>
+                <ol>
+                  <li>
+                    We prepared samples as close as possible to the time of
+                    imaging to reduce sample drying and preserve microbe health
+                    in a state representative of the experiment.
+                  </li>
+                  <li>
+                    We stopped using cover slips and instead were careful to
+                    scan through Z-stacks of our samples to observe microbes at
+                    various depths. This prevented larger aggregates from being
+                    pushed out of our view.
+                  </li>
+                </ol>
+              </>
+            ),
+          },
+        },
+        {
+          name: (
+            <>
+              Iteration 2 (<i>E. coli</i>-<i>E. coli</i> Aggregate Size
+              Modulation)
+            </>
+          ),
+          key: "reversibility-cycle-2",
+          dbtl: {
+            Design:
+              "A range of induction conditions varying inducer concentration and induction time was selected to be tested to explore the space of <i>E. coli</i>-<i>E. coli</i> aggregates we could create. By this process, we aimed to establish baseline conditions for future experiments.",
+            Build: (
+              <>
+                <i>E. coli</i> cultures were induced at OD<sub>600</sub> = 0.5
+                with an IPTG concentration of 0.01 mM, 0.1 mM, or 1 mM. They
+                were then grown independently for 1 hour before being mixed with
+                the complementary partner strain. The subsequent mixing time
+                before imaging was also varied.
+              </>
+            ),
+            Test: (
+              <>
+                <p>
+                  Visual inspection of our samples showed that increasing either
+                  the inducer concentration or the mixing time generally
+                  increased average aggregate size.
+                </p>
+                {/* https://static.igem.wiki/teams/5556/results/e-coli-aggregation.webp */}
+                <figure className="dbtl-media">
+                  {/* NOTE: Replace the src below with your actual asset path (e.g., put a file in /public and reference it as /images/..., or import a file and use that variable) */}
+                  <img
+                    src="https://static.igem.wiki/teams/5556/results/e-coli-aggregation.webp"
+                    alt="(placeholder) — replace later"
+                    style={{
+                      width: "60%",
+                      height: "auto",
+                      borderRadius: 8,
+                      border: "1px dashed #ccd3e0",
+                      background: "#f7f9ff",
+                      padding: 8,
+                    }}
+                  />
+                  <figcaption
+                    style={{
+                      textAlign: "center",
+                      color: "#5a6b8a",
+                      fontSize: 14,
+                      marginTop: 8,
+                    }}
+                  >
+                    <b>
+                      Figure 5. Composite red fluorescence and bright-field of
+                      cleavage assay microscopy image.
+                    </b>{" "}
+                  </figcaption>
+                </figure>
+                (a) 60× magnification. Uninduced SpyTag-EhaA in BL21 and
+                SpyCatcher-EhaA in BL21 demonstrates no aggregation of E. coli.
+                (b) 100× magnification. SpyTag-EhaA in BL21 and SpyCatcher-EhaA
+                in BL21 induced with 0.1 mM IPTG demonstrates aggregation of E.
+                coli. (c) 100× magnification. SpyTag-EhaA in BL21 and
+                SpyCatcher-EhaA in BL21 induced with 1.0 mM IPTG demonstrates
+                large aggregations of E. coli.
+              </>
+            ),
+            Learn:
+              "The combination of induction with 0.1 mM of IPTG, 1 h independent growth after induction, and 1 h mixing was selected as it formed aggregates of appropriate sizes to be used in downstream experiments. While varying the parameters allowed us to make bigger aggregates, the extra time and/or inducer required was deemed unnecessary for validation of further aspects of our system.",
+          },
+        },
+        {
+          name: "Iteration 3 (Initial GFP-RFP Assay Testing)",
+          key: "reversibility-cycle-3",
+          dbtl: {
+            Design:
+              "We wanted to have a way of evaluating the activity of our membrane-bound TEV protease that was not just breaking apart cellular assemblies in order to be able to troubleshoot this individual component of our collection and to be able to more easily quantify its performance. To fulfill this purpose, we adapted a cleavage assay from past literature involving incubating our protease with a substrate containing the protease recognition sequence. We started by experimenting with the amounts of protease and substrate used in the reaction to determine optimal assay conditions.",
+            Build: (
+              <>
+                A GFP-RFP fusion protein containing a TEV recognition sequence
+                in the linker region between the two fluorescent proteins was
+                recombinantly expressed and purified from BL21 <i>E. coli</i>.
+                This protein was incubated with different amounts of pure TEV
+                protease, and the reaction contents were then analyzed via
+                poly-acrylamide gel electrophoresis.{" "}
+              </>
+            ),
+            Test: (
+              <>
+                The cleavage reactions were run on an SDS-PAGE gel, and protein
+                bands were subsequently visualized via Coomassie staining
+                (Figure 6).
+                <figure className="dbtl-media">
+                  {/* NOTE: Replace the src below with your actual asset path (e.g., put a file in /public and reference it as /images/..., or import a file and use that variable) */}
+                  <img
+                    src="https://static.igem.wiki/teams/5556/results/gfp-rfp-soluble-tev.webp"
+                    alt="(placeholder) — replace later"
+                    style={{
+                      width: "60%",
+                      height: "auto",
+                      borderRadius: 8,
+                      border: "1px dashed #ccd3e0",
+                      background: "#f7f9ff",
+                      padding: 8,
+                    }}
+                  />
+                  <figcaption
+                    style={{
+                      textAlign: "center",
+                      color: "#5a6b8a",
+                      fontSize: 14,
+                      marginTop: 8,
+                    }}
+                  >
+                    <b>
+                      Figure 6. An SDS-PAGE gel loaded with GFP-RFP samples with
+                      varying volumes of soluble TEV ordered from NEB.
+                    </b>{" "}
+                  </figcaption>
+                </figure>
+                The mass of GFP-RFP is 56 kDa, while the mass of both GFP and
+                RFP are approximately 27 kDa. Samples of GFP-RFP with as little
+                as 0.1uL of TEV protease added demonstrate successful
+                recognition and cleavage of TEV recognition sites.
+              </>
+            ),
+            Learn:
+              "Using pure TEV protease allowed us to confirm the functionality of the assay as a way of evaluating protease activity. Further, there were noticeably different levels of substrate cleavage throughout the range of protease amounts we tested in our reaction, confirming that the amount of substrate we used was sufficient to distinguish between different protein concentrations and was not simply completely cleaved in all cases. ",
+          },
+        },
+        {
+          name: "Iteration 4 (Membrane-Bound TEV Protease Testing)",
+          key: "reversibility-cycle-4",
+          dbtl: {
+            Design:
+              "As an intermediate checkpoint in our journey to show that a protease-based system was able to dismantle cellular assemblies formed with our surface-displayed adhesion proteins, we evaluated our ability to cleave the bonds between our microbes with purified TEV protease not bound to any specific cells. We also wanted to make sure that our <i>E. coli</i> did not exhibit a significant stress response when grown in a buffer optimized for TEV protease activity. ",
+            Build:
+              "Assemblies of <i>E. coli</i> were formed as determined in previous DBTL cycle iterations. They were then washed and resuspended in TEV protease buffer, and were incubated with pure TEV protease before confocal imaging. The time delay between mixing of cultures and the addition of protease was varied to allow for the formation of different sized structures before cleavage.",
+
+            Test: (
+              <>
+                Microscopy images showed that the mixed samples with TEV
+                protease added were essentially identical to negative controls
+                containing uninduced <i>E. coli</i>, while negative controls
+                still formed sizable assemblies (Figure 7).
+                <figure className="dbtl-media">
+                  {/* NOTE: The src below is updated to your provided image link */}
+                  <img
+                    src="https://static.igem.wiki/teams/5556/engineering/tev-ehaa-cleavage-success.webp"
+                    alt="TEV-EhaA cleavage success microscopy"
+                    style={{
+                      width: "60%",
+                      height: "auto",
+                      borderRadius: 8,
+                      border: "1px dashed #ccd3e0",
+                      background: "#f7f9ff",
+                      padding: 8,
+                    }}
+                  />
+                  <figcaption
+                    style={{
+                      textAlign: "center",
+                      color: "#5a6b8a",
+                      fontSize: 14,
+                      marginTop: 8,
+                    }}
+                  >
+                    Figure 7: Composite red fluorescence and bright-field
+                    microscopy image of TEV-EhaA cleavage assay; 100×
+                    magnification.
+                  </figcaption>
+                </figure>
+                (a) SpyCatcher-EhaA and SpyTag-EhaA in BL21 induced with 0.1 mM
+                IPTG without TEV protease added showed aggregation of bacteria.
+                (b) SpyCatcher-EhaA and SpyTag-EhaA in BL21 induced with 0.1 mM
+                IPTG incubated with 5 μL soluble TEV protease for 1 hour 45
+                minutes showed no aggregation of bacteria.
+              </>
+            ),
+            Learn:
+              "The fact that aggregates were present in none of the samples incubated with TEV protease, regardless of the mixing time before the protease was added, confirmed that we were able to dismantle assemblies even after they had grown to a significant size. In particular, accessibility of the TEV cleavage site in the linker region of our proteins was not a problem, validating our initial fusion designs.",
+          },
+        },
+        {
+          name: "Iteration 5 (Inducible TEV Testing via GFP-RFP Assay)",
+          key: "reversibility-cycle-5",
+          dbtl: {
+            Design:
+              "We applied the cleavable GFP-RFP assay developed in an earlier iteration to our inducible membrane-bound TEV protease to confirm its functionality and assay its activity relative to its pure counterpart.",
+            Build:
+              "Expression of our TEV fusion protein in <i>E. coli</i> was induced with anhydrotetracycline (aTc). Cells were grown 1.5 h post-induction before being harvested, washed, and resuspended in TEV protease buffer supplemented with aTc. Set amounts of cells were then used in a GFP-RFP cleavage assay. After incubation, the cells were pelleted out of solution and the supernatant was analyzed via SDS-PAGE.",
+            Test: (
+              <>
+                The supernatant collected from the cleavage reactions was run on
+                an SDS-PAGE gel, and protein bands were subsequently visualized
+                via Coomassie staining (Figure 8).{" "}
+                <figure className="dbtl-media">
+                  {/* NOTE: The src below is updated to your provided image link */}
+                  <img
+                    src="https://static.igem.wiki/teams/5556/results/gfp-rfp-tev-ehaa-sds-page.webp"
+                    alt="SDS-PAGE of GFP/RFP TEV EhaA cleavage results"
+                    style={{
+                      width: "60%",
+                      height: "auto",
+                      borderRadius: 8,
+                      border: "1px dashed #ccd3e0",
+                      background: "#f7f9ff",
+                      padding: 8,
+                    }}
+                  />
+                  <figcaption
+                    style={{
+                      textAlign: "center",
+                      color: "#5a6b8a",
+                      fontSize: 14,
+                      marginTop: 8,
+                    }}
+                  >
+                    <b>
+                      Figure 8. An SDS-PAGE gel loaded with GFP-RFP samples
+                      cleaved by induced TEV-EhaA.
+                    </b>{" "}
+                  </figcaption>
+                </figure>
+                TEV-EhaA in BL21 cultures were either induced with 100 ng/mL aTc
+                or not induced, then incubated for 1 hour and diluted to OD 0.1,
+                OD 0.5, or OD 1.0. GFP-RFP were added into all TEV-EhaA in BL21
+                cultures and run through an SDS-PAGE gel in addition to pure
+                GFP-RFP. Bands at 27 kDa corresponding to the size of cleaved
+                GFP-RFP were observed for GFP-RFP added to TEV-EhaA in BL21 with
+                OD 0.5 and OD 1.0.
+              </>
+            ),
+            Learn: (
+              <>
+                Our inducible protease showed significant cleavage of the target
+                substrate, especially at higher cell densities. This established
+                that our protein was correctly inserted into and active in the{" "}
+                <i>E. coli</i> outer membrane, and indicated that we were ready
+                to test our system on cellular assemblies.
+              </>
+            ),
+          },
+        },
+        {
+          name: "Iteration 6 (TEV Activity in LB vs TEV Buffer)",
+          key: "reversibility-cycle-6",
+          dbtl: {
+            Design:
+              "Previous tests confirmed that both our pure and our membrane-bound proteases were active in a preset TEV protease reaction buffer, but we were curious as to how these proteins would perform in a more natural medium for our microbes, such as LB broth. We therefore decided to rerun our previous cleavage assays using LB instead of TEV buffer, and compare target cleavage in both cases.",
+            Build:
+              "We ran cleavage reactions with both pure and inducible TEV protease as described in earlier iterations, but this time using both TEV buffer and LB as media. The amount of protease/cells to use was selected to match a reaction condition which had yielded significant but not complete cleavage of the substrate. This allowed us to better compare the performance of our proteases in both solutions, as there was room for us to observe them performing better and worse in LB.",
+            Test: (
+              <>
+                The results of the cleavage reactions were run on an SDS-PAGE
+                gel, and protein bands were subsequently visualized via
+                Coomassie staining (Figure 9).
+                <figure className="dbtl-media">
+                  {/* NOTE: The src below is updated to your provided image link */}
+                  <img
+                    src="https://static.igem.wiki/teams/5556/results/gfp-rfp-tev-lb-cleavage-sds-page.webp"
+                    alt="SDS-PAGE of GFP/RFP TEV LB cleavage"
+                    style={{
+                      width: "60%",
+                      height: "auto",
+                      borderRadius: 8,
+                      border: "1px dashed #ccd3e0",
+                      background: "#f7f9ff",
+                      padding: 8,
+                    }}
+                  />
+                  <figcaption
+                    style={{
+                      textAlign: "center",
+                      color: "#5a6b8a",
+                      fontSize: 14,
+                      marginTop: 8,
+                    }}
+                  >
+                    <b>
+                      Figure 9. An SDS-PAGE gel loaded with GFP-RFP samples
+                      cleaved in TEV buffer or LB broth.
+                    </b>
+                  </figcaption>
+                </figure>
+                GFP-RFP cleaved with membrane-bound TEV protease in LB broth and
+                in TEV buffer show significant amounts of proteins at 27 kDa
+                compared with GFP-RFP samples that were not cleaved with TEV
+                protease, indicating successful cleavage of GFP-RFP by
+                membrane-bound TEV protease in both reducing and non-reducing
+                environments.
+              </>
+            ),
+            Learn:
+              "To our moderate surprise, our proteases performed quite well in LB despite the media not being adapted to optimize protein activity. These results led us to simply use LB in future assays involving dismantling of cellular assemblies to avoid any possible complications due to our microbes reacting adversely to an inhospitable buffer composition.",
+          },
+        },
+        {
+          name: "Iteration 7 (Assembly Dismantling with Inducible TEVp)",
+          key: "reversibility-cycle-7",
+          dbtl: {
+            Design: (
+              <>
+                The next step was to finally evaluate whether our inducible TEV
+                protease was able to dismantle <i>E. coli</i> aggregates, just
+                as we did with the purified TEV protease. For this, we elected
+                to induce expression of the protease in cultures containing
+                pre-formed aggregates. We did not deem it necessary to transfer
+                the cells to any TEV-specific buffer based on promising cleavage
+                assay results in LB.
+              </>
+            ),
+            Build: (
+              <>
+                Assemblies of <i>E. coli</i> were formed as determined in
+                previous DBTL cycle iterations. After a predetermined mixing
+                time delay, the cultures were spiked with aTc to induce
+                expression of the membrane-bound protease. The time delay
+                between mixing of cultures and the induction of the protease was
+                varied to allow for the formation of different sized structures
+                before cleavage.
+              </>
+            ),
+            Test: (
+              <>
+                Microscopy images showed that the mixed samples with
+                membrane-bound TEV protease induced were essentially identical
+                to negative controls containing uninduced <i>E. coli</i>, while
+                positive controls still formed sizable assemblies (Figure 10).
+                <figure className="dbtl-media">
+                  {/* NOTE: The src below is updated to your provided image link */}
+                  <img
+                    src="https://static.igem.wiki/teams/5556/results/gfp-rfp-inducible-tev-microscopy.webp"
+                    alt="GFP/RFP inducible TEV microscopy"
+                    style={{
+                      width: "60%",
+                      height: "auto",
+                      borderRadius: 8,
+                      border: "1px dashed #ccd3e0",
+                      background: "#f7f9ff",
+                      padding: 8,
+                    }}
+                  />
+                  <figcaption
+                    style={{
+                      textAlign: "center",
+                      color: "#5a6b8a",
+                      fontSize: 14,
+                      marginTop: 8,
+                    }}
+                  >
+                    <b>
+                      Figure 10: Composite red fluorescence and bright-field
+                      microscopy image of the cleavage assay between the
+                      cotransformed SpyCatcher-EhaA and TEV-EhaA BL21 mixed with
+                      SpyTag-EhaA BL21; 100× magnification.
+                    </b>
+                  </figcaption>
+                </figure>
+                \(a) <i>E. coli</i> expressing TEV-EhaA shows a lack of
+                aggregates compared to (b) the sample not expressing the
+                protease, and is very similar to (c) the uninduced negative
+                control.
+              </>
+            ),
+            Learn:
+              "This latest experiment confirmed that our inducible TEV protease was able to cleave bonds between cells in aggregates of various sizes, and in regular LB media. This completed proof of concept for the reversibility section of our project.",
+          },
+        },
+        {
+          name: "Iteration 8 (TEVp Activity Decay)",
+          key: "reversibility-cycle-8",
+          dbtl: {
+            Design:
+              "Beyond showing that our membrane-bound protease was able to fulfill the reversibility objective of our project, we wanted to show that we could close the loop and reform new aggregates between the same cells after cleavage. An intermediate experiment was designed to investigate for how long our inducible protease remains active in the outer membrane after its inducer, aTc, is removed from the microbes’ media. The GFP-RFP cleavable substrate, added at set increments of time after the inducer was removed, was used as an indicator of protease activity. ",
+            Build: (
+              <>
+                We induced expression of our protease in <i>E. coli</i> with aTc
+                and grew our cells for 1.5 h after induction. We then harvested
+                our cells and washed them several times with sterile water to
+                remove aTc. The cells were then split into several test tubes,
+                and purified GFP-RFP was added to each tube after a different
+                time delay had passed since washing. After incubation, the cells
+                were pelleted out of solution and the supernatant was analyzed
+                via SDS-PAGE.
+              </>
+            ),
+            Test: (
+              <>
+                The supernatants were run on an SDS-PAGE gel, and protein bands
+                were subsequently visualized via Coomassie staining (Figure 11).
+                <figure className="dbtl-media">
+                  {/* NOTE: The src below is updated to your provided image link */}
+                  <img
+                    src="https://static.igem.wiki/teams/5556/engineering/tev-ehaa-induction-time-assay.webp"
+                    alt="TEV–EhaA induction time course assay"
+                    style={{
+                      width: "60%",
+                      height: "auto",
+                      borderRadius: 8,
+                      border: "1px dashed #ccd3e0",
+                      background: "#f7f9ff",
+                      padding: 8,
+                    }}
+                  />
+                  <figcaption
+                    style={{
+                      textAlign: "center",
+                      color: "#5a6b8a",
+                      fontSize: 14,
+                      marginTop: 8,
+                    }}
+                  >
+                    <b>
+                      Figure 11: An SDS-PAGE gel of GFP-RFP cleavage assay for
+                      induction of TEV-EhaA production at different times from
+                      induction of SpyTag-EhaA and SpyCatcher-EhaA productions.
+                    </b>
+                  </figcaption>
+                </figure>
+                No significant difference was observed.
+              </>
+            ),
+            Learn: (
+              <>
+                We learnt that our membrane-bound TEV protease’s activity does
+                seem to decay over time, but not as drastically as we expected.
+                We reasoned that the reason for this lack of significant change
+                in visible activity was likely due to the fact that we conducted
+                our reaction in a buffer optimized for protease activity and we
+                let the reaction run for a very long period of time (overnight).
+                We decided to still try reforming <i>E. coli</i> aggregates
+                post-cleavage in LB buffer and see if our protease interfered
+                significantly or not.
+              </>
+            ),
+          },
+        },
+        {
+          name: "Iteration 9 (Aggregate Reformation)",
+          key: "reversibility-cycle-9",
+          dbtl: {
+            Design:
+              "The capacity for our cells to form new bonds with each other after having an initial set of bonds cleaved was assayed by washing the inducer for our protease out of the cell media and re-inducing the expression of our adhesion proteins. A time delay was enforced between re-induction and imaging, corresponding to the delay between removal of aTc and inactivation of protease activity determined in previous iterations.",
+            Build: (
+              <>
+                Assemblies of <i>E. coli</i> were formed and dismantled as
+                determined in previous DBTL cycle iterations. Our cells were
+                then harvested and washed thrice to remove aTc before being
+                resuspended in fresh media containing IPTG. The cultures were
+                then incubated for 1.5 h before imaging.
+              </>
+            ),
+            Test: (
+              <>
+                Confocal imaging showed the presence of aggregates in our
+                experimental sample (Figure 12).
+                <figure className="dbtl-media">
+                  {/* NOTE: The src below is updated to your provided image link */}
+                  <img
+                    src="https://static.igem.wiki/teams/5556/engineering/tev-ehaa-induction-time-assay.webp"
+                    alt="TEV–EhaA induction time course assay"
+                    style={{
+                      width: "60%",
+                      height: "auto",
+                      borderRadius: 8,
+                      border: "1px dashed #ccd3e0",
+                      background: "#f7f9ff",
+                      padding: 8,
+                    }}
+                  />
+                  <figcaption
+                    style={{
+                      textAlign: "center",
+                      color: "#5a6b8a",
+                      fontSize: 14,
+                      marginTop: 8,
+                    }}
+                  >
+                    <b>
+                      Figure 12. Composite red fluorescence and bright-field
+                      microscopy image of aggregate reformation; 100×
+                      magnification.
+                    </b>
+                  </figcaption>
+                </figure>
+                <i>E. coli</i> BL21 were co-transformed with SpyTag-EhaA or
+                SpyCatcher-EhaA under an IPTG-inducible promoter and TEV-EhaA
+                under an anhydrotetracycline (aTc) promoter. (a) E. coli which
+                were not induced with IPTG exhibited no aggregation. (b) E. coli
+                which were induced with IPTG formed E. coli aggregations. (c) E.
+                coli which were induced with IPTG and subsequently induced with
+                aTc to express TEV-EhaA exhibited no E. coli aggregation. (d) E.
+                coli which were induced with IPTG, induced with aTc to express
+                TEV-EhaA, and then reinduced with IPTG exhibited E. coli
+                aggregation similar to pre-aTc induction.
+              </>
+            ),
+            Learn:
+              "Our validation of the protease-mediated reversibility aspect of our project culminated in the confirmation that we could regenerate bonds between cells that had previously been linked and separated, cementing our claim that Cohera provides a controllable and complete platform for robust yet tunable engineered cell-cell adhesion.",
           },
         },
       ],
@@ -266,7 +871,7 @@ Following this methodology, we eventually got successful results for all of our 
     // 4th category
     {
       id: 4,
-      title: "Clicking",
+      title: "Interspecies Adhesion",
       description: "Protein Purification description goes here.",
       cycles: [
         {
@@ -281,15 +886,15 @@ Following this methodology, we eventually got successful results for all of our 
         },
       ],
     },
-    // 5th category
+    // 3rdth category
     {
       id: 5,
-      title: "Reversibility",
+      title: "Coculturing",
       description: "Protein Purification description goes here.",
       cycles: [
         {
           name: "Cycle 1",
-          key: "reversibility-cycle-1",
+          key: "coculturing-cycle-1",
           dbtl: {
             Design: "Design phase content for Protein Purification Cycle 1.",
             Build: "Build phase content for Protein Purification Cycle 1.",
