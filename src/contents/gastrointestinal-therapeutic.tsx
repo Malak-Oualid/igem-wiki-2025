@@ -206,26 +206,44 @@ export function GastrointestinalTherapeutic() {
                       mask="url(#path-1-inside-1_295_102)"
                     />
                   </g>
-                  <text
-                    x="50%"
-                    y="20%"
-                    textAnchor="end"
-                    dominantBaseline="middle"
-                    fill="#31373F"
-                    fontFamily="Onest, sans-serif"
-                    fontSize="48"
-                    fontWeight="400"
-                  >
-                    <tspan x="95%" dy="0">
-                      First line
-                    </tspan>
-                    <tspan x="95%" dy="1.2em">
-                      Second line
-                    </tspan>
-                    <tspan x="95%" dy="1.2em">
-                      Third line
-                    </tspan>
-                  </text>
+                  {/* Wrapped text using foreignObject for automatic line wrapping */}
+                  <foreignObject x="12%" y="8%" width="85%" height="84%">
+                    <div
+                      style={{
+                        fontFamily: "Onest, sans-serif",
+                        color: "#31373F",
+                      }}
+                    >
+                      <h2
+                        style={{
+                          margin: 0,
+                          fontWeight: 600,
+                          fontSize: 30,
+                          lineHeight: 0.8,
+                          textAlign: "center",
+                        }}
+                      >
+                        A Team Member's Perspective: Our Application Spearhead
+                      </h2>
+
+                      <div
+                        style={{
+                          marginTop: 8,
+                          fontSize: 20,
+                          lineHeight: 1.25,
+                          textAlign: "left",
+                        }}
+                      >
+                        <p style={{ margin: 0 }}>
+                          Genetic illness means living with uncertainty. You can do everything right—eat well, stay active, take care of yourself—and still inherit something you never chose. My dad was diagnosed with ulcerative colitis in his twenties, then faced colorectal cancer later on. His options were brutal: risk the cancer spreading, or have his colon removed entirely. Even after choosing the second choice, his life changed forever because of something passed down from his father and his father’s mother before that.
+                        </p>
+                        <p style={{ margin: "10px 0 0 0" }}>
+                          Now I wait for the same possibility. Maybe in thirty years, I’ll be facing the same decision my dad did, and my kids decades after me. Unless something changes, the choices stay the same—none without sacrifice. But those thirty years also give me a chance to help create another option: treatments that provide safety without compromise and support a better quality of life. That’s why Cohera matters to me. It’s not just about giving my dad another choice; it’s about giving future generations more than the two options we have right now. To me, Cohera is a chance to walk the road less travelled and live free from the weight of an uncertain future.
+
+                        </p>
+                      </div>
+                    </div>
+                  </foreignObject>
                   <defs>
                     <filter
                       id="filter0_d_295_102"
@@ -1316,12 +1334,14 @@ export function GastrointestinalTherapeutic() {
             We reached out to Dr. Corinne Maurice in August for a follow-up consultation to further explore the feasibility of a microbiome-centred application of our system. Since we last spoke in February, we have solidified our adhesion mechanism, added a reversibility component to the system, and identified a concrete application in treating colorectal cancer and potentially other intestinal tract diseases. <br></br><br></br>
             After presenting the plan for the system as it stands, Dr. Maurice's first topic was the <b>general efficacy issues </b>with probiotics. A major concern with probiotic microbes is that they can <b>exhibit varying success rates in different individuals.</b> Different patients often have specific levels of resistance to probiotics, making it very challenging for them to establish and settle in a gut that is already saturated with the normal gut microbiota. One workaround she presented was to <b>disrupt the gut microbiome before treatment with antibiotics.</b> However, in practice, this approach has had varying levels of success. Another option would be to explore the implementation of a prebiotic treatment for our system. A final consideration was that, potentially, our aim should not be for long-term gut colonization, but rather to provide <b>an incremental increase in the retention </b>of the yeast-based therapeutic. This reasoning is explained in the following quote:<br></br><br></br>“<b>So there may be something where if, for example. You can show that the retention of your yeast goes from, I don’t know, eight hours to twenty-four [and] that is enough to actually produce the metabolite that you want, it may already in itself be quite helpful.”</b><br></br><br></br>
             The next conversation we had with Dr. Maurice was about selecting the right gut colonizing bacteria for our system. The first idea we had was to use a <b>strain of bacteria naturally found</b> in the gut. However, Dr. Maurice had concerns about these types of microbes being typically classified at Biosafety Level 2, and thus <b>not being safe for ingestion.</b> The second idea was to extract bacteria directly from patient samples and then engineer them. In contrast to the feedback we received from Dr. Roderer, <b>Dr. Maurice vouched strongly for this option.</b> She agreed that implementing it in practice would be <b>more challenging and would naturally involve more steps to tailor it to a patient.</b> Still, it could lead to the creation of a significantly more effective therapy. She gave us the following concrete suggestions for proceeding with this method:<br></br><br></br>
-            McGill has the facilities to take stool samples and use flow cytometry to sort out cells of interest. <br></br>
-            An antibody assay can be used to identify the cell of interest in a stool sample without destroying it.<br></br>
-            At McGill, we would have the resources to grow the bacteria if it were an anoxic strain. <br></br>
-            Competition assays would need to be done to ensure the engineered version of the bacteria doesn’t lose its fitness for gut colonization. <br></br>
-            We would need to select a bacterium that is easily amenable to engineering, wouldn’t be lost from the microbiome in the case of disease, and is widespread enough to be found across a diverse group of patients. <br></br>
-            In the long term, we would likely have to select an aerotolerant bacterium. This would make it vastly easier to implement the therapy in a probiotic pill, as strict anaerobes will be much trickier (if not impossible) to manufacture on a larger scale. <br></br><br></br>
+            <ul>
+              <li>McGill has the facilities to take stool samples and use flow cytometry to sort out cells of interest. <br></br></li>
+              <li>An antibody assay can be used to identify the cell of interest in a stool sample without destroying it.<br></br></li>
+              <li>At McGill, we would have the resources to grow the bacteria if it were an anoxic strain. <br></br></li>
+              <li>Competition assays would need to be done to ensure the engineered version of the bacteria doesn’t lose its fitness for gut colonization. <br></br></li>
+              <li>We would need to select a bacterium that is easily amenable to engineering, wouldn’t be lost from the microbiome in the case of disease, and is widespread enough to be found across a diverse group of patients. <br></br></li>
+              <li>In the long term, we would likely have to select an aerotolerant bacterium. This would make it vastly easier to implement the therapy in a probiotic pill, as strict anaerobes will be much trickier (if not impossible) to manufacture on a larger scale. <br></br><br></br></li>
+            </ul>
             <b>“The fact that you selectively create the bond and break it also works to your advantage because presumably, once the bond is broken, you are disrupting the biofilm*, so then one would imagine that one of your two biofilm* components then gets flushed out…The whole idea of turning on and off is something that’s really strong because you always want to be able to control things.”</b> <br></br><br></br>
             *Dr. Maurice proceeded to describe the nuance that exists when using the term biofilm. We later agreed that our system could not technically be classified as an ‘engineered biofilm’ in the true sense of the word and to steer clear of this language when possible, as it may create unnecessary fear regarding the safety of our system. <br></br><br></br>
             A consistent concern of our team has been the <b>safety of our tool in the body. </b>To conduct responsible research, our team has consistently prioritized ensuring that our tool does not cause more harm than good. When the biosafety concern was raised with Dr. Maurice, she raised two points. The first was that we’d be using <b>pre-existing strains</b> from the patient themselves, rather than adding a new microbe with the potential to take over the gut. The second point, as is represented by the quote above, was that the <b>reversibility</b> of Cohera may prove to be the key to creating a safe system. <br></br><br></br>
@@ -1374,6 +1394,7 @@ export function GastrointestinalTherapeutic() {
           <p style={styles.paragraph}>
             With less than a year to develop a synthetic biology project, validate it in the lab, and investigate whether the project meets the needs of real-world stakeholders, iGEM teams face a steep challenge. To help move one step closer to achieving real-world impact, <b>our two teams decided to pool our resources</b> and identify gaps in our systems, areas of overlap in our Human Practices work, and a <b>blueprint for how implementing our systems in tandem could create an even stronger project.</b>
           </p>
+          <embed src="https://static.igem.wiki/teams/5556/hp/hp-collab-infographic.pdf" type="application/pdf" width="100%" height="600px" title="Embedded PDF Document" />
 
 
           {/* Heading Section */}
@@ -1389,12 +1410,11 @@ export function GastrointestinalTherapeutic() {
 
           <p style={styles.paragraph}>
             <u>Safety:</u><br></br><br></br>
-
-Across consultations with a diverse group of stakeholders, the safety of Cohera in the human body was a primary concern. To address this issue, we first spoke to multiple experts in academia to obtain theoretical validation that the reversibility of our system could help mitigate safety concerns and then conducted proof of concept experiments in the wet lab, with inducible TEV-Protease bond cleavage results obtained on Wednesday, September 17th (see our experimental results here).<br></br><br></br>
-<u>Accessibility: </u><br></br><br></br>
-In developing an effective therapy, our Human Practices work highlighted the potential of using gut-colonizing microbes extracted directly from patients themselves. However, consultations with Dr. Jennifer Bell and Dr. Corinne Maurice emphasized that personalized therapeutics can significantly increase both costs and accessibility barriers. To anticipate future iterations of Cohera that address these challenges, Dr. Irah King suggested strategies to integrate the system directly into existing gut microbes. This approach could eliminate the need for extraction and laboratory engineering, enabling an ‘off-the-shelf’ therapeutic that retains the benefits of personalization while remaining more scalable and accessible.<br></br><br></br>
-<u>Transparency:</u><br></br><br></br>
-While Cohera offers a novel approach to enhance microbial therapeutics, it will never be a standalone cure for gastrointestinal cancers or disorders. It would therefore need to be used in conjunction with other treatment plans. Although it could provide an additional option for patients—many of whom may be seeking such alternatives—it will not address many of the broader challenges patients face while receiving gastrointestinal care. Finally, the progression of Cohera to clinical use would involve a lengthy validation process. Extensive preclinical testing in mice would need to precede any consideration of clinical trials, meaning that translation to patient use is a distant but worthwhile objective.<br></br><br></br>
+            Across consultations with a diverse group of stakeholders, the safety of Cohera in the human body was a primary concern. To address this issue, we first spoke to multiple experts in academia to obtain theoretical validation that the reversibility of our system could help mitigate safety concerns and then conducted proof of concept experiments in the wet lab, with inducible TEV-Protease bond cleavage results obtained on Wednesday, September 17th (see our experimental results here).<br></br><br></br>
+            <u>Accessibility: </u><br></br><br></br>
+            In developing an effective therapy, our Human Practices work highlighted the potential of using gut-colonizing microbes extracted directly from patients themselves. However, consultations with Dr. Jennifer Bell and Dr. Corinne Maurice emphasized that personalized therapeutics can significantly increase both costs and accessibility barriers. To anticipate future iterations of Cohera that address these challenges, Dr. Irah King suggested strategies to integrate the system directly into existing gut microbes. This approach could eliminate the need for extraction and laboratory engineering, enabling an ‘off-the-shelf’ therapeutic that retains the benefits of personalization while remaining more scalable and accessible.<br></br><br></br>
+            <u>Transparency:</u><br></br><br></br>
+            While Cohera offers a novel approach to enhance microbial therapeutics, it will never be a standalone cure for gastrointestinal cancers or disorders. It would therefore need to be used in conjunction with other treatment plans. Although it could provide an additional option for patients—many of whom may be seeking such alternatives—it will not address many of the broader challenges patients face while receiving gastrointestinal care. Finally, the progression of Cohera to clinical use would involve a lengthy validation process. Extensive preclinical testing in mice would need to precede any consideration of clinical trials, meaning that translation to patient use is a distant but worthwhile objective.<br></br><br></br>
           </p>
         </div>
       </div>
