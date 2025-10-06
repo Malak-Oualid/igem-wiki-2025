@@ -61,6 +61,7 @@ export function Inclusivity() {
         flexWrap: "wrap",
         padding: "2em 0"
       }}>
+        
         {cards.map(card => (
           <div
             key={card.label}
