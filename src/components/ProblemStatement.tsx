@@ -1,6 +1,5 @@
 import React, { useRef, useEffect, useState } from "react";
 
-
 export const ProblemStatement: React.FC = () => {
   const gridRef = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
@@ -43,21 +42,44 @@ export const ProblemStatement: React.FC = () => {
         }}
       >
         {/* Top */}
-        <div className={`adhesion-fade-row adhesion-fade-row-1${visible ? " adhesion-fade-in" : ""}`} style={{ textAlign: "center", fontFamily: "Onest, Arial, sans-serif", fontWeight: 900, fontSize: 30, alignSelf: "center", lineHeight: 1.25 }}>
-          <b>Nature generates amazingly effective assemblies&mdash;but synthetic biologists currently do not have the tools to engineer such cellular cooperation.</b>
+        <div
+          className={`adhesion-fade-row adhesion-fade-row-1${visible ? " adhesion-fade-in" : ""}`}
+          style={{
+            textAlign: "center",
+            fontFamily: "Onest, Arial, sans-serif",
+            fontWeight: 900,
+            fontSize: 30,
+            alignSelf: "center",
+            lineHeight: 1.25,
+          }}
+        >
+          <b>
+            Nature generates remarkable assemblies, but synthetic biologists
+            currently cannot engineer such cellular cooperation.
+          </b>
         </div>
         {/* Bottom Right */}
-        <div className={`adhesion-fade-row adhesion-fade-row-2${visible ? " adhesion-fade-in" : ""}`} style={{ textAlign: "center", fontFamily: "Onest, Arial, sans-serif", fontWeight: 700, fontSize: 30, alignSelf: "center", lineHeight: 1.25 }}>
-          Imagine a tool that could harness the full potential of cell-cell adhesion…
+        <div
+          className={`adhesion-fade-row adhesion-fade-row-2${visible ? " adhesion-fade-in" : ""}`}
+          style={{
+            textAlign: "center",
+            fontFamily: "Onest, Arial, sans-serif",
+            fontWeight: 700,
+            fontSize: 30,
+            alignSelf: "center",
+            lineHeight: 1.25,
+          }}
+        >
+          Imagine a tool that could harness the full potential of cell-cell
+          adhesion…
         </div>
-       
       </div>
     </div>
   );
 };
 
 // Fade-in effect styles
-const style = document.createElement('style');
+const style = document.createElement("style");
 style.innerHTML = `
 .adhesion-fade-row {
   opacity: 0;
@@ -76,7 +98,10 @@ style.innerHTML = `
   }
 }
 `;
-if (typeof window !== 'undefined' && !document.head.querySelector('style[data-adhesion-fade]')) {
-  style.setAttribute('data-adhesion-fade', 'true');
+if (
+  typeof window !== "undefined" &&
+  !document.head.querySelector("style[data-adhesion-fade]")
+) {
+  style.setAttribute("data-adhesion-fade", "true");
   document.head.appendChild(style);
 }

@@ -284,7 +284,6 @@ Following this methodology, we eventually got successful results for all of our 
     {
       id: 3,
       title: "Reversibility",
-      description: "",
       cycles: [
         {
           name: "Iteration 1 (Sample Health)",
@@ -292,8 +291,18 @@ Following this methodology, we eventually got successful results for all of our 
           dbtl: {
             Design:
               "After cloning of the constructs necessary for adhesion in <i>E. coli</i>, an initial assay for same-species adhesion between strains expressing SpyTag-EhaA and SpyCatcher-EhaA was designed based on past literature. The goal of the assay was to provide initial confirmation that we were able to successfully create same-species aggregates, and to get a feel for testing adhesion experiments via confocal microscopy. ",
-            Build:
-              "Fresh cultures of our modified <i>E. coli</i> were inoculated from overnight cultures, grown to OD<sub>600</sub> = 0.5, and induced with 0.1 mM IPTG. The complementary SpyTag and SpyCatcher strains were grown independently for 1 hour post-induction to allow time for the proteins to be expressed. The cultures were subsequently mixed and incubated for another hour to allow for aggregate formation, before being visualized under confocal microscopy.",
+            Build: (
+              <>
+                Fresh cultures of our modified <i>E. coli</i> were inoculated
+                from overnight cultures, grown to OD<sub>600</sub> = 0.5, and
+                induced with 0.1 mM IPTG. The complementary SpyTag and
+                SpyCatcher strains were grown independently for 1 hour
+                post-induction to allow time for the proteins to be expressed.
+                The cultures were subsequently mixed and incubated for another
+                hour to allow for aggregate formation, before being visualized
+                under confocal microscopy.
+              </>
+            ),
             Test: (
               <>
                 <p>
