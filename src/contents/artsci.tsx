@@ -98,7 +98,7 @@ export function Artsci() {
           style={{
             background: "#FAA4B5",
             borderRadius: "0px 15px 15px 0px",
-            padding: "20px 60px 20px 20px",
+            padding: "20px 60px 20px 93px",
             display: "inline-block",
             marginBottom: "20px",
             width: "70rem",

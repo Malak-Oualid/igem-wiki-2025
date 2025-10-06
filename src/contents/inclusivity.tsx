@@ -241,9 +241,9 @@ export function Inclusivity() {
         </div>
         <ImpactScrollImages
                 images={[
-                  "https://static.igem.wiki/teams/5556/project/description/desc-impact-1.webp",
-                  "https://static.igem.wiki/teams/5556/project/description/desc-impact-2.webp",
-                  "https://static.igem.wiki/teams/5556/project/description/desc-impact-3.webp",
+                  "https://static.igem.wiki/teams/5556/inclusivity/group-32.webp",
+                  "https://static.igem.wiki/teams/5556/inclusivity/group-33.webp",
+                  "https://static.igem.wiki/teams/5556/inclusivity/group-34.webp",
                 ]}
         />
         <div style={{

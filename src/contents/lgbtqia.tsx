@@ -2,6 +2,7 @@ import { DescriptionBox } from "../components/DescriptionBox";
 import { DropdownSection } from "../components/DropdownSection";
 import { PageNavigation } from "../components/PageNavigation";
 import { SectionHeader } from "../components/SectionHeader";
+import { ImpactScrollImages } from "../components/ImpactScrollImages";
 
 export function LGBTQIA() {
   // Get current path to determine active button
@@ -32,17 +33,26 @@ export function LGBTQIA() {
     {
       id: "Empowering Diverse Voices in STEM - a STEMcast Special",
       title: "Empowering Diverse Voices in STEM - a STEMcast Special",
-      subHeadings: [],
+      subHeadings: [
+        { id: 'We asked each of our guests the following questions:', title: 'We asked each of our guests the following questions:' },
+      ],
     },
         {
       id: "QueerCase - Intersections of Queer Healthcare and SynBio",
       title: "QueerCase - Intersections of Queer Healthcare and SynBio",
-      subHeadings: [],
+      subHeadings: [
+        { id: 'Introduction to Queer Healthcare', title: 'Introduction to Queer Healthcare' },
+        { id: 'HIV: Challenges and Innovations', title: 'HIV: Challenges and Innovations' },
+        { id: 'Transgender Healthcare', title: 'Transgender Healthcare' },
+        { id: 'Synthetic Biology as a Tool', title: 'Synthetic Biology as a Tool' },
+      ],
     },
             {
       id: "McGill iGEM x OnlineKyne Collab",
       title: "McGill iGEM x OnlineKyne Collab",
-      subHeadings: [],
+      subHeadings: [
+        { id: 'OnlineKyne STEMcast Questions', title: 'OnlineKyne STEMcast Questions' },
+      ],
     },
   ];
 
@@ -98,7 +108,7 @@ export function LGBTQIA() {
           style={{
             background: "#FFD180",
             borderRadius: "0px 15px 15px 0px",
-            padding: "20px 60px 20px 20px",
+            padding: "20px 60px 20px 93px",
             display: "inline-block",
             marginBottom: "20px",
             width: "70rem",
@@ -268,20 +278,28 @@ export function LGBTQIA() {
             Our iGEM podcast, STEMcast, has traditionally explored technical innovations in synthetic biology and beyond. With over 35 episodes and 200 + listeners, we decided to use this platform to highlight and empower diverse voices in STEM from a variety of backgrounds. We interviewed three professionals doing impressive technical and social/ advocacy work across academia and industry, and asked them about their experiences with Diversity, Equity and Inclusion (DEI) in a panel-style format. Our podcast guests included:
             <br></br>
             <br/>
-        
-            <ul><li> Aflah Hanafiah — a graduate student researching epigenetics, and a prominent advocate working to uplift LGBTQIA+ voices in academia.  </li> </ul>
-            <ul><li>Mel Rees — an oil and gas systems operator with expertise in the energy sector, who also shares a passion for advocacy and promoting inclusivity in STEM. </li></ul>
-            <ul><li>Anmol Nagpal — CEO and co-founder of a start-up specializing in therapeutics for genetic neurological disorders, and a passionate advisor in the biotech start-up sphere. </li></ul>
-            We asked each of our guests the following questions:
+            </p>
+          <img src="https://static.igem.wiki/teams/5556/inclusivity/2slgbtqia/stem-cast-photo.webp" alt="queercase photo of winners"style={{ width: "60rem" }}></img>
+            <p style={styles.paragraph}>
             <br/>
+            <ul><li> <span style={{ color: "#374D82", fontWeight: "bold" }}>Aflah Hanafiah</span> — a graduate student researching epigenetics, and a prominent advocate working to uplift LGBTQIA+ voices in academia.  </li> </ul>
+            <ul><li> <span style={{ color: "#374D82", fontWeight: "bold" }}>Mel Rees</span> — an oil and gas systems operator with expertise in the energy sector, who also shares a passion for advocacy and promoting inclusivity in STEM. </li></ul>
+            <ul><li> <span style={{ color: "#374D82", fontWeight: "bold" }}>Anmol Nagpal</span> — CEO and co-founder of a start-up specializing in therapeutics for genetic neurological disorders, and a passionate advisor in the biotech start-up sphere. </li></ul>
+           
             <br/>
-            <ol>
+            {/* Subheading using DropdownSection */}
+          <DropdownSection title="We asked each of our guests the following questions:">
+            <div id="We asked each of our guests the following questions:">
+              <p>
+                <ol>
               <li>What was your journey into STEM, and how did you end up in your field of study?</li>
               <li>Do you feel you are able to bring your authentic self to work? What is some advice you would offer young professionals on that front?</li>
               <li>What are some current DEI challenges you’ve encountered or observed in STEM spaces that need addressing, especially given that DEI has become such a charged word?</li>
               <li>From your perspective, what further work can and needs to be done to not only include but also empower diverse voices in STEM?</li>
             </ol>
-            <br/>
+              </p>
+            </div>
+          </DropdownSection>
             We further personalized these questions to our speakers and engaged in meaningful back-and-forth dialogue about their answers. Our goal was to highlight how engagement in STEM is coloured by multiple social factors and that no one person’s experience is the same. We touched on barriers across academic and scientific research, within large, established companies and, contrastingly, within the company start-up world, emphasizing the need for DEI in these spaces. We further asked our speakers how these issues can be addressed and what the future of DEI could look like in North America if we continue to advocate and uplift marginalized voices. 
             <br/>
             <br/>
@@ -297,6 +315,8 @@ export function LGBTQIA() {
             </h2>
           </div>
           <div style={styles.separator}></div>
+
+          <img src="https://static.igem.wiki/teams/5556/inclusivity/queercase/queercase-1.webp" alt="queercase photo of winners"style={{ width: "60rem" }}></img>
           
           <p style={styles.paragraph}>
             Across the medical system, 2SLGBTQIA+ individuals face consistent access barriers to queer-inclusive healthcare. From hormone therapy to gender-affirming care to sexual health resources, queer healthcare gaps are rooted in systemic neglect, lack of education and, notably, underrepresentation in the medical research field. Most often, healthcare-related research considers only the cisgender, heterosexual experience, ignoring health struggles faced by queer and gender-diverse folk. Thus, there exists a need for queer-focused research in this area. 
@@ -311,46 +331,69 @@ export function LGBTQIA() {
             Over one weekend, we invited speakers from across Montreal, including researchers, doctors, patients, and student advocates in queer and trans healthcare. More specifically, we ran four workshops: 
             <br/>
             <br/>
-            <ul>1. Introduction to Queer Healthcare</ul>
-            In this workshop, researchers from the McGill CESAR Lab and the McGill Trans Patient Union (TPU) introduced the current disparities in queer healthcare, from increased risks of mental and physical health outcomes in queer and trans patients to challenges with HRT and gender-affirming surgery.
-           <br/>
-            <br/>
-            <ul>2. HIV: Challenges and Innovations </ul>
+            <DropdownSection title="Introduction to Queer Healthcare">
+            <div id="Introduction to Queer Healthcare">
+              <p>
+            In this workshop, researchers from the McGill CESAR Lab and the McGill Trans Patient Union (TPU) introduced the current disparities in queer healthcare, from increased risks of mental and physical health outcomes in queer and trans patients to challenges with HRT and gender-affirming surgery.              
+              </p>
+            </div>
+          </DropdownSection>
+          <DropdownSection title="HIV: Challenges and Innovations">
+            <div id="HIV: Challenges and Innovations">
+              <p>
             Dr. Bertrand Lebouche spoke on his research on HIV in queer communities, covering the science of HIV treatment and prevention, ongoing barriers, as well as the recent use of AI in these treatments. 
-            <br/>
-            <br/>
-            <ul>3. Transgender Healthcare</ul>
+              </p>
+            </div>
+          </DropdownSection>
+          <DropdownSection title="Transgender Healthcare">
+            <div id="Transgender Healthcare">
+              <p>
             Dr. Michelle Bonapace explored medical and systemic challenges in trans healthcare, including the limitations of current anti-androgens, high costs in puberty blockers and risks associated with gender affirming surgery. Patient perspectives from the TPU were woven into the Q&A for a holistic view of how under-researched healthcare areas directly impact lived experiences.  
-            <br/>
-            <br/>
-            <ul>4. Synthetic Biology as a Tool</ul>
+              </p>
+            </div>
+          </DropdownSection>
+          <DropdownSection title="Synthetic Biology as a Tool">
+            <div id="Synthetic Biology as a Tool">
+              <p>
             Finally, our McGill iGEM members gave a workshop to introduce participants to using synthetic biology as a tool for societal change. We touched on the basics of synthetic biology, and how it can be used to increase access to innovative and equitable diagnostics, therapeutics and healthcare solutions within the queer community. 
-            <br/>
-            <br/>
+              </p>
+            </div>
+          </DropdownSection>
             Then, we invited participants to come up with their own unique solutions! Some of the highlights of the competition are outlined below: 
-            
                     
           </p>
-          <img src="https://static.igem.wiki/teams/5556/inclusivity/queercase/queercase-1.webp" alt="queercase photo of winners"style={{ width: "50rem" }}></img>
+          
+           <p></p> 
+            <div>
+              <ImpactScrollImages
+                images={[
+                  "https://static.igem.wiki/teams/5556/inclusivity/queercase/presentation-qc-1.webp",
+                  "https://static.igem.wiki/teams/5556/inclusivity/queercase/presentation-qc-2.webp",
+                  "https://static.igem.wiki/teams/5556/inclusivity/queercase/presentation-qc-3.webp",
+                  "/mcgill/desc-impact-4.png",
+                ]}
+              />
+            </div>          
+            
           <p style={styles.paragraph}> 
           <br/>
           <br/>
           After the case competition, we reached out to participants and speakers for feedback and their thoughts on the event. Their responses were overwhelmingly positive! 100% percent of participants said the overall event was an excellent experience. 
           <br/>
           <br/>
-          Quotes:
+          <span style={{ color: "#374D82", fontWeight: "bold" }}>Quotes:</span>
           <br/>
           <br/>
-          “The cases themselves were carefully designed and had clear impacts on the challenges facing queer healthcare and beyond.”
+          <span style={{ color: "#F29807",}}>“The cases themselves were carefully designed and had clear impacts on the challenges facing queer healthcare and beyond.”</span>
           <br/>
           <br/>
-          “Loved the variety of researcher/doctor/student speakers”
+          <span style={{ color: "#F29807",}}>“Loved the variety of researcher/doctor/student speakers”</span>
           <br/>
           <br/>
-          “All of the competition prompts were so interesting I wish I could have done all of them!”
+          <span style={{ color: "#F29807",}}>“All of the competition prompts were so interesting I wish I could have done all of them!”</span>
           <br/>
           <br/>
-          Our resources for this Case Competition are linked below for other iGEM teams to build upon. We hope that other teams will be inspired to run similar events in their communities to extend the positive impact we believe synthetic biology can have on queer and trans livelihoods.
+          We hope that other teams will be inspired to run similar events in their communities to extend the positive impact we believe synthetic biology can have on queer and trans livelihoods.
           </p>
 
                   {/* Heading Section */}
@@ -362,13 +405,13 @@ export function LGBTQIA() {
           <div style={styles.separator}></div>
           
           <p style={styles.paragraph}>
-          Kyne Santos, known familiarly on TikTok and Instagram as OnlineKyne, is a renowned math communicator and drag queen. With short content math explanation videos, she explores the mathematical world at all educational levels, all while dressed in drag! Many members of our team consistently engaged with OnlineKyne’s content, so we reached out and organized a STEMcast episode. Our goal was to discuss the importance of communication in STEM and how drag, as an art form, can expand access to STEM engagement. We also talked about what iGEM is and introduced the basics of synthetic biology, with the hope of sparking curiosity in synbio amongst OnlineKyne’s followers. We promoted our podcast collaboration via OnlineKyne’s platform, garnering ____ likes and ____ listens, effectively reaching a broad queer population with our content. 
+          Kyne Santos, known familiarly on TikTok and Instagram as OnlineKyne, is a renowned math communicator and drag queen. With short content math explanation videos, she explores the mathematical world at all educational levels, all while dressed in drag! Many members of our team consistently engaged with OnlineKyne’s content, so we reached out and organized a STEMcast episode. Our goal was to discuss the importance of communication in STEM and how drag, as an art form, can expand access to STEM engagement. We also talked about what iGEM is and introduced the basics of synthetic biology, with the hope of sparking curiosity in synbio amongst OnlineKyne’s followers. We promoted our podcast collaboration via OnlineKyne’s social media platform, with 390K+ followers, effectively reaching a broad queer population with our content. 
           <br/>
           <br/>
-          These were the questions we asked:
-            <br/>
-            <br/>
-            <ol>
+          <DropdownSection title="OnlineKyne STEMcast Questions">
+            <div id="OnlineKyne STEMcast Questions">
+              <p>
+                <ol>
               <li>Introduce yourself! Where you’re from, your education, your hobbies and any fun facts you’d like to share.</li>
               <li>Can you tell us about your journey into both STEM and drag, and any pivotal moments that led you to where you are today?</li>
               <li>How can queer and professional identities intersect? Do you have any advice for young professionals on remaining authentic in their workplace and throughout their careers?</li>
@@ -378,8 +421,12 @@ export function LGBTQIA() {
               <li>Today, we’re facing a crisis of misinformation, a decline in scientific literacy, and general mistrust of scientific knowledge. As a social media influencer and content creator, how do you use your platform to engage the public in science and help combat that crisis?</li>
               <li>What are your goals for the future and next steps in your career?</li>
             </ol>
-            <br/>
-            <br/>
+              </p>
+            </div>
+          </DropdownSection>
+          <img src="https://static.igem.wiki/teams/5556/inclusivity/2slgbtqia/img-0855-min.webp" alt="queercase photo of winners"style={{ width: "30rem" }}></img>
+          <img src="https://static.igem.wiki/teams/5556/inclusivity/2slgbtqia/img-0856-min.webp" alt="queercase photo of winners"style={{ width: "30rem" }}></img>
+          <p style={styles.paragraph}></p>
             In the future, we hope to further collaborate with OnlineKyne in an educational video series, bringing the basics of synthetic biology to their platform. In this way, we aim to expand access to synthetic biology and promote engagement with STEM, specifically within the queer community, and to those who might face participation barriers.  
                     
           </p>

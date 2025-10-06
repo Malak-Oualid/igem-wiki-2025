@@ -51,53 +51,34 @@ export function Judging() {
     silver: {
       requirements: [
         {
-          category: 'Competition Deliverables',
+          category: 'Engineering Success',
           items: [
-            'Wiki',
-            'Project Promotion Video',
-            'Presentation Video',
-            'Judging Form',
-            'Judging Session'
+            'Wiki'
           ]
         },
         {
-          category: 'Project Attributions',
+          category: 'Human Practices',
           learnMore: 'Attributions'
         },
-        {
-          category: 'Project Description',
-          learnMore: 'Project Description'
-        },
-        {
-          category: 'Contribution',
-          learnMore: 'Contributions'
-        }
-      ]
+        ]
     },
     gold: {
       requirements: [
         {
           category: 'Competition Deliverables',
           items: [
-            'Wiki',
-            'Project Promotion Video',
-            'Presentation Video',
-            'Judging Form',
-            'Judging Session'
+            'Engineering Biology'
           ]
+          
         },
         {
-          category: 'Project Attributions',
+          category: 'Specialization',
           learnMore: 'Attributions'
         },
         {
-          category: 'Project Description',
+          category: 'Excellence in Synthetic Biology',
           learnMore: 'Project Description'
         },
-        {
-          category: 'Contribution',
-          learnMore: 'Contributions'
-        }
       ]
     }
   };
@@ -213,6 +194,7 @@ export function Judging() {
           <h2 style={styles.sectionHeading}>Bronze Medal Criteria</h2>
           {renderRequirementTable(medalData.bronze.requirements)}
         </div>
+        
 
         {/* Silver Medal Section */}
         <div id="silver-medal" style={styles.sectionContainer}>  
