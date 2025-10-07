@@ -73,17 +73,17 @@ export const NatureEngineeringSection: React.FC = () => {
           { 
             src: "https://static.igem.wiki/teams/5556/home/field1.webp", 
             alt: "Field 1",
-            text: "Natural Rubber"
+            text: "Manufacturing"
           },
           { 
             src: "https://static.igem.wiki/teams/5556/home/field2.webp", 
             alt: "Field 2",
-            text: "Cancer"
+            text: "Healthcare"
           },
           { 
             src: "https://static.igem.wiki/teams/5556/home/field3.webp", 
             alt: "Field 3",
-            text: "Water"
+            text: "Environment"
           }
         ].map((item, index) => (
           <div

@@ -284,16 +284,34 @@ Following this methodology, we eventually got successful results for all of our 
     {
       id: 3,
       title: "Reversibility",
-      description: "Protein Purification description goes here.",
       cycles: [
         {
           name: "Iteration 1 (Sample Health)",
           key: "reversibility-cycle-1",
           dbtl: {
-            Design:
-              "After cloning of the constructs necessary for adhesion in <i>E. coli</i>, an initial assay for same-species adhesion between strains expressing SpyTag-EhaA and SpyCatcher-EhaA was designed based on past literature. The goal of the assay was to provide initial confirmation that we were able to successfully create same-species aggregates, and to get a feel for testing adhesion experiments via confocal microscopy. ",
-            Build:
-              "Fresh cultures of our modified <i>E. coli</i> were inoculated from overnight cultures, grown to OD<sub>600</sub> = 0.5, and induced with 0.1 mM IPTG. The complementary SpyTag and SpyCatcher strains were grown independently for 1 hour post-induction to allow time for the proteins to be expressed. The cultures were subsequently mixed and incubated for another hour to allow for aggregate formation, before being visualized under confocal microscopy.",
+            Design: (
+              <>
+                After cloning of the constructs necessary for adhesion in{" "}
+                <i>E. coli</i>, an initial assay for same-species adhesion
+                between strains expressing SpyTag-EhaA and SpyCatcher-EhaA was
+                designed based on past literature. The goal of the assay was to
+                provide initial confirmation that we were able to successfully
+                create same-species aggregates, and to get a feel for testing
+                adhesion experiments via confocal microscopy.{" "}
+              </>
+            ),
+            Build: (
+              <>
+                Fresh cultures of our modified <i>E. coli</i> were inoculated
+                from overnight cultures, grown to OD<sub>600</sub> = 0.5, and
+                induced with 0.1 mM IPTG. The complementary SpyTag and
+                SpyCatcher strains were grown independently for 1 hour
+                post-induction to allow time for the proteins to be expressed.
+                The cultures were subsequently mixed and incubated for another
+                hour to allow for aggregate formation, before being visualized
+                under confocal microscopy.
+              </>
+            ),
             Test: (
               <>
                 <p>
@@ -410,8 +428,15 @@ Following this methodology, we eventually got successful results for all of our 
           ),
           key: "reversibility-cycle-2",
           dbtl: {
-            Design:
-              "A range of induction conditions varying inducer concentration and induction time was selected to be tested to explore the space of <i>E. coli</i>-<i>E. coli</i> aggregates we could create. By this process, we aimed to establish baseline conditions for future experiments.",
+            Design: (
+              <>
+                A range of induction conditions varying inducer concentration
+                and induction time was selected to be tested to explore the
+                space of <i>E. coli</i>-<i>E. coli</i> aggregates we could
+                create. By this process, we aimed to establish baseline
+                conditions for future experiments.
+              </>
+            ),
             Build: (
               <>
                 <i>E. coli</i> cultures were induced at OD<sub>600</sub> = 0.5
@@ -907,7 +932,7 @@ Following this methodology, we eventually got successful results for all of our 
     {
       id: 4,
       title: "Inter-Species Adhesion",
-      description: "Protein Purification description goes here.",
+      description: "",
       cycles: [
         {
           name: (
@@ -1612,7 +1637,7 @@ Following this methodology, we eventually got successful results for all of our 
     {
       id: 5,
       title: "Coculturing",
-      description: "Protein Purification description goes here.",
+      description: "",
       cycles: [
         {
           name: "Iteration 1: Establishing Growth Conditions",
@@ -1642,14 +1667,6 @@ Following this methodology, we eventually got successful results for all of our 
                 hours. Replicate wells were used to assess measurement
                 variability, and OD<sub>600</sub> values were corrected against
                 blanks.
-              </>
-            ),
-            Learn: (
-              <>
-                Baseline growth of DH5α and CEN.PK2 were established in the
-                collected growth curves, from which we established that growth
-                of future cocultures at 30 °C (<b>Figure 22</b>).
-                <br />
                 <figure className="dbtl-media">
                   <img
                     src="https://static.igem.wiki/teams/5556/engineering/individual-growth-curves.webp"
@@ -1677,6 +1694,13 @@ Following this methodology, we eventually got successful results for all of our 
                     </b>
                   </figcaption>
                 </figure>
+              </>
+            ),
+            Learn: (
+              <>
+                Baseline growth of DH5a and CEN.PK2 were established using the
+                collected growth curves, from which we established that growth
+                of future cocultures should occur at 30 °C.
               </>
             ),
           },
@@ -1712,18 +1736,9 @@ Following this methodology, we eventually got successful results for all of our 
                 cultures before combination and after combination in co-culture,
                 measuring every approximate 1–2 hours, with a 16-hour break from
                 5 PM–9 AM on most days.
-              </>
-            ),
-            Learn: (
-              <>
-                Coculture demonstrated OD<sub>600</sub> measurements between
-                that of individual DH5α and CEN.PK2 cultures up until hour 44,
-                implying contamination of the cocultures between hour 24 and 44
-                (<b>Figure 23</b>).
-                <br />
                 <figure className="dbtl-media">
                   <img
-                    src="https://static.igem.wiki/teams/5556/engineering/individual-growth-curves.webp"
+                    src="https://static.igem.wiki/teams/5556/engineering/first-coculture.webp"
                     alt="Individual growth curves of E. coli and S. cerevisiae"
                     style={{
                       width: "60%",
@@ -1743,11 +1758,21 @@ Following this methodology, we eventually got successful results for all of our 
                     }}
                   >
                     <b>
-                      Figure 23. Growth curves for DH5α–CEN.PK2 coculture using
-                      methods from Zhou et al. (2015).
+                      {" "}
+                      Figure 23: Growth curves for DH5a-CEN.PK2 coculture using
+                      methods from Zhou et al. (2015).{" "}
                     </b>
                   </figcaption>
                 </figure>
+              </>
+            ),
+            Learn: (
+              <>
+                Coculture demonstrated OD<sub>600</sub> measurements between
+                that of individual DH5α and CEN.PK2 cultures up until hour 44,
+                implying contamination of the cocultures between hour 24 and 44
+                (<b>Figure 23</b>).
+                <br />
               </>
             ),
           },
@@ -1783,20 +1808,10 @@ Following this methodology, we eventually got successful results for all of our 
                 combination and after combination in co-culture, measuring every
                 approximate 1–2 hours, with a 16-hour break from 5 PM–9 AM most
                 days.
-              </>
-            ),
-            Learn: (
-              <>
-                Cocultures remained stable for longer than previous experiments
-                using xylose-based medium with supplementary salts and
-                micronutrients (<b>Figure 24</b>). However, the growth curve of
-                the coculture once again rose beyond the individual cultures,
-                which may have been caused by contamination of the cultures.
-                <br />
                 <figure className="dbtl-media">
                   <img
                     src="https://static.igem.wiki/teams/5556/results/coculture-growth-curve.webp"
-                    alt="Co-culture growth curve"
+                    alt="Coculture growth curve"
                     style={{
                       width: "60%",
                       height: "auto",
@@ -1815,11 +1830,21 @@ Following this methodology, we eventually got successful results for all of our 
                     }}
                   >
                     <b>
-                      Figure 24. Growth curves for DH5α–CEN.PK2 coculture using
-                      methods from Zhou et al. (2025).
+                      {" "}
+                      Figure 24: Growth curves for DH5a-CEN.PK2 coculture using
+                      methods from Zhou et al. (2025).{" "}
                     </b>
                   </figcaption>
                 </figure>
+              </>
+            ),
+            Learn: (
+              <>
+                Cocultures remained stable for longer than previous experiments
+                using xylose-based medium with supplementary salts and
+                micronutrients. However, the growth curve of the coculture once
+                again rose beyond the individual cultures, which may have been
+                caused by contamination of the cultures.
               </>
             ),
           },
