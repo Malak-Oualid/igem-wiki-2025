@@ -86,19 +86,16 @@ export function Description() {
 
           </p>
           <div style={{
-            width: "30vw",
-            height: "40vh",
             display: "flex",
             flexDirection: "row",
             alignItems: "stretch",
             justifyContent: "center",
-            margin: "2em 25em 2em 25em",
           }}
           >
-          <img src="https://static.igem.wiki/teams/5556/description/bullseye-riedel-kruse.webp" alt="microbial-bullseye" style={{ objectFit: "contain"}}></img>
+          <img src="https://static.igem.wiki/teams/5556/description/bullseye-riedel-kruse.webp" alt="microbial-bullseye" style={{ objectFit: "contain" }}></img>
           </div>
           <p style ={styles.paragraph}>
-              <b>Figure 1: An Engineered Microbial "Bullseye," made with Nanobody-Antigen Binding <a href="https://doi.org/10.1016/j.cell.2018.06.041"className="custom-link">[1]</a> </b>
+              <b>Figure 1: An Engineered Microbial "Bullseye," made with Nanobody-Antigen Binding <a href="https://doi.org/10.1016/j.cell.2018.06.041" className="custom-link">[1]</a> </b>
               <br></br><i> An “aggregate,” or assembly of many microorganisms through synthetic adhesion that creates large blobs.</i>
           </p>
           <p style={styles.paragraph}>
@@ -150,7 +147,7 @@ export function Description() {
 
             </p>
             <div style={styles.separator}></div>
-        <div style={{ margin: "0 20em" }}>
+        <div style={{ margin: "0 10em" }}>
           <video 
             width="582" 
             height="400" 
@@ -173,8 +170,6 @@ export function Description() {
           </p>
           <div style={styles.separator}></div>
           <div style={{
-        width: "60vw",
-        height: "35vh",
         display: "flex",
         flexDirection: "row",
         alignItems: "stretch",
@@ -191,10 +186,10 @@ export function Description() {
             In <i>S. cerevisiae</i>, they are displayed via the synthetic 649-stalk and attached to the yeast cell wall by the GPI anchor.
           </p>
           <div style={styles.separator}></div>
-           <div style={{ margin: "2em 20rem" }}>
+           <div style={{ margin: "2em 10rem" }}>
           <video 
             width="582" 
-            height="400" 
+            height="3%" 
             autoPlay
             loop
             muted
@@ -255,10 +250,10 @@ export function Description() {
             engineered therapeutic properties to treat the disease.
             Current versions of these therapies have shown promising results in
             mice models, but suffer from short gastrointestinal transit times
-            that greatly limit their efficacy <a href="https://pubmed.ncbi.nlm.nih.gov/39571582/"className="custom-link">[7]</a>.<br></br><br></br> By using <span style={styles.highlightOrange}><b>Cohera</b></span> to tether
-            the therapeutic yeast to a gut microbe with a strong gut-colonizing
-            capacity, we can mitigate the retention challenge currently faced by
-            LMTs and thus elevate CRC treatment to start saving lives.
+            that greatly limit their efficacy <a href="https://pubmed.ncbi.nlm.nih.gov/39571582/"className="custom-link">[7]</a>.
+            <br></br><br></br> 
+            More broadly, we can use Cohera to tether any therapeutic live microbial to a gut microbe with a strong gut-colonizing capacity, 
+            allowing us to mitigate the retention challenge currently faced by LMTs and improve our capacity to treat gastrointestinal disorders.
           </p>
             <div>
               <ImpactScrollImages
@@ -281,13 +276,12 @@ export function Description() {
               </p>
 
         <div style={{
-        width: "51vw",
-        height: "68vh",
+        height: "3%",
         display: "flex",
         flexDirection: "row",
         alignItems: "stretch",
         justifyContent: "center",
-        margin: "5em 14rem 2em 14rem",
+        margin: "5em 10rem 2em 10rem",
         }}
         >
         <img src="https://static.igem.wiki/teams/5556/description/rubber-pathway-1.webp" alt="Natural Rubber Biosynthesis Pathway" style={{ objectFit: "contain"}}></img>
@@ -303,8 +297,8 @@ export function Description() {
                 With <span style={styles.highlightOrange}><b>Cohera</b></span>, these symbiotic granules can be assembled in a fraction of the time and sustain significant environmental stress without dissociation. Granule size can also be modulated via selective bond cleavage, thus enabling the consistent maintenance of optimal geometry for efficient purification. By optimizing MBGS wastewater treatment, Cohera paves the way for greater bio-based environmental remediation.<br></br><br></br>
               </p>
               <div style={{
-        width: "50vw",
-        height: "50vh",
+        width: "50%",
+        height: "3%",
         display: "flex",
         flexDirection: "row",
         alignItems: "stretch",
