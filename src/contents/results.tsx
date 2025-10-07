@@ -1,4 +1,3 @@
-import { Dropdown } from "react-bootstrap";
 import { DescriptionBox } from "../components/DescriptionBox";
 import { DropdownSection } from "../components/DropdownSection";
 import { PageNavigation } from "../components/PageNavigation";
