@@ -144,7 +144,8 @@ header .container {
   width: 500px;
   height: 500px;
   top: 50%;
-
+  right: 150px;
+  transform: translateY(-50%);
   z-index: 1;
   object-fit: cover;
 

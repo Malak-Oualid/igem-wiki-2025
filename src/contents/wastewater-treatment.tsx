@@ -5,20 +5,53 @@ export function WastewaterTreatment() {
   const navigationHeadings = [
     {
       id: "heading-section",
-      title: "Heading 1",
-      subHeadings: [
-        { id: "subheading-1-section", title: "Subheading" },
-        { id: "subheading-2-section", title: "Subheading 2" },
-      ],
+      title: "Dr. Rania Hamza",
     },
     {
       id: "heading2-section",
-      title: "Heading 2",
-      subHeadings: [
-        { id: "heading2-subheading-section", title: "Subheading" },
-        { id: "heading2-subheading2-section", title: "Subheading 2" },
-      ],
+      title: "Dr. Pierre Juteau",
     },
+    {
+      id: "heading3-section",
+      title: "Dr. Isabel Desgagné-Penix",
+    },
+    {
+      id: "heading4-section",
+      title: "Dr. Pierre Naider Fanfan",
+    },
+    {
+      id: "heading5-section",
+      title: "Dr. Miguel Uyaguari-Diaz",
+    },
+    {
+      id: "heading6-section",
+      title: "Gustavo Muro Marchani",
+    },
+    {
+      id: "heading7-section",
+      title: "Caroline Duncan",
+    },
+    {
+      id: "heading8-section",
+      title: "Simon Sieber",
+    },
+    {
+      id: "heading9-section",
+      title: "Dr. Pierre Juteau",
+    },
+    {
+      id: "heading10-section",
+      title: "Closing the Loop",
+    },
+    {
+      id: "heading11-section",
+      title: "Dr. Pierre Juteau",
+    },
+    {
+      id: "heading12-section",
+      title: "References",
+    },
+
   ];
 
   // Style objects
@@ -291,13 +324,13 @@ export function WastewaterTreatment() {
               style={{
                 color: "#31373F",
                 fontFamily: "Open Sans, Arial, sans-serif",
-                fontSize: "1.5em",
+                fontSize: "2.2em",
                 fontStyle: "normal",
                 fontWeight: 600,
                 lineHeight: "normal",
               }}
             >
-              Critical Academic Consultation <br />
+              <i>Critical Academic Consultation</i> <br />
               Dr. Rania Hamza
             </span>
           </div>
@@ -308,37 +341,42 @@ export function WastewaterTreatment() {
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",
-                minWidth: "105px",
-                minHeight: "105px",
+                minWidth: "85px",
+                minHeight: "85px",
               }}
             >
-              <svg
+              {/* <svg
                 width="105"
                 height="105"
                 viewBox="0 0 105 105"
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
-              >
-                <path
+              > */}
+                {/* <path
                   d="M30.625 91.875H74.375M52.5 13.125V91.875M13.125 30.625H21.875C30.625 30.625 43.75 26.25 52.5 21.875C61.25 26.25 74.375 30.625 83.125 30.625H91.875M70 70L83.125 35L96.25 70C92.4437 72.8437 87.85 74.375 83.125 74.375C78.4 74.375 73.8063 72.8437 70 70ZM8.75 70L21.875 35L35 70C31.1937 72.8437 26.6 74.375 21.875 74.375C17.15 74.375 12.5563 72.8437 8.75 70Z"
                   stroke="#416E91"
                   stroke-width="5"
                   stroke-linecap="round"
                   stroke-linejoin="round"
+                /> */}
+                <img
+                  src="https://static.igem.wiki/teams/5556/hp/fluent-emoji-high-contrast-maple-leaf.webp"
+                  alt="Application 1"
+                  className="application-image"
                 />
-              </svg>
+              {/* </svg> */}
             </span>
             <span
               style={{
                 color: "#31373F",
                 fontFamily: "Open Sans, Arial, sans-serif",
-                fontSize: "1.5em",
+                fontSize: "2.2em",
                 fontStyle: "normal",
                 fontWeight: 600,
                 lineHeight: "normal",
               }}
             >
-              Connecting Cohera to our Local Communities <br />
+              <i>Connecting Cohera to our Local Communities</i> <br />
               Caroline Duncan
             </span>
           </div>
@@ -355,13 +393,12 @@ export function WastewaterTreatment() {
             <p>
               Within the environmental sphere, the Cohera tool can be leveraged
               to improve Microalgal-Bacterial Granular Sludge wastewater
-              treatment. Click here to learn more about the design of this
+              treatment. <a href="http://2025.igem.wiki/mcgill/applications" className="custom-link">Click here</a> to learn more about the design of this
               application.
               <br /> <br />
               To ensure we are applying our tool in a way that is technically
               sound, environmentally conscious, and beneficial to our local
-              communities, we have conducted 8 application-specific
-              consultations. Scroll to learn more about our environment-based
+              communities, we have conducted <span style={{ color: "#F4A261", fontWeight: "bold" }}>8 application-specific consultations</span>. Scroll to learn more about our environment-based
               human practices work.
             </p>
           </DescriptionBox>
@@ -452,25 +489,9 @@ export function WastewaterTreatment() {
                   the feasibility of applying our tool to improve MBGS
                   wastewater treatment.
                 </strong>
-              </p>
-
-              <div
-                style={{
-                  fontSize: "1.4em",
-                  fontWeight: "bold",
-                  textAlign: "center",
-                  margin: "1em 0",
-                }}
-              >
-                “
-                <em>
-                  You’re reviving an old dream of mine that I just did not have
-                  the time to do.
-                </em>
-                ”
-              </div>
-
-              <p>
+                <br></br><br></br>
+                <b><i>"You’re reviving an old dream of mine that I just did not have the time to do."</i></b>
+                <br></br>
                 After presenting an outline of our system,{" "}
                 <strong>
                   Dr. Hamza agreed that the concept made sense and was worth
@@ -507,7 +528,7 @@ export function WastewaterTreatment() {
 
           {/* Heading 3 Section */}
           <div
-            id="heading2-section"
+            id="heading3-section"
             style={{
               ...styles.headingContainer,
               display: "flex",
@@ -593,7 +614,7 @@ export function WastewaterTreatment() {
 
           {/* Heading 4 Section */}
           <div
-            id="heading2-section"
+            id="heading4-section"
             style={{
               ...styles.headingContainer,
               display: "flex",
@@ -661,7 +682,7 @@ export function WastewaterTreatment() {
 
           {/* Heading 5 Section */}
           <div
-            id="heading2-section"
+            id="heading5-section"
             style={{
               ...styles.headingContainer,
               display: "flex",
@@ -752,7 +773,7 @@ export function WastewaterTreatment() {
 
           {/* Heading 6 Section */}
           <div
-            id="heading2-section"
+            id="heading6-section"
             style={{
               ...styles.headingContainer,
               display: "flex",
@@ -846,7 +867,7 @@ export function WastewaterTreatment() {
 
           {/* Heading 7 Section */}
           <div
-            id="heading2-section"
+            id="heading7-section"
             style={{
               ...styles.headingContainer,
               display: "flex",
@@ -910,7 +931,7 @@ export function WastewaterTreatment() {
 
           {/* Heading 8 Section */}
           <div
-            id="heading2-section"
+            id="heading8-section"
             style={{
               ...styles.headingContainer,
               display: "flex",
@@ -1030,7 +1051,7 @@ export function WastewaterTreatment() {
 
           {/* Heading 9 Section */}
           <div
-            id="heading2-section"
+            id="heading9-section"
             style={{
               ...styles.headingContainer,
               display: "flex",
@@ -1094,8 +1115,7 @@ export function WastewaterTreatment() {
               </p>
 
               <p>
-                Finally, he spoke more about his own research, which used C.
-                reinhardtii (an algal species our team has been researching) as
+                Finally, he spoke more about his own research, which used <i>C. reinhardtii </i> (an algal species our team has been researching) as
                 a catch-and-release system for mercury through membrane display
                 and membrane dissolution using the GP1 anchor system. He also
                 directed us to his colleague, João Molino, who is continuing the
@@ -1127,8 +1147,8 @@ export function WastewaterTreatment() {
             </div>
           </DropdownSection>
 
-          {/* Heading 9 Section */}
-          <div id="heading2-section" style={styles.headingContainer}>
+          {/* Heading 10 Section */}
+          <div id="heading10-section" style={styles.headingContainer}>
             <h2 style={styles.heading}>Closing the Loop</h2>
           </div>
           <div style={styles.separator}></div>
@@ -1177,8 +1197,8 @@ export function WastewaterTreatment() {
           </DropdownSection>
 
           {/* Refferences */}
-          <div id="heading2-section" style={styles.headingContainer}>
-            <h2 style={styles.heading}>Refferences</h2>
+          <div id="heading11-section" style={styles.headingContainer}>
+            <h2 style={styles.heading}>References</h2>
           </div>
           <div style={styles.separator}></div>
 

@@ -3,22 +3,25 @@
 .slider-container {
     width: 100%; 
     margin: 0 auto; /* Center the slider */
+    padding: 20px 0;
   }
   
   .rectangle-logo {
-    width: 150px; /* Adjust width for rectangle */
     height: 100px; /* Adjust height for rectangle */
-    overflow: hidden;
-    display: flex;
+    display: flex !important;
     justify-content: center;
     align-items: center;
-    margin: 10px auto; /* Add spacing between logos */
+    padding: 0 20px;
+    outline: none; /* Add spacing between logos */
   }
   
   .rectangle-logo img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover; /* Ensure the image fits within the rectangle */
+    width: auto;
+    height: 100px;
+    max-width: none;
+    max-height: 100px;
+    object-fit: contain; /* Ensure the image fits within the rectangle */
+    display: block;
   }
   
   .social-icons a {

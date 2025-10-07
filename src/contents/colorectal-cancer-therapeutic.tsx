@@ -710,7 +710,7 @@ export function GastrointestinalTherapeutic() {
                         marginBottom: "0.5em",
                       }}
                     >
-                      Honest Broker
+                      Overview
                     </h2>
                     <p style={{ margin: 0, marginBottom: "1em" }}>
                       Central hub for gastrointestinal therapeutic research.
@@ -730,7 +730,7 @@ export function GastrointestinalTherapeutic() {
                         marginBottom: "0.5em",
                       }}
                     >
-                      Identify
+                      Targeted Therapy
                     </h2>
                     <p style={{ margin: 0, marginBottom: "1em" }}>
                       Advanced targeted therapy approaches for precision
@@ -749,10 +749,11 @@ export function GastrointestinalTherapeutic() {
                         marginBottom: "0.5em",
                       }}
                     >
-                      Prioritize
+                      Drug Delivery
                     </h2>
                     <p style={{ margin: 0, marginBottom: "1em" }}>
-                      <b><u>Goal:</u></b> To set team-specific priorities to guide engagement with vulnerable stakeholders.
+                      Innovative drug delivery systems to maximize therapeutic
+                      efficacy while minimizing side effects.
                     </p>
                   </div>
                 )}
@@ -767,10 +768,11 @@ export function GastrointestinalTherapeutic() {
                         marginBottom: "0.5em",
                       }}
                     >
-                      Seek Guidance
+                      Biomarkers
                     </h2>
                     <p style={{ margin: 0, marginBottom: "1em" }}>
-                      <b><u>Goal: </u></b>To rely on external supports to build the skills needed for engaging in dialogue with vulnerable populations.
+                      Identification and utilization of biomarkers for
+                      personalized treatment strategies.
                     </p>
                   </div>
                 )}
@@ -941,15 +943,11 @@ export function GastrointestinalTherapeutic() {
           </DropdownSection>
 
           {/* Subheading 2 using DropdownSection */}
-          <DropdownSection title="The Honest Broker">
+          <DropdownSection title="Subheading 2">
             <div id="subheading-2-section">
               <p>
-                Our team was fortunate to have the opportunity to speak with Simba Zaffino, an oncology-certified nurse based in Pennsylvania with extensive experience in both clinical and research settings. Since beginning her career caring for cancer patients in 1993, Simba has transitioned to her current role as an oncology researcher. We reached out to her to deepen our understanding of current care for gastrointestinal cancers, explore potential challenges in implementing our therapy in clinical practice, and gain a nursing perspective on the therapeutic application of Cohera.
-                Throughout her career, Simba described substantial experience treating colorectal cancer patients, “In an outpatient setting, you see lung, breast in females, prostate in males, and you see colorectal [cancer] in everybody.” She described how patients with gastrointestinal cancer tend to be very symptomatic, with some common symptoms being nausea, bloating, and difficulty eating. She was also able to address the challenges these patients may face beyond problems with their physical health. For example, in rural areas, access to care can be a significant issue. As a Canadian team — a country with many residents living in rural or remote communities — this concern resonated with us. We were thus excited to hear Simba explain that oral medications for oncology treatment can be an ideal option, requiring less frequent trips to a clinic. 
-                However, Simba was also extremely helpful in describing some of the challenges with oral therapeutics. One issue, she said, is that, unlike with intravenously administered drugs, the care team cannot control whether a patient is taking a medication as prescribed or not. Additionally, when the medication is taken at home, the care team must trust that if a patient experiences side effects, they will report them to their physician. Next, with oral medications, it can be hard to titrate the drug and find the proper dosage for a given patient. 
-                Simba also suggested we think about the role that pill size can play in a patient being willing or unwilling to take an oral medication, which was echoed in our patient consultation with Sara Levitt. Depending on the size, frequency of their dosage, and complexity of the instructions for taking the pill, patients may flat out refuse to add a new medication to their drug regimen and ask instead for other options. Finally, Simba was able to explain the role that cost can play, particularly in the United States, to any new oral medication reaching patients. While the regulations and coverage options for pharmaceuticals differ significantly here in Canada, this helped us further understand the challenges of implementing a new therapeutic into widespread use, not just locally but also internationally, and reaffirmed our team’s commitment to advancing public research into more cost-effective treatment options for gastrointestinal cancers. 
-                “My thoughts are that when it comes to cancer, everything's worth a shot.”
-                Our last question for Simba was to ask for her honest opinion, given her extensive oncologic background, of our system. She described how recently she has seen a trend for gastrointestinal cancer cases to occur in younger and younger patients and how treatments tried in the past (such as live bacterial therapies) that may not have had excellent efficacy, can be retried with newer information or research methods. She did caution us that with oncology treatment, it can be challenging to find treatments that work across the board, describing how in a cohort of seemingly alike patients, the reaction to any given treatment can range drastically across the group. As such, we would need rigorous testing to measure side effects and efficacy across different patient groups, and we would have a long road ahead of us to implement Cohera into clinical use. 
+                Content for the second subheading goes here with additional
+                information and explanations in the dropdown section.
               </p>
             </div>
           </DropdownSection>

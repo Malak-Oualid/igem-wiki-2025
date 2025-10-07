@@ -175,7 +175,7 @@ export function Navbar() {
       
               {/* Wet Lab Bubble */}
               <Link 
-                to="/experiments" 
+                to="/design" 
                 className="menu-bubble bubble-wet-lab"
                 onClick={closeFullMenu}
                 onMouseEnter={() => handleBubbleHover("Wet Lab")}
@@ -195,7 +195,7 @@ export function Navbar() {
       
               {/* Team Bubble */}
               <Link 
-                to="/members" 
+                to="/team" 
                 className="menu-bubble bubble-team"
                 onClick={closeFullMenu}
                 onMouseEnter={() => handleBubbleHover("Team")}
