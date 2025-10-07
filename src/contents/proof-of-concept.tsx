@@ -1,7 +1,6 @@
 // ProofOfConcept.tsx / ProofOfConcept.jsx
 // "use client"; // si tu es en app router et utilises des hooks côté client
-
-import { PageNavigation } from "../components/PageNavigation";
+import { DropdownSection, PageNavigation } from "../components";
 // import { ImpactScrollImages } from "../components/ImpactScrollImages"; // décommente si tu l’utilises
 
 function ProofOfConcept() {
@@ -58,6 +57,7 @@ function ProofOfConcept() {
           {/* Bond Formation */}
           <H2 id="heading2-section">Bond Formation Between Membrane-Bound SpyTag and SpyCatcher</H2>
           <Separator />
+
           <p style={styles.paragraph}>
             The first objective that Cohera set out to accomplish is the formation of resilient cell-cell networks.
             For our proof of concept, we cloned membrane protein fusions of SpyTag (SpyTag-EhaA) and SpyCatcher
@@ -72,21 +72,27 @@ function ProofOfConcept() {
             in aggregate size as IPTG concentration for induction increased, suggesting the modulation of IPTG
             concentration as a method for control of aggregation size (Figure 1).
           </p>
+
+
+          <DropdownSection title="Figure">
+
           <div
             style={{
-              width: "60vw",
-              height: "80vh",
+              width: "100%",
               display: "flex",
-              flexDirection: "row",
-              alignItems: "stretch",
               justifyContent: "center",
-              margin: "2em 0 2em 0",
+              margin: "1.5em 0",
             }}
           >
             <img
               src="https://static.igem.wiki/teams/5556/results/e-coli-aggregation.webp"
               alt="E. coli aggregation microscopy"
-              style={{ objectFit: "contain" }}
+              style={{
+                width: "min(40vw, 1048px)",//smaller + responsive,
+                height: "auto",
+                objectFit: "contain",
+                display: "block",
+              }}
             />
           </div>
           <p style={styles.caption}>
@@ -100,28 +106,34 @@ function ProofOfConcept() {
           </p>
           <div
             style={{
-              width: "60vw",
-              height: "80vh",
+              width: "100%",
               display: "flex",
-              flexDirection: "row",
-              alignItems: "stretch",
               justifyContent: "center",
-              margin: "2em 0 2em 0",
+              margin: "1.5em 0",
             }}
           >
             <img
               src="https://static.igem.wiki/teams/5556/results/yeast-aga-microscopy.webp"
               alt="Yeast Aga2 SpyTag/SpyCatcher microscopy"
-              style={{ objectFit: "contain" }}
+              style={{
+                width: "min(40vw, 1048px)",//smaller + responsive,
+                height: "auto",
+                objectFit: "contain",
+                display: "block",
+              }}
             />
           </div>
           <p style={styles.caption}>
             <b>Figure 2. Bright-field microscopy for SpyTag-Aga2 and SpyCatcher-Aga2 in <i>S. cerevisiae</i>; 100×.</b> (a) Induced SpyTag-Aga2 and SpyCatcher-Aga2 generated sizable aggregates. (b) The uninduced sample demonstrated little aggregation.
           </p>
 
+          </DropdownSection>
+
           {/* Bond Cleavage */}
           <H2 id="heading3-section">Bond Cleavage via Membrane-Bound TEV Protease</H2>
           <Separator />
+
+
           <p style={styles.paragraph}>
             In addition to fortitude, many applications call for flexibility and control. To confer reversibility to our
             system, membrane-bound tobacco etch virus (TEV) protease (TEV-EhaA) was cloned into a pTwist-tet-mRuby2
@@ -139,26 +151,36 @@ function ProofOfConcept() {
             TEV-EhaA still demonstrated cell aggregation, indicating that the lack of aggregates in our experimental sample
             was due to successful cleavage of the intercellular link when TEV-EhaA was induced (Figure 3).
           </p>
-          <div
-            style={{
-              width: "60vw",
-              height: "80vh",
-              display: "flex",
-              flexDirection: "row",
-              alignItems: "stretch",
-              justifyContent: "center",
-              margin: "2em 0 2em 0",
-            }}
-          >
-            <img
-              src="https://static.igem.wiki/teams/5556/results/yeast-aga-microscopy.webp"
-              alt="Cleavage assay microscopy"
-              style={{ objectFit: "contain" }}
-            />
-          </div>
-          <p style={styles.caption}>
-            <b>Figure 3. Composite red fluorescence and bright-field microscopy of the cleavage assay between cotransformed SpyCatcher-EhaA and TEV-EhaA BL21 mixed with SpyTag-EhaA BL21; 100×.</b> (a) TEV-EhaA in <i>E. coli</i> induced with 0.1 mM aTc results in no aggregation. (b) Without aTc for TEV-EhaA induction, aggregation is present. (c) When SpyTag-EhaA and SpyCatcher-EhaA were not induced by IPTG, no aggregation is shown.
-          </p>
+
+
+
+          <DropdownSection title="Figure">
+
+            <div
+              style={{
+                width: "100%",
+                display: "flex",
+                justifyContent: "center",
+                margin: "1.5em 0",
+              }}
+            >
+              <img
+                src="https://static.igem.wiki/teams/5556/results/yeast-aga-microscopy.webp"
+                alt="Cleavage assay microscopy"
+                style={{
+                  width: "min(40vw, 1048px)",//smaller + responsive,
+                  height: "auto",
+                  objectFit: "contain",
+                  display: "block",
+                }}
+              />
+            </div>
+            <p style={styles.caption}>
+              <b>Figure 3. Composite red fluorescence and bright-field microscopy of the cleavage assay between cotransformed SpyCatcher-EhaA and TEV-EhaA BL21 mixed with SpyTag-EhaA BL21; 100×.</b> (a) TEV-EhaA in <i>E. coli</i> induced with 0.1 mM aTc results in no aggregation. (b) Without aTc for TEV-EhaA induction, aggregation is present. (c) When SpyTag-EhaA and SpyCatcher-EhaA were not induced by IPTG, no aggregation is shown.
+            </p>
+
+          </DropdownSection>
+
 
           <p style={styles.paragraph}>
             After observing that the inter-microbial link formed by SpyTag-EhaA and SpyCatcher-EhaA could be cleaved by
@@ -176,56 +198,66 @@ function ProofOfConcept() {
             re-induced with IPTG after cleavage by TEV-EhaA. These aggregates were not present in samples which were not
             induced with IPTG after cleavage by TEV-EhaA, indicating successful re-formation after cleavage (Figure 4).
           </p>
-          <div
-            style={{
-              width: "60vw",
-              height: "80vh",
-              display: "flex",
-              flexDirection: "row",
-              alignItems: "stretch",
-              justifyContent: "center",
-              margin: "2em 0 2em 0",
-            }}
-          >
-            <img
-              src="https://static.igem.wiki/teams/5556/results/reformation-microscopy.webp"
-              alt="Aggregate reformation microscopy"
-              style={{ objectFit: "contain" }}
-            />
-          </div>
-          <p style={styles.caption}>
-            <b>Figure 4. Composite red fluorescence and bright-field microscopy of aggregate reformation; 100×.</b> <i>E. coli</i> BL21 were co-transformed with SpyTag-EhaA or SpyCatcher-EhaA (IPTG-inducible) and TEV-EhaA (aTc-inducible). (a) No IPTG → no aggregation. (b) With IPTG → aggregation. (c) With IPTG then aTc (TEV-EhaA) → no aggregation. (d) IPTG → aTc → IPTG → aggregation restored.
-          </p>
+
+          <DropdownSection title="Figure">
+            <div
+              style={{
+                width: "100%",
+                display: "flex",
+                justifyContent: "center",
+                margin: "1.5em 0",
+              }}
+            >
+              <img
+                src="https://static.igem.wiki/teams/5556/results/reformation-microscopy.webp"
+                alt="Aggregate reformation microscopy"
+                style={{ objectFit: "contain" }}
+              />
+            </div>
+            <p style={styles.caption}>
+              <b>Figure 4. Composite red fluorescence and bright-field microscopy of aggregate reformation; 100×.</b> <i>E. coli</i> BL21 were co-transformed with SpyTag-EhaA or SpyCatcher-EhaA (IPTG-inducible) and TEV-EhaA (aTc-inducible). (a) No IPTG → no aggregation. (b) With IPTG → aggregation. (c) With IPTG then aTc (TEV-EhaA) → no aggregation. (d) IPTG → aTc → IPTG → aggregation restored.
+            </p>
+
+          </DropdownSection>
 
           {/* Inter-organismal Adhesion */}
           <H2 id="heading4-section">Inter-organismal Adhesion</H2>
           <Separator />
+
           <p style={styles.paragraph}>
             Samples of <i>S. cerevisiae</i> EBY100 transformed with either pYD1-SpyCatcher-Aga2 or pYD1-SpyTag-Aga2 were
             induced in SC/galactose media and subsequently mixed with samples of <i>E. coli</i> expressing the
             complementary adhesion protein. Confocal microscopy revealed sizable aggregates in induced samples that were
             lacking in the controls (Figure 5).
           </p>
+
+          <DropdownSection title="Figure">
+
           <div
             style={{
-              width: "60vw",
-              height: "80vh",
+              width: "100%",
               display: "flex",
-              flexDirection: "row",
-              alignItems: "stretch",
               justifyContent: "center",
-              margin: "2em 0 2em 0",
+              margin: "1.5em 0",
             }}
           >
             <img
               src="https://static.igem.wiki/teams/5556/engineering/aga2-yeast-st-bacteria.webp"
               alt="Inter-organismal adhesion microscopy"
-              style={{ objectFit: "contain" }}
+              style={{
+                width: "min(40vw, 1048px)",//smaller + responsive,
+                height: "auto",
+                objectFit: "contain",
+                display: "block",
+              }}
             />
           </div>
           <p style={styles.caption}>
             <b>Figure 5. Composite red fluorescence and bright-field microscopy for SpyTag-Aga2 in <i>S. cerevisiae</i> and SpyCatcher-EhaA in <i>E. coli</i>; 100×.</b> (a) Mixed uninduced species show no assembly formation. (b) Induced SpyTag/SpyCatcher creates aggregates in the experimental sample.
           </p>
+
+          </DropdownSection>
+
           <p style={styles.paragraph}>
             We conducted a Welch’s two-sample <i>t</i>-test on the captured images to quantitatively analyze this result.
             This test confirmed that the size of aggregates in our experimental sample was significantly larger than in
@@ -235,6 +267,8 @@ function ProofOfConcept() {
           {/* Discussion */}
           <H2 id="heading5-section">Discussion: Beyond Proof of Concept</H2>
           <Separator />
+
+
           <p style={styles.paragraph}>
             Through our experimentation, we have shown that Cohera is capable of creating strong, inter-species systems
             where adhesion can be controlled and tuned at will. Just like the cells it adheres together, Cohera lays a{" "}
