@@ -25,10 +25,8 @@ export function HumanPractices() {
   ];
 
   const mapStats = [
-    { number: "75", text: "different stakeholders" },
-    { number: "7", text: "countries reached" },
-    { number: "3", text: "core applications" },
-    { number: "1", text: "shared vision" },
+    { number: "75 different stakeholders", text: "across 7 countries" },
+    { number: "3 core applications", text: "and 1 shared vision" },
   ];
   // Define the navigation structure
   const navigationHeadings = [
@@ -280,15 +278,15 @@ export function HumanPractices() {
                     fontWeight: 800,
                     color: "#374D82",
                     fontFamily: "Onest, sans-serif",
-                    marginBottom: "0.7rem",
+                    marginBottom: "2.4 rem",
                   }}
                 >
                   {stat.number}
                 </div>
                 <div
                   style={{
-                    fontSize: "3rem",
-                    fontWeight: 500,
+                    fontSize: "6rem",
+                    fontWeight: 800,
                     color: "#F29807",
                     fontFamily: "Onest, sans-serif",
                   }}
