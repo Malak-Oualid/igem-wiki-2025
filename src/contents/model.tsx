@@ -112,7 +112,7 @@ export function Model() {
       <img
         src="https://static.igem.wiki/teams/5556/model/3d-landscape-6.webp"
         alt="CoheraTune Pipeline"
-        style={{ width: '60%', height: 'auto' }}
+        style={{ width: '60rem', height: 'auto' }}
       />
     </div>
 
@@ -143,7 +143,7 @@ export function Model() {
             <br></br>
             <br></br>1. Current efforts in optimizing proteins are limited in their capacity to understand and apply insertion and deletion mutations (indels) (Savino, Desmet, & Franceus, 2022). CoheraTune is capable of mapping and navigating the indel landscape of any protein sequence to identify indels with high potential.
             <br></br>
-            <br></br>2. pLMs are a type of large language model in protein design that have been trained on millions of protein sequences to learn the relationship between protein sequence, structure, and function (Ruffolo & Madani, 2024). As a result, pLMs can be used to predict the effect of modifying or mutating protein sequences. However, these large models can struggle with more specific, downstream tasks (Wang et al., 2025).  Studies have shown that fine-tuning can boost a model’s prediction abilities over a diversity of tasks (Schmirler, Heinzinger, & Rost, 2024). Our modelling pipeline applies fine-tuning methods to improve CoheraTune’s understanding of relevant protein families. CoheraTune is computationally light, but still capable of generating accurate predictions.
+            <br></br>2. pLMs are a type of large language model in protein design that have been trained on millions of protein sequences to learn the relationship between protein sequence, structure, and function (Ruffolo & Madani, 2024). As a result, pLMs can be used to predict the effect of modifying or mutating protein sequences. However, these large models can struggle with more specific, downstream tasks (Wang et al., 2025).  Studies have shown that fine-tuning can boost a model’s prediction abilities over a diversity of tasks (Schmirler, Heinzinger, & Rost, 2024). Our modelling pipeline applies fine-tuning methods to improve CoheraTune’s understanding of relevant protein families. CoheraTune is computationally light, but still capable of generate accurate predictions.
             <br></br>
             <br></br>3. Rational protein design with wet lab validation is a costly and time-consuming endeavour. For example, it took many years to advance from SpyTag001/SpyCatcher001 (Zakeri et al., 2012) to SpyTag003/SpyCatcher003 (Keeble et al., 2019). Our proposed pipeline is capable of rapid mutant generation.
             <br></br>
@@ -161,7 +161,7 @@ export function Model() {
               <div style={{ display: "flex", flexDirection: "column", alignItems: "center", margin: "2em 0" }}>
                 <div style={{ width: "100%", maxWidth: "600px" }}>
                   <embed
-                    src="https://static.igem.wiki/teams/5556/model/user-manual.pdf"
+                    src="https://static.igem.wiki/teams/5556/model/user-manual-2025.pdf"
                     type="application/pdf"
                     width="100%"
                     height="850px"
@@ -197,7 +197,7 @@ export function Model() {
 <br></br>
 <br></br>5. This was measured using scores called RSMD, RMSF and SASA.</p>
 
-<img src="https://static.igem.wiki/teams/5556/model/coheratune-pipeline.webp" alt="coheratune pipeline" style={{width: "100%", height: "auto", objectFit: "contain"}}></img>
+<img src="https://static.igem.wiki/teams/5556/model/coheratune-pipeline.webp" alt="coheratune pipeline" style={{width: "80rem", height: "100rem", objectFit: "contain"}}></img>
 
         <p style={styles.paragraph}>
           <br></br>All code can be found on our <a href="https://gitlab.igem.org/2025/software-tools/mcgill" className="custom-link">Gitlab</a>.
@@ -218,15 +218,14 @@ export function Model() {
 <br></br>A masked language model is a type of natural language processing model that, given a sequence of tokens in which one or more may be “masked”, or hidden, learns to predict the identity of the masked tokens (Jurafsky & Martin, 2025). This is done by scoring all possible token identities with a “masked marginal probability” (MMP), which correlates to how likely the model predicts that a token of a given identity would appear, given the rest of the sequence (Jurafsky & Martin, 2025). This probability is calculated based on previous sequences the model has been trained on. In protein language models, MMP can be used to determine pseudo-perplexity (PPPL), which measures the quality of a protein sequence. Lower PPPL scores indicating more “natural” or “typical” protein sequences (Kantroo et al., 2024). PPPL is then just the exponential of the negative average MMP of the tokens in the sequence. In general, PPPL can be used as a proxy for measures of protein fitness such as binding affinity and thermostability (Li & Luo, 2025).
 
 <br></br>
-
-<div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%" }}>
+<div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/pppl-equation.webp"
     alt="pppl equation"
-    style={{ width: "40%", height: "auto", objectFit: "contain" }}
+    style={{ width: "30rem", height: "10rem", objectFit: "contain" }}
   />
 </div>
-<br></br>
+
 We sought to improve ESM-2’s understanding of the structure of SpyCatcher and SpyTag, to more effectively predict what mutations would improve their structural stability. We achieved this by fine-tuning our model with a dataset of protein sequences similar to that of SpyCatcher and SpyTag, and assessed the quality of our model based on the PPPL it assigns SpyCatcher and SpyTag.
 <br></br>
 <br></br>Larger models tend to return sequences with lower PPPL. However, it has been shown that they don’t necessarily have better performance. ESM models most accurately predict the effect of mutations for sequences with PPPLs 3-6 (Hou et al., 2025). This occurs for a variety of reasons:
@@ -246,11 +245,11 @@ We sought to improve ESM-2’s understanding of the structure of SpyCatcher and 
             <div id="Dataset curation">
               <p>
                 SpyCatcher and SpyTag were produced by extracting the immunoglobulin-like collagen adhesin domain CnaB2 of the fibronectin binding protein FnbpB, found in invasive strains of Streptococcus pyogenes (Zakeri et al., 2012). FnbpB is part of the microbial surface components recognizing adhesive matrix molecules (MSCRAMM) family of proteins. To familiarize our model with their structures, we curated a dataset of protein sequences similar to that of SpyCatcher and SpyTag. More specifically, we curated a dataset of the ~100K MSCRAMM proteins most similar to SpyCatcher and SpyTag.
-<div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%" }}>
+<div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/mscramm-dataset.webp"
     alt="datasets diagram"
-    style={{ width: "100%", height: "auto", objectFit: "contain" }}
+    style={{ width: "70rem", height: "35rem", objectFit: "contain" }}
   />
 </div>
 
@@ -266,11 +265,11 @@ For this, we used MMseqs2 (Many-against-Many sequence searching version 2), a so
 <br></br>
 <br></br>To produce our fine-tuning dataset, we had to first produce a “query” dataset and a “target” dataset. Our target dataset was a fasta file of MSCRAMM proteins as obtained from the US National Center for Biotechnology Information (NCBI) (acquired using the search term below). Our query dataset was curated using its own query dataset, the sequences of Spycatcher and Spytag, and its own target dataset, a fasta file of Fnbpb (acquired using the search term below). This provided us with a query dataset of the approximately 4000 Fnbpb most similar to SpyTag and SpyCatcher.
 
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/datasets-table.webp"
     alt="datasets table"
-    style={{ width: "100%", height: "auto", objectFit: "contain" }}
+    style={{ width: "75rem", height: "60rem", objectFit: "contain" }}
   />
 </div>
 
@@ -332,25 +331,25 @@ The target dataset was then matched against the query dataset to produce our res
 <br></br>
 <br></br>The model showed satisfying performance with respect to its evaluation PPPL scores resulting from the evaluation split. A visible, negative slope indicates that the model’s PPPL, which can be thought of as a measure of confusion, decreased as the training process went through topics.
 
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%"}}>
+                        <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/fine-tune-1-1.webp"
     alt="fine-tuning graph"
-    style={{ width: "100%", height: "auto", objectFit: "contain" }}
+    style={{ width: "75rem", height: "35rem", objectFit: "contain" }}
   />
 </div>
 
 With regards to the PPPL scores given by the model for SpyTag and SpyCatcher, a comparison between ESM-2 650M and our fine-tuned version revealed that the model’s confusion of the two proteins decreased. This tells us that the model successfully learned patterns that apply to them. The resulting PPPL scores were 5.1, 22.5 and 2.6 respectively for SpyCatcher, SpyTag, and the evaluation split of our data.
 <br></br>
 <br></br>However, our training loss graph show instability in that, rather than displaying a smooth learning curve, its error greatly fluctuated between logs throughout the epochs.
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%"}}>
+                        <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/fine-tune-1-2.webp"
     alt="fine-tuning graph"
-    style={{ width: "100%", height: "auto", objectFit: "contain" }}
+    style={{ width: "75rem", height: "30rem", objectFit: "contain" }}
   />
 </div>
-Learn: The unstable training loss graph is a sign of either an excessively large learning rate, small batch sizes, or irregularly distributed datasets.
+<br></br>Learn: The unstable training loss graph is a sign of either an excessively large learning rate, small batch sizes, or irregularly distributed datasets.
 <br></br>
 <br></br><b>Iteration 2</b>
 <br></br>
@@ -359,11 +358,11 @@ Learn: The unstable training loss graph is a sign of either an excessively large
 <br></br>Build: We applied the same dataset of 100K MSCRAMM protein sequences. To reduce the instability of the training loss, we increased the batch size to 8 samples per device while decreasing the learning rate by a power of ten, bringing it down to 4e-6.t. All other parameters were maintained.
 <br></br>
 <br></br>Test: Our training loss graph continued to show instability, but to a lesser extent.
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%"}}>
+                        <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/fine-tune-1-3.webp"
     alt="fine-tuning graph"
-    style={{ width: "100%", height: "auto", objectFit: "contain" }}
+    style={{ width: "75rem", height: "35rem", objectFit: "contain" }}
   />
 </div>
 However, the PPPL scores outputted by ESM-1v were considerably higher than those by ESM-2. The resulting PPPL scores were 8.92, 21.4 and 4.5 respectively for SpyCatcher, SpyTag, and the evaluation split of our data.
@@ -384,11 +383,11 @@ However, the PPPL scores outputted by ESM-1v were considerably higher than those
           <p style={styles.paragraph}>
             <br></br>
             Thermodynamic protein stability is measured by the change in free energy caused by the protein folding from its denatured state to its native state (Ahmad, 2022). The ability of a mutation to stabilize a protein can thus be measured by:
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/ddg-formula.webp"
     alt="fine-tuning graph"
-    style={{ width: "40%", height: "auto", objectFit: "contain" }}
+    style={{ width: "35rem", height: "8rem", objectFit: "contain" }}
   />
 </div>
 where delta G(wild-type) is the thermodynamic protein stability of the original protein sequence and delta G(mutant) is the stability of the mutant protein sequence. Therefore, a negative delta-delta G (ddG) indicates a stabilizing mutation, whereas a positive ddG indicates a destabilizing mutation. All ddG measurements are in kcal / mol.
@@ -475,25 +474,25 @@ From Tsuboyama’s Megascale Dataset, we extracted 605817 sequences. Our final r
 <br></br>Build: The model was thus built using the procedures and trained to predict changes in gibbs free energies based on differences of embeddings from mutations.
 <br></br>
 <br></br>Test: The model’s performance was assessed using the graphs of the three relevant metrics in DDG regression: MSE, RMSE and PCC. In addition, the model was evaluated against a popular test dataset, the S669 dataset, to make meaningful comparisons with other solutions for predicting the effects of mutations.
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%"}}>
+                        <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/fine-tune-2-1.webp"
     alt="fine-tuning graph"
-    style={{ width: "100%", height: "auto", objectFit: "contain" }}
+    style={{ width: "75rem", height: "40rem", objectFit: "contain" }}
   />
 </div>
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%"}}>
+                        <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/fine-tune-2-2.webp"
     alt="fine-tuning graph"
-    style={{ width: "100%", height: "auto", objectFit: "contain" }}
+    style={{ width: "75rem", height: "35rem", objectFit: "contain" }}
   />
 </div>
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%"}}>
+                        <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/fine-tune-2-3.webp"
     alt="fine-tuning graph"
-    style={{ width: "100%", height: "auto", objectFit: "contain" }}
+    style={{ width: "75rem", height: "40rem", objectFit: "contain" }}
   />
 </div>
 <br></br>Learn: Though our model performed very well on our own datasets according to our metrics, it showed poor performance against the S669 dataset. We hypothesized that this was due to our training dataset being primarily composed of short sequences coming from Tsuboyama’s megascale dataset, which made up the majority of our samples. The scores that we got when evaluating our model with the S669 dataset were 2.52, 1.97 and -0.53 respectively for RMSE, MAE and PCC.
@@ -522,72 +521,72 @@ From Tsuboyama’s Megascale Dataset, we extracted 605817 sequences. Our final r
 <br></br>Because the effect of insertion and deletion mutations cannot be captured by LLR, our model compares the PPPL of the entire original sequence compared to that of the mutated sequence. A positive change in PPPL from the mutated to the original sequence indicates that the mutated sequence is perceived as more fit, whereas a negative change indicates a decrease in fitness. This is calculated for every possible single insertion and deletion mutation across the entire protein sequence, allowing us to visualize the insertion and deletion mutation fitness landscapes. We emphasize that although we will be modelling SpyCatcher and SpyTag, our algorithm can be applied to any desired protein sequence.
 <br></br>
 <br></br>Below is the heatmap for the effect of substitution mutations on SpyCatcher.
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/spycatcher-substitution-heatmap.webp"
     alt="heatmap"
-    style={{ width: "100%", height: "auto", objectFit: "contain" }}
+    style={{ width: "75rem", height: "35rem", objectFit: "contain" }}
   />
 </div>
 Mutations to the N-terminal and C-terminal (the beginning and end segments of the sequence) of SpyCatcher appear to have high potential for structure improvement. However, these terminals have been found to be dispensable for its interactions with SpyTag (Li et al., 2014), so mutating these regions will likely have minimal effects. 
 <br></br>
 <br></br>Additionally, the lysine at position 31 and glutamic acid at position 77 are crucial to the formation of isopeptide bond between SpyCatcher and Spytag. Therefore, as evident in the heatmap, annotated below, mutations to these amino acids are detrimental regardless of the identity of the substituting amino acid.
 <br></br>
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%"}}>
+                        <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/spycatcher-heatmap-annotated.webp"
     alt="heatmap"
-    style={{ width: "100%", height: "auto", objectFit: "contain" }}
+    style={{ width: "75rem", height: "35rem", objectFit: "contain" }}
   />
 </div>
 Nevertheless, this heatmap indicates to us that there exists a plethora of potentially beneficial substitution mutations (mutations with LLR greater than 0) in the mutation fitness landscape of SpyCatcher. However, given that there are mutations resulting in an LLR of up to -16, this indicates to us that SpyCatcher is not a protein forgiving to mutations.
 <br></br>
 <br></br>Below is the heatmap for the effect of substitution mutations on SpyTag.
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/spytag-substitution-heatmap.webp"
     alt="heatmap"
-    style={{ width: "100%", height: "auto", objectFit: "contain" }}
+    style={{ width: "75rem", height: "35rem", objectFit: "contain" }}
   />
 </div>
 <br></br>Compared to SpyCatcher, substitution mutations to SpyTag have much greater potential for improving fitness, evident in that significantly more mutations result in positive LLRs. This finding is particularly interesting because we initially believed that because the SpyTag sequence was smaller, point mutations would have a proportionally greater effect on its structure and function. This finding thus indicates to us that future endeavours to improve SpyTag have great potential to yield promising results.
 <br></br>
 <br></br>Below is the heatmap for the effect of insertion mutations on SpyCatcher.
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/spycatcher-insertions.webp"
     alt="heatmap"
-    style={{ width: "100%", height: "auto", objectFit: "contain" }}
+    style={{ width: "75rem", height: "35rem", objectFit: "contain" }}
   />
 </div>
-The insertion fitness landscape of SpyCatcher is precarious - all mutations are assessed to be deleterious. It is interesting to note that similar to substitutions, insertions near the amino acid catalyzing the SpyCatcher-SpyTag bond, glutamic acid (E) are particularly deleterious.
+<br></br>The insertion fitness landscape of SpyCatcher is precarious - all mutations are assessed to be deleterious. It is interesting to note that similar to substitutions, insertions near the amino acid catalyzing the SpyCatcher-SpyTag bond, glutamic acid (E) are particularly deleterious.
 <br></br>
 <br></br>Below is the heatmap for the effect of insertion mutations on SpyTag.
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/spytag-insertions.webp"
     alt="heatmap"
-    style={{ width: "100%", height: "auto", objectFit: "contain" }}
+    style={{ width: "75rem", height: "35rem", objectFit: "contain" }}
   />
 </div>
 Compared to SpyCatcher, SpyTag also exhibits greater potential for insertion mutations. More specifically, there appears to be a broad spectrum of amino acids and positions that have the potential to optimize SpyTag.
 <br></br>
 <br></br>Below is the heatmap for the effect of deletion mutations on SpyCatcher.
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/spycatcher-deletions.webp"
     alt="heatmap"
-    style={{ width: "100%", height: "auto", objectFit: "contain" }}
+    style={{ width: "75rem", height: "20rem", objectFit: "contain" }}
   />
 </div>
 The insertion fitness landscape of SpyCatcher is also precarious - all mutations are assessed to be deleterious. Similar to insertions and deletions, regions around the catalyzing amino acid are the least tolerant to mutations, and the terminals are the most tolerant. The resistance of SpyCatcher to indels aligns with our expectations, due to it being largely composed of beta sheets, which are the least tolerant to indels (Savino, Desmet, & Franceus, 2022).
 <br></br>
 <br></br>Below is the heatmap for the effect of deletion mutations on SpyTag. Compared to SpyCatcher, SpyTag exhibits greater tolerance to indels.
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/spytag-deletion-heatmap.webp"
     alt="heatmap"
-    style={{ width: "100%", height: "auto", objectFit: "contain" }}
+    style={{ width: "75rem", height: "20rem", objectFit: "contain" }}
   />
 </div>
 Equipped with a stronger understanding of the substitution, insertion and deletion fitness landscapes of SpyCatcher and SpyTag, we ventured to explore what combinations of mutations would optimize fitness and stability.
@@ -607,11 +606,11 @@ Equipped with a stronger understanding of the substitution, insertion and deleti
 <br></br>The output is either the pseudo-perplexity or the ddG of the mutated sequence
 <br></br>
 <br></br>We approach this problem using Bayesian optimization (Frazier, 2018). Bayesian optimization is a method used to optimize black-box functions that are expensive to evaluate. In our case, we seek to solve problems of the form:
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/minimum-formula.webp"
     alt="minimum formula"
-    style={{ width: "20%", height: "auto", objectFit: "contain" }}
+    style={{ width: "15rem", height: "8rem", objectFit: "contain" }}
   />
 </div>
 A black-box function is a function in which it is not possible to see how the input is being converted into the output. Thus, it is not possible, or at least very difficult, to rationalize where its minima and / or maxima are. Due to the high computational cost of evaluating these functions, it is not feasible to just sample all possible points to see where the minimums and / or maximums are. This aligns well with our purpose, as PPPL and ddG are very expensive to calculate.
@@ -684,43 +683,43 @@ We used Bayesian optimization to generate 8 mutated proteins, each with a differ
                 To visualize our results, we generated convergence plots that assessed how our Bayesian optimization model minimized PPPL and ddG over time. For brevity, we will only discuss a few results as samples. 
 <br></br>
 <br></br>Below is the convergence plot for SpyCatcher with a mutation strategy of 3 mutations + indels permitted + optimize PPPL first. The x-axis represents the number of Bayesian optimization samplings (referred to as “calls”), and the y-axis represents the PPPL. As most mutations are deleterious, it is difficult to find beneficial mutations. However, after around 25 calls, the Bayesian optimization model was able to find a set of three mutations that decreased PPPL below the PPPL of the original (003) SpyCatcher (PPPL = 5.1). In other words, the model was able to find a mutated version with a higher predicted fitness.
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/convergence-1.webp"
     alt="convergence plot"
-    style={{ width: "100%", height: "auto", objectFit: "contain" }}
+    style={{ width: "75rem", height: "55rem", objectFit: "contain" }}
   />
 </div>
 Below is the convergence plot for SpyCatcher with a mutation strategy of 6 mutations + indels permitted + optimize ddG first. The x-axis represents the number of Bayesian optimization samples (referred to as “calls”), and the y-axis represents the ddG. The mutations were an insertion of glutamic acid to position 70, an insertion of alanine to position 48, a substitution of serine to position 102, a substitution of histidine to position 60, a substitution of methionine to position 104, and a deletion of position 107.
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/convergence-2.webp"
     alt="convergence plot"
-    style={{ width: "100%", height: "auto", objectFit: "contain" }}
+    style={{ width: "75rem", height: "55rem", objectFit: "contain" }}
   />
 </div>
 Below is the convergence plot for SpyCatcher with a mutation strategy of 6 mutations + indels not permitted + optimize ddG first.  These mutations were substitutions at position 1 with glutamine, position 57 with serine, position 85 with aspartic acid, position 37 with glycine, position 28 with glutamine, and position 22 with glutamic acid.
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/convergence-3.webp"
     alt="convergence plot"
-    style={{ width: "100%", height: "auto", objectFit: "contain" }}
+    style={{ width: "75rem", height: "55rem", objectFit: "contain" }}
   />
 </div>
 Below is the convergence plot for SpyTag with a mutation strategy of 2 mutation + indels permitted + optimize PPPL first. The PPPL of mutated versions found by the model quickly decreased lower than that of the original (003) SpyTag (PPPL = 22.5), and continued to decrease. These mutations were substitutions to the first amino acid to alanine, and the sixth amino acid to asparagine.
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/convergence-4.webp"
     alt="convergence plot"
-    style={{ width: "100%", height: "auto", objectFit: "contain" }}
+    style={{ width: "75rem", height: "55rem", objectFit: "contain" }}
   />
 </div>
 Below is the convergence plot for SpyTag with a mutation strategy of 2 mutations + indels not permitted + optimize ddG first. These mutations substituted the first amino acid with proline, and the sixth amino acid with glycine.
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/convergence-5.webp"
     alt="convergence plot"
-    style={{ width: "100%", height: "auto", objectFit: "contain" }}
+    style={{ width: "75rem", height: "55rem", objectFit: "contain" }}
   />
 </div>
               </p>
@@ -795,11 +794,11 @@ Below is the convergence plot for SpyTag with a mutation strategy of 2 mutations
 <br></br>The original AlphaFold is an AI system developed by Google DeepMind that can predict a protein’s 3D structure from its amino acid sequence. It combines information from multiple sequence alignments (MSAs), which represent what patterns appear across homologous proteins at each position, and pairwise relations, which contain information about the relative positions of each amino acid, to create a consistent contact-and-geometry structure (Evans et al., 2021). AlphaFold Multimer is an extension of AlphaFold that has been built specifically to predict protein-protein complexes. It has been trained on multi-chain structures to emphasize inter-chain geometry, and it uses paired MSAs to accurately reflect co-evolution between protein chains (Evans et al., 2021). Additionally, all AlphaFold programs report on various confidence markers for the models they produce (Evans et al., 2021).
 <br></br>
 <br></br>We used AlphaFold Multimer to generate five versions of each SpyTag/SpyCatcher variant, then selected the versions with the highest predicted local distance difference test (plDDT). plDDT is a per-residue measure of local confidence, providing an estimate of how well the predicted structure would agree with an experimental structure - a plDDT above 90 is generally interpreted to be the highest accuracy level, while a plDDT above 70 generally corresponds to a correct backbone prediction with some side-chain misplacements (EMBL-EDI, 2024). The figure below shows a plDDT graph of the five predicted structures AlphaFold Multimer generated from the mutated sequence containing three mutations, with indels, in which PPPL was optimized first. In this case, we selected rank 1 due to it containing the highest plDDT across the entire sequence. For brevity, we provide one example below, of the mutation strategy of 3 mutations + indels permitted + optimize PPPL first.
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/plddt.webp"
     alt="plddt"
-    style={{ width: "100%", height: "auto", objectFit: "contain" }}
+    style={{ width: "75rem", height: "55rem", objectFit: "contain" }}
   />
 </div>
 <br></br><b>MODELLER</b>
@@ -809,11 +808,11 @@ Below is the convergence plot for SpyTag with a mutation strategy of 2 mutations
 <br></br>The isopeptide bond between SpyTag/SpyCatcher is formed between aspartate’s side-chain carbon and lysine’s side-chain nitrogen. Using MODELLER, we set the distance between these atoms to be 1.3 Å with a standard deviation of 0.01 Å. The distance of 1.3 Å was determined based on the measurement of the distance between the active nitrogen and carbon atoms in an experimental SpyTag/SpyCatcher structure, which was 1.33 Å (Li et al., 2014). We also refined the tail of the SpyCatcher protein, as AlphaFold Multimer results tended to leave the tail unstructured.
 <br></br>
 <br></br>For each of our variants, we had MODELLER generate five possible structures, then selected the structure with the lowest discrete optimized protein energy (DOPE) score. DOPE estimates the energy of a protein structure, with lower DOPE scores indicating more stable conformations, and has been widely used to identify the best model from MODELLER-generated proteins (Webb, 2005). While DOPE has not been as thoroughly tested on multi-chain complexes compared to single chain proteins, it has nonetheless been found to run accurately on complexes (Webb, 2005). The figures below show the distance, in ångströms (Å), between SpyTag and SpyCatcher of the complex containing the SpyCatcher with three mutations, with indels, in which PPPL was optimized first, before and after MODELLER corrections were applied. For brevity, we provide one example below.
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/modeller.webp"
     alt="modeller"
-    style={{ width: "100%", height: "auto", objectFit: "contain" }}
+    style={{ width: "75rem", height: "35rem", objectFit: "contain" }}
   />
 </div>
 <br></br><b>Adding the isopeptide bond</b>
@@ -828,11 +827,11 @@ Below is the convergence plot for SpyTag with a mutation strategy of 2 mutations
           <DropdownSection title="Running simulations">
             <div id="Running simulations">
               <p>
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/md-pipeline.webp"
     alt="MD pipeline"
-    style={{ width: "100%", height: "auto", objectFit: "contain" }}
+    style={{ width: "75rem", height: "75rem", objectFit: "contain" }}
   />
 </div>
 <br></br>
@@ -853,27 +852,27 @@ Below is the convergence plot for SpyTag with a mutation strategy of 2 mutations
 <br></br>Once all of the variants had been simulated, we compared the final RMSD, RMSF and SASA between each structure to determine the most stable SpyTag and SpyCatcher mutants.
 <br></br>
 <br></br>Below are the molecular dynamics simulation results of the original SpyTag/SpyCatcher complex.
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%" }}>
+                        <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/md-r1-og-sc-st.webp"
     alt="md simulation"
-    style={{ width: "100%", height: "auto", objectFit: "contain" }}
+    style={{ width: "75rem", height: "65rem", objectFit: "contain" }}
   />
 </div>
-<br></br>Below are the molecular dynamics simulation results of our most stable SpyCatcher mutant with the original SpyTag.
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%" }}>
+<br></br>Below are the molecular dynamics simulation results of our most stable SpyCatcher mutant with the original SpyTag. This SpyCatcher was produced using the mutation strategy of 6 mutations + indels not permitted + optimize ddG first.  These mutations were substitutions at position 1 with glutamine, position 57 with serine, position 85 with aspartic acid, position 37 with glycine, position 28 with glutamine, and position 22 with glutamic acid.
+                        <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/md-r1-best-sc.webp"
     alt="md simulation"
-    style={{ width: "100%", height: "auto", objectFit: "contain" }}
+    style={{ width: "75rem", height: "65rem", objectFit: "contain" }}
   />
 </div>
-<br></br>Below are the molecular dynamics simulation results of our most stable SpyTag mutant with the original SpyCatcher.
-                        <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%" }}>
+<br></br>Below are the molecular dynamics simulation results of our most stable SpyTag mutant with the original SpyCatcher. This SpyTag was produced using the mutation strategy of mutation strategy of 2 mutations + indels not permitted + optimize ddG first. These mutations substituted the first amino acid with proline, and the sixth amino acid with glycine.
+                        <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/md-r1-best-st.webp"
     alt="md simulation"
-    style={{ width: "100%", height: "auto", objectFit: "contain" }}
+    style={{ width: "75rem", height: "65rem", objectFit: "contain" }}
   />
 </div>
 <br></br>
@@ -881,7 +880,7 @@ Below is the convergence plot for SpyTag with a mutation strategy of 2 mutations
 <br></br>
 <br></br>More importantly, our molecular dynamics simulations reveal to us several intriguing insights on the structure of SpyCatcher and SpyTag and their response to mutations. First, as hinted to us by our fitness heatmaps, SpyTag is significantly more tolerant to mutations than SpyCatcher. This is evident in that mutated SpyTag proteins have a less deleterious effect on the stability of the complex than do SpyCatcher proteins. In particular, mutations to the first and sixth indices of SpyTag are comparatively more desirable.
 <br></br>
-<br></br>Secondly, although our Bayesian optimization did identify many indels of high potential, overall, substitution mutations were more stabilizing than indels. Therefore, we propose that future endeavours to optimize SpyCatcher and SpyTag direct focus towards these mutations.
+<br></br>Secondly, although our Bayesian optimization did identify many indels of high potential, overall, substitution mutations were more stabilizing than indels. This aligned with our expectations, due to the prominence of the beta sheet secondary structure in SpyCatcher. Therefore, we propose that future endeavours to optimize SpyCatcher and SpyTag direct focus towards these mutations.
 <br></br>
 <br></br>Lastly, we found that directly optimizing for ddG first was more effective at preserving stability than optimizing for PPPL. We hypothesize that this is due to PPPL being a more general metric of protein fitness, which encompasses a variety of properties including stability, function, and similarity to pre-existing natural proteins. Thus, we propose that future applications of CoheraTune focus on generating mutants based on the ddG-first strategy.
 <br></br>
