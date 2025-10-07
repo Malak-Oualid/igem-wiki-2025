@@ -160,7 +160,7 @@ const TIMELINE_ITEMS = [
     id: 8,
     name: "Team Advisory Meetings",
     description: "February, General System",
-    category: "Academia",
+    category: "Presentation",
     color: "#8e24aa",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/vscodepublic/research.webp",
@@ -709,7 +709,7 @@ const TIMELINE_ITEMS = [
     ),
   },
   {
-    id: 34,
+    id: 35,
     name: "Applying the System within Wastewater Treatment",
     description: "July, Environment",
     category: "Milestone",
@@ -728,7 +728,7 @@ const TIMELINE_ITEMS = [
     ),
   },
   {
-    id: 35,
+    id: 36,
     name: "Guided Tour: ABPDU Department of the Lawrence Berkeley National Laboratory",
     description: "July, Biomanufacturing",
     category: "Industry",
@@ -749,7 +749,7 @@ const TIMELINE_ITEMS = [
     ),
   },
   {
-    id: 36,
+    id: 37,
     name: "Dr. Agnes Klein",
     description: "July, Therapeutics",
     category: "Government",
@@ -770,7 +770,7 @@ const TIMELINE_ITEMS = [
     ),
   },
   {
-    id: 37,
+    id: 38,
     name: "Natalya Watson",
     description: "July, Dry Lab",
     category: "Academia",
@@ -790,7 +790,7 @@ const TIMELINE_ITEMS = [
     ),
   },
   {
-    id: 38,
+    id: 39,
     name: "2025 Best of ASCO Conference",
     description: "July, Therapeutics",
     category: "Conference",
@@ -811,7 +811,7 @@ const TIMELINE_ITEMS = [
     ),
   },
   {
-    id: 39,
+    id: 40,
     name: "Cloning Achieved for All Constructs of the Cohera System",
     description: "July, Wet Lab",
     category: "Milestone",
@@ -829,7 +829,7 @@ const TIMELINE_ITEMS = [
     ),
   },
   {
-    id: 40,
+    id: 41,
     name: "Dr. Rania Hamza",
     description: "August, Environment",
     category: "Academia",
@@ -849,7 +849,7 @@ const TIMELINE_ITEMS = [
     ),
   },
   {
-    id: 41,
+    id: 42,
     name: "First Successful Protein Purification",
     description: "August, Wet Lab",
     category: "Milestone",
@@ -867,7 +867,7 @@ const TIMELINE_ITEMS = [
     ),
   },
   {
-    id: 42,
+    id: 43,
     name: "The Great Canadian Meetup",
     description: "August, General System",
     category: "Presentation",
@@ -885,7 +885,7 @@ const TIMELINE_ITEMS = [
     ),
   },
   {
-    id: 43,
+    id: 44,
     name: "Bioethics Debate",
     description: "August, Biomanufacturing",
     category: "Milestone",
@@ -906,7 +906,7 @@ const TIMELINE_ITEMS = [
     ),
   },
   {
-    id: 44,
+    id: 45,
     name: "Dr. Corinne Maurice",
     description: "August, Therapeutics",
     category: "Academia",
@@ -926,7 +926,7 @@ const TIMELINE_ITEMS = [
     ),
   },
   {
-    id: 45,
+    id: 46,
     name: "SURE Poster Program Presentations",
     description: "August, General System",
     category: "Presentation",
@@ -945,7 +945,7 @@ const TIMELINE_ITEMS = [
     ),
   },
   {
-    id: 46,
+    id: 47,
     name: "Dr. Pierre Juteau",
     description: "August, Environment",
     category: "Government",
@@ -965,7 +965,7 @@ const TIMELINE_ITEMS = [
     ),
   },
   {
-    id: 47,
+    id: 48,
     name: "Dr. Isabel Desgangé-Penix",
     description: "September, Environment",
     category: "Academia",
@@ -985,7 +985,7 @@ const TIMELINE_ITEMS = [
     ),
   },
   {
-    id: 48,
+    id: 49,
     name: "Dr. Pierre Naider Fanfan (Probiosphere)",
     description: "September, Environment",
     category: "Industry",
@@ -1006,7 +1006,7 @@ const TIMELINE_ITEMS = [
     ),
   },
   {
-    id: 49,
+    id: 50,
     name: "Dr. Migeul Uyaguari-Diaz",
     description: "September, Environment",
     category: "Academia",
@@ -1026,7 +1026,7 @@ const TIMELINE_ITEMS = [
     ),
   },
   {
-    id: 50,
+    id: 51,
     name: "Proof of Concept Obtained for System Reversibility",
     description: "September, Wet Lab",
     category: "Milestone",
@@ -1044,7 +1044,7 @@ const TIMELINE_ITEMS = [
     ),
   },
   {
-    id: 51,
+    id: 52,
     name: "Gustavo Muro Marchini",
     description: "September, Environment",
     category: "Academia",
@@ -1064,7 +1064,7 @@ const TIMELINE_ITEMS = [
     ),
   },
   {
-    id: 52,
+    id: 53,
     name: "Caroline Duncan",
     description: "September, Environment",
     category: "Academia",
@@ -1085,7 +1085,7 @@ const TIMELINE_ITEMS = [
     ),
   },
   {
-    id: 53,
+    id: 54,
     name: "Dr. Irah King",
     description: "September, Therapeutics",
     category: "Academia",
@@ -1105,7 +1105,7 @@ const TIMELINE_ITEMS = [
     ),
   },
   {
-    id: 54,
+    id: 55,
     name: "HP Collab with iGEM Concordia",
     description: "September, Therapeutics",
     category: "Milestone",
