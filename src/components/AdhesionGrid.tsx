@@ -74,14 +74,7 @@ export const AdhesionGrid: React.FC = () => {
         <div className={`adhesion-fade-row adhesion-fade-row-2${visible ? " adhesion-fade-in" : ""}`} style={{ textAlign: "center", fontFamily: "Onest, Arial, sans-serif", fontWeight: 700, fontSize: 24, alignSelf: "center", lineHeight: 1.25 }}>
           Fine-tuned control<br />and flexibility
         </div>
-        {/* Lower Left Text */}
-        <div className={`adhesion-fade-row adhesion-fade-row-3${visible ? " adhesion-fade-in" : ""}`} style={{ textAlign: "center", fontFamily: "Onest, Arial, sans-serif", fontWeight: 700, fontSize: 24, alignSelf: "center", lineHeight: 1.25 }}>
-          Diversity of<br />organisms
-        </div>
-        {/* Lower Right Icon */}
-        <div className={`adhesion-fade-row adhesion-fade-row-3${visible ? " adhesion-fade-in" : ""}`} style={{ display: "flex", alignItems: "center", justifyContent: "center" }}>
-          <img src="https://static.igem.wiki/teams/5556/home/network.webp" alt="network icon" style={{ width: 180, height: 180, opacity: 0.9 }} />
-        </div>
+       
       </div>
     </div>
   );
