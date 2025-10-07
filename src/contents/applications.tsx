@@ -7,7 +7,7 @@ export function Applications() {
   const navigationHeadings = [
     {
       id: 'crc-section',
-      title: 'Colorectal Cancer',
+      title: 'Gastrointestinal Therapeutic',
       subHeadings: [
         { id: 'crc-background', title: 'Background' },
         { id: 'crc-status-quo', title: 'Gaps in Current Solutions' },
@@ -170,7 +170,7 @@ export function Applications() {
               }}
             >
               <span style={styles.buttonText}>
-                Colorectal Cancer
+                Gastrointestinal Therapeutic
               </span>
             </div>
 
