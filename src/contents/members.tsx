@@ -131,7 +131,7 @@ export function Members() {
       major: "BSc Anatomy and Cell Biology, ‘28",
       bio: "As the entrepreneurship lead, Evelyn can't help but notice the brand of every equipment, reagent, etc. that the team uses in the lab now... Through iGEM, learning new protocols has had the downstream effect of improving Evelyn’s ability in the kitchen to follow a recipe. More seriously, iGEM has shown her that she is capable of more than she thought, and that age is never a limit for building cool things. In Evelyn’s free time, she likes to draw, read unrealistic fantasy trilogies and play badminton with her friends!",
       igem: "iGEM Fuel: Almond or pistachio croissants, matcha cookies, pecan and butter muffins, chocolate, mango bingsoo, cookies and cream croffles, nutella and strawberry crepes, coffee flavoured ice cream, any brown sugar variation of boba, also jasmine milk tea with grass jelly, chè ba màu (iykyk), tang yuan, custard buns, deep fried red bean sesame balls, molten chocolate lava cake, chocolate covered almonds, bubble waffles, chocolate chip bear paws, tim hortons hot chocolate, oreos, hershey's cookies and cream chocolate bars, apple slices-- but with nutella, egg tarts, eggos (only classic type), mango macaroons, cake pops, ice cream cake, tiramisu, binggrae power cap soda ice cream, hazelnut beaver tails, ferrero rocher, red bean mochi, kit kat ice cream bars, thai mango sticky rice",
-      image: "https://static.igem.wiki/teams/5556/team/evelyn-headshot.webp",
+      image: "https://static.igem.wiki/teams/5556/team/evelyn-headshot1.webp",
       hoverImage: "https://static.igem.wiki/teams/5556/team/evelyn-silly1.webp",
       linkedin: "https://www.linkedin.com/in/evelyn-yu-1031321b8/"
     },
