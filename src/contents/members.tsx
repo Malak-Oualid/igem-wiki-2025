@@ -30,7 +30,7 @@ export function Members() {
       role: "Wet Lab Lead",
       subteam: "Wet Lab",
       major: "BSc Neuroscience, ‘27",
-      bio: "iGEM is a catalyst for learning—both of science and of the self. In the lab, Chloe has honed their ability to navigate biological systems; in their heart, they have found that they are more capable and resilient than they had believed. Working with this passionate team has shown Chloe the importance that kindness plays in any project, big or small. Their time in iGEM has solidified their goals of pursuing work with positive impact and inspired their interest in science education. Aside from all this, Chloe enjoys reading, meditating, eating food, and spending time with loved ones.",
+      bio: "iGEM is a catalyst for learning—both of science and of the self. In the lab, Chloe has honed her ability to navigate biological systems; in her heart, she has found that she is more capable and resilient than she had believed. Working with this passionate team has shown Chloe the importance that kindness plays in any project, big or small. Her time in iGEM has solidified her goals of pursuing work with positive impact and inspired her interest in science education. Aside from all this, Chloe enjoys reading, spending time with loved ones, and figuring things out.",
       igem: "iGEM Fuel: 1kg jar of peanut butter",
       image: "https://static.igem.wiki/teams/5556/team/chloe-headshot1.webp",
       hoverImage: "https://static.igem.wiki/teams/5556/team/chole-silly.webp",
@@ -41,7 +41,7 @@ export function Members() {
       role: "Dry Lab Lead",
       subteam: "Dry Lab",
       major: "BSc Computer Science and Biology, ‘27",
-      bio: "On paper, iGEM is a lovely little package of the three things Annie fears most: teamwork, competitions, and molecular biology. In practice, it is a messy and gorgeous adventure of tea-fuelled work sessions, grinding through papers, and long hours spent staring at the wall. Outside of work, she indulges in late-night yap sessions with friends and ponders about how to live a good life. Her recent obsessions include piercings, discrete math, and Gabriel García Márquez.",
+      bio: "On paper, iGEM is a lovely little package of the three things Annie fears most: teamwork, competitions, and molecular biology. In practice, it is a messy and gorgeous adventure of tea-fuelled work sessions, grinding through papers, and long hours spent staring at the wall. Outside of work, Annie indulges in late-night yap sessions with friends and ponders about how to live a good life. Her recent obsessions include piercings, discrete math, and Gabriel García Márquez.",
       igem: "iGEM Fuel: You ;)",
       image: "https://static.igem.wiki/teams/5556/team/annie-headshot1.webp",
       hoverImage: "https://static.igem.wiki/teams/5556/team/annie-silly.webp",
@@ -137,7 +137,7 @@ export function Members() {
     },
     {
       name: "Malak Oualid",
-      role: "Web Developper",
+      role: "Web Developer",
       subteam: "",
       major: "BEng Software Engineering, ‘27",
       bio: "Malak is this year’s wiki developer, and she loves exploring the intersections software has with other domains, especially finding creative ways to bring ideas to life. iGEM has been an amazing space to do that with such a talented team, while also pushing herself to grow as a front-end developer. Beyond coding, she enjoys sharing perspectives through her lens, whether it’s building websites, taking photos, or capturing moments at concerts.",
@@ -255,6 +255,17 @@ export function Members() {
       image: "https://static.igem.wiki/teams/5556/team/elizabeth-headshot.webp",
       hoverImage: "https://static.igem.wiki/teams/5556/team/elizabeth-headshot.webp",
       linkedin: "https://www.linkedin.com/in/elizabeth-kourbatski-6aa24b29b/"
+    },
+    {
+      name: "Kevin Liu",
+      role: "Team Member",
+      subteam: "Dry Lab | Web Developer",
+      major: "BSc Computer Science, ‘26",
+      bio: "Being introduced to iGEM from the perspective of someone who dropped biology in the 10th grade has been a refreshing reminder of what Kevin missed out on. It’s so interesting to him that biology can mix and interact with computer science like this, and it almost made him regret dropping biology all those years back. iGEM has also done a wonderful job of showing Kevin what it’s like to work in a team environment, where it’s never one person doesn’t sleep, but rather no one sleeps.",
+      igem: "iGEM Fuel: Beer",
+      image: "https://static.igem.wiki/teams/5556/team/kevin-headshot.webp",
+      hoverImage: "https://static.igem.wiki/teams/5556/team/kev-mini.webp",
+      linkedin: "https://www.linkedin.com/in/kevin-liu-l9/"
     },
     {
       name: "Rayane Bennani",
