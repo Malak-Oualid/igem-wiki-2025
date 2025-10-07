@@ -134,7 +134,7 @@ export function Parts() {
           <img src="https://static.igem.wiki/teams/5556/wetlabparts/parts-table-3.webp" 
           alt="parts-table-1" style={{width: "100%", height: "auto", padding: "10px", objectFit: "contain"}}></img>
           <img src="https://static.igem.wiki/teams/5556/wetlabparts/parts-table-4.webp" 
-          alt="parts-table-1" style={{width: "100%", height: "auto", padding: "10px", objectFit: "contain"}}></img>
+          alt="parts-table-2" style={{width: "100%", height: "auto", padding: "10px", objectFit: "contain"}}></img>
           To support other iGEMers in building upon the foundation laid 
           out by Cohera, we have also included and characterized composite 
           parts that can be used to validate the proper function and implementation 
@@ -146,8 +146,15 @@ export function Parts() {
           are universal diagnostic tools that can be used to troubleshoot the 
           implementation of Cohera into all possible chassis. 
           <img src="https://static.igem.wiki/teams/5556/wetlabparts/parts-table-5.webp" 
-          alt="example-of-parts" style={{width: "100%", height: "auto", padding: "10px", objectFit: "contain"}}></img>
-          By enabling greater control over interorganismal assemblies, we envision Cohera and its parts as keys, opening doors to multicellular systems previously not achievable. Engineers across the world can easily use, modify, and expand this Part Collection according to their needs. To read more about select use cases of Cohera that our team has investigated, see our <a href="http://2025.igem.wiki/mcgill/applications"className="custom-link">Applications page</a>.
+          alt="parts-table-3" style={{width: "100%", height: "auto", padding: "10px", objectFit: "contain"}}></img>
+          By enabling greater control over interorganismal assemblies, 
+          we envision Cohera and its parts as keys, opening doors to 
+          multicellular systems previously not achievable. Engineers 
+          across the world can easily use, modify, and expand this 
+          Part Collection according to their needs. To read more about 
+          select use cases of Cohera that our team has investigated, 
+          see our <a href="http://2025.igem.wiki/mcgill/applications"
+          className="custom-link">Applications page</a>.
           </p>
         </div>
       </div>
