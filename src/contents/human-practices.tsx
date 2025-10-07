@@ -25,10 +25,10 @@ export function HumanPractices() {
   ];
 
   const mapStats = [
-    { number: "30000+", text: "people reached" },
-    { number: "150+", text: "interviews conducted" },
-    { number: "25", text: "countries visited" },
-    { number: "500+", text: "surveys completed" },
+    { number: "75", text: "different stakeholders" },
+    { number: "7", text: "countries reached" },
+    { number: "3", text: "core applications" },
+    { number: "1", text: "shared vision" },
   ];
   // Define the navigation structure
   const navigationHeadings = [
@@ -171,10 +171,13 @@ export function HumanPractices() {
           {/* Single container for everything */}
           {/* Description Box */}
           <DescriptionBox id="overview-section">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
-            ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
-            aliquip ex ea commodo consequat.
+        <p>
+          Human Practices is embedded in every step of the <span style={{ color: "#F4A261", fontWeight: "bold" }}> Cohera </span> journey. Through both success and setback, communication has proven essential to finding our next step forward. <br></br><br></br>
+          In developing a foundational advances tool for cellular adhesion, our team has prioritized extensive integrated Human Practices outreach that firmly branches into each of the three core use cases of our system, as well as both our wet lab and dry lab work. The discussions, feedback, and perspectives shared with us throughout this process have guided us in creating a project that will catalyze positive change in not one, but three diverse sectors.  <br></br><br></br>
+          Be a part of our Human Practices journey!<br></br>
+          Give us feedback at the Grand Jamboree during our Live Stage Talk, <i><b>Bottom-Up Human Practices: The Challenge of Doing Good Human Practices Work as a Foundation Advances Team. </b></i>
+          </p>
+          
           </DescriptionBox>
           {/* Navigation Tips Section */}
           <div className="row">
@@ -196,7 +199,7 @@ export function HumanPractices() {
           <div
             style={{
               width: "100%",
-              height: "50rem",
+              height: "74rem",
               perspective: "1000px",
             }}
             onMouseEnter={() => setIsMapHovered(true)}
@@ -273,7 +276,7 @@ export function HumanPractices() {
               >
                 <div
                   style={{
-                    fontSize: "3.5rem",
+                    fontSize: "6rem",
                     fontWeight: 800,
                     color: "#374D82",
                     fontFamily: "Onest, sans-serif",
@@ -284,7 +287,7 @@ export function HumanPractices() {
                 </div>
                 <div
                   style={{
-                    fontSize: "1.7rem",
+                    fontSize: "3rem",
                     fontWeight: 500,
                     color: "#F29807",
                     fontFamily: "Onest, sans-serif",
@@ -512,15 +515,7 @@ export function HumanPractices() {
               <div style={styles.separator}></div>
 
               <p style={styles.paragraph}>
-                Lorem ipsum <span style={styles.highlight}>dolor sit</span>{" "}
-                amet, consectetur adipiscing elit, sed do eiusmod tempor{" "}
-                <span style={styles.highlightOrange}>incididunt</span> ut labore
-                et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
-                exercitation ullamco laboris nisi ut aliquip ex ea commodo
-                consequat. Duis aute irure dolor in reprehenderit in voluptate
-                velit esse cillum dolore eu fugiat nulla pariatur. Excepteur
-                sint occaecat cupidatat non proident, sunt in culpa qui officia
-                deserunt mollit anim id est laborum.
+                placeholder
               </p>
 
               {/* Subheading for Biomanufacturing */}

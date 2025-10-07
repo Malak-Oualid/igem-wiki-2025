@@ -16,28 +16,38 @@ const TIMELINE_ITEMS = [
   {
     id: 1,
     name: "Team Onboarding",
-    description: "Nov General System",
+    description: "November, General System",
     category: "Milestone",
     color: "#d4b3ff",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
       <>
-        <p>Welcome to the team! This is the onboarding modal content.</p>
+        <p>
+          <ul>
+            <li>Team members selected through a rigorous application and interview process, representing a diverse set of faculties and all four years of study</li>
+            <li>Crash course workshops on iGEM and synthetic biology principles hosted by returning team members </li>
+            </ul>
+            </p>
       </>
     ),
   },
   {
     id: 2,
-    name: "Healthcare Meeting",
-    description: "exercitation dolor sit amet",
-    category: "Healthcare Provider",
-    color: "#4caf50",
+    name: "The Ideation Process Begins!",
+    description: "December, General System",
+    category: "Milestone",
+    color: "#d4b3ff",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/vscodepublic/healthcare.webp",
     modalContent: (
       <>
-        <p>Details about the healthcare provider meeting go here.</p>
+        <p>
+          <ul>
+            <li>Team members selected through a rigorous application and interview process, representing a diverse set of faculties and all four years of study</li>
+            <li>Crash course workshops on iGEM and synthetic biology principles hosted by returning team members </li>
+          </ul>
+        </p>
       </>
     ),
   },
@@ -66,6 +76,20 @@ const TIMELINE_ITEMS = [
     modalContent: (
       <>
         <p>Details about the research milestone.</p>
+      </>
+    ),
+  },
+  {
+    id: 5,
+    name: "Healthcare Meeting",
+    description: "exercitation dolor sit amet",
+    category: "Healthcare Provider",
+    color: "#4caf50",
+    position: "top" as const,
+    image: "https://static.igem.wiki/teams/5556/vscodepublic/healthcare.webp",
+    modalContent: (
+      <>
+        <p>Details about the healthcare provider meeting go here.</p>
       </>
     ),
   },
@@ -178,8 +202,7 @@ export const TimelineSection: React.FC = () => {
     <div >
       {/* Description */}
       <p className="timeline-description">
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
-        tempor incididunt ut labore et dolore magna aliqua.
+        Key stages in our Human Practices journey 
       </p>
 
       {/* Filter Tags */}
