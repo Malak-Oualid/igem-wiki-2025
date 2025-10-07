@@ -59,7 +59,7 @@ export const AdhesionGrid: React.FC = () => {
           >
             <source src="
 
-https://static.igem.org/peertube/streaming-playlists/hls/0ce2705a-a9b6-4ced-9150-f27c17b09f6b/fddd52b9-e655-42e8-b3d5-60ecd2ecd0c0-998-fragmented.mp4" type="video/mp4" />
+https://static.igem.org/peertube/streaming-playlists/hls/9aca0fa1-f627-4750-855e-359f1afd7526/3fcab762-159b-4e99-ada5-ebf20afb7623-1080-fragmented.mp4" type="video/mp4" />
             Your browser does not support the video tag.
           </video>
         </div>
