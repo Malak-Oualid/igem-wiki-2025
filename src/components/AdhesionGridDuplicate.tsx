@@ -47,27 +47,33 @@ export const AdhesionGridDuplicate: React.FC = () => {
         </div>
         {/* Top Right */}
         <div className={`adhesion-duplicate-fade-row adhesion-duplicate-fade-row-1${visible ? " adhesion-duplicate-fade-in" : ""}`} style={{ display: "flex", alignItems: "center", justifyContent: "center" }}>
-          <iframe 
-            title="McGill: home_flexibility_animation (2025)" 
+          <video 
             width="280" 
             height="157" 
-            src="https://video.igem.org/videos/embed/1qPCASgH2yTMFTPtihRyUV?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0" 
-            style={{border: "0px"}} 
-            allow="fullscreen" 
-            sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
-          />
+            autoPlay 
+            loop 
+            muted 
+            playsInline
+            style={{border: "0px"}}
+          >
+            <source src="https://static.igem.org/peertube/streaming-playlists/hls/03773443-d763-473b-9f26-882026771e05/c68bc079-e92e-43ab-8e5a-ad0f5c143b5f-240-fragmented.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
         </div>
         {/* Bottom Left */}
         <div className={`adhesion-duplicate-fade-row adhesion-duplicate-fade-row-1${visible ? " adhesion-duplicate-fade-in" : ""}`} style={{ display: "flex", alignItems: "center", justifyContent: "center" }}>
-          <iframe 
-            title="McGill: home_flexibility_animation (2025)" 
+          <video 
             width="280" 
             height="157" 
-            src="https://video.igem.org/videos/embed/gugKv4EvjJQkjyE7arpzcu?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0" 
-            style={{border: "0px"}} 
-            allow="fullscreen" 
-            sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
-          />
+            autoPlay 
+            loop 
+            muted 
+            playsInline
+            style={{border: "0px"}}
+          >
+            <source src="https://static.igem.org/peertube/streaming-playlists/hls/d65c567f-a9f4-4d41-92b0-09b215bd21b6/96efa115-e522-463e-93db-151d500e26f4-240-fragmented.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
         </div>
         {/* Bottom Right */}
         <div className={`adhesion-duplicate-fade-row adhesion-duplicate-fade-row-2${visible ? " adhesion-duplicate-fade-in" : ""}`} style={{ textAlign: "center", fontFamily: "Onest, Arial, sans-serif", fontWeight: 700, fontSize: 24, alignSelf: "center", lineHeight: 1.25 }}>
