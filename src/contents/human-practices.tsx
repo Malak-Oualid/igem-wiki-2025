@@ -7,11 +7,17 @@ import { TimelineSection } from "../components/TimelineSection";
 import { PageNavigation } from "../components";
 
 export function HumanPractices() {
-  const [currentStatsIndex, setCurrentStatsIndex] = useState(0);
-
-  const [statsFading, setStatsFading] = useState(false);
   const [isMapHovered, setIsMapHovered] = useState(false);
-  const mapSectionRef = useRef<HTMLDivElement>(null);
+  const [statsVisible, setStatsVisible] = useState([
+    false,
+    false,
+    false,
+    false,
+  ]);
+  const statsRowRef = useRef<HTMLDivElement>(null);
+  const statRefs = useRef<(HTMLDivElement | null)[]>([]);
+
+  const animTimeouts = useRef<NodeJS.Timeout[]>([]);
 
   const mapImages = [
     "https://static.igem.wiki/teams/5556/hp/stakeholders-collage.webp",
@@ -117,32 +123,45 @@ export function HumanPractices() {
     },
   };
 
-  // Only change stats/text on scroll (not image)
+  // Sequential fade-in for stats, reset when out of view
   useEffect(() => {
-    const mapDiv = mapSectionRef.current?.querySelector(".world-map-section");
-    if (!mapDiv) return;
-
-    const handleWheel = (e: Event) => {
-      const wheelEvent = e as WheelEvent;
-      wheelEvent.preventDefault();
-      setStatsFading(true);
-      setTimeout(() => {
-        setStatsFading(false);
-        if (wheelEvent.deltaY > 0) {
-          setCurrentStatsIndex((prevIdx) =>
-            Math.min(prevIdx + 1, mapStats.length - 1)
+    const statsEl = statsRowRef.current;
+    if (!statsEl) return;
+    let observer: IntersectionObserver | null = null;
+    const handleIntersect = (entries: IntersectionObserverEntry[]) => {
+      if (entries[0].isIntersecting) {
+        // Animate in one by one
+        setStatsVisible([false, false, false, false]);
+        animTimeouts.current.forEach(clearTimeout);
+        animTimeouts.current = [];
+        for (let i = 0; i < 4; i++) {
+          animTimeouts.current.push(
+            setTimeout(() => {
+              setStatsVisible((prev) => {
+                const updated = [...prev];
+                updated[i] = true;
+                return updated;
+              });
+            }, i * 600)
           );
-        } else if (wheelEvent.deltaY < 0) {
-          setCurrentStatsIndex((prevIdx) => Math.max(prevIdx - 1, 0));
         }
-      }, 150);
+      } else {
+        // Reset when out of view
+        animTimeouts.current.forEach(clearTimeout);
+        animTimeouts.current = [];
+        setStatsVisible([false, false, false, false]);
+      }
     };
-
-    mapDiv.addEventListener("wheel", handleWheel, { passive: false });
+    observer = new window.IntersectionObserver(handleIntersect, {
+      threshold: 0.2,
+    });
+    observer.observe(statsEl);
     return () => {
-      mapDiv.removeEventListener("wheel", handleWheel);
+      observer && observer.disconnect();
+      animTimeouts.current.forEach(clearTimeout);
+      animTimeouts.current = [];
     };
-  }, [mapStats.length]);
+  }, []);
 
   return (
     <>
@@ -173,150 +192,109 @@ export function HumanPractices() {
             </div>
           </div>
           {/* World Map Section */}
-          <div className="row mb-5" ref={mapSectionRef}>
-            <div className="col-12">
-              <div className="world-map-section">
-                <div
-                  className="map-image-container"
-                  style={{
-                    perspective: "1000px",
-                    cursor: "pointer",
-                    display: "flex",
-                    justifyContent: "center",
-                    alignItems: "center",
-                  }}
-                  onMouseEnter={() => setIsMapHovered(true)}
-                  onMouseLeave={() => setIsMapHovered(false)}
-                >
-                  <div
-                    style={{
-                      position: "relative",
-                      width: "100%",
-                      height: "400px",
-                      maxWidth: "600px",
-                      transformStyle: "preserve-3d",
-                      transition: "transform 0.6s",
-                      transform: isMapHovered
-                        ? "rotateY(180deg)"
-                        : "rotateY(0deg)",
-                      transformOrigin: "center center",
-                    }}
-                  >
-                    {/* Front Image */}
-                    <img
-                      src={mapImages[0]}
-                      alt="World Map"
-                      className="world-map-image scroll-changing"
-                      style={{
-                        position: "absolute",
-                        top: 0,
-                        left: 0,
-                        width: "100%",
-                        height: "100%",
-                        objectFit: "contain",
-                        objectPosition: "center",
-                        backfaceVisibility: "hidden",
-                      }}
-                    />
 
-                    {/* Back Image */}
-                    <img
-                      src={mapImages[1]}
-                      alt="World Map Alternative"
-                      className="world-map-image scroll-changing"
-                      style={{
-                        position: "absolute",
-                        top: 0,
-                        left: 0,
-                        width: "100%",
-                        height: "100%",
-                        objectFit: "contain",
-                        objectPosition: "center",
-                        backfaceVisibility: "hidden",
-                        transform: "rotateY(180deg)",
-                      }}
-                    />
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          
-          {/* Full-Page Stats Snap Sections */}
           <div
             style={{
-              width: "100vw",
-              marginLeft: "calc(-50vw + 50%)",
-              marginRight: "calc(-50vw + 50%)",
-              height: "100vh",
-              overflowY: "auto",
-              scrollSnapType: "y mandatory",
-              scrollBehavior: "smooth",
-              position: "relative",
-              scrollbarWidth: "none", // Firefox
-              msOverflowStyle: "none", // IE/Edge
+              width: "100%",
+              height: "50rem",
+              perspective: "1000px",
             }}
-            className="hide-scrollbar"
+            onMouseEnter={() => setIsMapHovered(true)}
+            onMouseLeave={() => setIsMapHovered(false)}
           >
-            {mapStats.map((stat, index) => (
-              <section
-                key={index}
+            <div
+              style={{
+                position: "relative",
+                width: "100%",
+                height: "100%",
+                transformStyle: "preserve-3d",
+                transition: "transform 0.6s",
+                transform: isMapHovered ? "rotateY(180deg)" : "rotateY(0deg)",
+                cursor: "pointer",
+              }}
+            >
+              {/* Front Image */}
+              <div
                 style={{
-                  scrollSnapAlign: "start",
-                  minHeight: "100vh",
-                  width: "100vw",
-                  background: "#FEFDF5",
-                  display: "flex",
-                  flexDirection: "column",
-                  alignItems: "center",
-                  justifyContent: "center",
+                  position: "absolute",
+                  width: "100%",
+                  height: "100%",
+                  backgroundImage: `url(${mapImages[0]})`,
+                  backgroundSize: "cover",
+                  backgroundPosition: "center",
+
+                  backfaceVisibility: "hidden",
+                }}
+              />
+
+              {/* Back Image */}
+              <div
+                style={{
+                  position: "absolute",
+                  width: "100%",
+                  height: "100%",
+
+                  backgroundImage: `url(${mapImages[1]})`,
+                  backgroundSize: "cover",
+                  backgroundPosition: "center",
+
+                  backfaceVisibility: "hidden",
+                  transform: "rotateY(180deg)",
+                }}
+              />
+            </div>
+          </div>
+
+          {/* Static Stats Row with Fade-in */}
+          <div
+            ref={statsRowRef}
+            style={{
+              display: "flex",
+              flexDirection: "column",
+              justifyContent: "center",
+              alignItems: "center",
+              gap: "2.2rem",
+              margin: "2.5rem 0 3.5rem 0",
+            }}
+          >
+            {mapStats.map((stat, idx) => (
+              <div
+                key={idx}
+                ref={(el) => (statRefs.current[idx] = el)}
+                style={{
                   textAlign: "center",
-                  position: "relative",
+                  opacity: statsVisible[idx] ? 1 : 0,
+                  transform: statsVisible[idx]
+                    ? "translateY(0)"
+                    : "translateY(40px)",
+                  transition:
+                    "opacity 1.6s cubic-bezier(.4,0,.2,1), transform 1.6s cubic-bezier(.4,0,.2,1)",
                 }}
               >
                 <div
                   style={{
-                    opacity: statsFading && currentStatsIndex === index ? 0 : 1,
-                    transform: statsFading && currentStatsIndex === index ? 'translateY(20px)' : 'translateY(0)',
-                    transition: 'opacity 0.5s ease, transform 0.5s ease',
+                    fontSize: "3.5rem",
+                    fontWeight: 800,
+                    color: "#374D82",
+                    fontFamily: "Onest, sans-serif",
+                    marginBottom: "0.7rem",
                   }}
                 >
-                  <div
-                    style={{
-                      fontSize: "6rem",
-                      fontWeight: 800,
-                      color: "#374D82",
-                      fontFamily: "Onest, sans-serif",
-                      marginBottom: "2rem",
-                      transform: statsFading && currentStatsIndex === index ? 'translateX(-50px)' : 'translateX(0)',
-                      transition: 'transform 0.5s ease',
-                    }}
-                  >
-                    {stat.number}
-                  </div>
-                  <div
-                    style={{
-                      fontSize: "3rem",
-                      fontWeight: 500,
-                      color: "#F29807",
-                      fontFamily: "Onest, sans-serif",
-                      marginBottom: "3rem",
-                      transform: statsFading && currentStatsIndex === index ? 'translateX(50px)' : 'translateX(0)',
-                      transition: 'transform 0.5s ease',
-                    }}
-                  >
-                    {stat.text}
-                  </div>
+                  {stat.number}
                 </div>
-              </section>
+                <div
+                  style={{
+                    fontSize: "1.7rem",
+                    fontWeight: 500,
+                    color: "#F29807",
+                    fontFamily: "Onest, sans-serif",
+                  }}
+                >
+                  {stat.text}
+                </div>
+              </div>
             ))}
           </div>
-          
-          <style>{`
-            .hide-scrollbar::-webkit-scrollbar {
-              display: none;
-            }
-          `}</style>
           {/* Callout Sections */}
           <div className="row mt-4">
             <div className="col-12">

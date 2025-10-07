@@ -1,22 +1,3 @@
-/* FONTS */
-/* =============================
-   Team Fonts via tools.igem.org
-   Replace file names with your actual ones under:
-   https://tools.igem.org/uploads/teams/3984/fonts
-   ============================= */
-/* Onest bold – latin */
-@font-face {
-  font-display: swap;
-  font-family: "Onest";
-  font-style: normal;
-  font-weight: 700;
-  src:
-    url("https://static.igem.wiki/teams/5556/fonts/onest-700.woff2")
-      format("woff2"),
-    url("https://static.igem.wiki/teams/5556/fonts/onest-700.ttf")
-      format("truetype");
-}
-
 /* Apply to Engineering scope by default; adjust globally if desired */
 .engineering-container {
   font-family: "Onest", sans-serif;

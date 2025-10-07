@@ -1,4 +1,5 @@
 export { FadeInCoheraSection } from "../components/FadeInCoheraSection.tsx";
+//export { ProblemStatement } from "../components/ProblemStatement.tsx";
 export * from "./home.tsx";
 // Team
 export * from "./members.tsx";
@@ -15,6 +16,7 @@ export * from "./experiments.tsx";
 export * from "./notebook.tsx";
 export * from "./measurement.tsx";
 export * from "./parts.tsx";
+export * from "./proof-of-concept.tsx";
 
 // Dry Lab
 export * from "./model.tsx";

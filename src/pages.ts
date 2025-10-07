@@ -20,6 +20,7 @@ import {
   GastrointestinalTherapeutic,
   WastewaterTreatment,
   Judging,
+  ProofOfConcept,
 } from "./contents";
 import { Applications } from "./contents/applications";
 
@@ -93,10 +94,10 @@ const Pages: (Page | Folder)[] = [
         lead: "Our design approach and methodology.",
       },
       {
-        name: "Proof of Concepts",
-        title: "Proof of Concepts",
+        name: "Proof of Concept",
+        title: "Proof of Concept",
         path: "/proof-of-concepts",
-        component: Results, // Using Results component temporarily
+        component: ProofOfConcept,
         lead: "Demonstration of our proof of concepts.",
       },
       {

@@ -1,7 +1,7 @@
 /* Global Page Wrapper */
 .page-wrapper {
   min-height: 100vh;
-  background-color: #FEFDF5;
+  background-color: #fefdf5;
   width: 100%;
 }
 
@@ -29,7 +29,7 @@
   font-family: Onest, sans-serif;
   font-size: 28px;
   font-style: normal;
-  font-weight: 400;
+  /* font-weight: 400; */
   line-height: normal;
   text-align: left;
   display: flex;
@@ -107,8 +107,8 @@
 .navigation-text p {
   margin: 1.5em 1em;
   line-height: normal;
-  color: #374D82;
-  font-family: Onest;
+  color: #374d82;
+  font-family: "Onest", sans-serif;
   font-size: 1.75rem;
   font-style: normal;
   font-weight: 400;
@@ -117,7 +117,7 @@
 .navigation-link {
   color: #374d82;
   text-decoration: underline;
-  font-family: Onest, sans-serif;
+  font-family: "Onest", sans-serif;
   font-size: 16px;
   font-weight: 400;
 }
@@ -163,16 +163,6 @@
   padding: 40px;
   text-align: center;
   margin: 30px 0;
-}
-
-
-
-.world-map-image {
-  width: 100%;
-  height: 400px; /* Fixed height to prevent layout shift */
-  max-width: 600px;
-  border-radius: 10px;
-  object-fit: contain; /* Maintains aspect ratio, prevents distortion */
 }
 
 .scroll-changing {
@@ -259,22 +249,12 @@
   }
 }
 
-@media (max-width: 768px) {
-  .world-map-section {
-    padding: 20px 15px;
-  }
+.map-stats-below .map-numbers {
+  font-size: 60px;
+}
 
-  .map-stats-below .map-numbers {
-    font-size: 60px;
-  }
-
-  .map-stats-below .map-text {
-    font-size: 40px;
-  }
-
-  .world-map-image {
-    max-width: 100%;
-  }
+.map-stats-below .map-text {
+  font-size: 40px;
 }
 
 @media (max-width: 480px) {
@@ -334,7 +314,7 @@
 .navigation-text p {
   margin: 1.5em 1em;
   line-height: normal;
-  color: #374D82;
+  color: #374d82;
   font-family: Onest;
   font-size: 1.75rem;
   font-style: normal;
@@ -463,14 +443,13 @@
 }
 
 .application-subtitle {
- color: #374D82;
-text-align: center;
-font-family: Onest;
-font-size: 32px;
-font-style: normal;
-font-weight: 600;
-line-height: normal;
-
+  color: #374d82;
+  text-align: center;
+  font-family: Onest;
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
 }
 
 .header-line {
@@ -493,7 +472,7 @@ line-height: normal;
 }
 
 .timeline-description {
-  color: #31373F;
+  color: #31373f;
   font-family: Onest;
   font-size: 28px;
   font-style: normal;
@@ -514,88 +493,6 @@ line-height: normal;
   line-height: normal;
   cursor: pointer;
   transition: all 0.2s ease;
-}
-
-/* Individual tag colors */
-.timeline-tag.all {
-  border: 1.5px solid #121212;
-  background: rgba(255, 255, 255, 0.57);
-}
-
-.timeline-tag.all:hover {
-  background: rgba(255, 255, 255, 0.8);
-}
-
-.timeline-tag.academia {
-  border: 1.5px solid #7A015A;
-  background: rgba(239, 100, 209, 0.34);
-}
-
-.timeline-tag.academia:hover {
-  background: rgba(239, 100, 209, 0.5);
-}
-
-.timeline-tag.industry {
-  border: 1.5px solid #005B7A;
-  background: rgba(100, 169, 239, 0.34);
-}
-
-.timeline-tag.industry:hover {
-  background: rgba(100, 169, 239, 0.5);
-}
-
-.timeline-tag.healthcare-provider {
-  border: 1.5px solid #25787B;
-  background: rgba(190, 236, 237, 0.47);
-}
-
-.timeline-tag.healthcare-provider:hover {
-  background: rgba(190, 236, 237, 0.65);
-}
-
-.timeline-tag.ngo {
-  border: 1.5px solid #257B28;
-  background: rgba(115, 205, 82, 0.34);
-}
-
-.timeline-tag.ngo:hover {
-  background: rgba(115, 205, 82, 0.5);
-}
-
-.timeline-tag.public {
-  border: 1.5px solid #A68500;
-  background: rgba(228, 211, 85, 0.34);
-}
-
-.timeline-tag.public:hover {
-  background: rgba(228, 211, 85, 0.5);
-}
-
-.timeline-tag.government {
-  border: 1.5px solid #BF6821;
-  background: rgba(239, 160, 100, 0.34);
-}
-
-.timeline-tag.government:hover {
-  background: rgba(239, 160, 100, 0.5);
-}
-
-.timeline-tag.presentation {
-  border: 1.5px solid #7A0002;
-  background: rgba(239, 100, 100, 0.34);
-}
-
-.timeline-tag.presentation:hover {
-  background: rgba(239, 100, 100, 0.5);
-}
-
-.timeline-tag.milestone {
-  border: 1.5px solid #482E15;
-  background: rgba(166, 122, 75, 0.34);
-}
-
-.timeline-tag.milestone:hover {
-  background: rgba(166, 122, 75, 0.5);
 }
 
 .timeline-filters-container {
@@ -627,62 +524,6 @@ line-height: normal;
   background: rgba(0, 0, 0, 0.5);
 }
 
-.timeline-bubble {
-  width: 320px;
-  height: 160px;
-  border: 4px solid;
-  border-radius: 348px;
-  background: rgba(255, 255, 255, 0.93);
-  display: flex;
-  align-items: center;
-  padding: 25px;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-  position: absolute;
-  text-align: left;
-}
-
-.timeline-bubble.top {
-  top: -90px;
-}
-
-.timeline-bubble.bottom {
-  top: 170px;
-}
-
-.timeline-bubble-image {
-  width: 90px;
-  height: 90px;
-  border-radius: 50%;
-  background-image: 
-    radial-gradient(circle at 20% 20%, #888 1.5px, transparent 1.5px),
-    radial-gradient(circle at 80% 20%, #888 1.5px, transparent 1.5px),
-    radial-gradient(circle at 20% 80%, #888 1.5px, transparent 1.5px),
-    radial-gradient(circle at 80% 80%, #888 1.5px, transparent 1.5px),
-    radial-gradient(circle at 50% 20%, #888 1.5px, transparent 1.5px),
-    radial-gradient(circle at 20% 50%, #888 1.5px, transparent 1.5px),
-    radial-gradient(circle at 80% 50%, #888 1.5px, transparent 1.5px),
-    radial-gradient(circle at 50% 80%, #888 1.5px, transparent 1.5px),
-    radial-gradient(circle at 50% 50%, #888 1.5px, transparent 1.5px);
-  background-size: 15px 15px;
-  background-color: #f8f8f8;
-  margin-right: 25px;
-  flex-shrink: 0;
-}
-
-.timeline-bubble-content {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  height: 100%;
-  min-width: 0;
-  padding: 10px 0;
-}
-
-.timeline-bubble-text {
-  flex: 1;
-}
-
 .timeline-bubble-name {
   color: #121212;
   font-family: Onest;
@@ -706,12 +547,12 @@ line-height: normal;
 .timeline-bubble-more {
   background: #f5f5f5;
   border-radius: 9px;
-  border: 1px solid #755A5A;
+  border: 1px solid #755a5a;
   padding: 8px 20px;
   font-size: 16px;
   cursor: pointer;
   align-self: flex-end;
-  color: #755A5A;
+  color: #755a5a;
   margin-top: 15px;
 }
 
@@ -852,13 +693,9 @@ line-height: normal;
   border-width: 0.5em;
   border-style: solid;
   border-radius: 50%;
-  width: 25vw;
-  height: 16vw;
-  min-width: 300px;
-  min-height: 200px;
-  max-width: 500px;
-  max-height: 320px;
-  box-shadow: 0 0.3em 1.5em 0 rgba(80, 0, 80, 0.10);
+  width: 30vw;
+  height: 18vw;
+  box-shadow: 0 0.3em 1.5em 0 rgba(80, 0, 80, 0.1);
   display: flex;
   flex-direction: row;
   align-items: center;
@@ -903,16 +740,18 @@ line-height: normal;
 
 .timeline-bubble-more {
   border-radius: 0.5em;
-  border: 1px solid #755A5A;
+  border: 1px solid #755a5a;
   padding: 0.3em 1em;
   background: #f5f5f5;
   font-weight: 400;
   font-size: 1em;
   cursor: pointer;
-  transition: background 0.2s, color 0.2s;
+  transition:
+    background 0.2s,
+    color 0.2s;
   outline: none;
   box-shadow: 0 0.08em 0.15em 0 rgba(0, 0, 0, 0.04);
-  color: #755A5A;
+  color: #755a5a;
   font-family: Onest, sans-serif;
   font-style: normal;
   line-height: normal;
@@ -930,16 +769,17 @@ line-height: normal;
     height: 18vw;
     gap: 0.8em;
   }
-  
+
   .timeline-bubble-image {
     width: 5em;
     height: 5em;
+    object-fit: contain;
   }
-  
+
   .timeline-bubble-name {
     font-size: 1.2em;
   }
-  
+
   .timeline-bubble-description {
     font-size: 1em;
   }
@@ -954,20 +794,20 @@ line-height: normal;
     gap: 0.5em;
     padding: 0.8em 1.2em 0.8em 0.8em;
   }
-  
+
   .timeline-bubble-image {
     width: 4em;
     height: 4em;
   }
-  
+
   .timeline-bubble-name {
     font-size: 1.1em;
   }
-  
+
   .timeline-bubble-description {
     font-size: 0.9em;
   }
-  
+
   .timeline-bubble-more {
     font-size: 0.9em;
     padding: 0.25em 0.8em;
@@ -985,25 +825,19 @@ line-height: normal;
     gap: 0.5em;
     padding: 1em;
   }
-  
-  .timeline-bubble-image {
-    width: 3.5em;
-    height: 3.5em;
-    margin-bottom: 0.5em;
-  }
-  
+
   .timeline-bubble-content {
     align-items: center;
   }
-  
+
   .timeline-bubble-name {
     font-size: 1em;
   }
-  
+
   .timeline-bubble-description {
     font-size: 0.8em;
   }
-  
+
   .timeline-bubble-more {
     align-self: center;
     font-size: 0.8em;
