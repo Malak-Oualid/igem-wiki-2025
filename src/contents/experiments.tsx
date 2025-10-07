@@ -1506,7 +1506,7 @@ export function Experiments() {
               <p>
                 <span style={{fontWeight: 'bold'}}>SpyCatcher-649</span>
                 <div>
-                  Lysates from the previous week were run in an SDS-PAGE and used in a Western blot. The mouse anti-FLAG primary antibody from Sigma and anti-mouse IgG secondary antibody from Promega were used to detect if our fusion protein was expressed somewhere in the sample. See our <a href = "http://localhost:5173/mcgill/results"> Results page</a> for more details.
+                  <br></br>Lysates from the previous week were run in an SDS-PAGE and used in a Western blot. The mouse anti-FLAG primary antibody from Sigma and anti-mouse IgG secondary antibody from Promega were used to detect if our fusion protein was expressed somewhere in the sample. See our <a href = "http://localhost:5173/mcgill/results"> Results page</a> for more details.
                   <br></br><br></br>
                   Protein extraction, using the same method as the last week, was performed again on an induced culture to re-run the Western blot with better controls next week.
                 </div>
@@ -1555,6 +1555,7 @@ export function Experiments() {
               <p>
                 <span style={{fontWeight: 'bold'}}>SpyCatcher-649</span>
                 <div>
+                  <br></br>
                   Western blot was performed on samples prepared during the previous week. See our <a href = "http://localhost:5173/mcgill/results"> Results page</a> for more details.
                   <br></br><br></br>
                   To elucidate whether or not SpyCatcher-649 was actually expressed on the cell surface (and perhaps just unfunctional), samples of SpyCatcher-649 induced in yeast were incubated with soluble TEV protease for several hours. The supernatant was collected and the yeast were lysed mechanically; the supernatant, whole cell lysate, soluble fraction, and insoluble fraction were all analyzed via SDS-PAGE. See our <a href = "http://localhost:5173/mcgill/results"> Results page</a> for more details.
@@ -1562,6 +1563,7 @@ export function Experiments() {
                 </div>
                 <span style={{fontWeight: 'bold'}}>TEV-EhaA</span> 
                 <div>
+                  <br></br>
                   To better characterize whether TEV-EhaA function or expression fades over time following the removal of aTc from the media, we incubated our inducible TEV protease with mNeonGreen-mRuby3 protein, which contains the TEV cleavage site. We induced TEV-EhaA with 100 ng/mL of aTc and let the culture grow for 2 hours before washing the cells in SC/raffinose (-W) media. mNeonGreen-mRuby3 was added to the samples in 1-hour increments; all samples were visualized via SDS-PAGE the next day. See our <a href = "http://localhost:5173/mcgill/results"> Results page</a> for more details.
                 </div>
               </p>
