@@ -42,7 +42,7 @@ export function GastrointestinalTherapeutic() {
       id: "heading9-section",
       title: "Patient Engagement",
       subHeadings: [
-        {id: "heading9-subheading-section", title: "Identity"},
+        {id: "heading9-subheading-section", title: "Identify"},
         {id: "heading9-subheading-2-section", title: "Prioritize"},
         {id: "heading9-subheading-3-section", title: "Seek Guidance"},
         {id: "heading9-subheading-4-section", title: "Review"},
@@ -895,25 +895,10 @@ export function GastrointestinalTherapeutic() {
                         marginBottom: "0.5em",
                       }}
                     >
-                      <b>Identity</b>
+                      <b>Identify</b>
                     </h2>
-                    <img
-                    src="https://static.igem.wiki/teams/5556/hp/paitent-framework.webp"
-                    alt="Dr. Rania Hamza"
-                    style={{
-                    display: "flex",
-                    alignItems: "center",
-                    gap: "1em",
-                    width: "112px",
-                    height: "112px",
-                    objectFit: "cover",
-                    border: "2px solid #8FA8D3",
-                    marginRight: "0.5em",
-                    flexShrink: 0,
-                    }}
-                    />
                     <p style={{ margin: 0, marginBottom: "1em" }}>
-                      To identify key stakeholders for this application of our system, we used sticky notes at a team meeting to categorize groups that would provide key input to the project. 
+                      <u>Goal:</u> to identify relevant stakeholders belonging to a vulnerable population and any substitute stakeholders
                     </p>
                   </div>
                 )}
@@ -931,7 +916,7 @@ export function GastrointestinalTherapeutic() {
                       Prioritize
                     </h2>
                     <p style={{ margin: 0, marginBottom: "1em" }}>
-                      PLACEHOLDER FOR GOAL
+                      <u>Goal</u>: To set team-specific priorities to guide engagement with vulnerable stakeholders.
                     </p>
                   </div>
                 )}
@@ -1022,7 +1007,7 @@ export function GastrointestinalTherapeutic() {
                       Reflect
                     </h2>
                     <p style={{ margin: 0, marginBottom: "1em" }}>
-                      PLACEHOLDER GOALS
+                      <u>Goal:</u> To self-evaluate and outline next steps forward.
                     </p>
                   </div>
                 )}
@@ -1106,8 +1091,23 @@ export function GastrointestinalTherapeutic() {
           </div>
 
           {/* Subheading 1 using DropdownSection */}
-          <DropdownSection title="Identity">
+          <DropdownSection title="Identify">
             <div id="heading9-subheading-section">
+              <img
+                    src="https://static.igem.wiki/teams/5556/hp/paitent-framework.webp"
+                    alt="Sticky Notes"
+                    style={{
+                    display: "flex",
+                    alignItems: "center",
+                    gap: "1em",
+                    width: "112px",
+                    height: "112px",
+                    objectFit: "cover",
+                    border: "2px solid #8FA8D3",
+                    marginRight: "0.5em",
+                    flexShrink: 0,
+                    }}
+                    />
               <p>
                 To identify key stakeholders for this application of our system, we used sticky notes at a team meeting to categorize groups that would provide key input to the project. <br></br>
                 <b> Multiple team members identified patients as a critical stakeholder.</b> However, we also discussed how <b>patients are at a high risk for having negative or traumatizing prior experiences with our area of research</b> and thus identified them as a vulnerable population. 
@@ -1141,7 +1141,7 @@ export function GastrointestinalTherapeutic() {
               alt="Adrian Yehia Patiient Certification"
               style={{
                 width: "430px",
-                height: "315px",
+                height: "550px",
                 borderRadius: "0%",
                 objectFit: "cover",
                 border: "2px solid #8FA8D3",
@@ -1151,7 +1151,7 @@ export function GastrointestinalTherapeutic() {
                 alt="Naomi Blackadar Patiient Certification"
                 style={{
                 width: "430px",
-                height: "315px",
+                height: "550px",
                 borderRadius: "0%",
                 objectFit: "cover",
                 border: "2px solid #8FA8D3",
@@ -1189,7 +1189,7 @@ export function GastrointestinalTherapeutic() {
                 We have noted here the <b>importance for our team to be transparent about what Cohera can and cannot do</b>, as well as the position we may someday have to advocate for positive change in other areas of care should we progress as a nonprofit research entity. <br></br><br></br>
                 Finally, Paula spoke about <b>her vision for novel treatment options for her condition and any safety concerns she’d have instinctively that would push her away from choosing a treatment option like Cohera.</b> Here, she emphasized her desire for <b>less invasive options</b> and for <b>more biological options.</b> She described how certain drugs she took during treatment were highly aggressive and ended up making her sicker at times.
                 She said that she believes that <b>the more options there are for people with her condition, the better.</b> That way, for patients like her who are resistant or more sensitive to certain medications, they have other treatment approaches they can try. Finally, we asked Paula to share any concerns she might have with our project from a patient's perspective. After listening to an in-depth description of the Cohera system applied in the gut, Paula said she was “<b>all for it!</b>" and <b>didn’t have any initial safety concerns with our research at our current preliminary stage. </b><br></br><br></br>
-                <u>Sara Leavitt</u><br></br><br></br>
+                <u>Sara Levitt</u><br></br><br></br>
                 Sara Levitt is a patient, influencer, and advocate within the colorectal care space. She was diagnosed with ulcerative colitis at age three and then Crohn’s disease at age eleven, before she underwent emergency ostomy surgery at age thirteen. Having had few role models with her condition in the media to look up to growing up, she began sharing her story on social media in 2023 and has since gone on to participate in photo shoots, pageants, and short content videos that highlight what it's like to live with an ostomy bag and her condition. <br></br><br></br>
                 Similar to the insights we received from our first patient consultation, when asked about gaps in the current care options available, Sara discussed <b>the need to integrate social or mental health support within the care provided for colorectal diseases.</b><br></br><br></br>
                 She provided us with a new consideration for how different delivery methods of therapeutics are perceived by patients. She highlighted how pill options can actually be unfavourable for patients, depending on <b>pill size</b> and <b>how many they are required to take. </b><br></br><br></br>
