@@ -1115,8 +1115,7 @@ export function WastewaterTreatment() {
               </p>
 
               <p>
-                Finally, he spoke more about his own research, which used <i>C. reinhardtii</i> 
-                (an algal species our team has been researching) as
+                Finally, he spoke more about his own research, which used <i>C. reinhardtii </i> (an algal species our team has been researching) as
                 a catch-and-release system for mercury through membrane display
                 and membrane dissolution using the GP1 anchor system. He also
                 directed us to his colleague, João Molino, who is continuing the
