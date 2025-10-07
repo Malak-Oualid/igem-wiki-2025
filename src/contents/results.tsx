@@ -29,7 +29,18 @@ export function Results() {
       subHeadings: [
         {id: 'goal-2-1', title: 'Confirming Accessibility of TEV Site on Membrane-Bound SpyTag and SpyCatcher'},
         {id: 'goal-2-2', title: 'Validating Activity of TEV-EhaA'},
-        {id: 'goal-2-3', title: 'Manipulation of Adhesion State'}
+        {id: 'goal-2-3', title: 'Manipulation of Adhesion State'},
+        {id: 'goal-2-discussion', title: 'Discussion of Goal 2 Results'}
+      ]
+    },
+    {
+      id: 'goal-3',
+      title: 'Goal 3: Inter-organismal Adhesion and Community Manipulation',
+      subHeadings: [
+        {id: 'goal-3-1', title: "Coculturing of E. coli and S. cerevisiae"},
+        {id: 'goal-3-2', title: "E. coli-S. cerevisiae Bond Formation with SpyTag-EhaA and Spycatcher-649"},
+        {id: 'goal-3-3', title: "E. coli-S. cerevisiae Bond Formation using the Aga Display System"},
+        {id: 'goal-3-discussion', title: "Discussion of Goal 3 Results"}
       ]
     }
   ];
@@ -273,7 +284,7 @@ export function Results() {
 
                           <br></br><br></br>
 
-                          <b>Figure 13. Composite green fluorescence and bright-field microscopy images; 100× magnification.</b> (a) SpyCatcher-EhaA in BL21 induced with IPTG which has formed bonds with SpyTag-GFP. SpyTag-GFP, the location of which is identified by green fluorescence, was only present where <i>E. coli</i>i is located. (b) SpyCatcher-EhaA in BL21 induced with IPTG without SpyTag-GFP added. (c) SpyCatcher-EhaA in BL21 not induced with IPTG with SpyTag-GFP added.
+                          <b>Figure 13. Composite green fluorescence and bright-field microscopy images; 100x magnification.</b> (a) SpyCatcher-EhaA in BL21 induced with IPTG which has formed bonds with SpyTag-GFP. SpyTag-GFP, the location of which is identified by green fluorescence, was only present where <i>E. coli</i> is located. (b) SpyCatcher-EhaA in BL21 induced with IPTG without SpyTag-GFP added. (c) SpyCatcher-EhaA in BL21 not induced with IPTG with SpyTag-GFP added.
 
                           <br></br><br></br>
 
@@ -289,7 +300,7 @@ export function Results() {
                           <br></br><br></br>
                           <img src="https://static.igem.wiki/teams/5556/results/e-coli-aggregation.webp" style={{width: "50rem"}}></img>
                           <br></br><br></br>
-                          <b>Figure 14. Composite red fluorescence and bright-field of cleavage assay microscopy image.</b> (a) 60× magnification. Uninduced SpyTag-EhaA in BL21 and SpyCatcher-EhaA in BL21 demonstrates no aggregation of <i>E. coli</i>. (b) 100× magnification. SpyTag-EhaA in BL21 and SpyCatcher-EhaA in BL21 induced with 0.1 mM IPTG demonstrates aggregation of <i>E. coli</i>i. (c) 100× magnification. SpyTag-EhaA in BL21 and SpyCatcher-EhaA in BL21 induced with 1.0 mM IPTG demonstrates large aggregations of <i>E. coli</i>.
+                          <b>Figure 14. Composite red fluorescence and bright-field of cleavage assay microscopy image.</b> (a) 60× magnification. Uninduced SpyTag-EhaA in BL21 and SpyCatcher-EhaA in BL21 demonstrates no aggregation of <i>E. coli</i>. (b) 100× magnification. SpyTag-EhaA in BL21 and SpyCatcher-EhaA in BL21 induced with 0.1 mM IPTG demonstrates aggregation of <i>E. coli</i>. (c) 100× magnification. SpyTag-EhaA in BL21 and SpyCatcher-EhaA in BL21 induced with 1.0 mM IPTG demonstrates large aggregations of <i>E. coli</i>.
                       </p>
                   </div>
               </DropdownSection>
@@ -301,7 +312,7 @@ export function Results() {
 
                       The first goal for the validation of our toolbox, the formation of isopeptide bonds between membrane-bound SpyTag and SpyCatcher, started with the cotransformation of BL21 with pTwist-Tet-mRuby-TEV-EhaA and SpyTag-EhaA, in addition to cotranformation of BL21 with pTwist-Tet-mRuby-TEV-EhaA and SpyCatcher-EhaA. The transformations for both pairs of constructs were successful, and colonies of SpyTag-EhaA + TEV-EhaA in BL21 and SpyCatcher-EhaA + TEV-EhaA in BL21 were harvested for downstream characterization of the activity of SpyTag-EhaA and SpyCatcher-EhaA <i>in vivo</i>.
                       <br></br><br></br>
-                      To ensure the correct membrane expression and folding of SpyCatcher-EhaA in BL21, we performed green fluorescence microscopy on induced SpyCatcher-EhaA in BL21 incubated with SpyTag-GFP. Our negative controls consisted of uninduced SpyCatcher-EhaA in BL21 with SpyTag-GFP and induced SpyCatcher-EhaA in BL21 without SpyTag-GFP. Fluorescence microscopy images showed green fluorescence where <i>E. coli</i>was present only in our experimental sample, indicating correct activity of SpyCatcher-EhaA at the outer membrane.
+                      To ensure the correct membrane expression and folding of SpyCatcher-EhaA in BL21, we performed green fluorescence microscopy on induced SpyCatcher-EhaA in BL21 incubated with SpyTag-GFP. Our negative controls consisted of uninduced SpyCatcher-EhaA in BL21 with SpyTag-GFP and induced SpyCatcher-EhaA in BL21 without SpyTag-GFP. Fluorescence microscopy images showed green fluorescence where <i>E. coli</i> was present only in our experimental sample, indicating correct activity of SpyCatcher-EhaA at the outer membrane.
                       <br></br><br></br>
                       Samples of induced SpyTag-EhaA in BL21 and induced SpyCatcher-EhaA in BL21 demonstrated significant aggregation of <i>E. coli</i>, while no aggregation was observed in our negative controls. This indicated successful formation of cellular assemblies via isopeptide bonds between SpyTag-EhaA and SpyCatcher-EhaA when expressed in <i>E. coli</i>.
                       <br></br><br></br>
@@ -316,7 +327,7 @@ export function Results() {
                       <br></br><br></br>
                       In addition, further investigating the effect of titrating IPTG concentration in a more fine-grained manner and over different induction times would allow us to develop a precise quantitative relationship between aggregate size, inducer concentration, and induction time, allowing us to generate assemblies with greater precision.
                       <br></br><br></br>
-                      Finally, the aggregates formed by E .coli lacking the RFP plasmid could be compared with aggregates formed by cotransformed <i>E. coli</i> to investigate the effect of carrying the pTwist-Tet-mRuby-TEV-EhaA construct on aggregation.
+                      Finally, the aggregates formed by <i>E .coli</i> lacking the RFP plasmid could be compared with aggregates formed by cotransformed <i>E. coli</i> to investigate the effect of carrying the pTwist-Tet-mRuby-TEV-EhaA construct on aggregation.
                   </p>
               </div>
 
@@ -393,8 +404,7 @@ export function Results() {
                     <img src="https://static.igem.wiki/teams/5556/results/gfp-rfp-tev-lb-cleavage-sds-page.webp" style={{width: "50rem"}}></img>
                     <br></br><br></br>
                     <b>Figure 20. An SDS-PAGE gel loaded with GFP-RFP samples cleaved in TEV buffer or LB broth.</b> GFP-RFP cleaved with membrane-bound TEV protease in LB broth and in TEV buffer show significant amounts of proteins at 27 kDa compared with GFP-RFP samples that were not cleaved with TEV protease, indicating successful cleavage of GFP-RFP by membrane-bound TEV protease in both reducing and non-reducing environments.
-                    <br></br><br></br>
-                    <h3>TEV-EhaA Cleavage of <i>E. coli</i> Aggregates</h3>
+
                     <br></br><br></br>
                     <h3>TEV-EhaA Cleavage of <i>E. coli</i> Aggregates</h3>
                     After validating that our protease was functional in the membrane via a cleavage assay, we proceeded to confirm its ability to sever the bonds between our microbes.
@@ -428,17 +438,166 @@ export function Results() {
                   </p>
                 </div>
               </DropdownSection>
-              <p style={styles.paragraph}>
-                <h3>
-                  Discussion of Goal 2 Results
-                </h3>
-                The soluble TEV cleavage assay provided a reference for what GFP-RFP cleavage looks like on SDS-PAGE gel. Based on that reference, we moved on to test the cleavage ability of TEV-EhaA when expressed in BL21. As the band corresponding to cleaved GFP-RFP was present in the soluble TEV cleavage assay as well as the TEV-EhaA cleavage assay, we concluded that the TEV recognition sequence on GFP-RFP was cleavable by TEV protease, and that TEV-EhaA was functional in the membrane and capable of cleaving its recognition site. 
-                <br></br><br></br>
-                We then showed that TEV-EhaA was also able to sever the inter-organismal connections produced by our adhesion proteins in both the reducing environment of an optimized TEV protease buffer as well as simple LB broth. 
-                <br></br><br></br>
-                Finally, we established the fine control that Cohera grants over cell-cell assemblies by showing that we could reform <i>E. coli</i> aggregates after dissolution by TEV protease by re-inducing expression of our SpyTag and SpyCatcher fusion proteins.
 
-              </p>
+              <div id="goal-2-discussion">
+                <p style={styles.paragraph}>
+                  <h3>
+                    Discussion of Goal 2 Results
+                  </h3>
+                  The soluble TEV cleavage assay provided a reference for what GFP-RFP cleavage looks like on SDS-PAGE gel. Based on that reference, we moved on to test the cleavage ability of TEV-EhaA when expressed in BL21. As the band corresponding to cleaved GFP-RFP was present in the soluble TEV cleavage assay as well as the TEV-EhaA cleavage assay, we concluded that the TEV recognition sequence on GFP-RFP was cleavable by TEV protease, and that TEV-EhaA was functional in the membrane and capable of cleaving its recognition site. 
+                  <br></br><br></br>
+                  We then showed that TEV-EhaA was also able to sever the inter-organismal connections produced by our adhesion proteins in both the reducing environment of an optimized TEV protease buffer as well as simple LB broth. 
+                  <br></br><br></br>
+                  Finally, we established the fine control that Cohera grants over cell-cell assemblies by showing that we could reform <i>E. coli</i> aggregates after dissolution by TEV protease by re-inducing expression of our SpyTag and SpyCatcher fusion proteins.
+                </p>
+              </div>
+              <div id="goal-3" style={styles.headingContainer}>
+                <h2 style={styles.heading}>
+                    <span style={styles.highlightOrange}>Goal 3: Inter-organismal Adhesion and Community Manipulation</span>
+                </h2>
+              </div>
+              <div style={styles.separator}></div>
+
+              <DropdownSection title="Coculturing of E. coli and S. cerevisiae">
+                <div id="goal-3-1">
+                  <p style={styles.paragraph}>
+                    Coculturing is currently the standard technique for creating synthetic microbial consortia between microbes of various species. As Cohera’s mission is to serve as a tool for the enhancement of multicellular engineering, we experimented with <i>E. coli</i> and <i>S. cerevisiae</i> coculturing techniques as recorded in literature with the motivation of gaining a better understanding of the existing challenges in coculturing. 
+                    <br></br><br></br>
+                    <h3>
+                      Results: Optimization of Growth Conditions for <i>E. coli</i> and <i>S. cerevisiae</i> Coculture
+                    </h3>
+                    Stable cocultures in which <i>E. coli</i> and <i>S. cerevisiae</i> grow without dominating the other microbe should exhibit OD<sub>600</sub> measurements near the average of the OD<sub>600</sub> measurements of individual <i>E. coli</i> and <i>S. cerevisiae</i> cultures. Our coculturing workflow started with growing DH5ɑ and CEN.PK2 cultures separately at 37 °C and 30 °C respectively, then combining two inoculations from both cultures in XY media, which contains xylose as a carbon source instead of glucose. Over the course of 48 hours, OD<sub>600</sub> measurements were taken for the DH5a culture, CEN.PK2 culture, and coculture in to create growth curves for all three cultures.
+                    <br></br><br></br>
+                    Over the course of two months, our best coculturing results exhibited stable coculturing up until approximately hour 54 (Figure 23). However, after hour 54, the OD<sub>600</sub> of the coculture exceeded that of individual CEN.PK2 and DH5a cultures. We suspected that this was due to contamination of the coculture while taking samples for OD<sub>600</sub> measurement.
+                    <br></br><br></br>
+                    <img src="https://static.igem.wiki/teams/5556/results/coculture-growth-curve.webp" style={{width: "50rem"}}></img>
+                    <br></br><br></br>
+                    <b>Figure 23. Growth curve of DH5a culture, CEN.PK2 culture, and DH5a with CEN.PK2 coculture over 48 hours.</b> The coculture OD<sub>600</sub> measurements start between that of CEN.PK2 and DH5a from hours 20-25, but exceed the OD<sub>600</sub> measurements of individual cultures at hour 45. 
+                    </p>
+                </div>
+              </DropdownSection>
+
+              <DropdownSection title="E. coli-S. cerevisiae Bond Formation with SpyTag-EhaA and SpyCatcher-649">
+                <div id="goal-3-2">
+                  <p style={styles.paragraph}>
+                    A core objective of Cohera is to facilitate the formation of proximal and robust covalent bonds between microbes of different species. Thus, we sought to validate the ability of Cohera to create inter-organismal bonds via fluorescence microscopy of <i>E. coli</i> and <i>S. cerevisiae</i> aggregation, where <i>E. coli</i> was induced to express SpyTag-EhaA and <i>S. cerevisiae</i> was induced to express SpyCatcher-649. 
+                    <br></br><br></br>
+                    <h3>
+                      Results: Attempt at Aggregate Formation with SpyTag-EhaA in <i>E. coli</i> and SpyCatcher-649 in <i>S. cerevisiae</i>
+                    </h3>
+                    For our first attempt at capturing microscopy images of <i>E. coli</i> and <i>S. cerevisiae</i> expressing SpyTag-EhaA and SpyCatcher-649 respectively, a culture of SpyTag-EhaA in BL21 was grown for 1 hour in LB post-induction with 0.1 mM of IPTG, and SpyCatcher-649 in CEN.PK2 were induced and grown for one day in SC/galactose media. The <i>E. coli</i> and <i>S. cerevisiae</i> cultures were subsequently mixed and grown for 2 hours before imaging. Results of microscopy were inconclusive, as <i>E. coli</i> displayed minimal adherence to <i>S. cerevisiae</i> cells. Surprisingly, <i>S. cerevisiae</i> exhibited self-aggregation despite the lack of membrane-bound SpyTag expressed on their cell surface (Figure 24). 
+                    <br></br><br></br>
+                    <img src="https://static.igem.wiki/teams/5556/results/st-ehaa-sc-649-microsccopy.webp" style={{width: "50rem"}}></img>
+                    <br></br><br></br>
+                    <b>Figure 24:  Fluorescence and bright-field microscopy image for <i>S. cerevisiae</i>-<i>E. coli</i> clicking assay; 100× magnification.</b> <i>S. cerevisiae</i> was induced in SC/galactose media for 1 day and mixed with <i>E. coli</i> induced with 0.1 mM IPTG. No adhesion between members of different microbial species was observed, and <i>S. cerevisiae</i> cells exhibited self-aggregation.
+                    <br></br><br></br>
+                    In further experimentation, we sought to determine the cause of the self-aggregation of <i>S. cerevisiae</i> and identify whether it was a consequence of the pESC-W-SpyCatcher-649 construct, the SpyCatcher-649 protein, the growth or induction conditions, or another unanticipated factor. To investigate this, we imaged samples of both modified and unmodified <i>S. cerevisiae</i> at different dilutions (Figure 25). This led us to conclude that aggregation was caused by yeast cell density rather than the modifications we made, as even the unmodified CEN.PK2 cells aggregated when the culture was dense enough.
+                    <br></br><br></br>
+                    <img src="https://static.igem.wiki/teams/5556/engineering/diluted-undiluted-yeast.webp" style={{width: "50rem"}}></img>
+                    <br></br><br></br>
+                    Figure 25: Dilutions of modified and unmodified <i>S. cerevisiae</i>. (a) Modified, undiluted. (b) Modified, diluted. (c) Unmodified, undiluted. (d) Unmodified, diluted.
+                    <br></br><br></br>
+                    <h3>
+                      Results: Attempts to Improve Microbial Aggregation via Modulation Microbial Species Ratio
+                    </h3>
+                    To discern more clearly whether or not our microbes were adhering to each other, we prepared mixed samples of SpyTag-EhaA in BL21 and SpyCatcher-649 in CEN.PK2 with three different ratios of <i>S. cerevisiae</i> to <i>E. coli</i>: 1:1, 5:1, and 9:1.
+                    <br></br><br></br>
+                    In samples of all three mixing ratios, adhesion between two members of different microbial species did not occur (Figure 26). Given that we knew from <i>E. coli</i>-only experiments that SpyCatcher-EhaA was functional in the membrane, we knew that there had to be an issue arising surrounding SpyCatcher-649 in CEN.PK2.
+                    <br></br><br></br>
+                    <img src="https://static.igem.wiki/teams/5556/results/aggregation-ratio.webp" style={{width:"50rem"}}></img>
+                    <br></br><br></br>
+                    <b>Figure 26. Fluorescence microscopy images</b> of (a) 1:1 induced <i>S. cerevisiae</i> to induced E .coli, (b) 1:1 induced <i>S. cerevisiae</i> to uninduced <i>E. coli</i>, (c) 5:1 induced <i>S. cerevisiae</i> to induced <i>E. coli</i>, (d) 5:1 induced <i>S. cerevisiae</i> to uninduced <i>E. coli</i>, (e) 9:1 induced <i>S. cerevisiae</i> to induced <i>E. coli</i>, (f) 9:1 induced <i>S. cerevisiae</i> to uninduced <i>E. coli</i>, and (g) induced <i>S. cerevisiae</i>. Induced <i>E. coli</i> were induced to express SpyTag-EhaA, while induced <i>S. cerevisiae</i> were induced to express SpyCatcher-649. All conditions lacked evidence of intercellular adhesion between <i>E. coli</i> and <i>S. cerevisiae</i>.
+                    <br></br><br></br>
+                    <h3>
+                      Results: SpyCatcher-649 Expression in <i>S. cerevisiae</i>
+                    </h3>
+                    After determining that the ratio of microbes in microscopy samples was not responsible for the lack of formation of yeast-bacteria aggregates, the expression of SpyCatcher-649 in <i>S. cerevisiae</i> was evaluated using a Western blot. Our design of pESC-W-SpyCatcher-649 included a FLAG-tag on the N-terminus connected to the SpyCatcher domain, allowing us to use an anti-FLAG antibody during immunoblotting. If SpyCatcher-649 was present and expressed in our <i>S. cerevisiae</i> samples, bands at ~83 kDa, the size of SpyCatcher-649, should be observed on the blot. 
+                    <br></br><br></br>
+                    Two cultures of <i>S. cerevisiae</i> were prepared – one transformed with pESC-W-SpyCatcher-649 and induced with SC/galactose, and the other transformed with pESC-W backbone and grown in SC/galactose. After one day of incubation to allow for expression of SpyCatcher-649, <i>S. cerevisiae</i> samples were lysed and separated into whole cell, soluble, and insoluble fractions, which were all run in the Western blot.
+                    <br></br><br></br>
+                    Bands in the region of the expected size of SpyCatcher-649 were present in the whole cell, soluble, and insoluble fractions for SpyCatcher-649 in CEN.PK2 on the nitrocellulose membrane. If SpyCatcher-649 was correctly localized, SpyCatcher-649 should mainly have been present in the whole cell and insoluble fractions. Strangely, bands of the same size were also present in the negative pESC-W in CEN.PK2 control, despite the lack of an insert of the same length as SpyCatcher-649 containing the FLAG tag (Figure 27). Our results suggested a possible issue with SpyCatcher-649 expression in <i>S. cerevisiae</i>.
+                    <br></br><br></br>
+                    <img src="https://static.igem.wiki/teams/5556/results/sc-649-western-blot.webp" style={{width: "50rem"}}></img>
+                    <br></br><br></br>
+                    <b>Figure 27: Western Blot nitrocellulose membrane loaded with samples of lysed SpyCatcher-649 in CEN.PK2 and lysed pESC-W in CEN.PK2 and anti-FLAG antibodies.</b> Anti-FLAG antibodies on the membrane should adhere to the FLAG tag present on SpyCatcher-649, however, all samples presented bands around 100 kDa regardless of whether pESC-W-SpyCatcher-649 was transformed into the cell samples.
+                    <br></br><br></br>
+                    <h3>
+                      Results: Study of SpyCatcher-649 Surface Display in <i>S. cerevisiae</i> Using SpyTag-GFP 
+                    </h3>
+                    After confirming that SpyCatcher-649 was being expressed in our yeast, we wanted to test the membrane localization of our protein. To achieve this, we made use of the same SpyTag-GFP-based assay we ran with <i>E. coli</i>.
+                    <br></br><br></br>
+                    Samples of SpyCatcher-649 in CEN.PK2 were induced in SC/galactose media, while samples of uninduced SpyCatcher-649 in CEN.PK2 were grown in SC/glucose media. After 48 h of incubation, purified SpyTag-GFP was added to both induced and uninduced <i>S. cerevisiae</i>. Correct expression and display of SpyCatcher-649 should result in green fluorescence at the edges of <i>S. cerevisiae</i> cells in induced samples. However, no green fluorescence was observed in microscopy images of both induced and uninduced SpyCatcher-649 in CEN.PK2 samples, indicating that SpyCatcher-649 was not operating as intended (Figure 28). 
+                    <br></br><br></br>
+                    <img src="https://static.igem.wiki/teams/5556/results/sc-649-st-gfp.webp" style={{width: "50rem"}}></img>
+                    <br></br><br></br>
+                    <b>Figure 28: Fluorescence and bright-field microscopy image for SpyCatcher-649 in CEN.PK2 and ST-GFP clicking assay; 100× magnification.</b> (a) SpyCatcher-649 in CEN.PK2 induced in SC/galactose media and (b) SpyCatcher-649 in CEN.PK2 without galactose induction were incubated for 2 days. As no green fluorescence is observed in (a), and the aggregation of <i>S. cerevisiae</i> is the same as the negative control (b), SpyCatcher-649 was concluded to lack the ability to bond with SpyTag-GFP.
+                    <br></br><br></br>
+                    <h3>
+                      Results: Study of SpyCatcher-649 Surface Display in <i>S. cerevisiae</i> Using Western Blot
+                    </h3>
+                    Another Western Blot was conducted as a second assay to determine whether SpyCatcher-649 was surface displayed as expected. In the case of successful membrane localization of our protein, SpyCatcher and the FLAG-tag would expressed extracellularly and anchored to the cell membrane by the 649 stalk, with a TEV recognition site located in the GS linker between SpyCatcher and 649 stalk. Hence, the addition of TEV protease into the media of <i>S. cerevisiae</i> correctly displaying SpyCatcher-649 would cause the link between SpyCatcher and 649 to be cleaved, leading any Western Blots performed on the supernatant to exhibit bands at the size of SpyCatcher itself (~12 kDa). 
+                    <br></br><br></br>
+                    Two cultures of SpyCatcher-649 in CEN.PK2 were induced over a one day incubation period in SC/galactose media. Next, TEV protease from NEB was added to just one of the two cultures and incubated overnight to allow for TEV protease activity. The cells were then spun down and the supernatant was collected. The cells were lysed and whole cell, soluble, and insoluble fractions of the lysate were collected. These samples were run in a Western Blot with the anti-FLAG antibody.
+                    <br></br><br></br>
+                    Our results contained no bands in the supernatant samples, confirming that SpyCatcher-649 was not properly localized and expressed to the yeast surface. In addition, bands were present only at around 100 kDa in both our experimental sample and the negative control, which did not match the expected result of SpyCatcher with the FLAG-tag cleaved from the 649 stalk locating to a band at 12 kDa (Figure 29). Through this experiment, SpyCatcher-649 was further determined to have been incorrectly expressed and displayed, and thus rendered unable to perform its intended function of forming an isopeptide bond with membrane-bound SpyTag expressed by other cells.  
+                    <br></br><br></br>
+                    <img src="https://static.igem.wiki/teams/5556/results/sc-649-tev-westernblot.webp" style={{width: "50rem"}}></img>
+                    <br></br><br></br>
+                    <b>Figure 29: Western Blot nitrocellulose membrane with anti-FLAG antibodies loaded with samples of lysed SpyCatcher-649 in CEN.PK2 with and without TEV protease from NEB added.</b> Samples of SpyCatcher-649 in CEN.PK2 in which TEV protease were added presented bands at 100 kDa, around the size of negative controls without TEV protease, instead of at the expected size of SpyCatcher cleaved from the 649 stalk at 12 kDa. 
+                  </p>
+                </div>
+              </DropdownSection>
+              
+              <DropdownSection title="E. coli-S. cerevisiae Bond Formation using the Aga Display System">
+                <div id="goal-3-3">
+                  <p style={styles.paragraph}>
+                    During our validation of the ability of the Cohera system to cause inter-organismal adhesion, our final step of validation through the formation of a bond between SpyTag-EhaA on <i>E. coli</i> and SpyCatcher-649 on <i>S. cerevisiae</i> encountered difficulties due to SpyCatcher-649 not functioning as expected. We suspected that the membrane anchor protein, the 649 stalk, may have caused SpyCatcher-649 to not locate to the cell surface. Therefore, validation of the formation of inter-organismal bonds between <i>E. coli</i> and <i>S. cerevisiae</i> was attempted by using the Aga1-Aga2p system for the yeast surface display of SpyCatcher and SpyTag. 
+                    <br></br><br></br>
+                    <h3>
+                      Results: <i>S. cerevisiae</i> Aggregate Formation
+                    </h3>
+                    Samples of <i>S. cerevisiae</i> EBY100 transformed with either pYD1-SpyCatcher-Aga2 or pYD1-SpyTag-Aga2 were induced in SC/galactose media and subsequently mixed together. Imaging under confocal microscopy revealed successful formation of yeast-only aggregates in our induced samples (Figure 30).
+                    <br></br><br></br>
+                    <img src="https://static.igem.wiki/teams/5556/results/yeast-aga-microscopy.webp" style={{width: "50rem"}}></img>
+                    <br></br><br></br>
+                    <b>Figure 30. Bright field microscopy image for SpyTag-Aga2 and SpyCatcher-Aga2 in <i>S. cerevisiae</i>; 100x magnification.</b> (a) Induced SpyTag-Aga2 and SpyCatcher-Aga2 in <i>S. cerevisiae</i> generated sizable aggregates. (b) The uninduced sample demonstrated little aggregation.
+                    <br></br><br></br>
+                    <h3>
+                      Results: <i>E. coli</i>-<i>S. cerevisiae</i> Aggregate Formation
+                    </h3>
+                    Emboldened by the successful formation of <i>S. cerevisiae</i> aggregates, we proceeded to try once more to form mixed species aggregates.
+                    <br></br><br></br>
+                    Samples of <i>S. cerevisiae</i> EBY100 transformed with either pYD1-SpyCatcher-Aga2 or pYD1-SpyTag-Aga2 were induced in SC/galactose media and subsequently mixed with samples of <i>E. coli</i> expressing the complementary adhesion protein.
+                    <br></br><br></br>
+                    Confocal microscopy revealed sizable aggregates in our induced samples that were lacking in the controls (Figure 31).
+                    <br></br><br></br>
+                    <img src="https://static.igem.wiki/teams/5556/engineering/aga2-yeast-st-bacteria.webp" style={{width: "50rem"}}></img>
+                    <br></br><br></br>
+                    <b>Figure 31. Composite red fluorescence and bright field microscopy image for SpyTag-Aga2 in <i>S. cerevisiae</i> and SpyCatcher-EhaA in <i>E. coli</i>; 100x magnification.</b> (a) The mixed uninduced species show no sign of assembly formation. (b) Induced SpyTag and SpyCatcher create aggregates in the experimental sample.
+                    <br></br><br></br>
+                    To make this result quantitative, we conducted a Welch's two-sample t-test on the captured images. This test confirmed that the size of aggregates in our experimental sample was significantly larger than in our controls, with a p-value &lt; 0.005.
+                  </p>
+                </div>
+              </DropdownSection>
+
+              <div id="goal-3-discussion">
+                <p style={styles.paragraph}>
+                  <h3>Discussion of Goal 3 Results</h3>
+                  Growth curves were collected from culturing of <i>E. coli</i> and <i>S. cerevisiae</i> in individual cultures as well as coculturing of <i>E. coli</i> and <i>S. cerevisiae</i>. Throughout experimentation, destabilization of cocultures was extremely common, likely due to dominance of one species of microbe over the other in the coculture or contamination by microbes from the environment. Our most successful coculturing attempt maintained stability for 54 hours. We hoped to use the lack of stability of our cocultures as a reference to compare the stability of inter-species microbial communities formed using our tool.
+                  <br></br><br></br>
+                  However, our experimentation for inducing adhesion between <i>E. coli</i> and <i>S. cerevisiae</i> using SpyTag-EhaA and SpyCatcher-649 showed little success, with <i>E. coli</i> and <i>S. cerevisiae</i> failing to adhere and aggregate. Since we knew our system was functional on the <i>E. coli</i> side from earlier work, we turned our attention to the SpyCatcher-649 protein in <i>S. cerevisiae</i> .
+                  <br></br><br></br>
+                  First, the proper expression of SpyCatcher-649 in <i>S. cerevisiae</i> was evaluated by Western blot on induced SpyCatcher-649 in <i>S. cerevisiae</i> lysates. <i>S. cerevisiae</i> with just the pESC-W backbone was used as a negative control. Bands around the expected length of SpyCatcher-649 were present on the Western blot membrane in both the experimental and control samples. This confirmed that SpyCatcher-649 was likely being expressed in our yeast, although we could not explain why our negative control lanes also contained a band at the same height. One possible explanation was that our control sample got contaminated with yeast from our experimental sample. In addition, we noted that bands were present in whole cell, soluble, and insoluble fractions, despite our expectation that SpyCatcher-649 would be present mostly in the insoluble fraction due to be a membrane-bound protein. This made us suspect a possible issue with surface localization of our fusion protein.
+                  <br></br><br></br>
+                  Microscopy assays were then performed to check for proper surface display of SpyCatcher-649 by the formation of an isopeptide bond between SpyCatcher-649 in <i>S. cerevisiae</i> and purified SpyTag-GFP. Through the lack of green fluorescence in experimental samples with SpyTag-GFP, SpyCatcher-649 was determined to lack the ability to form isopeptide bonds with SpyTag domains in the extracellular space. The incorrect functioning of SpyCatcher-649 may have been caused by different possible malfunctions, such as interference of the FLAG-tag with the catalysis of SpyCatcher and SpyTag bond formation or the incorrect localization of SpyCatcher-649 to the yeast outer surface. 
+                  <br></br><br></br>
+                  Another Western blot was run to more definitively determine whether the SpyCatcher domain was expressed on the yeast cell wall. In this experiment, TEV protease was added to <i>S. cerevisiae</i> expressing SpyCatcher-649, which would cleave off the SpyCatcher domain if the protein was correctly displayed. However, no bands were observed at the height expected for SpyCatcher. This indicated that issues in the process of displaying SpyCatcher-649 were likely responsible for the issues with formation of inter-organismal bonds between <i>E. coli</i> and <i>S. cerevisiae</i> in the original microscopy experiment. 
+                  <br></br><br></br>
+                  Our membrane-bound SpyCatcher protein for yeast was redesigned by changing the membrane-anchor protein domain from the 649-stalk to Aga2, another common yeast surface display system. After cloning and transformation of pYD1-SpyCatcher-Aga2 and pYD1-SpyTag-Aga2 into EBY100, microscopy experiments were run first attempting to adhere yeast with each other. These succeeded, giving us hope that we would be able to create mixed species aggregates.
+                  <br></br><br></br>
+                  An experiment was then conducted using SpyCatcher-EhaA in <i>E. coli</i> and SpyTag-Aga2 in<i>S. cerevisiae</i>. Both microscopy images and a statistical analysis confirmed that we were able to successfully create <i>E. coli</i>-<i>S. cerevisiae</i> assemblies, thereby meeting this objective of our project.
+                </p>
+              </div>
           </div>
       </div>
     </>
