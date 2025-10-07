@@ -54,8 +54,7 @@ export const ProblemStatement: React.FC = () => {
           }}
         >
           <b>
-            Nature generates remarkable assemblies, but synthetic biologists
-            currently cannot engineer such cellular cooperation.
+            Nature generates remarkable assemblies, but synthetic biologists currently cannot engineer such cellular cooperation.
           </b>
         </div>
         {/* Bottom Right */}
