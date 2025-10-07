@@ -284,16 +284,34 @@ Following this methodology, we eventually got successful results for all of our 
     {
       id: 3,
       title: "Reversibility",
-      description: "",
       cycles: [
         {
           name: "Iteration 1 (Sample Health)",
           key: "reversibility-cycle-1",
           dbtl: {
-            Design:
-              "After cloning of the constructs necessary for adhesion in <i>E. coli</i>, an initial assay for same-species adhesion between strains expressing SpyTag-EhaA and SpyCatcher-EhaA was designed based on past literature. The goal of the assay was to provide initial confirmation that we were able to successfully create same-species aggregates, and to get a feel for testing adhesion experiments via confocal microscopy. ",
-            Build:
-              "Fresh cultures of our modified <i>E. coli</i> were inoculated from overnight cultures, grown to OD<sub>600</sub> = 0.5, and induced with 0.1 mM IPTG. The complementary SpyTag and SpyCatcher strains were grown independently for 1 hour post-induction to allow time for the proteins to be expressed. The cultures were subsequently mixed and incubated for another hour to allow for aggregate formation, before being visualized under confocal microscopy.",
+            Design: (
+              <>
+                After cloning of the constructs necessary for adhesion in{" "}
+                <i>E. coli</i>, an initial assay for same-species adhesion
+                between strains expressing SpyTag-EhaA and SpyCatcher-EhaA was
+                designed based on past literature. The goal of the assay was to
+                provide initial confirmation that we were able to successfully
+                create same-species aggregates, and to get a feel for testing
+                adhesion experiments via confocal microscopy.{" "}
+              </>
+            ),
+            Build: (
+              <>
+                Fresh cultures of our modified <i>E. coli</i> were inoculated
+                from overnight cultures, grown to OD<sub>600</sub> = 0.5, and
+                induced with 0.1 mM IPTG. The complementary SpyTag and
+                SpyCatcher strains were grown independently for 1 hour
+                post-induction to allow time for the proteins to be expressed.
+                The cultures were subsequently mixed and incubated for another
+                hour to allow for aggregate formation, before being visualized
+                under confocal microscopy.
+              </>
+            ),
             Test: (
               <>
                 <p>
@@ -410,8 +428,15 @@ Following this methodology, we eventually got successful results for all of our 
           ),
           key: "reversibility-cycle-2",
           dbtl: {
-            Design:
-              "A range of induction conditions varying inducer concentration and induction time was selected to be tested to explore the space of <i>E. coli</i>-<i>E. coli</i> aggregates we could create. By this process, we aimed to establish baseline conditions for future experiments.",
+            Design: (
+              <>
+                A range of induction conditions varying inducer concentration
+                and induction time was selected to be tested to explore the
+                space of <i>E. coli</i>-<i>E. coli</i> aggregates we could
+                create. By this process, we aimed to establish baseline
+                conditions for future experiments.
+              </>
+            ),
             Build: (
               <>
                 <i>E. coli</i> cultures were induced at OD<sub>600</sub> = 0.5
