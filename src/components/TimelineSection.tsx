@@ -39,7 +39,7 @@ const TIMELINE_ITEMS = [
     category: "Milestone",
     color: "#8e24aa",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/vscodepublic/healthcare.webp",
+    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
       <>
         <p>
@@ -57,7 +57,7 @@ const TIMELINE_ITEMS = [
     category: "Milestone",
     color: "#8e24aa",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/vscodepublic/healthcare.webp",
+    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
       <>
         <p>
@@ -77,7 +77,7 @@ const TIMELINE_ITEMS = [
     category: "Academia",
     color: "#ff9800",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/vscodepublic/healthcare.webp",
+    image: "https://static.igem.wiki/teams/5556/hp/trempe.webp",
     modalContent: (
       <>
         <p>
@@ -97,7 +97,7 @@ const TIMELINE_ITEMS = [
     category: "Presentations",
     color: "#8e24aa",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/vscodepublic/healthcare.webp",
+    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
       <>
         <p>
@@ -163,7 +163,7 @@ const TIMELINE_ITEMS = [
     category: "Presentation",
     color: "#8e24aa",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/vscodepublic/research.webp",
+    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
       <>
         <p>
@@ -205,7 +205,7 @@ const TIMELINE_ITEMS = [
     category: "Milestone",
     color: "#30c244c0",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/hp/joiner.webp",
+    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
       <>
         <p>
@@ -441,7 +441,7 @@ const TIMELINE_ITEMS = [
     category: "Conference",
     color: "#cacacaed",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/hp/cohera",
+    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
       <>
         <p>
@@ -483,7 +483,7 @@ const TIMELINE_ITEMS = [
     category: "Milestone",
     color: "#fffb00ff",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/hp/lee-marie.webp",
+    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
       <>
         <p>
@@ -502,7 +502,7 @@ const TIMELINE_ITEMS = [
     category: "Academia",
     color: "#fffb00ff",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/hp/lee-marie.webp",
+    image: "https://static.igem.wiki/teams/5556/hp/shuaiqi-guo.webp",
     modalContent: (
       <>
         <p>
@@ -589,7 +589,7 @@ const TIMELINE_ITEMS = [
     category: "Academia",
     color: "#fffb00ff",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/hp/zalai.webp",
+    image: "https://static.igem.wiki/teams/5556/hp/roderer.webp",
     modalContent: (
       <>
         <p>
@@ -694,7 +694,7 @@ const TIMELINE_ITEMS = [
     category: "Public",
     color: "#fffb00ff",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/hp/zalai.webp",
+    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
       <>
         <p>
@@ -715,7 +715,7 @@ const TIMELINE_ITEMS = [
     category: "Milestone",
     color: "#1e5df1e9",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/hp/zalai.webp",
+    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
       <>
         <p>
@@ -817,7 +817,7 @@ const TIMELINE_ITEMS = [
     category: "Milestone",
     color: "#ff0d00ce",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/hp/abpdu-berkley-national-laboratory.webp",
+    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
       <>
         <p>
@@ -932,7 +932,7 @@ const TIMELINE_ITEMS = [
     category: "Presentation",
     color: "#8e24aa",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/hp/rania-hamza.webp",
+    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
       <>
         <p>
@@ -1032,7 +1032,7 @@ const TIMELINE_ITEMS = [
     category: "Milestone",
     color: "#ff0d00ce",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/hp/rania-hamza.webp",
+    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
       <>
         <p>
@@ -1111,7 +1111,7 @@ const TIMELINE_ITEMS = [
     category: "Milestone",
     color: "#fffb00ff",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/hp/rania-hamza.webp",
+    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
       <>
         <p>
