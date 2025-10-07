@@ -48,27 +48,35 @@ export const AdhesionGrid: React.FC = () => {
         </div>
         {/* Top Right */}
         <div className={`adhesion-fade-row adhesion-fade-row-1${visible ? " adhesion-fade-in" : ""}`} style={{ display: "flex", alignItems: "center", justifyContent: "center" }}>
-          <iframe 
-            title="McGill: stretch_animation_oscillator (2025)" 
+          <video 
             width="280" 
             height="157" 
-            src="https://video.igem.org/videos/embed/k7BD7PJwR4Yrm1fAKh2y1w?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0" 
-            style={{border: "0px"}} 
-            allow="fullscreen" 
-            sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
-          />
+            autoPlay 
+            loop 
+            muted 
+            playsInline
+            style={{border: "0px"}}
+          >
+            <source src="
+
+https://static.igem.org/peertube/streaming-playlists/hls/0ce2705a-a9b6-4ced-9150-f27c17b09f6b/fddd52b9-e655-42e8-b3d5-60ecd2ecd0c0-998-fragmented.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
         </div>
         {/* Bottom Left */}
         <div className={`adhesion-fade-row adhesion-fade-row-1${visible ? " adhesion-fade-in" : ""}`} style={{ display: "flex", alignItems: "center", justifyContent: "center" }}>
-          <iframe 
-            title="McGill: home_flexibility_animation (2025)" 
+          <video 
             width="280" 
             height="157" 
-            src="https://video.igem.org/videos/embed/gugKv4EvjJQkjyE7arpzcu?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0" 
-            style={{border: "0px"}} 
-            allow="fullscreen" 
-            sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
-          />
+            autoPlay 
+            loop 
+            muted 
+            playsInline
+            style={{border: "0px"}}
+          >
+            <source src="https://static.igem.org/peertube/streaming-playlists/hls/7d6b9c9b-e53e-4f88-8f4e-0250ac26ab86/2b3e25f7-490f-4944-bbb2-ef181ce2312c-240-fragmented.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
         </div>
         {/* Bottom Right */}
         <div className={`adhesion-fade-row adhesion-fade-row-2${visible ? " adhesion-fade-in" : ""}`} style={{ textAlign: "center", fontFamily: "Onest, Arial, sans-serif", fontWeight: 700, fontSize: 24, alignSelf: "center", lineHeight: 1.25 }}>

@@ -61,15 +61,18 @@ const slides = [
               alignItems: "center",
             }}
           >
-            <iframe
-              title="McGill: neurons (2025)"
+            <video
               width="561.75"
               height="316"
-              src="https://video.igem.org/videos/embed/h71orwLs8H84M578g3WUBC?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0"
-              allow="fullscreen"
-              sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
+              autoPlay
+              loop
+              muted
+              playsInline
               style={{ border: "0px" }}
-            ></iframe>
+            >
+              <source src="https://static.igem.org/peertube/streaming-playlists/hls/8268eb6b-e712-4b86-87dc-3a66326a6b12/c0db29fa-b4bd-4b85-885e-e08aaccdcf31-480-fragmented.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
           </div>
       
         </div>
@@ -123,9 +126,11 @@ const slides = [
                 aspectRatio: "16/9",
               }}
             >
-              <iframe
-                title="McGill: tcells (2025)"
-                src="https://video.igem.org/videos/embed/mRCBEQ7Aq3HXti5dV7Hjnt?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0"
+              <video
+                autoPlay
+                loop
+                muted
+                playsInline
                 style={{
                   width: "100%",
                   height: "100%",
@@ -133,9 +138,10 @@ const slides = [
                   display: "block",
                   pointerEvents: "none",
                 }}
-                allow="autoplay; fullscreen"
-                sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
-              ></iframe>
+              >
+                <source src="https://static.igem.org/peertube/streaming-playlists/hls/a8e4c860-5147-489e-b7bd-2791fee1724d/04eea666-f208-4b5f-9047-2c4eecb8e7a9-1080-fragmented.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
             </div>
        
           </div>
