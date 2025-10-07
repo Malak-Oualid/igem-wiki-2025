@@ -1232,7 +1232,7 @@ export const TimelineSection: React.FC = () => {
     <div >
       {/* Description */}
       <p className="timeline-description">
-        Key stages in our Human Practices journey 
+        Key stages in our Human Practices timeline 
       </p>
 
       {/* Filter Tags */}
