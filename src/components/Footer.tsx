@@ -95,28 +95,28 @@ export function Footer() {
             <div className="slider-container">
               <Slider {...sliderSettings}>
                 <div className="rectangle-logo">
-                  <img src="https://static.igem.wiki/teams/5556/sponsors/mcgill-bioeng-logo.webp" alt="dept-of-bioeng" />
+                  <img src="https://static.igem.wiki/teams/5556/sponsors/mcgill-bioeng.webp" alt="dept-of-bioeng" />
                 </div>
                 <div className="rectangle-logo">
-                  <img src="https://static.igem.wiki/teams/5556/sponsors/sbs-logo.webp" alt="school-biomed-science" />
+                  <img src="https://static.igem.wiki/teams/5556/sponsors/sbs.webp" alt="school-biomed-science" />
                 </div>
                 <div className="rectangle-logo">
-                  <img src="https://static.igem.wiki/teams/5556/sponsors/e-idea-logo.webp" alt="e-idea" />
+                  <img src="https://static.igem.wiki/teams/5556/sponsors/e-idea.webp" alt="e-idea" />
                 </div>
                 <div className="rectangle-logo">
-                  <img src="https://static.igem.wiki/teams/5556/sponsors/fmhs-logo.webp" alt="fac-med-health-sci" />
+                  <img src="https://static.igem.wiki/teams/5556/sponsors/fmhs.webp" alt="fac-med-health-sci" />
                 </div>
                 <div className="rectangle-logo">
-                  <img src="https://static.igem.wiki/teams/5556/sponsors/ghp-logo.webp" alt="global-health-program" />
+                  <img src="https://static.igem.wiki/teams/5556/sponsors/ghp.webp" alt="global-health-program" />
                 </div>
                 <div className="rectangle-logo">
-                  <img src="https://static.igem.wiki/teams/5556/sponsors/boxone-logo.webp" alt="boxone" />
+                  <img src="https://static.igem.wiki/teams/5556/sponsors/box-one.webp" alt="boxone" />
                 </div>
                 <div className="rectangle-logo">
-                  <img src="https://static.igem.wiki/teams/5556/sponsors/crbs-logo.webp" alt="center-research-bio-struct" />
+                  <img src="https://static.igem.wiki/teams/5556/sponsors/crbs.webp" alt="center-research-bio-struct" />
                 </div>
                 <div className="rectangle-logo">
-                  <img src="https://static.igem.wiki/teams/5556/sponsors/genome-canada-logo.webp" alt="genome-canada" />
+                  <img src="https://static.igem.wiki/teams/5556/sponsors/genome-canada.webp" alt="genome-canada" />
                 </div>
                 <div className="rectangle-logo">
                   <img src="https://static.igem.wiki/teams/5556/sponsors/smblair-family-logo.webp" alt="smblair-family" />
