@@ -136,6 +136,28 @@ export function Members() {
       linkedin: "https://www.linkedin.com/in/evelyn-yu-1031321b8/"
     },
     {
+      name: "Lucy Wiggers",
+      role: "Inclusivity Lead",
+      subteam: "Wet Lab | Education | Inclusivity | Media | Human Practices",
+      major: "BEng Bioengineering, ‘28",
+      bio: "When people ask Lucy what iGEM is, she always responds: “We're shoving DNA into bacteria to get them to do cool things.“ That’s synthetic biology in a nutshell, and also what she loves so much about it— the only limit is creativity. Throughout Lucy’s time with iGEM, she has been able to apply creativity not only in the lab, but in everything she does, from media to DEI work to educational initiatives. Beyond iGEM, Lucy is passionate about digital art, singing and piano, watching Studio Ghibli movies, and making lattes with her espresso machine, Sabrina (cuz she’s got that me espresso).",
+      igem: "iGEM Fuel: A home-made oat latte",
+      image: "https://static.igem.wiki/teams/5556/team/lucy-headshot1.webp",
+      hoverImage: "https://static.igem.wiki/teams/5556/team/lucy-silly.webp",
+      linkedin: "https://www.linkedin.com/in/lucy-wiggers-990243249/"
+    },
+    {
+      name: "Camille Heaney",
+      role: "Inclusivity Lead",
+      subteam: "Wet Lab | Education | Inclusivity | Media",
+      major: "BEng Bioengineering, ‘28",
+      bio: "To Camille, iGEM feels like a family built on a shared passion for synthetic biology. Through it, she has met and formed lasting friendships with some of the most inspiring people. She is deeply passionate about STEM and about advocating for greater inclusivity within it. Beyond synthetic biology, Camille enjoys learning the anatomy of insects, especially spiders and centipedes. Outside of science, you’ll often find her cooking for friends, skiing, playing video games, or spending time with her cat, appropriately named Artificial Intelligence (AI for short).",
+      igem: "iGEM Fuel: Eggo Waffles with Nutella",
+      image: "https://static.igem.wiki/teams/5556/team/camille-headshot.webp",
+      hoverImage: "https://static.igem.wiki/teams/5556/team/camille-silly1.webp",
+      linkedin: "https://www.linkedin.com/in/camille-heaney-7a64b72b7/"
+    },
+    {
       name: "Malak Oualid",
       role: "Web Developer",
       subteam: "",
@@ -147,17 +169,6 @@ export function Members() {
       linkedin: "https://www.linkedin.com/in/malakoualid/"
     },
     {
-      name: "Lucy Wiggers",
-      role: "Team Member",
-      subteam: "Wet Lab | Education | Inclusivity | Media | Human Practices",
-      major: "BEng Bioengineering, ‘28",
-      bio: "When people ask Lucy what iGEM is, she always responds: “We're shoving DNA into bacteria to get them to do cool things.“ That’s synthetic biology in a nutshell, and also what she loves so much about it— the only limit is creativity. Throughout Lucy’s time with iGEM, she has been able to apply creativity not only in the lab, but in everything she does, from media to DEI work to educational initiatives. Beyond iGEM, Lucy is passionate about digital art, singing and piano, watching Studio Ghibli movies, and making lattes with her espresso machine, Sabrina (cuz she’s got that me espresso).",
-      igem: "iGEM Fuel: A home-made oat latte",
-      image: "https://static.igem.wiki/teams/5556/team/lucy-headshot1.webp",
-      hoverImage: "https://static.igem.wiki/teams/5556/team/lucy-silly.webp",
-      linkedin: "https://www.linkedin.com/in/lucy-wiggers-990243249/"
-    },
-    {
       name: "Adrian Yehia",
       role: "Team Member",
       subteam: "Wet Lab | Human Practices | Inclusivity | Entrepreneurship",
@@ -167,17 +178,6 @@ export function Members() {
       image: "https://static.igem.wiki/teams/5556/team/adrian-headshot.webp",
       hoverImage: "https://static.igem.wiki/teams/5556/team/adrian-headshot.webp",
       linkedin: "https://www.linkedin.com/in/adrian-yehia-953114316/"
-    },
-    {
-      name: "Camille Heaney",
-      role: "Team Member",
-      subteam: "Wet Lab | Education | Inclusivity | Media",
-      major: "BEng Bioengineering, ‘28",
-      bio: "To Camille, iGEM feels like a family built on a shared passion for synthetic biology. Through it, she has met and formed lasting friendships with some of the most inspiring people. She is deeply passionate about STEM and about advocating for greater inclusivity within it. Beyond synthetic biology, Camille enjoys learning the anatomy of insects, especially spiders and centipedes. Outside of science, you’ll often find her cooking for friends, skiing, playing video games, or spending time with her cat, appropriately named Artificial Intelligence (AI for short).",
-      igem: "iGEM Fuel: Eggo Waffles with Nutella",
-      image: "https://static.igem.wiki/teams/5556/team/camille-headshot.webp",
-      hoverImage: "https://static.igem.wiki/teams/5556/team/camille-silly1.webp",
-      linkedin: "https://www.linkedin.com/in/camille-heaney-7a64b72b7/"
     },
     {
       name: "Rhianna Jiang",
