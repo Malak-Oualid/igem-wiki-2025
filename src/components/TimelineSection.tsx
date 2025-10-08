@@ -119,7 +119,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Corinne Maurice",
     description: "January, Therapeutics",
     category: "Academia",
-    color: "#fffb00ff",
+    color: "#e812d5",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/corinne-maurice-0614.webp",
     modalContent: (
@@ -140,7 +140,7 @@ const TIMELINE_ITEMS = [
     name: "Andrew Blackadar",
     description: "February, Therapeutics",
     category: "Healthcare Provider",
-    color: "#fffb00ff",
+    color: "#e812d5",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/blackadar.webp",
     modalContent: (
@@ -200,10 +200,10 @@ const TIMELINE_ITEMS = [
   },
   {
     id: 10,
-    name: "Applying the System in Biomanufacturing",
+    name: "Biomanufacturing Application",
     description: "March, Biomanufacturing",
     category: "Milestone",
-    color: "#30c244c0",
+    color: "#30c244",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
@@ -222,7 +222,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Codruta Ignea",
     description: "March, Biomanufacturing",
     category: "Academia",
-    color: "#30c244c0",
+    color: "#30c244",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/codruta-photo.webp",
     modalContent: (
@@ -243,7 +243,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Hector Garcia Martin",
     description: "March, Biomanufacturing",
     category: "Academia",
-    color: "#30c244c0",
+    color: "#30c244",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/garciamartin.webp",
     modalContent: (
@@ -340,7 +340,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Codruta Ignea - Revisited",
     description: "May, Biomanufacturing",
     category: "Academia",
-    color: "#30c244c0",
+    color: "#30c244",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/codruta-photo.webp",
     modalContent: (
@@ -416,7 +416,7 @@ const TIMELINE_ITEMS = [
   },
   {
     id: 21,
-    name: "2025 Summer School on Electron Microscopy",
+    name: "2025 Electron Microscopy Classes",
     description: "June, Wet Lab",
     category: "Conference",
     color: "#ff0d00ce",
@@ -436,7 +436,7 @@ const TIMELINE_ITEMS = [
   },
   {
     id: 22,
-    name: "Molecular Machine Learning (MOML) Event",
+    name: "Molecular Machine Learning Event",
     description: "June, Dry Lab",
     category: "Conference",
     color: "#cacacaed",
@@ -459,7 +459,7 @@ const TIMELINE_ITEMS = [
     name: "Shiyu John (Infinity Rubber)",
     description: "June, Biomanufacturing",
     category: "Industry",
-    color: "#30c244c0",
+    color: "#30c244",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/shyju-john.webp",
     modalContent: (
@@ -478,10 +478,10 @@ const TIMELINE_ITEMS = [
   },
   {
     id: 24,
-    name: "Applying the System in Therapeutics",
+    name: "Therapeutics Application",
     description: "June, Therapeutics",
     category: "Milestone",
-    color: "#fffb00ff",
+    color: "#e812d5",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
@@ -500,7 +500,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Shuaiqi Guo",
     description: "June, Therapeutics",
     category: "Academia",
-    color: "#fffb00ff",
+    color: "#e812d5",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/shuaiqi-guo.webp",
     modalContent: (
@@ -522,7 +522,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Christian Zalai",
     description: "June, Therapeutics",
     category: "Healthcare Provider",
-    color: "#fffb00ff",
+    color: "#e812d5",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/zalai.webp",
     modalContent: (
@@ -541,7 +541,7 @@ const TIMELINE_ITEMS = [
   },
   {
     id: 27,
-    name: "Midsummer Meeting with Team Advisors",
+    name: "Midsummer Meeting with Advisors",
     description: "June, General System",
     category: "Milstone",
     color: "#8e24aa",
@@ -565,7 +565,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Miranda Wallace",
     description: "June, Therapeutics",
     category: "Academia",
-    color: "#fffb00ff",
+    color: "#e812d5",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/wallace.webp",
     modalContent: (
@@ -587,7 +587,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Daniel Roderer",
     description: "July, Therapeutics",
     category: "Academia",
-    color: "#fffb00ff",
+    color: "#e812d5",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/roderer.webp",
     modalContent: (
@@ -607,7 +607,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Yanran Li",
     description: "July, Biomanufacturing",
     category: "Academia",
-    color: "#30c244c0",
+    color: "#30c244",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/yanran-li.webp",
     modalContent: (
@@ -628,7 +628,7 @@ const TIMELINE_ITEMS = [
     name: "Stephan Frigon (RCM MTL)",
     description: "July, Biomanufacturing",
     category: "Industry",
-    color: "#30c244c0",
+    color: "#30c244",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/zalai.webp",
     modalContent: (
@@ -649,7 +649,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Jennifer Bell",
     description: "July, Therapeutics",
     category: "Healthcare Provider",
-    color: "#fffb00ff",
+    color: "#e812d5",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/jennifer-bell.webp",
     modalContent: (
@@ -668,7 +668,7 @@ const TIMELINE_ITEMS = [
   },
   {
     id: 33,
-    name: "Public Health Agency of Canada Consultation & Project Safety",
+    name: "Public Health Agency of Canada ",
     description: "July, General System",
     category: "Government",
     color: "#8e24aa",
@@ -692,7 +692,7 @@ const TIMELINE_ITEMS = [
     name: "Patient Engagement",
     description: "July, Therapeutics",
     category: "Public",
-    color: "#fffb00ff",
+    color: "#e812d5",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
@@ -710,7 +710,7 @@ const TIMELINE_ITEMS = [
   },
   {
     id: 35,
-    name: "Applying the System within Wastewater Treatment",
+    name: "Wastewater Treatment Application",
     description: "July, Environment",
     category: "Milestone",
     color: "#1e5df1e9",
@@ -729,10 +729,10 @@ const TIMELINE_ITEMS = [
   },
   {
     id: 36,
-    name: "Guided Tour: ABPDU Department of the Lawrence Berkeley National Laboratory",
+    name: "Guided Tour: ABPDU Department",
     description: "July, Biomanufacturing",
     category: "Industry",
-    color: "#30c244c0",
+    color: "#30c244",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/abpdu-berkley-national-laboratory.webp",
     modalContent: (
@@ -753,7 +753,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Agnes Klein",
     description: "July, Therapeutics",
     category: "Government",
-    color: "#fffb00ff",
+    color: "#e812d5",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/agnes-klein.webp",
     modalContent: (
@@ -794,7 +794,7 @@ const TIMELINE_ITEMS = [
     name: "2025 Best of ASCO Conference",
     description: "July, Therapeutics",
     category: "Conference",
-    color: "#fffb00ff",
+    color: "#e812d5",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/best-of-asco.webp",
     modalContent: (
@@ -812,7 +812,7 @@ const TIMELINE_ITEMS = [
   },
   {
     id: 40,
-    name: "Cloning Achieved for All Constructs of the Cohera System",
+    name: "All Constructs Cloned",
     description: "July, Wet Lab",
     category: "Milestone",
     color: "#ff0d00ce",
@@ -889,7 +889,7 @@ const TIMELINE_ITEMS = [
     name: "Bioethics Debate",
     description: "August, Biomanufacturing",
     category: "Milestone",
-    color: "#30c244c0",
+    color: "#30c244",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/bioethics-debate.webp",
     modalContent: (
@@ -910,7 +910,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Corinne Maurice",
     description: "August, Therapeutics",
     category: "Academia",
-    color: "#fffb00ff",
+    color: "#e812d5",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/corinne-maurice-0614.webp",
     modalContent: (
@@ -986,7 +986,7 @@ const TIMELINE_ITEMS = [
   },
   {
     id: 49,
-    name: "Dr. Pierre Naider Fanfan (Probiosphere)",
+    name: "Dr. Pierre Naider Fanfan",
     description: "September, Environment",
     category: "Industry",
     color: "#1e5df1e9",
@@ -1027,7 +1027,7 @@ const TIMELINE_ITEMS = [
   },
   {
     id: 51,
-    name: "Proof of Concept Obtained for System Reversibility",
+    name: "Proof of Concept for Reversibility",
     description: "September, Wet Lab",
     category: "Milestone",
     color: "#ff0d00ce",
@@ -1089,7 +1089,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Irah King",
     description: "September, Therapeutics",
     category: "Academia",
-    color: "#fffb00ff",
+    color: "#e812d5",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/irah-king.webp",
     modalContent: (
@@ -1109,7 +1109,7 @@ const TIMELINE_ITEMS = [
     name: "HP Collab with iGEM Concordia",
     description: "September, Therapeutics",
     category: "Milestone",
-    color: "#fffb00ff",
+    color: "#e812d5",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
@@ -1137,11 +1137,13 @@ const TimelineEgg: React.FC<{
   return (
     <div className="timeline-egg">
       {/* Bubble (oval) */}
-      <div className="timeline-bubble" style={{ borderColor: color, background: color + "20" }}>
-        <img className="timeline-bubble-image" src={image} alt={name} />
+      <div className="timeline-bubble" style={{ borderColor: color, background: color + "20", width:"45rem"}}>
+        <img className="timeline-bubble-image" src={image} alt={name} style ={{width: "150px", height: "150px", borderRadius: "50%", objectFit: "cover", flexShrink: 0, marginLeft: "2rem"}}/>
         <div className="timeline-bubble-content">
           <div className="timeline-bubble-name">
-            {name}
+            <p>
+              {name}
+            </p>
           </div>
           <div className="timeline-bubble-description">
             {description}
@@ -1162,7 +1164,7 @@ const TimelineEgg: React.FC<{
               (e.currentTarget as HTMLButtonElement).style.color = color;
             }}
           >
-            more
+            More
           </button>
         </div>
       </div>
@@ -1269,7 +1271,7 @@ export const TimelineSection: React.FC = () => {
         style={{
           position: "relative",
           width: "100%",
-          minHeight: "260px",
+          minHeight: "300px",
           margin: "2rem auto",
           display: "flex",
           flexDirection: "column",
@@ -1346,9 +1348,9 @@ export const TimelineSection: React.FC = () => {
               backgroundColor: "#F5F5F5",
               borderRadius: "12px",
               padding: "2rem",
-              maxWidth: "600px",
+              maxWidth: "800px",
               width: "90%",
-              maxHeight: "80vh",
+              maxHeight: "150vh",
               overflowY: "auto",
               position: "relative",
               boxShadow: "0 20px 60px rgba(0, 0, 0, 0.3)",
@@ -1393,7 +1395,7 @@ export const TimelineSection: React.FC = () => {
                 width: '100%',
                 color: modalData.color,
                 fontFamily: "Onest, sans-serif",
-                fontSize: "1.5rem",
+                fontSize: "2.5rem",
                 fontWeight: 700,
                 padding: '0.75rem 1rem',
                 borderRadius: '8px 8px 0 0',
@@ -1408,7 +1410,7 @@ export const TimelineSection: React.FC = () => {
               style={{
                 color: "#333",
                 fontFamily: "Onest, sans-serif",
-                fontSize: "1.1rem",
+                fontSize: "2.25rem",
                 lineHeight: "1.6",
                 marginBottom: "1.5rem",
                 textAlign: 'center',
@@ -1423,7 +1425,7 @@ export const TimelineSection: React.FC = () => {
               style={{
                 color: "#333",
                 fontFamily: "Onest, sans-serif",
-                fontSize: "1.1rem",
+                fontSize: "2.25rem",
                 lineHeight: "1.6",
                 marginBottom: "1.5rem",
                 textAlign: 'center',
