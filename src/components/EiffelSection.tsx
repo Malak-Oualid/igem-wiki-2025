@@ -95,7 +95,7 @@ export const EiffelSection: React.FC = () => {
             ...(showText1 ? fadeInStyle : { opacity: 0 }),
           }}
         >
-          In nature, cell-cell adhesion is a prerequisite for many key biological interactions.
+          In nature, cell-cell adhesion is a prerequisite for many key biological processes.
         </div>
         <p
           style={{
