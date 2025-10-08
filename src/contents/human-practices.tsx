@@ -20,8 +20,8 @@ export function HumanPractices() {
   const animTimeouts = useRef<NodeJS.Timeout[]>([]);
 
   const mapImages = [
-    "https://static.igem.wiki/teams/5556/hp/get-collaged.avif",
-    "https://static.igem.wiki/teams/5556/hp/stakeholder-map.webp",
+    "https://static.igem.wiki/teams/5556/hp/hp-stakeholders-collage.avif",
+    "https://static.igem.wiki/teams/5556/hp/new-consultations-map.avif",
   ];
 
   const mapStats = [
@@ -231,7 +231,7 @@ export function HumanPractices() {
           <div
             style={{
               width: "100%",
-              height: "74rem",
+              height: "52rem",
               //perspective: "1000px",
             }}
             onMouseEnter={() => setIsMapHovered(true)}
