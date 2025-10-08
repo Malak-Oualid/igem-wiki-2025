@@ -297,7 +297,9 @@ export function Internal() {
               <li>The majority of teams listed more than one lab access limitation, and rated their lab environment as less than excellent.</li>
               <li>Only half of teams received institutional credit for iGEM work</li>
             </ul>
-            <span style={{ color: "#FF7D97", fontWeight: "bold", fontSize: 40 }}>Language</span>
+            <span style={{ color: "#FF7D97", fontWeight: "bold", fontSize: 35
+              
+             }}>Language</span>
             <ul>
               <li>Over half of the teams self-report language barriers impacting their performance</li>
               <li>Of the non-English first-language teams, over half of team members, on average, did not feel confident using English for iGEM tasks, such as wiki writing and presenting at Jamboree.</li>
@@ -350,14 +352,14 @@ export function Internal() {
           <DropdownSection title="Expanding Financial Aid Opportunities">
             <div id="Expanding Financial Aid Opportunities">
               <p>
-                iGEM does not currently provide any financial aid opportunities to teams facing financial disparities. As of 2024, they are no longer providing opportunities to apply for the Team Impact Grant (link), which gave 90 $2500 scholarships to iGEM teams with impactful but technically ambitious projects requiring more financial support. To the best of the organization’s abilities, we call upon iGEM to consider expanding financial aid opportunities, including reimplementing the Impact Grant and providing other opportunities to receive funding on the basis of financial need.
+                iGEM does not currently provide any financial aid opportunities to teams facing financial disparities. As of 2024, they are no longer providing opportunities to apply for the Team Impact Grant <a href="https://competition.igem.org/sponsorships/impact-grant">(link)</a>, which gave 90 $2500 scholarships to iGEM teams with impactful but technically ambitious projects requiring more financial support. To the best of the organization’s abilities, we call upon iGEM to consider expanding financial aid opportunities, including reimplementing the Impact Grant and providing other opportunities to receive funding on the basis of financial need.
               </p>
             </div>
           </DropdownSection>
           <DropdownSection title="Introducing iGEM-wide Sponsorship Databases and Expanding Current Resources">
             <div id="Introducing iGEM-wide Sponsorship Databases and Expanding Current Resources">
               <p>
-                Currently, iGEM provides a budgeting and fundraising guide for iGEM teams (link) to consult throughout the iGEM competition cycle. They recommend seeking sponsorship from academic institutions, local or state government, corporations, iGEM alumni groups and crowdfunding. They further provide resources for securing funding from iGEM-associated sponsors. We think this is a great start, especially for teams who receive little to no funding from their institutions and must rely on external funding. As such, we call upon the iGEM community to work together to build a more extensive list of grants and sponsors, on a regional and national basis.
+                Currently, iGEM provides a budgeting and fundraising guide for iGEM teams <a href="https://competition.igem.org/about/fundraising">(link)</a> to consult throughout the iGEM competition cycle. They recommend seeking sponsorship from academic institutions, local or state government, corporations, iGEM alumni groups and crowdfunding. They further provide resources for securing funding from iGEM-associated sponsors. We think this is a great start, especially for teams who receive little to no funding from their institutions and must rely on external funding. As such, we call upon the iGEM community to work together to build a more extensive list of grants and sponsors, on a regional and national basis.
               </p>
             </div>
           </DropdownSection>
@@ -381,7 +383,8 @@ export function Internal() {
           <DropdownSection title="Distributing PI Team Support Guidelines">
             <div id="Distributing PI Team Support Guidelines">
               <p>
-              Some of the testimonies collected in the survey highlighted the importance of PI support in an iGEM project. Often, PIs want to provide support, but are unaware of how best to get involved or how best to mentor their iGEM team. As of now, iGEM has a global PI network (link), that serves as a hub for iGEM PIs to come together and share resources and experiences on running an iGEM team. We believe that this initiative can be further expanded. We call upon iGEM to compile these resources and experiences into a handbook that can be sent to PIs upon registering their iGEM team.              </p>
+              Some of the testimonies collected in the survey highlighted the importance of PI support in an iGEM project. Often, PIs want to provide support, but are unaware of how best to get involved or how best to mentor their iGEM team. As of now, iGEM has a global PI network 
+               <a href="https://community.igem.org/projects/global-pi-hub">(link)</a>, that serves as a hub for iGEM PIs to come together and share resources and experiences on running an iGEM team. We believe that this initiative can be further expanded. We call upon iGEM to compile these resources and experiences into a handbook that can be sent to PIs upon registering their iGEM team.              </p>
             </div>
           </DropdownSection>
     
@@ -422,7 +425,7 @@ export function Internal() {
           <DropdownSection title="Translating the iGEM Website and Other Online Resources ">
             <div id="Translating the iGEM Website and Other Online Resources ">
               <p>
-                We came upon the Translation Initiative (link) in our research for this study. This initiative includes a synthetic biology glossary translated into English, French, Spanish, Portuguese, Italian, German and Mandarin, containing key terms meant to homogenize the terminology used in synthetic biology. We think this is a great start in bridging language barriers within the scientific community, and that it should be expanded and promoted to more teams. Equally, we think it would be beneficial to translate the iGEM website, or at least important parts of it, to be accessible to more teams. One of the testimonies we received from our survey explained that the iGEM competition guidelines are confusing, and we think this confusion could be exacerbated by language barriers. Thus, we call upon the iGEM organization to translate key iGEM resources into non-English languages, or employ the help of online software/ AI to do so. 
+                We came upon the Translation Initiative <a href="https://community.igem.org/projects/translation-initiative">(link)</a> in our research for this study. This initiative includes a synthetic biology glossary translated into English, French, Spanish, Portuguese, Italian, German and Mandarin, containing key terms meant to homogenize the terminology used in synthetic biology. We think this is a great start in bridging language barriers within the scientific community, and that it should be expanded and promoted to more teams. Equally, we think it would be beneficial to translate the iGEM website, or at least important parts of it, to be accessible to more teams. One of the testimonies we received from our survey explained that the iGEM competition guidelines are confusing, and we think this confusion could be exacerbated by language barriers. Thus, we call upon the iGEM organization to translate key iGEM resources into non-English languages, or employ the help of online software/ AI to do so. 
               </p>
             </div>
           </DropdownSection>
