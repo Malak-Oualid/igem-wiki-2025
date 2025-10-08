@@ -631,7 +631,6 @@ body:has(.full-page-menu) .menu-button,
 }
 
 .menu-bubble:hover {
-  transform: scale(1.15) translateY(-8px);
   box-shadow:
     0 20px 45px rgba(0, 0, 0, 0.2),
     inset 0 4px 15px rgba(255, 255, 255, 0.8);

@@ -146,7 +146,7 @@ export function Navbar() {
               ) : (
                 <Link to="/" className="central-logo" onClick={closeFullMenu}>
                   <img 
-                    src="/mcgill/cohera.png"
+                    src="https://static.igem.wiki/teams/5556/vscodepublic/logo.webp"
                     alt="Team Logo"
                   />
                 </Link>
