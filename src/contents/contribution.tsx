@@ -477,7 +477,7 @@ export function Contribution() {
             <br></br><br></br>
             For further detail into our DTBL cycles, 
             please visit our <a href="http://2025.igem.wiki/mcgill/engineering"className="custom-link">
-            Engineering page</a> and <a href="https://2025.igem.wiki/mcgill.model"className="custom-link">
+            Engineering page</a> and <a href="https://2025.igem.wiki/mcgill/model"className="custom-link">
             Model page</a> for wet lab and dry lab, respectively.
           </p>
         </div>
