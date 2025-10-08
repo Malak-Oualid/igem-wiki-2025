@@ -27,27 +27,29 @@ export function Judging() {
         {
           category: 'Competition Deliverables',
           items: [
-            'Wiki',
-            'Project Promotion Video',
-            'Presentation Video',
-            'Judging Form',
-            'Judging Session'
+          <>
+            <p><a href="https://2025.igem.wiki/mcgill"className="custom-link">Wiki</a></p>
+            <p><a href="https://video.igem.org/w/rQJo2DUqE5PbNML11kXUTr"className="custom-link">Project Promotion Video</a></p>
+            <p>Presentation Video</p>
+            <p>Judging Form</p>
+            <p>Judging Session</p>
+          </>
           ]
         },
         {
           category: 'Project Attributions',
           text: 'Find the summaries of each member’s work in different parts of the project on the Attributions Page. This page outlines how each member contributed to our project.',
-          learnMore: 'Attributions'
+          learnMore: <a href="https://2025.igem.wiki/mcgill/attributions"className="custom-link">Attributions</a>
         },
         {
           category: 'Project Description',
           text: 'Refer to the Project Description Page to learn about the importance of the problem we are tackling, our proposed solution, and impacts.',
-          learnMore: 'Project Description'
+          learnMore: <a href="https://2025.igem.wiki/mcgill/description"className="custom-link">Project Description</a>
         },
         {
           category: 'Contribution',
           text: 'Our team has made contributions to the iGEM and synthetic biology community through special awards, collaborations with teams, and synthetic-biology-centered events with the Montreal Community, across Canada, and worldwide.',
-          learnMore: 'Contributions'
+          learnMore: <a href="https://2025.igem.wiki/mcgill/contribution"className="custom-link">Contribution</a>
         }
       ]
     },
@@ -56,13 +58,13 @@ export function Judging() {
         {
           category: 'Engineering Success',
           text:'On our Engineering Page you can find the iterations of DBTL cycles we went through as we documented our progress. The page showcases success in several workflows and problems we overcame as we developed our project.',
-          learnMore: 'Engineering Success'
+          learnMore: <a href="https://2025.igem.wiki/mcgill/engineering"className="custom-link">Engineering Success</a>
         },
         
         {
           category: 'Human Practices',
           text: 'Our Integrated Human Practices page guides you through the steps we took to ensure our three project applications are responsible. Through numerous consultations, reflective moments, a debate on bioethics, and other landmarks, we implemented feedback and considerations from a variety of perspectives.  ',
-          learnMore: 'Integrated Human Practices'
+          learnMore: <a href="https://2025.igem.wiki/mcgill/human-practices"className="custom-link">Human Practices</a>
         }
       ]
     },
@@ -70,19 +72,19 @@ export function Judging() {
       requirements: [
         ,
         {
-          category: 'Engineering Biology - Parts Collection:',
-          text: 'Our Parts Collection highlights the components we engineered to build a modular cell–cell adhesion tool. This toolbox enables expression of SpyCatcher and SpyTag on the membranes of both E. coli and S. cerevisiae, and incorporates reversibility through a TEV recognition site paired with a membrane-expressed protease. Together, these parts create a versatile adhesion mechanism that is both strong and reversible, opening possibilities for a wide range of applications',
-          learnMore: 'Parts Collection'
+          category: 'Engineering Biology - Part Collection:',
+          text: 'Our Part Collection highlights the components we engineered to build a modular cell–cell adhesion tool. This toolbox enables expression of SpyCatcher and SpyTag on the membranes of both E. coli and S. cerevisiae, and incorporates reversibility through a TEV recognition site paired with a membrane-expressed protease. Together, these parts create a versatile adhesion mechanism that is both strong and reversible, opening possibilities for a wide range of applications',
+          learnMore: <a href="https://2025.igem.wiki/mcgill/parts"className="custom-link">Part Collection</a>
         },
         {
-          category: 'Engineering Biology - Modeling:',
-          text: 'Visit the Modeling page to discover CoheraTune, a modular pipeline that integrates machine learning and molecular dynamics to design and validate mutant SpyCatcher and SpyTag proteins with enhanced fitness and stability. Using CoheraTune we assess which mutated proteins are best-suited for each application.',
-          learnMore: 'Modeling'
+          category: 'Engineering Biology - Modelling:',
+          text: 'Visit the Modelling page to discover CoheraTune, a modular pipeline that integrates machine learning and molecular dynamics to design and validate mutant SpyCatcher and SpyTag proteins with enhanced fitness and stability. Using CoheraTune we assess which mutated proteins are best-suited for each application.',
+          learnMore: <a href="https://2025.igem.wiki/mcgill/model"className="custom-link">Model</a>
         },
         {
           category: 'Specialization',
           text: 'A human centered approach is vital in any innovative design. Our Integrated Human practices page examines a diverse array of perspectives in each of our three applications, biomanufacturing, environment, and health. Through numerous consultations about the design of the project, ethics, environmental implications, and more we aimed to ensure our project is responsible from the first design to the implementation.',
-          learnMore: 'Integrated Human Practices'
+          learnMore: <a href="https://2025.igem.wiki/mcgill/human-practices"className="custom-link">Integrated Human Practices</a>
         },
         {
           category: 'Excellence in Synthetic Biology',
