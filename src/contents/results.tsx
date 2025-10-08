@@ -115,7 +115,10 @@ export function Results() {
                           <br></br><br></br>
                           <img src="https://static.igem.wiki/teams/5556/results/pet-28-spytag-ehaa-agarose-gel.webp" alt="st-ehaa-gel" style={{width: "50rem"}}></img>
                           <br></br><br></br>
-                          <b>Figure 1. Agarose gel of digested pET-28-SpyTag-EhaA and digested pET-28 backbone.</b> The digested pET-28-SpyTag-EhaA samples from colony 1 and colony 3 exhibit bands at the expected length of 6,500 bp for the plasmid, while the digested pET-28 backbone exhibits a band slightly lower around the expected length of 5,300 bp.
+                          <b>Figure 1. Agarose gel of digested pET-28-SpyTag-EhaA and digested pET-28 backbone.</b> 
+                          <br></br>
+                          <i>The digested pET-28-SpyTag-EhaA samples from colony 1 and colony 3 exhibit bands at the expected length of 6,500 bp for the plasmid, while the digested pET-28 backbone exhibits a band slightly lower around the expected length of 5,300 bp.</i>
+                          <div style={styles.separator}></div>
                       </p>
                       <p style={styles.paragraph}>
                           <h3>Successful Cloning of pET-28-SpyCatcher-EhaA</h3>
@@ -124,7 +127,10 @@ export function Results() {
                           <br></br><br></br>
                           <img src="https://static.igem.wiki/teams/5556/results/pet28-spycatcher-ehaa-agarose-gel.webp" alt="st-ehaa-gel" style={{width: "40rem"}}></img>
                           <br></br><br></br>
-                          <b>Figure 2. Agarose gel of digested pET-28-SpyCatcher-EhaA plasmids.</b> Bands are visible at approximately 6,800 bp for all pET-28-SpyCatcher-EhaA samples, matching the expected length of the plasmid.
+                          <b>Figure 2. Agarose gel of digested pET-28-SpyCatcher-EhaA plasmids.</b> 
+                          <br></br>
+                          <i>Bands are visible at approximately 6,800 bp for all pET-28-SpyCatcher-EhaA samples, matching the expected length of the plasmid.</i>
+                          <div style={styles.separator}></div>
                       </p>
                       <p style={styles.paragraph}>
                           <h3>Successful Cloning of pESC-W-SpyCatcher-649</h3>
@@ -132,17 +138,23 @@ export function Results() {
                           <br></br><br></br>
                           <img src="https://static.igem.wiki/teams/5556/results/pesc-l-gfp-gel.webp" alt="st-ehaa-gel" style={{width: "30rem", height:"40rem"}}></img>
                           <br></br><br></br>
-                          <b>Figure 3. Agarose gel of digested pESC-W-SpyCatcher-649 and digested pESC-W backbone.</b> The digested pESC-W-SpyCatcher-649 from colonies 5 and 12 exhibit bands at the expected length of 9,300 bp, while the digested pESC-W backbone exhibits a band at the expected length of 6,500 bp.
+                          <b>Figure 3. Agarose gel of digested pESC-W-SpyCatcher-649 and digested pESC-W backbone.</b> 
+                          <br></br>
+                          <i>The digested pESC-W-SpyCatcher-649 from colonies 5 and 12 exhibit bands at the expected length of 9,300 bp, while the digested pESC-W backbone exhibits a band at the expected length of 6,500 bp.</i>
+                          <div style={styles.separator}></div>
                       </p>
 
                       <p style={styles.paragraph}>
                           <h3>Successful Cloning of pESC-L-GFP</h3>
                           In this workflow, eGFP was cloned into the yeast backbone pESC-L. A diagnostic digest showed a band at the right length for pESC-L-GFP, validating the successful ligation (Figure 4). The sequencing result showed a 100% complementarity to the desired cloning sequence. This construct was used in downstream experiments to validate the foundational clicking system and inter-organismal adhesion.
                           <br></br><br></br>
-                          <img src="https://static.igem.wiki/teams/5556/results/pesc-l-gfp-colpcr.webp" style={{width: "40rem"}}></img>
+                          <img src="https://static.igem.wiki/teams/5556/results/pesc-l-gfp-gel.webp" style={{width: "30rem"}}></img>
 
                           <br></br><br></br>
-                          <b>Figure 4. Agarose gel of diagnostic digest of pESC-L-GFP.</b> The bands are at the expected length of 8,450 bp, and upshifted relative to the negative control unmodified plasmid.
+                          <b>Figure 4. Agarose gel of diagnostic digest of pESC-L-GFP.</b> 
+                          <br></br>
+                          <i>The bands are at the expected length of 8,450 bp, and upshifted relative to the negative control unmodified plasmid.</i>
+                          <div style={styles.separator}></div>
                       </p>
 
                       <p style={styles.paragraph}>
@@ -152,7 +164,10 @@ export function Results() {
                           <img src="https://static.igem.wiki/teams/5556/results/mruby-tev-ehaa-colpcr-agarose-gel.webp" style={{width: "50rem"}}></img>
                           <br></br><br></br>
 
-                          <b>Figure 5. Agarose gel of amplified mRuby-TEV-EhaA insert from colony PCR.</b> Colonies 3, 5, 8, 9, and 11 exhibit bands at 2,000 bp which correspond to the length of the mRuby-TEV-EhaA insert.
+                          <b>Figure 5. Agarose gel of amplified mRuby-TEV-EhaA insert from colony PCR.</b>
+                          <br></br>
+                          <i>Colonies 3, 5, 8, 9, and 11 exhibit bands at 2,000 bp which correspond to the length of the mRuby-TEV-EhaA insert.</i>
+                          <div style={styles.separator}></div>
                       </p>
 
                       <p style={styles.paragraph}>
@@ -162,8 +177,11 @@ export function Results() {
                           <img src="https://static.igem.wiki/teams/5556/results/aga2-spycatcher-colpcr-agarose-gel.webp" style={{width: "50rem"}}></img>
                           <br></br><br></br>
 
-                          <b>Figure 6. Colony PCR of pYD1-Aga2-SpyCatcher for different insert-to-backbone ligation ratios.</b> Bands other than col 1 and col 9 at the correct length corresponding to the length of Aga2-SpyCatcher (~500 bp) Colonies with the brightest band, colony 4 and colony 5 with a ligation ratio of 10:1 and colony 5 and colony 6 with a ligation ratio of 3:1 were sequenced.
+                          <b>Figure 6. Colony PCR of pYD1-Aga2-SpyCatcher for different insert-to-backbone ligation ratios.</b> 
+                          <br></br>
+                          <i>Bands other than colonies 1 and 9 are at the correct length corresponding to the length of Aga2-SpyCatcher (~500 bp). Colonies with the brightest bands were sequence (colony 4 and colony 5 with a ligation ratio of 10:1 and colony 5 and colony 6 with a ligation ratio of 3:1).</i>
 
+                          <div style={styles.separator}></div>
                       </p>
 
                       <p style={styles.paragraph}>
@@ -175,8 +193,10 @@ export function Results() {
 
                           <br></br><br></br>
 
-                          <b>Figure 7. Colony PCR of pYD1-Aga2-SpyTag for different insert-to-backbone ligation ratios.</b> All bands are at the correct length corresponding to the length of Aga2-SpyTag (~200 bp). Colonies with the brightest band, colony 10 and colony 11 with the ligation ratio of 10:1 were sequenced.
-
+                          <b>Figure 7. Colony PCR of pYD1-Aga2-SpyTag for different insert-to-backbone ligation ratios.</b> 
+                          <br></br>
+                          <i>All bands are at the correct length corresponding to the length of Aga2-SpyTag (~200 bp). Colonies with the brightest band, colony 10 and colony 11 with the ligation ratio of 10:1 were sequenced.</i>
+                          
                       </p>
                   </div>
               </DropdownSection>
@@ -191,8 +211,10 @@ export function Results() {
                           <br></br><br></br>
                           <img src="https://static.igem.wiki/teams/5556/results/st-gfp-protein-expr-test.webp" style={{width: "50rem"}}></img>
                           <br></br><br></br>
-                          <b>Figure 8. SDS-PAGE gel of SpyTag-GFP in BL21 grown at 37 °C induced at different IPTG concentrations.</b> Bands corresponding to the length of ST-GFP (~30 kDa) appear in whole cell and soluble experimental samples that are absent in the controls induced with 0 mM IPTG or taken 0h after induction.
-                          <br></br><br></br>
+                          <b>Figure 8. SDS-PAGE gel of SpyTag-GFP in BL21 grown at 37 °C induced at different IPTG concentrations.</b> 
+                          <br></br>
+                          <i>Bands corresponding to the length of ST-GFP (~30 kDa) appear in whole cell and soluble experimental samples that are absent in the controls induced with 0 mM IPTG or taken 0h after induction.</i>
+                          <div style={styles.separator}></div>
 
                           After determining optimal temperature conditions and IPTG concentrations for protein expression, 4 L of SpyTag-GFP in BL21 were grown at 37 °C and induced with 0.1 mM IPTG for large-scale protein expression and extraction. One day after induction, the 4 L culture was pelleted and sonicated, and the SpyTag-GFP in the cell lysate was purified through nickel bead chromatography.
                           <br></br><br></br>
@@ -201,7 +223,10 @@ export function Results() {
 
                           <br></br><br></br>
 
-                          <b>Figure 9. SDS-PAGE gel containing protein samples taken from each step of the nickel bead chromatography protein purification of SpyTag-GFP.</b> High protein concentration of pure SpyTag-GFP is observed in the pure protein sample, with a faint band corresponding to SpyTag-GFP present in the initial elusion sample. This gel was destained overnight, meaning only extremely concentrated bands such as SpyTag-GFP in pure protein retain dye in the gel.
+                          <b>Figure 9. SDS-PAGE gel containing protein samples taken from each step of the nickel bead chromatography protein purification of SpyTag-GFP.</b> 
+                          <br></br>
+                          <i>High protein concentration of pure SpyTag-GFP is observed in the pure protein sample, with a faint band corresponding to SpyTag-GFP present in the initial elusion sample. This gel was destained overnight, meaning only extremely concentrated bands such as SpyTag-GFP in pure protein retain dye in the gel.</i>
+                          <div style={styles.separator}></div>
                       </p>
 
                       <p style={styles.paragraph}>
@@ -215,16 +240,22 @@ export function Results() {
                           <br></br><br></br>
                           <img src="https://static.igem.wiki/teams/5556/results/gfp-rfp-protein-expr-test.webp" style={{width: "50rem"}}></img>
                           <br></br><br></br>
-                          <b>Figure 10. SDS-PAGE gel of GFP-RFP in BL21 induced with 1.0 mM IPTG grown at various temperature conditions with bands present at the incorrect mass.</b> Bands are clearly present in samples taken after overnight induction which are not present in the control zero hour post-induction samples.
-                          <br></br><br></br>
+                          <b>Figure 10. SDS-PAGE gel of GFP-RFP in BL21 induced with 1.0 mM IPTG grown at various temperature conditions with bands present at the incorrect mass.</b> 
+                          <br></br>
+                          <i>Bands are clearly present in samples taken after overnight induction which are not present in the control zero hour post-induction samples.</i>
+                          <div style={styles.separator}></div>
+
                           One possible explanation for these protein expression results were that the GFP-RFP linker was cleaved into GFP and RFP, which are both close to 30 kDa in mass, by a protease in BL21. Thus, samples that should have contained GFP-RFP would actually contain GFP and RFP that were not fused. Another possible explanation was that our GFP-RFP in BL21 contained a vector conferring ampicillin resistance, but lacked the GFP-RFP insert. However, after checking our cultures, we realized that the GFP-RFP in BL21 cultures were actually grown with kanamycin, which would prevent the growth of the BL21 that actually contained the pET23-mNeonGreen-mRuby3 plasmid. This led us to suspect that the plasmid present in the BL21 cultures was not pET23-mNeonGreen-mRuby3, and to confirm this hypothesis, plasmids were miniprepped from GFP-RFP in BL21 cultures and sequenced. Through sequencing, we matched the plasmids present in the suspected GFP-RFP in BL21 cultures to be our pET-28-SpyTag003-sfGFP construct instead of pET23-mNeonGreen-mRuby3.
                           <br></br><br></br>
                           We reran protein expression tests with BL21 containing the correct plasmid and grown in the correct ampicillin cultures, and our resulting gel showed the presence of bands at 56 kDa in the experimental group that are absent in the control group in cultures grown at 37 °C (Figure 11). As there was no significant difference observed between IPTG concentration for induction, 0.5 mM IPTG was chosen for future protein expression.
                           <br></br><br></br>
                           <img src="https://static.igem.wiki/teams/5556/results/gfp-rfp-protein-expr-test-success.webp" style={{width: "50rem"}}></img>
                           <br></br><br></br>
-                          <b>Figure 11. SDS-PAGE gel of GFP-RFP in BL21 grown at 37 °C induced at different IPTG concentrations.</b> Bands corresponding to the length of GFP-RFP (~56 kDa) appear in whole cell and soluble experimental samples that are absent in the controls induced with 0 mM IPTG.
-                          <br></br><br></br>
+                          <b>Figure 11. SDS-PAGE gel of GFP-RFP in BL21 grown at 37 °C induced at different IPTG concentrations.</b> 
+                          <br></br>
+                          <i>Bands corresponding to the length of GFP-RFP (~56 kDa) appear in whole cell and soluble experimental samples that are absent in the controls induced with 0 mM IPTG.</i>
+                          <div style={styles.separator}></div>
+                          
                           The large-scale protein expression started by growing 4 L of GFP-RFP in BL21 liquid culture at 37 °C induced with 0.5 mM IPTG. After overnight induction, the 4 L culture was pelleted, sonicated, and purified for GFP-RFP using nickel column chromatography. The proteins extracted from each step of the nickel column chromatography were loaded into an SDS-PAGE to determine the purity of GFP-RFP.
                           <br></br><br></br>
                           The pure protein lane was overloaded without dilution causing a very thick band to appear in the gel. Despite this, the band can still serve as a reference point for GFP-RFP. The final elution of GFP-RFP showed contamination at molecular weights of around 27 kDa and 18 kDa, which suggested that the link between GFP and RFP might have been cleaved by a protease for some portion of the protein. However, the band for the desired protein looked significantly thicker than the contaminants of GFP-RFP (Figure 12). Quantification with a nanodrop revealed a final concentration of our purified protein of 3.5 mg/mL.
@@ -232,7 +263,10 @@ export function Results() {
                           <img src="https://static.igem.wiki/teams/5556/results/gfp-rfp-protein-purif.webp" style={{width: "50rem"}}></img>
 
                           <br></br><br></br>
-                          <b>Figure 12. SDS-PAGE gel containing protein samples taken from each step of the nickel bead chromatography protein purification of GFP-RFP.</b> Overloading of pure protein fraction with high concentration of GFP-RFP resulted in an extremely thick band around 56 kDa. Contamination of pure protein sample by proteins with masses of approximately 30 kDa and 18 kDa may be observed in the pure protein and final elusion fractions, which may indicate that protein purification was not completely successful in purifying GFP-RFP or that the GFP-RFP linker may be getting cleaved.
+                          <b>Figure 12. SDS-PAGE gel containing protein samples taken from each step of the nickel bead chromatography protein purification of GFP-RFP.</b> 
+                          <br></br>
+                          <i>Overloading of pure protein fraction with high concentration of GFP-RFP resulted in an extremely thick band around 56 kDa. Contamination of pure protein sample by proteins with masses of approximately 30 kDa and 18 kDa may be observed in the pure protein and final elusion fractions, which may indicate that protein purification was not completely successful in purifying GFP-RFP or that the GFP-RFP linker may be getting cleaved.</i>
+                    
                       </p>
                   </div>
               </DropdownSection>
@@ -280,13 +314,15 @@ export function Results() {
                           Our green fluorescence microscopy images demonstrated green fluorescence at the positions of <i>E. coli</i> (Figure 13). Since the <i>E. coli</i> transformed with SpyCatcher-EhaA was not co-transformed with GFP constructs, the only source of green fluorescence was SpyTag-GFP, indicating that SpyCatcher-EhaA was expressed and folded as expected.
                           <br></br><br></br>
 
-                          <img src="https://static.igem.wiki/teams/5556/results/sc-ehaa-st-gfp.webp" style={{width: "50rem"}}></img>
+                          <img src="https://static.igem.wiki/teams/5556/results/sc-ehaa-st-gfp.webp" style={{width: "100%"}}></img>
 
                           <br></br><br></br>
 
-                          <b>Figure 13. Composite green fluorescence and bright-field microscopy images; 100x magnification.</b> (a) SpyCatcher-EhaA in BL21 induced with IPTG which has formed bonds with SpyTag-GFP. SpyTag-GFP, the location of which is identified by green fluorescence, was only present where <i>E. coli</i> is located. (b) SpyCatcher-EhaA in BL21 induced with IPTG without SpyTag-GFP added. (c) SpyCatcher-EhaA in BL21 not induced with IPTG with SpyTag-GFP added.
-
+                          <b>Figure 13. Composite green fluorescence and bright-field microscopy images; 100x magnification.</b> 
+                          <br></br>
+                          <i>(a) SpyCatcher-EhaA in BL21 induced with IPTG which has formed bonds with SpyTag-GFP. SpyTag-GFP, the location of which is identified by green fluorescence, was only present where <i>E. coli</i> is located. (b) SpyCatcher-EhaA in BL21 induced with IPTG without SpyTag-GFP added. (c) SpyCatcher-EhaA in BL21 not induced with IPTG with SpyTag-GFP added.</i>
                           <br></br><br></br>
+                          <div style={styles.separator}></div>
 
                           <h3>
 
@@ -298,9 +334,11 @@ export function Results() {
                           <br></br><br></br>
                           Samples of SpyTag-EhaA in BL21 and SpyCatcher-EhaA in BL21 were induced with 0 mM, 0.1 mM, and 1.0 mM of IPTG, and subsequently imaged via fluorescence microscopy. <i>E. coli</i> samples induced with 0 mM IPTG demonstrated no aggregation as expected. Samples induced with 0.1 mM and 1.0 mM IPTG demonstrated an increase in aggregate size as IPTG concentration for induction increased, suggesting the modulation of IPTG concentration as a method for control of aggregation size (Figure 14).
                           <br></br><br></br>
-                          <img src="https://static.igem.wiki/teams/5556/results/e-coli-aggregation.webp" style={{width: "50rem"}}></img>
+                          <img src="https://static.igem.wiki/teams/5556/results/e-coli-aggregation.webp" style={{width: "100%"}}></img>
                           <br></br><br></br>
-                          <b>Figure 14. Composite red fluorescence and bright-field of cleavage assay microscopy image.</b> (a) 60× magnification. Uninduced SpyTag-EhaA in BL21 and SpyCatcher-EhaA in BL21 demonstrates no aggregation of <i>E. coli</i>. (b) 100× magnification. SpyTag-EhaA in BL21 and SpyCatcher-EhaA in BL21 induced with 0.1 mM IPTG demonstrates aggregation of <i>E. coli</i>. (c) 100× magnification. SpyTag-EhaA in BL21 and SpyCatcher-EhaA in BL21 induced with 1.0 mM IPTG demonstrates large aggregations of <i>E. coli</i>.
+                          <b>Figure 14. Composite red fluorescence and bright-field of cleavage assay microscopy image.</b> 
+                          <br></br>
+                          <i>(a) 60× magnification. Uninduced SpyTag-EhaA in BL21 and SpyCatcher-EhaA in BL21 demonstrates no aggregation of <i>E. coli</i>. (b) 100× magnification. SpyTag-EhaA in BL21 and SpyCatcher-EhaA in BL21 induced with 0.1 mM IPTG demonstrates aggregation of <i>E. coli</i>. (c) 100× magnification. SpyTag-EhaA in BL21 and SpyCatcher-EhaA in BL21 induced with 1.0 mM IPTG demonstrates large aggregations of <i>E. coli</i>.</i>
                       </p>
                   </div>
               </DropdownSection>
@@ -347,19 +385,24 @@ export function Results() {
                     <br></br><br></br>
                     Samples of BL21 containing SpyTag-EhaA + TEV-EhaA or SpyCatcher-EhaA + TEV-EhaA were separately induced with 0.1 mM IPTG and incubated for 1 h. <i>E. coli</i> samples were then washed and resuspended in TEV buffer before being mixed together in order to form <i>E. coli</i> aggregates. Part of the samples was kept in LB broth as a control to study whether resuspension in TEV buffer had any influence on aggregate size. The similar size and shape of the aggregates in the two samples indicated that the use of TEV buffer instead of LB broth had no impact on aggregation formation (Figure 15).
                     <br></br><br></br>
-                    <img src="https://static.igem.wiki/teams/5556/results/e-coli-aggregates-resuspended.webp" style={{width: "50rem"}}></img>
+                    <img src="https://static.igem.wiki/teams/5556/results/e-coli-aggregates-resuspended.webp" style={{width: "100%"}}></img>
                     <br></br><br></br>
-                    <b>Figure 15: Composite red fluorescence and bright-field microscopy image; 100x magnification.</b> SpyCatcher-EhaA in BL21 mixed with SpyTag-EhaA in BL21 with no soluble TEV added after the incubation. The effect of resuspension in (a) TEV buffer on the aggregation is compared with (b) the aggregation in LB broth. 
-                    <br></br><br></br>
+                    <b>Figure 15: Composite red fluorescence and bright-field microscopy image; 100x magnification.</b> 
+                    <br></br>
+                    <i>SpyCatcher-EhaA in BL21 mixed with SpyTag-EhaA in BL21 with no soluble TEV added after the incubation. The effect of resuspension in (a) TEV buffer on the aggregation is compared with (b) the aggregation in LB broth. </i>
+                    <div style={styles.separator}></div>
+
                     5 uL of soluble TEV protease from NEB was added into samples of SpyCatcher-EhaA and SpyTag-EhaA in <i>E. coli</i> as they were being mixed to observe whether the TEV recognition site in the linker sequence of SpyTag-EhaA was accessible. Incubation lasted for 2 hours before imaging with red fluorescence microscopy. 
                     <br></br><br></br>
                     <i>E. coli</i> samples which had been induced to express SpyTag-EhaA and SpyCatcher-EhaA and mixed with TEV protease contained no bacterial aggregates, implying successful cleavage of the inter-organismal bond by the protease (Figure 16).
                     <br></br><br></br>
-                    <img src='https://static.igem.wiki/teams/5556/results/soluble-tev-microscopy.webp' style={{width: "40rem"}}></img>
+                    <img src='https://static.igem.wiki/teams/5556/results/soluble-tev-microscopy.webp' style={{width: "35rem"}}></img>
 
                     <br></br><br></br>
-                    <b>Figure 16: Composite red fluorescence and bright-field microscopy image of soluble TEV incubation assay; 100x magnification.</b> A volume of 5 uL of TEV protease from NEB was mixed  with<i>E. coli</i> induced with 0.1 mM IPTG SpyCatcher-EhaA and SpyTag-EhaA expression. No aggregation of cells were observed. 
-                    <br></br><br></br>
+                    <b>Figure 16: Composite red fluorescence and bright-field microscopy image of soluble TEV incubation assay; 100x magnification.</b>
+                    <br></br>
+                    <i>A volume of 5 uL of TEV protease from NEB was mixed  with<i>E. coli</i> induced with 0.1 mM IPTG SpyCatcher-EhaA and SpyTag-EhaA expression. No aggregation of cells were observed. </i>
+                    <div style={styles.separator}></div>
 
                     <h3>Soluble TEV Cleavage of <i>E. coli</i> Aggregates of Different Sizes</h3>
 
@@ -371,7 +414,9 @@ export function Results() {
                     <br></br><br></br>
                     <img src="https://static.igem.wiki/teams/5556/results/soluble-tev-microscopy-time-variation.webp" style={{width: "55rem"}}></img>
                     <br></br><br></br>
-                    <b>Figure 17: Composite red fluorescence and bright-field microscopy image of soluble TEV protease incubation assay; 100× magnification.</b> (a) Mixture of <i>E. coli</i> expressing SpyTag-EhaA and SpyCatcher-EhaA which was incubated for 2 hours 45 minutes, then subsequently mixed with 5 μL soluble TEV protease. (b) Mixture of <i>E. coli</i> expressing SpyTag-EhaA and SpyCatcher-EhaA which was incubated for 1 hour 45 minutes, then subsequently mixed with 5 μL soluble TEV protease. (c) Mixture of <i>E. coli</i> expressing SpyTag-EhaA and SpyCatcher-EhaA which was not incubated with soluble TEV protease. No significant difference was found between samples which were incubated with TEV protease for different amounts of time. 
+                    <b>Figure 17: Composite red fluorescence and bright-field microscopy image of soluble TEV protease incubation assay; 100× magnification.</b> 
+                    <br></br>
+                    <i>(a) Mixture of <i>E. coli</i> expressing SpyTag-EhaA and SpyCatcher-EhaA which was incubated for 2 hours 45 minutes, then subsequently mixed with 5 μL soluble TEV protease. (b) Mixture of <i>E. coli</i> expressing SpyTag-EhaA and SpyCatcher-EhaA which was incubated for 1 hour 45 minutes, then subsequently mixed with 5 μL soluble TEV protease. (c) Mixture of <i>E. coli</i> expressing SpyTag-EhaA and SpyCatcher-EhaA which was not incubated with soluble TEV protease. No significant difference was found between samples which were incubated with TEV protease for different amounts of time. </i>
                   </p>
                 </div>
               </DropdownSection>
@@ -385,8 +430,11 @@ export function Results() {
                     <br></br><br></br>
                     <img src="https://static.igem.wiki/teams/5556/results/gfp-rfp-soluble-tev.webp" style={{width: "50rem"}}></img>
                     <br></br><br></br>
-                    <b>Figure 18. An SDS-PAGE gel loaded with GFP-RFP samples with varying volumes of soluble TEV ordered from NEB.</b> The mass of GFP-RFP is 56 kDa, while the mass of both GFP and RFP are approximately 27 kDa. Samples of GFP-RFP with TEV protease demonstrated successful recognition and cleavage of TEV recognition sites at TEV protease at volumes as low as 0.1uL. 
-                    <br></br><br></br>
+                    <b>Figure 18. An SDS-PAGE gel loaded with GFP-RFP samples with varying volumes of soluble TEV ordered from NEB.</b> 
+                    <br></br>
+                    <i>The mass of GFP-RFP is 56 kDa, while the mass of both GFP and RFP are approximately 27 kDa. Samples of GFP-RFP with TEV protease demonstrated successful recognition and cleavage of TEV recognition sites at TEV protease at volumes as low as 0.1uL. </i>
+                    <div style={styles.separator}></div>
+                    
                     <h3>GFP-RFP Cleavage with TEV-EhaA</h3>
                     After confirming that the cleavage assay using our purified GFP-RFP and soluble TEV protease was successful, the next step towards our goal was to use the same assay to evaluate the activity of our TEV-EhaA fusion expressed in <i>E. coli</i>. Liquid cultures of TEV-EhaA in BL21 were induced with 100 ng/mL aTc and incubated for one hour, then pelleted. Pellets were resuspended in TEV buffer to a final OD of 0.1, 0.5, or 1.0. Finally, 10 uL of GFP-RFP was added to each reaction, incubated overnight, and the products were run on an SDS-PAGE gel.
                     <br></br><br></br>
@@ -394,8 +442,11 @@ export function Results() {
                     <br></br><br></br>
                     <img src="https://static.igem.wiki/teams/5556/results/gfp-rfp-tev-ehaa-sds-page.webp" style={{width: "50rem"}}></img>
                     <br></br><br></br>
-                    <b>Figure 19. An SDS-PAGE gel loaded with GFP-RFP samples cleaved by induced TEV-EhaA.</b> TEV-EhaA in BL21 cultures were either induced with 100 ng/mL aTc or not induced, then incubated for 1 hour and diluted to OD 0.1, OD 0.5, or OD 1.0. GFP-RFP were added into all TEV-EhaA in BL21 cultures and run through an SDS-PAGE gel in addition to pure GFP-RFP. Bands at 27 kDa corresponding to the size of cleaved GFP-RFP were observed for GFP-RFP added to TEV-EhaA in BL21 with OD 0.5 and OD 1.0.  
-                    <br></br><br></br>
+                    <b>Figure 19. An SDS-PAGE gel loaded with GFP-RFP samples cleaved by induced TEV-EhaA.</b> 
+                    <br></br>
+                    <i>TEV-EhaA in BL21 cultures were either induced with 100 ng/mL aTc or not induced, then incubated for 1 hour and diluted to OD 0.1, OD 0.5, or OD 1.0. GFP-RFP were added into all TEV-EhaA in BL21 cultures and run through an SDS-PAGE gel in addition to pure GFP-RFP. Bands at 27 kDa corresponding to the size of cleaved GFP-RFP were observed for GFP-RFP added to TEV-EhaA in BL21 with OD 0.5 and OD 1.0.  </i>
+                    <div style={styles.separator}></div>
+                    
                     <h3>GFP-RFP Cleavage Assay in LB vs TEV Buffer</h3>
                     Although we confirmed the ability of GFP-RFP to be cleaved by membrane-bound TEV protease in TEV buffer, we were concerned by our system's applications being limited if our fusion protein was inactive when in a more general non-reducing solution. To compare the activity of soluble TEV and membrane-bound TEV in reducing and non-reducing environments, we prepared samples of GFP-RFP, which were subsequently added to soluble TEV in TEV buffer, soluble TEV in LB broth, <i>E. coli</i> expressing TEV-EhaA in TEV buffer, and <i>E. coli</i> expressing TEV-EhaA in LB broth. We also prepared a sample of pure GFP-RFP to compare the concentration of uncleaved and cleaved GFP-RFP between the samples. 
                     <br></br><br></br>
@@ -403,9 +454,11 @@ export function Results() {
                     <br></br><br></br>
                     <img src="https://static.igem.wiki/teams/5556/results/gfp-rfp-tev-lb-cleavage-sds-page.webp" style={{width: "50rem"}}></img>
                     <br></br><br></br>
-                    <b>Figure 20. An SDS-PAGE gel loaded with GFP-RFP samples cleaved in TEV buffer or LB broth.</b> GFP-RFP cleaved with membrane-bound TEV protease in LB broth and in TEV buffer show significant amounts of proteins at 27 kDa compared with GFP-RFP samples that were not cleaved with TEV protease, indicating successful cleavage of GFP-RFP by membrane-bound TEV protease in both reducing and non-reducing environments.
+                    <b>Figure 20. An SDS-PAGE gel loaded with GFP-RFP samples cleaved in TEV buffer or LB broth.</b> 
+                    <br></br>
+                    <i>GFP-RFP cleaved with membrane-bound TEV protease in LB broth and in TEV buffer show significant amounts of proteins at 27 kDa compared with GFP-RFP samples that were not cleaved with TEV protease, indicating successful cleavage of GFP-RFP by membrane-bound TEV protease in both reducing and non-reducing environments.</i>
+                    <div style={styles.separator}></div>
 
-                    <br></br><br></br>
                     <h3>TEV-EhaA Cleavage of <i>E. coli</i> Aggregates</h3>
                     After validating that our protease was functional in the membrane via a cleavage assay, we proceeded to confirm its ability to sever the bonds between our microbes.
                     <br></br><br></br>
@@ -415,7 +468,9 @@ export function Results() {
                     <br></br><br></br>
                     <img src="https://static.igem.wiki/teams/5556/results/gfp-rfp-inducible-tev-microscopy.webp" style={{width: "55rem"}}></img>
                     <br></br><br></br>
-                    <b>Figure 21: Composite red fluorescence and bright-field microscopy image of the cleavage assay between the cotransformed SpyCatcher-EhaA and TEV-EhaA BL21 mixed with SpyTag-EhaA BL21; 100× magnification.</b> (a) TEV-EhaA in <i>E. coli</i> was induced with 0.1 mM aTc, resulting in no aggregation. (b) TEV-EhaA in <i>E. coli</i> in which no aTc was added for TEV-EhaA induction presented aggregation of <i>E. coli</i>. (c) For samples in which expression of SpyTag-EhaA and SpyCatcher-EhaA were not induced by IPTG, no aggregation was shown.
+                    <b>Figure 21: Composite red fluorescence and bright-field microscopy image of the cleavage assay between the cotransformed SpyCatcher-EhaA and TEV-EhaA BL21 mixed with SpyTag-EhaA BL21; 100× magnification.</b> 
+                    <br></br>
+                    <i>(a) TEV-EhaA in <i>E. coli</i> was induced with 0.1 mM aTc, resulting in no aggregation. (b) TEV-EhaA in <i>E. coli</i> in which no aTc was added for TEV-EhaA induction presented aggregation of <i>E. coli</i>. (c) For samples in which expression of SpyTag-EhaA and SpyCatcher-EhaA were not induced by IPTG, no aggregation was shown.</i>
                   </p>
                 </div>
               </DropdownSection>
@@ -431,10 +486,12 @@ export function Results() {
                     <br></br><br></br>
                     Using red fluorescence microscopy, <i>E. coli</i>-<i>E. coli</i> aggregates were observed to have reformed in samples reinduced with IPTG after cleavage by TEV-EhaA. These aggregates were not present in samples which were not induced with IPTG after cleavage by TEV-EhaA, indicating that inter-organismal bonds had successfully been reformed after cleavage (Figure 22).
                     <br></br><br></br>
-                    <img src="https://static.igem.wiki/teams/5556/results/reformation-microscopy.webp" style={{width: "40rem"}}></img>
+                    <img src="https://static.igem.wiki/teams/5556/results/reformation-microscopy.webp" style={{width: "45rem"}}></img>
                     <br></br><br></br>
-                    <b>Figure 22. Composite red fluorescence and bright-field microscopy image of aggregate reformation; 100× magnification.</b> <i>E. coli</i> BL21 were co-transformed with SpyTag-EhaA or SpyCatcher-EhaA under an IPTG-inducible promoter and TEV-EhaA under an anhydrotetracycline (aTc) promoter. (a) <i>E. coli</i> which were not induced with IPTG exhibited no aggregation. (b) <i>E. coli</i> which were induced with IPTG formed <i>E. coli</i> aggregations. (c) <i>E. coli</i> which were induced with IPTG and subsequently induced with aTc to express TEV-EhaA exhibited no <i>E. coli</i> aggregation. (d) <i>E. coli</i> which were induced with IPTG, induced with aTc to express TEV-EhaA, and then reinduced with IPTG exhibited <i>E. coli</i> aggregation similar to pre-aTc induction. 
-                    <br></br><br></br>
+                    <b>Figure 22. Composite red fluorescence and bright-field microscopy image of aggregate reformation; 100× magnification.</b> 
+                    <br></br>
+                    <i>E. coli BL21 were co-transformed with SpyTag-EhaA or SpyCatcher-EhaA under an IPTG-inducible promoter and TEV-EhaA under an anhydrotetracycline (aTc) promoter. (a) <i>E. coli</i> which were not induced with IPTG exhibited no aggregation. (b) <i>E. coli</i> which were induced with IPTG formed <i>E. coli</i> aggregations. (c) <i>E. coli</i> which were induced with IPTG and subsequently induced with aTc to express TEV-EhaA exhibited no <i>E. coli</i> aggregation. (d) <i>E. coli</i> which were induced with IPTG, induced with aTc to express TEV-EhaA, and then reinduced with IPTG exhibited <i>E. coli</i> aggregation similar to pre-aTc induction. </i>
+              
                   </p>
                 </div>
               </DropdownSection>
@@ -472,7 +529,9 @@ export function Results() {
                     <br></br><br></br>
                     <img src="https://static.igem.wiki/teams/5556/results/coculture-growth-curve.webp" style={{width: "50rem"}}></img>
                     <br></br><br></br>
-                    <b>Figure 23. Growth curve of DH5a culture, CEN.PK2 culture, and DH5a with CEN.PK2 coculture over 48 hours.</b> The coculture OD<sub>600</sub> measurements start between that of CEN.PK2 and DH5a from hours 20-25, but exceed the OD<sub>600</sub> measurements of individual cultures at hour 45. 
+                    <b>Figure 23. Growth curve of DH5a culture, CEN.PK2 culture, and DH5a with CEN.PK2 coculture over 48 hours.</b> 
+                    <br></br>
+                    <i>The coculture OD<sub>600</sub> measurements start between that of CEN.PK2 and DH5a from hours 20-25, but exceed the OD<sub>600</sub> measurements of individual cultures at hour 45. </i>
                     </p>
                 </div>
               </DropdownSection>
@@ -489,14 +548,20 @@ export function Results() {
                     <br></br><br></br>
                     <img src="https://static.igem.wiki/teams/5556/results/st-ehaa-sc-649-microsccopy.webp" style={{width: "50rem"}}></img>
                     <br></br><br></br>
-                    <b>Figure 24:  Fluorescence and bright-field microscopy image for <i>S. cerevisiae</i>-<i>E. coli</i> clicking assay; 100× magnification.</b> <i>S. cerevisiae</i> was induced in SC/galactose media for 1 day and mixed with <i>E. coli</i> induced with 0.1 mM IPTG. No adhesion between members of different microbial species was observed, and <i>S. cerevisiae</i> cells exhibited self-aggregation.
-                    <br></br><br></br>
+                    <b>Figure 24:  Fluorescence and bright-field microscopy image for <i>S. cerevisiae</i>-<i>E. coli</i> clicking assay; 100× magnification.</b> 
+                    <br></br>
+                    <i>S. cerevisiae was induced in SC/galactose media for 1 day and mixed with <i>E. coli</i> induced with 0.1 mM IPTG. No adhesion between members of different microbial species was observed, and <i>S. cerevisiae</i> cells exhibited self-aggregation.</i>
+                    <div style={styles.separator}></div>
+
                     In further experimentation, we sought to determine the cause of the self-aggregation of <i>S. cerevisiae</i> and identify whether it was a consequence of the pESC-W-SpyCatcher-649 construct, the SpyCatcher-649 protein, the growth or induction conditions, or another unanticipated factor. To investigate this, we imaged samples of both modified and unmodified <i>S. cerevisiae</i> at different dilutions (Figure 25). This led us to conclude that aggregation was caused by yeast cell density rather than the modifications we made, as even the unmodified CEN.PK2 cells aggregated when the culture was dense enough.
                     <br></br><br></br>
                     <img src="https://static.igem.wiki/teams/5556/engineering/diluted-undiluted-yeast.webp" style={{width: "50rem"}}></img>
                     <br></br><br></br>
-                    Figure 25: Dilutions of modified and unmodified <i>S. cerevisiae</i>. (a) Modified, undiluted. (b) Modified, diluted. (c) Unmodified, undiluted. (d) Unmodified, diluted.
-                    <br></br><br></br>
+                    <b>Figure 25: Dilutions of modified and unmodified <i>S. cerevisiae</i>.</b> 
+                    <br></br>
+                    <i>(a) Modified, undiluted. (b) Modified, diluted. (c) Unmodified, undiluted. (d) Unmodified, diluted.</i>
+                    <div style={styles.separator}></div>
+
                     <h3>
                       Results: Attempts to Improve Microbial Aggregation via Modulation Microbial Species Ratio
                     </h3>
@@ -504,10 +569,13 @@ export function Results() {
                     <br></br><br></br>
                     In samples of all three mixing ratios, adhesion between two members of different microbial species did not occur (Figure 26). Given that we knew from <i>E. coli</i>-only experiments that SpyCatcher-EhaA was functional in the membrane, we knew that there had to be an issue arising surrounding SpyCatcher-649 in CEN.PK2.
                     <br></br><br></br>
-                    <img src="https://static.igem.wiki/teams/5556/results/aggregation-ratio.webp" style={{width:"50rem"}}></img>
+                    <img src="https://static.igem.wiki/teams/5556/results/aggregation-ratio.webp" style={{width:"100%"}}></img>
                     <br></br><br></br>
-                    <b>Figure 26. Fluorescence microscopy images</b> of (a) 1:1 induced <i>S. cerevisiae</i> to induced E .coli, (b) 1:1 induced <i>S. cerevisiae</i> to uninduced <i>E. coli</i>, (c) 5:1 induced <i>S. cerevisiae</i> to induced <i>E. coli</i>, (d) 5:1 induced <i>S. cerevisiae</i> to uninduced <i>E. coli</i>, (e) 9:1 induced <i>S. cerevisiae</i> to induced <i>E. coli</i>, (f) 9:1 induced <i>S. cerevisiae</i> to uninduced <i>E. coli</i>, and (g) induced <i>S. cerevisiae</i>. Induced <i>E. coli</i> were induced to express SpyTag-EhaA, while induced <i>S. cerevisiae</i> were induced to express SpyCatcher-649. All conditions lacked evidence of intercellular adhesion between <i>E. coli</i> and <i>S. cerevisiae</i>.
-                    <br></br><br></br>
+                    <b>Figure 26. Fluorescence microscopy images of (a) 1:1 induced <i>S. cerevisiae</i> to induced E .coli, (b) 1:1 induced <i>S. cerevisiae</i> to uninduced <i>E. coli</i>, (c) 5:1 induced <i>S. cerevisiae</i> to induced <i>E. coli</i>, (d) 5:1 induced <i>S. cerevisiae</i> to uninduced <i>E. coli</i>, (e) 9:1 induced <i>S. cerevisiae</i> to induced <i>E. coli</i>, (f) 9:1 induced <i>S. cerevisiae</i> to uninduced <i>E. coli</i>, and (g) induced <i>S. cerevisiae</i>. </b>
+                    <br></br>
+                    <i>Induced <i>E. coli</i> were induced to express SpyTag-EhaA, while induced <i>S. cerevisiae</i> were induced to express SpyCatcher-649. All conditions lacked evidence of intercellular adhesion between <i>E. coli</i> and <i>S. cerevisiae</i>.</i>
+                    <div style={styles.separator}></div>
+
                     <h3>
                       Results: SpyCatcher-649 Expression in <i>S. cerevisiae</i>
                     </h3>
@@ -519,8 +587,11 @@ export function Results() {
                     <br></br><br></br>
                     <img src="https://static.igem.wiki/teams/5556/results/sc-649-western-blot.webp" style={{width: "50rem"}}></img>
                     <br></br><br></br>
-                    <b>Figure 27: Western Blot nitrocellulose membrane loaded with samples of lysed SpyCatcher-649 in CEN.PK2 and lysed pESC-W in CEN.PK2 and anti-FLAG antibodies.</b> Anti-FLAG antibodies on the membrane should adhere to the FLAG tag present on SpyCatcher-649, however, all samples presented bands around 100 kDa regardless of whether pESC-W-SpyCatcher-649 was transformed into the cell samples.
-                    <br></br><br></br>
+                    <b>Figure 27: Western Blot nitrocellulose membrane loaded with samples of lysed SpyCatcher-649 in CEN.PK2 and lysed pESC-W in CEN.PK2 and anti-FLAG antibodies.</b> 
+                    <br></br>
+                    <i>Anti-FLAG antibodies on the membrane should adhere to the FLAG tag present on SpyCatcher-649, however, all samples presented bands around 100 kDa regardless of whether pESC-W-SpyCatcher-649 was transformed into the cell samples.</i>
+                    <div style={styles.separator}></div>
+
                     <h3>
                       Results: Study of SpyCatcher-649 Surface Display in <i>S. cerevisiae</i> Using SpyTag-GFP 
                     </h3>
@@ -528,10 +599,13 @@ export function Results() {
                     <br></br><br></br>
                     Samples of SpyCatcher-649 in CEN.PK2 were induced in SC/galactose media, while samples of uninduced SpyCatcher-649 in CEN.PK2 were grown in SC/glucose media. After 48 h of incubation, purified SpyTag-GFP was added to both induced and uninduced <i>S. cerevisiae</i>. Correct expression and display of SpyCatcher-649 should result in green fluorescence at the edges of <i>S. cerevisiae</i> cells in induced samples. However, no green fluorescence was observed in microscopy images of both induced and uninduced SpyCatcher-649 in CEN.PK2 samples, indicating that SpyCatcher-649 was not operating as intended (Figure 28). 
                     <br></br><br></br>
-                    <img src="https://static.igem.wiki/teams/5556/results/sc-649-st-gfp.webp" style={{width: "50rem"}}></img>
+                    <img src="https://static.igem.wiki/teams/5556/results/sc-649-st-gfp.webp" style={{width: "100%"}}></img>
                     <br></br><br></br>
-                    <b>Figure 28: Fluorescence and bright-field microscopy image for SpyCatcher-649 in CEN.PK2 and ST-GFP clicking assay; 100× magnification.</b> (a) SpyCatcher-649 in CEN.PK2 induced in SC/galactose media and (b) SpyCatcher-649 in CEN.PK2 without galactose induction were incubated for 2 days. As no green fluorescence is observed in (a), and the aggregation of <i>S. cerevisiae</i> is the same as the negative control (b), SpyCatcher-649 was concluded to lack the ability to bond with SpyTag-GFP.
-                    <br></br><br></br>
+                    <b>Figure 28: Fluorescence and bright-field microscopy image for SpyCatcher-649 in CEN.PK2 and ST-GFP clicking assay; 100× magnification.</b> 
+                    <br></br>
+                    <i>(a) SpyCatcher-649 in CEN.PK2 induced in SC/galactose media and (b) SpyCatcher-649 in CEN.PK2 without galactose induction were incubated for 2 days. As no green fluorescence is observed in (a), and the aggregation of <i>S. cerevisiae</i> is the same as the negative control (b), SpyCatcher-649 was concluded to lack the ability to bond with SpyTag-GFP.</i>
+                    <div style={styles.separator}></div>
+
                     <h3>
                       Results: Study of SpyCatcher-649 Surface Display in <i>S. cerevisiae</i> Using Western Blot
                     </h3>
@@ -543,7 +617,9 @@ export function Results() {
                     <br></br><br></br>
                     <img src="https://static.igem.wiki/teams/5556/results/sc-649-tev-westernblot.webp" style={{width: "50rem"}}></img>
                     <br></br><br></br>
-                    <b>Figure 29: Western Blot nitrocellulose membrane with anti-FLAG antibodies loaded with samples of lysed SpyCatcher-649 in CEN.PK2 with and without TEV protease from NEB added.</b> Samples of SpyCatcher-649 in CEN.PK2 in which TEV protease were added presented bands at 100 kDa, around the size of negative controls without TEV protease, instead of at the expected size of SpyCatcher cleaved from the 649 stalk at 12 kDa. 
+                    <b>Figure 29: Western Blot nitrocellulose membrane with anti-FLAG antibodies loaded with samples of lysed SpyCatcher-649 in CEN.PK2 with and without TEV protease from NEB added.</b> 
+                    <br></br>
+                    <i>Samples of SpyCatcher-649 in CEN.PK2 in which TEV protease were added presented bands at 100 kDa, around the size of negative controls without TEV protease, instead of at the expected size of SpyCatcher cleaved from the 649 stalk at 12 kDa. </i>
                   </p>
                 </div>
               </DropdownSection>
@@ -560,8 +636,11 @@ export function Results() {
                     <br></br><br></br>
                     <img src="https://static.igem.wiki/teams/5556/results/yeast-aga-microscopy.webp" style={{width: "50rem"}}></img>
                     <br></br><br></br>
-                    <b>Figure 30. Bright field microscopy image for SpyTag-Aga2 and SpyCatcher-Aga2 in <i>S. cerevisiae</i>; 100x magnification.</b> (a) Induced SpyTag-Aga2 and SpyCatcher-Aga2 in <i>S. cerevisiae</i> generated sizable aggregates. (b) The uninduced sample demonstrated little aggregation.
-                    <br></br><br></br>
+                    <b>Figure 30. Bright field microscopy image for SpyTag-Aga2 and SpyCatcher-Aga2 in <i>S. cerevisiae</i>; 100x magnification.</b> 
+                    <br></br>
+                    <i>(a) Induced SpyTag-Aga2 and SpyCatcher-Aga2 in <i>S. cerevisiae</i> generated sizable aggregates. (b) The uninduced sample demonstrated little aggregation.</i>
+                    <div style={styles.separator}></div>
+                    
                     <h3>
                       Results: <i>E. coli</i>-<i>S. cerevisiae</i> Aggregate Formation
                     </h3>
@@ -571,10 +650,12 @@ export function Results() {
                     <br></br><br></br>
                     Confocal microscopy revealed sizable aggregates in our induced samples that were lacking in the controls (Figure 31).
                     <br></br><br></br>
-                    <img src="https://static.igem.wiki/teams/5556/engineering/aga2-yeast-st-bacteria.webp" style={{width: "50rem"}}></img>
+                    <img src="https://static.igem.wiki/teams/5556/engineering/aga2-yeast-st-bacteria.webp" style={{width: "100%"}}></img>
                     <br></br><br></br>
-                    <b>Figure 31. Composite red fluorescence and bright field microscopy image for SpyTag-Aga2 in <i>S. cerevisiae</i> and SpyCatcher-EhaA in <i>E. coli</i>; 100x magnification.</b> (a) The mixed uninduced species show no sign of assembly formation. (b) Induced SpyTag and SpyCatcher create aggregates in the experimental sample.
-                    <br></br><br></br>
+                    <b>Figure 31. Composite red fluorescence and bright field microscopy image for SpyTag-Aga2 in <i>S. cerevisiae</i> and SpyCatcher-EhaA in <i>E. coli</i>; 100x magnification.</b> 
+                    <br></br>
+                    <i>(a) The mixed uninduced species show no sign of assembly formation. (b) Induced SpyTag and SpyCatcher create aggregates in the experimental sample.</i>
+                    <div style={styles.separator}></div>
                     To make this result quantitative, we conducted a Welch's two-sample t-test on the captured images. This test confirmed that the size of aggregates in our experimental sample was significantly larger than in our controls, with a p-value &lt; 0.005.
                   </p>
                 </div>

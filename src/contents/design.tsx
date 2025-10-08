@@ -599,94 +599,94 @@ export function Design() {
             <h2 style={styles.heading}>References</h2>
           </div>
           <div style={styles.separator}></div>
-          <p>
+          <p style={styles.paragraph}>
             [1] D. S. Glass and I. H. Riedel-Kruse, “A Synthetic Bacterial
             Cell-Cell Adhesion Toolbox for Programming Multicellular
             Morphologies and Patterns,” Cell, vol. 174, no. 3, pp. 649-658.e16,
             Jul. 2018, doi: https://doi.org/10.1016/j.cell.2018.06.041.{" "}
-            <br></br>
+            <br></br><br></br>
             [2] W.-F. Song, W.-Q. Yao, Q.-W. Chen, D. Zheng, Z.-Y. Han, and
             X.-Z. Zhang, “In Situ Bioorthogonal Conjugation of Delivered
             Bacteria with Gut Inhabitants for Enhancing Probiotics
             Colonization,” ACS Central Science, vol. 8, no. 9, pp. 1306–1317,
             Aug. 2022, doi: https://doi.org/10.1021/acscentsci.2c00533.{" "}
-            <br></br>
+            <br></br><br></br>
             [3] B. Zakeri et al., “Peptide tag forming a rapid covalent bond to
             a protein, through engineering a bacterial adhesin,” Proceedings of
             the National Academy of Sciences, vol. 109, no. 12, pp. E690–E697,
-            Feb. 2012, doi: https://doi.org/10.1073/pnas.1115485109. <br></br>
+            Feb. 2012, doi: https://doi.org/10.1073/pnas.1115485109. <br></br><br></br>
             [4] S. Nicchi et al., “Decorating the surface of Escherichia coli
             with bacterial lipoproteins: a comparative analysis of different
             display systems,” Microbial Cell Factories, vol. 20, no. 1, Feb.
-            2021, doi: https://doi.org/10.1186/s12934-021-01528-z. <br></br>
+            2021, doi: https://doi.org/10.1186/s12934-021-01528-z. <br></br><br></br>
             [5] M. T. Kozlowski, B. R. Silverman, C. P. Johnstone, and D. A.
             Tirrell, “Genetically Programmable Microbial Assembly,” ACS
             Synthetic Biology, vol. 10, no. 6, pp. 1351–1359, May 2021, doi:
-            https://doi.org/10.1021/acssynbio.0c00616. <br></br>
+            https://doi.org/10.1021/acssynbio.0c00616. <br></br><br></br>
             [6] A. H. Keeble, A. Banerjee, M. P. Ferla, S. C. Reddington, I. N.
             A. K. Anuar, and M. Howarth, “Evolving Accelerated Amidation by
             SpyTag/SpyCatcher to Analyze Membrane Dynamics,” Angewandte Chemie
             International Edition, vol. 56, no. 52, pp. 16521–16525, Dec. 2017,
-            doi: https://doi.org/10.1002/anie.201707623. <br></br>
+            doi: https://doi.org/10.1002/anie.201707623. <br></br><br></br>
             [7] V. Salema et al., “Selection of Single Domain Antibodies from
             Immune Libraries Displayed on the Surface of E. coli Cells with Two
             β-Domains of Opposite Topologies,” PLOS ONE, vol. 8, no. 9, pp.
             e75126–e75126, Sep. 2013, doi:
-            https://doi.org/10.1371/journal.pone.0075126. <br></br>
+            https://doi.org/10.1371/journal.pone.0075126. <br></br><br></br>
             [8] C. Andreu and M. lí del Olmo, “Yeast arming systems: pros and
             cons of different protein anchors and other elements required for
             display,” Applied Microbiology and Biotechnology, vol. 102, no. 6,
             pp. 2543–2561, Feb. 2018, doi:
-            https://doi.org/10.1007/s00253-018-8827-6. <br></br>
+            https://doi.org/10.1007/s00253-018-8827-6. <br></br><br></br>
             [9] C. McMahon et al., “Yeast surface display platform for rapid
             discovery of conformationally selective nanobodies,” Nature
             Structural & Molecular Biology, vol. 25, no. 3, pp. 289–296, Mar.
-            2018, doi: https://doi.org/10.1038/s41594-018-0028-6. <br></br>
+            2018, doi: https://doi.org/10.1038/s41594-018-0028-6. <br></br><br></br>
             [10] X. Chen, J. L. Zaro, and W.-C. Shen, “Fusion protein linkers:
             Property, design and functionality,” Advanced Drug Delivery Reviews,
             vol. 65, no. 10, pp. 1357–1369, Oct. 2013, doi:
-            https://doi.org/10.1016/j.addr.2012.09.039. <br></br>
+            https://doi.org/10.1016/j.addr.2012.09.039. <br></br><br></br>
             [11] H. Thie, T. Schirrmann, M. Paschke, S. Dübel, and M. Hust, “SRP
             and Sec pathway leader peptides for antibody phage display and
             antibody fragment production in E. coli,” New Biotechnology, vol.
             25, no. 1, pp. 49–54, Jun. 2008, doi:
-            https://doi.org/10.1016/j.nbt.2008.01.001. <br></br>
+            https://doi.org/10.1016/j.nbt.2008.01.001. <br></br><br></br>
             [12] M. C. Kieke, B. K. Cho, E. T. Boder, D. M. Kranz, and K. D.
             Wittrup, “Isolation of anti-T cell receptor scFv mutants by yeast
             surface display,” Protein Engineering Design and Selection, vol. 10,
             no. 11, pp. 1303–1310, Nov. 1997, doi:
-            https://doi.org/10.1093/protein/10.11.1303. <br></br>
+            https://doi.org/10.1093/protein/10.11.1303. <br></br><br></br>
             [13] “Addgene: pYD1,” Addgene.org, 2025.
-            https://www.addgene.org/73447/ (accessed Oct. 05, 2025). <br></br>
+            https://www.addgene.org/73447/ (accessed Oct. 05, 2025). <br></br><br></br>
             [14] S. A. Mahmoud and P. Chien, “Regulated Proteolysis in
             Bacteria,” Annual Review of Biochemistry, vol. 87, no. 1, pp.
             677–696, Jun. 2018, doi:
-            https://doi.org/10.1146/annurev-biochem-062917-012848. <br></br>
+            https://doi.org/10.1146/annurev-biochem-062917-012848. <br></br><br></br>
             [15] J. Arnau, C. Lauritzen, G. E. Petersen, and J. Pedersen,
             “Current strategies for the use of affinity tags and tag removal for
             the purification of recombinant proteins,” Protein Expression and
             Purification, vol. 48, no. 1, pp. 1–13, Jul. 2006, doi:
-            https://doi.org/10.1016/j.pep.2005.12.002. <br></br>
+            https://doi.org/10.1016/j.pep.2005.12.002. <br></br><br></br>
             [16] F. Cesaratto, O. R. Burrone, and G. Petris, “Tobacco Etch Virus
             protease: A shortcut across biotechnologies,” Journal of
             Biotechnology, vol. 231, pp. 239–249, Aug. 2016, doi:
-            https://doi.org/10.1016/j.jbiotec.2016.06.012. <br></br>
+            https://doi.org/10.1016/j.jbiotec.2016.06.012. <br></br><br></br>
             [17] P. Quehl, J. Schüürmann, J. Hollender, and J. Jose, “Improving
             the activity of surface displayed cytochrome P450 enzymes by
             optimizing the outer membrane linker,” Biochimica et Biophysica Acta
             (BBA) - Biomembranes, vol. 1859, no. 1, pp. 104–116, Jan. 2017, doi:
-            https://doi.org/10.1016/j.bbamem.2016.10.022. <br></br>
+            https://doi.org/10.1016/j.bbamem.2016.10.022. <br></br><br></br>
             [18] GSL Biotech LLC, “pET-28a(+) Sequence and Map,” SnapGene, 2023.
             https://www.snapgene.com/plasmids/pet_and_duet_vectors_(novagen)/pET-28a(%2B){" "}
-            <br></br>
+            <br></br><br></br>
             [19] L. Schwiesow, “Plasmids 101: Plasmid Incompatibility,”
             blog.addgene.org, Mar. 31, 2020.
             https://blog.addgene.org/plasmids-101-plasmid-incompatibility{" "}
-            <br></br>
+            <br></br><br></br>
             [20] A. H. Keeble et al., “Approaching infinite affinity through
             engineering of peptide–protein interaction,” Proceedings of the
             National Academy of Sciences, vol. 116, no. 52, pp. 26523–26533,
-            Dec. 2019, doi: https://doi.org/10.1073/pnas.1909653116. <br></br>
+            Dec. 2019, doi: https://doi.org/10.1073/pnas.1909653116. <br></br><br></br>
             [21] İ. İNCİR, Ö. KAPLAN, S. BİLGİN, and İ. GÖKÇE, “Development of a
             Fluorescent Protein Based FRET Biosensor for Determination of
             Protease Activity,” Sakarya University Journal of Science, Sep.
