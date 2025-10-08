@@ -1,4 +1,3 @@
-
 export const ProofOfConcept = () => {
   return (
     <div className="container mt-4">
