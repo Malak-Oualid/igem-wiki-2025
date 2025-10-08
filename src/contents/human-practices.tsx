@@ -48,15 +48,15 @@ export function HumanPractices() {
     },
     {
       id: "heading5-section",
-      title: "What Good is a Tool if there's No One to Use it?",
+      title: "Healthcare Application",
     },
     {
       id: "heading6-section",
-      title: "From Healthcare to Biomanufacturing",
+      title: "Manufacturing Application",
     },
     {
       id: "heading7-section",
-      title: "Expanding Cohera's Reach",
+      title: "Environment Application",
     },
     {
       id: "heading8-section",
@@ -336,7 +336,7 @@ export function HumanPractices() {
               <div className="row mt-5">
                 <div className="col-12">
                   <div className="applications-section">
-                    <SectionHeader title="Applications" color="#121212" />
+                    <SectionHeader title="Applications" color="#374D82" />
 
                     <div
                       className="applications-content"

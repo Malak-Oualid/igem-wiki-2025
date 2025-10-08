@@ -98,8 +98,8 @@ export function NaturalRubberManufacturing() {
       lineHeight: 0.8,
     },
     spearheadBodyText: {
-      marginTop: "8px",
-      fontSize: "17.5px", 
+      marginTop: "15px",
+      fontSize: "17px", 
       lineHeight: 1.25, 
     },
     shText1: {
@@ -175,7 +175,7 @@ export function NaturalRubberManufacturing() {
                   }}
                 >
                   <img
-                    src="https://static.igem.wiki/teams/5556/home/mcgill.webp"
+                    src="https://static.igem.wiki/teams/5556/hp/rubber-page-icon.webp"
                     alt="Colorectal Cancer Therapeutic"
                     style={{
                       width: "100%",
@@ -207,6 +207,7 @@ export function NaturalRubberManufacturing() {
                       fill="#82BF84"
                       mask="url(#path-1-inside-1_295_102)"
                     />
+                    
                   </g>
                   <foreignObject x="12%" y="8%" width="85%" height="84%">
                     <div style={styles.spearheadHead}>
@@ -377,7 +378,7 @@ export function NaturalRubberManufacturing() {
                 minHeight: "89px",
               }}
             >
-              <svg
+              {/* <svg
                 width="89"
                 height="89"
                 viewBox="0 0 89 89"
@@ -391,7 +392,12 @@ export function NaturalRubberManufacturing() {
                   stroke-linecap="round"
                   stroke-linejoin="round"
                 />
-              </svg>
+              </svg> */}
+              <img
+                  src="https://static.igem.wiki/teams/5556/hp/rubber-item.webp"
+                  alt="Application 1"
+                  className="application-image"
+                />
             </span>
             <span
               style={{
@@ -421,7 +427,7 @@ export function NaturalRubberManufacturing() {
             <p>
               Within the field of biomanufacturing, the Cohera tool can be leveraged to facilitate the diffusion of compounds for split metabolic pathway-based biosynthesis, enabling the production of complex polymers such as natural rubber. <a href="https://2025.igem.wiki/mcgill/applications" className="custom-link">Click here</a> to learn more about the design of this application.
               <br></br><br></br>
-              To ensure that we are applying our tool in a way that is technically sound, competitive in the industry, and, most importantly, ethical, we have conducted 12 application-specific consultations. Scroll to learn more about our biomanufacturing-based human practices work. 
+              To ensure that we are applying our tool in a way that is technically sound, competitive in the industry, and, most importantly, ethical, we have conducted <span style={{ color: "#F4A261", fontWeight: "bold" }}>12 application-specific consultations.</span> Scroll to learn more about our biomanufacturing-based human practices work. 
             </p>
           </DescriptionBox>
 
@@ -448,15 +454,18 @@ export function NaturalRubberManufacturing() {
             <h2 style={styles.heading}>Dr. Codruta Ignea</h2>
           </div>
           <div style={styles.separator}></div>
-
-          <p style={styles.paragraph}>
+           {/* DropdownSection for text only */}
+          <DropdownSection title="Consultation Summary">
+            <div>
+              <p style={styles.paragraph}>
             Dr. Codruta Ignea is one of two principal investigators on our team. Her research expertise lies in synthetic biology and metabolic engineering, with a particular focus on biosynthesizing specific plant-derived compounds. 
             <br></br><br></br>
             Following a metabolic engineering class taught by Dr. Ignea, one of our team members became interested in <b>split pathway biosynthesis</b> and <b>the potential for improving it with Cohera</b>. Through our team’s personal literature review, we gained a deeper understanding of this biomanufacturing technique, which involves coculturing different microorganisms and splitting the pathway for producing a compound between them. We realized that by linking these organisms more closely together, we had the <b>potential to increase the ease with which intermediate metabolites could be transferred between microbes, thereby increasing biosynthesis yields</b>.
             <br></br><br></br>
             When we shared the idea of incorporating a biomanufacturing aspect to Cohera, Dr. Ignea met us with excitement! She <b>vouched for this idea of using a split pathway to provide efficiency not provided by single-organism biosynthesis</b>. She suggested that we work next on finding a real-world example of a compound to produce using this method. 
-
           </p>
+            </div>
+          </DropdownSection>
 
           <div id="martin-section" style={{
               ...styles.headingContainer,
@@ -480,14 +489,19 @@ export function NaturalRubberManufacturing() {
             <h2 style={styles.heading}>Dr. Hector Garcia Martin</h2>
           </div>
           <div style={styles.separator}></div>
-
-          <p style={styles.paragraph}>
+          {/* DropdownSection for text only */}
+          <DropdownSection title="Consultation Summary">
+            <div>
+              <p style={styles.paragraph}>
             Dr. Hector Garcia Martin, a synthetic biology staff scientist at the Lawrence Berkeley National Laboratory, works on bioengineering cells to produce biofuels and other renewable products. We reached out to Dr. Martin for an initial perspective on our system and its potential application in biomanufacturing.
             <br></br><br></br>
             While he expressed enthusiasm for the project overall, Dr. Martin raised concerns about its feasibility in large-scale manufacturing. He noted that there is currently little research into <b>commercially viable co-culturing</b>, and <b>such systems have not yet been implemented at an industrial scale</b>. One failed coculture attempt, he explained, could cost hundreds of thousands of dollars, making <b>companies far more inclined to engineer a single organism to perform multiple functions</b>. Although he did not consider our approach impossible, he emphasized that it may be “too cutting-edge” for practical deployment right now. However, future advances in research, such as the development of predictive models for scaling biological systems, <b>might help overcome some of these barriers</b>. 
             <br></br><br></br>
             Following this meeting, our team identified <b>scalability as a critical issue that needed to be addressed</b> to develop a credible application for our system in the biomanufacturing of complex compounds. 
           </p>
+            </div>
+          </DropdownSection>
+          
 
           <div id="design-section" style={{
               ...styles.headingContainer,
@@ -508,7 +522,6 @@ export function NaturalRubberManufacturing() {
                 flexShrink: 0,
               }}
             />
-            <h2 style={styles.heading}>Design Days and Dr. Ignea – Revisited</h2>
             <img
               src="https://static.igem.wiki/teams/5556/hp/codruta-photo.webp"
               alt="Dr. Codruta Ignea"
@@ -522,10 +535,14 @@ export function NaturalRubberManufacturing() {
                 flexShrink: 0,
               }}
             />
+            <h2 style={styles.heading}>Design Days and Dr. Ignea – Revisited</h2>
+            
           </div>
           <div style={styles.separator}></div>
-
-          <p style={styles.paragraph}>
+        {/* DropdownSection for text only */}
+          <DropdownSection title="Consultation Summary">
+            <div>
+              <p style={styles.paragraph}>
           To further develop the concept of applying Cohera to a biomanufacturing application, our team began holding weekly ‘design days,’ where <b>we collaborated to investigate different compounds our system could help biosynthesize</b>. Through this process, we were able to identify natural rubber as a compound of interest for the following reasons:
           <br></br><br></br>
 
@@ -546,6 +563,9 @@ export function NaturalRubberManufacturing() {
           At the end of our meeting, Professor Ignea suggested we find a research lab working on split compound biosynthesis to better understand whether the Cohera tool would be likely to improve compound yields.
 
           </p>
+            </div>
+          </DropdownSection>
+          
 
           <div id="john-section" style={{
               ...styles.headingContainer,
@@ -569,8 +589,11 @@ export function NaturalRubberManufacturing() {
             <h2 style={styles.heading}>Shyju John</h2>
           </div>
           <div style={styles.separator}></div>
-
-          <p style={styles.paragraph}>
+              
+          {/* DropdownSection for text only */}
+          <DropdownSection title="Consultation Summary">
+            <div>
+              <p style={styles.paragraph}>
             We reached out to Shyju John, a quality and R&D manager at Infinity Rubber in Welland, Ontario, to explore the potential niche for biomanufactured natural rubber in the rubber industry. Infinity Rubber is a key player in the Canadian rubber market, specializing in custom-mixed rubber compounds for downstream applications across various sectors, including automotive, oil and gas, and mining. Shyju, with his background in polymer engineering, was <b>an ideal contact for our team to speak to about industrial rubber production</b>.
             <br></br><br></br>
             The first thing we wanted to learn more about was <b>the advantages of both natural rubber (the target synthesis product of our system) and synthetic rubber (a potential competitor) in industry</b>. We learned that the favouring of one over the other depends highly on the application, with temperature, weather and solvent resistance being the three main criteria used in determining the type of rubber needed for a given application. 
@@ -578,7 +601,10 @@ export function NaturalRubberManufacturing() {
             Next, we sought to gain a deeper understanding of the sustainability measures a company like Infinity Rubber might implement when sourcing its raw materials. <b>With the understanding that natural rubber latex is often sourced globally through non-renewable practices and under poor labour standards, Sustainable Development Goals 8 and 12 have been at the forefront of our minds as we progress with this application of <i>Cohera</i></b>. Shyju listened to this line of questioning and explained that while Infinity Rubber does strive towards greener practices (as outlined in the sustainability section of their website), much of the onus for environmentally friendly or equitable production lies with their distributors or downstream consumers. This motivated us to reach out to other players in the industry, on both the distribution and application levels, to better understand the sustainable development gaps our project could fill.
             <br></br><br></br>
             During our consultation, Shyju also provided some valuable <b>insights into the potential scale-up of our tool within the rubber industry</b> and shared his thoughts on where the field at large might be heading. While he doesn’t have direct experience with the biosynthesis of compounds such as rubber, he was able to explain the research and development process of bringing new manufacturing modifications to production. He explained that depending on the downstream application of the rubber, their testing facilities can spend months working on a lab scale, testing product quality and performing life analyses, before any new developments can be implemented at a production level. <b>This highlighted some future challenges we will likely face in biosynthesizing a consistent, desirable, and industry-grade natural rubber polymer</b>.
-          </p>
+            </p>
+            </div>
+          </DropdownSection>
+          
 
           <div id="li-section" style={{
               ...styles.headingContainer,
@@ -602,9 +628,11 @@ export function NaturalRubberManufacturing() {
             <h2 style={styles.heading}>Dr. Yanran Li</h2>
           </div>
           <div style={styles.separator}></div>
-
-          <p style={styles.paragraph}>
-              Dr. Yanran Li is an associate professor of chemical and nanoengineering at UC San Diego. Her research falls at the intersection of synthetic biology, metabolic engineering, and chemical biology. We reached out to Dr. Li after reading a recent paper, titled <i>"Evolution of Interorganismal Strigolactone Biosynthesis in Seed Plants,"</i> which she was a primary contributor to. This benchmark paper is a notable example of efficient co-culture synthesis of plant-based compounds. When we reached out to Dr. Li, our goal was to <b>obtain theoretical validation for the idea that proximity between microbes could improve compound transfer in a co-culture system.</b> 
+          {/* DropdownSection for text only */}
+          <DropdownSection title="Consultation Summary">
+            <div>
+            <p style={styles.paragraph}>
+            Dr. Yanran Li is an associate professor of chemical and nanoengineering at UC San Diego. Her research falls at the intersection of synthetic biology, metabolic engineering, and chemical biology. We reached out to Dr. Li after reading a recent paper, titled <i>"Evolution of Interorganismal Strigolactone Biosynthesis in Seed Plants,"</i> which she was a primary contributor to. This benchmark paper is a notable example of efficient co-culture synthesis of plant-based compounds. When we reached out to Dr. Li, our goal was to <b>obtain theoretical validation for the idea that proximity between microbes could improve compound transfer in a co-culture system.</b> 
             <br></br><br></br>
             <b>Dr. Li was enthusiastic about our project and this specific application, having had similar ideas cross her mind in the past!</b> This discussion was a <b>significant milestone in affirming our team’s decision to move forward with a second application of Cohera in biomanufacturing.</b> Dr. Li described how compound transfer is a serious point of improvement for co-culture systems, with simple diffusion’s behaviour in a bioreactor limiting efficiency. 
             <br></br><br></br>
@@ -614,6 +642,9 @@ export function NaturalRubberManufacturing() {
             <br></br><br></br>
             Dr. Li expressed interest in remaining informed about our progress, and we agreed to follow up after obtaining proof of concept validation for the system to discuss next steps and the potential to share plasmids for secondary validation. 
           </p>
+            </div>
+          </DropdownSection>
+          
 
           <div id="frigon-section" style={{
               ...styles.headingContainer,
@@ -637,8 +668,10 @@ export function NaturalRubberManufacturing() {
             <h2 style={styles.heading}>Stephan Frigon</h2>
           </div>
           <div style={styles.separator}></div>
-
-          <p style={styles.paragraph}>
+          {/* DropdownSection for text only */}
+          <DropdownSection title="Consultation Summary">
+            <div>
+            <p style={styles.paragraph}>
             Stephan Frigon is the founder of RCM mtl, a local company that manufactures rubber linings with recycled rubber materials. We reached out to Stephan to gain a deeper understanding of the rubber industry and the rubber end-of-life process, following concerns about the sustainability aspect of our project. 
 
             <br></br><br></br>
@@ -660,6 +693,9 @@ export function NaturalRubberManufacturing() {
             <br></br><br></br>
             This was concerning for our team to hear and, in full transparency, highlighted <b>a gap Cohera will not be able to address in its current form: sustainable end-of-life processing for natural rubber products.</b> 
           </p>
+            </div>
+          </DropdownSection>
+          
 
           <div id="tour-section" style={{
               ...styles.headingContainer,
@@ -683,8 +719,10 @@ export function NaturalRubberManufacturing() {
             <h2 style={styles.heading}>Tour of the Lawrence Berkeley National Laboratory</h2>
           </div>
           <div style={styles.separator}></div>
-
-          <p style={styles.paragraph}>
+            {/* DropdownSection for text only */}
+          <DropdownSection title="Lab Tour Summary">
+            <div>
+            <p style={styles.paragraph}>
             Our tour of the Advanced Biofuels and Bioproducts Process Development Unit (ABPDU) at the Lawrence Berkeley National Laboratory, guided by senior engineer Dr. Carolina Barcelos, was instrumental in our understanding of the biomanufacturing scale-up process. The United States government funds the ABPDU to <b>help early-stage companies successfully scale their technology from a laboratory scale to commercial viability.  </b>
             <br></br><br></br>
 
@@ -692,6 +730,9 @@ export function NaturalRubberManufacturing() {
             <br></br><br></br>
             Dr. Barcelos also had valuable thoughts on our work. She noted that moving forward, we will need to fully develop the strains we will be using and create a general layout for our manufacturing process. The ABPDU could also serve as a resource in the future for doing so. Finally, Dr. Barcelos recognized our vision for split pathway compound production, noting that <b>coculturing is on the rise</b> and has numerous potential benefits in the biomanufacturing space.
           </p>
+            </div>
+          </DropdownSection>
+          
 
           <div id="bioethics-section" style={{
               ...styles.headingContainer,
@@ -702,9 +743,9 @@ export function NaturalRubberManufacturing() {
             <h2 style={styles.heading}>Bioethics Debate: The Human Cost to Scientific Innovation</h2>
           </div>
           <div style={styles.separator}></div>
-
-          <h3><i>A Teamwide Initiative to Examine the Ethics of Our Project</i></h3>
+            
           <p style={styles.paragraph}>
+            <span style={{ color: "#374D82", fontWeight: "bold" }}>A Teamwide Initiative to Examine the Ethics of Our Project</span><br></br><br></br>
             As the biomanufacturing application of Cohera was fleshed out, our team began to vocalize <b>growing concern about whether our tool would bring about positive or negative change in the rubber industry.</b> By developing the tool first and then identifying an area to apply it to (a bottom-up engineering approach), we <b>realized that we might inadvertently create more problems than we solve. </b>
             <br></br><br></br>
             Instead of sweeping this concern under the rug, we planned a <b>teamwide initiative to pause and dissect the ethics of applying our tool in this context.</b> We finished the activity by <b>coming together to brainstorm a path forward that we all felt comfortable with. </b>
@@ -713,8 +754,8 @@ export function NaturalRubberManufacturing() {
             <br></br><br></br>
           </p>
           
-          <h3><i>Preparation</i></h3>
           <p style={styles.paragraph}>
+            <span style={{ color: "#374D82", fontWeight: "bold" }}>Preparation</span><br></br><br></br>
             A month before our debate, our Human Practices Team split into two. A group of four began researching the current rubber industry in order to defend the proposition, “Our project is beneficial for labourers in the rubber industry.” The other team of four began their research to oppose this proposition. 
             <br></br><br></br>
             Together, <b>the two teams coordinated to schedule three different consultations in the weeks leading up to the debate.</b> For each consultation, questions were compiled from both sides to obtain as comprehensive a picture as possible. 
@@ -773,19 +814,19 @@ export function NaturalRubberManufacturing() {
             </DropdownSection>
           </div>
 
-          <h3><i>Entrance Survey</i></h3>
           <p style={styles.paragraph}>
+            <span style={{ color: "#374D82", fontWeight: "bold" }}>Entrance Survey</span><br></br><br></br>
             Survey responses to the following question, <i>“I believe the natural rubber application of our project is good for the world,”</i> were collected anonymously in the days leading up to the debate from all team members attending the event in person or via Zoom. Survey results can be seen here. 
             <br></br><br></br>
-            <img src="https://static.igem.wiki/teams/5556/hp/before-debate-survey.webp" alt="pre-debate" style={{width: "100%"}}></img>
+            <img src="https://static.igem.wiki/teams/5556/hp/before-debate-survey.webp" alt="pre-debate" style={{width: "100%", border: "4px solid #8FA8D3"}}></img>
             <br></br><br></br>
           </p>
 
-          <h3 id="Debate"><i>The Debate</i></h3>
           <p style={styles.paragraph}>
+            <span style={{ color: "#374D82", fontWeight: "bold" }}>The Debate</span><br></br><br></br>
             Over the course of an hour, the two teams were given time to present their arguments and question the opposing side. During a final crossfire round, the floor was opened up for general team members attending the event to pose questions. Additionally, questions were welcomed at this time from the broader iGEM community through web submissions on an iGEM community forum post.
             <br></br><br></br>
-            <img src="https://static.igem.wiki/teams/5556/hp/bioethics-debate.webp" alt="debate" style={{width: "100%"}}></img>
+            <img src="https://static.igem.wiki/teams/5556/hp/bioethics-debate.webp" alt="debate" style={{width: "50%", border: "4px solid #8FA8D3", marginLeft: "25rem"}}></img>
             <br></br><br></br>
             Here are some snapshots of the arguments presented by the affirmative and negative sides:
           </p>
@@ -815,16 +856,17 @@ export function NaturalRubberManufacturing() {
             </p>
           </DescriptionBox>
 
-          <h3><i>Exit Survey</i></h3>
+          
           <p style={styles.paragraph}>
+            <span style={{ color: "#374D82", fontWeight: "bold" }}>Exit Survey</span><br></br><br></br>
             The following graph shows the perspectives of the same team members immediately following the debate portion of the event. There's a much wider distribution of whether we think we are creating a tool that is good for the world or not. 
             <br></br><br></br>
-            <img src="https://static.igem.wiki/teams/5556/hp/after-debate-survey.webp" alt="post-debate" style={{width: "100%"}}></img>
+            <img src="https://static.igem.wiki/teams/5556/hp/after-debate-survey.webp" alt="post-debate" style={{width: "100%", border: "4px solid #8FA8D3"}}></img>
             <br></br><br></br>
           </p>
 
-          <h3><i>Collaborative Period</i></h3>
           <p style={styles.paragraph}>
+            <span style={{ color: "#374D82", fontWeight: "bold" }}>Collaborative Period</span><br></br><br></br>
             The first question we discussed was whether the most responsible course of action was to stop all research into this application of our system. The unanimous decision reached in response to this question was 'no'. However, we all agreed that it was <b>essential to proceed cautiously and engage in extensive future discussions about the ethics of implementing Cohera in the natural rubber industry. </b>
             <br></br><br></br>
             The following activity we did was a brief brainstorming session on stakeholder gaps that had been identified during the debate. We realized that before reaching a conclusion on the morality of our project, we must first ensure we have as complete a picture as possible. <b>We identified smallholder farmers as the main gap in our stakeholder landscape for this application.</b>
@@ -852,8 +894,11 @@ export function NaturalRubberManufacturing() {
             <h2 style={styles.heading}>Yuejing and Yuefeng Yang</h2>
           </div>
           <div style={styles.separator}></div>
-
-          <p style={styles.paragraph}>
+            
+            {/* DropdownSection for text only */}
+          <DropdownSection title="Consultation Summary">
+            <div>
+            <p style={styles.paragraph}>
             Yuejing and Yuefeng Yang are smallholder farmers located in Handan, Hebei. They shared detailed insights into both the <b>lived realities of smallholder farming and the broader shifts occurring in their community.</b>
             <br></br><br></br>
             In the past, being a farmer in their communities was an all-encompassing lifestyle, where days began at early hours and work continued throughout the day, without weekends or rest. Today, the majority of the process has been mechanized. 
@@ -864,6 +909,9 @@ export function NaturalRubberManufacturing() {
             <br></br><br></br>
             When asked about the potential impact of biomanufacturing and similar technologies, the Yangs acknowledged that <b>such innovations could raise concerns,</b> particularly for older farmers whose primary livelihood still comes from agriculture. However, they also emphasized that <b>farming communities are highly adaptable. With sufficient time and support to adjust, people could transition into new roles or find ways to incorporate these technologies into their existing practices. </b>
           </p>
+            </div>
+          </DropdownSection>
+          
 
           <div id="closing-section" style={{
               ...styles.headingContainer,
@@ -876,17 +924,24 @@ export function NaturalRubberManufacturing() {
           <div style={styles.separator}></div>
 
           <p style={styles.paragraph}>
-            <u>Membrane transport</u>
-            <br></br><br></br>
+            {/* DropdownSection for text only */}
+          <DropdownSection title="Membrane Transport">
+            <div>
+            <p style={styles.paragraph}>
             One concern our team identified during ideation was whether a charged intermediate molecule could successfully cross the membrane to reach another microbe in a split pathway biosynthesis system. We <b>explored this issue in our Human Practices work</b>, notably through consultation with Professor Codruta Ignea, and addressed this concern with <b>a plan for a future iteration</b> where the intermediate molecule could be biochemically modified inside the cell to enable diffusion.
-            <br></br><br></br>
-            <u>Transparency</u>
-            <br></br><br></br>
-            Through our consultation with Stephan Frigon, we recognized the environmental concerns surrounding rubber recycling as a gap that the Cohera project cannot currently address. However, we believe that the introduction of this technology into the rubber industry would still <b>lead to shifts toward more sustainable practices</b> by reducing reliance on monoculture agricultural practices. 
-            <br></br><br></br>
-            Additionally, throughout the development of our biomanufacturing system's application, our team raised concerns about its potential to disrupt the livelihoods of people currently working in the rubber industry. We recognized that <b>reduced reliance on traditional rubber farming could create a risk of job loss, disproportionately affecting smallholder farmers.</b>
-            <br></br><br></br>
+          </p>
+            </div>
+          </DropdownSection>
+            {/* DropdownSection for text only */}
+          <DropdownSection title="Transparency">
+            <div>
+            <p style={styles.paragraph}>
+            Through our consultation with Stephan Frigon, we recognized the environmental concerns surrounding rubber recycling as a gap that the Cohera project cannot currently address. However, we believe that the introduction of this technology into the rubber industry would still <b>lead to shifts toward more sustainable practices</b> by reducing reliance on monoculture agricultural practices. <br></br><br></br>
+            Additionally, throughout the development of our biomanufacturing system's application, our team raised concerns about its potential to disrupt the livelihoods of people currently working in the rubber industry. We recognized that <b>reduced reliance on traditional rubber farming could create a risk of job loss, disproportionately affecting smallholder farmers.</b><br></br><br></br>
             Through our Human Practices work—including a teamwide bioethics debate and a follow-up consultation with smallholder farmers Yuejing and Yuefeng Yang—<b>we explored ways to minimize these consequences.</b> These discussions led us to plan for a nonprofit spinout model following iGEM, rather than a startup approach, to ensure that we manage transitions toward the biosynthesis of natural rubber in a way that prioritizes the well-being and resilience of affected communities.
+          </p>
+            </div>
+          </DropdownSection>
           </p>
         </div>
       </div>
