@@ -4,7 +4,7 @@ const FILTER_TAGS = [
   { label: "All" },
   { label: "Academia" },
   { label: "Industry" },
-  { label: "Healthcare Provider" },
+  { label: "Healthcare Professional" },
   { label: "Conference" },
   { label: "Public" },
   { label: "Government" },
@@ -139,10 +139,10 @@ const TIMELINE_ITEMS = [
     id: 7,
     name: "Andrew Blackadar",
     description: "February, Therapeutics",
-    category: "Healthcare Provider",
+    category: "Healthcare Professional",
     color: "#e812d5",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/hp/blackadar.webp",
+    image: "https://static.igem.wiki/teams/5556/hp/andrew-blackadar-correct.webp",
     modalContent: (
       <>
         <p>
@@ -211,7 +211,7 @@ const TIMELINE_ITEMS = [
         <p>
           <ul>
             <li>Idea to improve split pathway biosynthesis through engineered cellular proximity</li> 
-            <li>Read more on our biomanufacturing page <a href="https://2025.igem.wiki/mcgill/hp-natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
+            <li>Read more on our biomanufacturing page <a href="https://2025.igem.wiki/mcgill/hp-natural-rubber-manufacturing" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -232,7 +232,7 @@ const TIMELINE_ITEMS = [
             <li>Assistant Professor at McGill University (Department of Bioengineering)</li>
             <li>Supported the idea of applying Cohera to improve split pathway biosynthesis yields</li>
             <li>Find a specific compound we could produce with this method</li>
-            <li>Read more on our biomanufacturing page <a href="https://2025.igem.wiki/mcgill/hp-natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
+            <li>Read more on our biomanufacturing page <a href="https://2025.igem.wiki/mcgill/hp-natural-rubber-manufacturing" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -252,7 +252,7 @@ const TIMELINE_ITEMS = [
           <ul>
             <li>Staff scientist at Lawrence Berkeley National Labs</li>
             <li>Feasibility and high cost of scaling co-culture systems in industry</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
+            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-natural-rubber-manufacturing" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -349,7 +349,7 @@ const TIMELINE_ITEMS = [
           <ul>
             <li>Suitability of natural rubber compound as a case study for applying the Cohera system to the biosynthesis of complex polymers </li>
             <li>Troubleshot the issue with the diffusion of a charged intermediate metabolite within a split-pathway system</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
+            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-natural-rubber-manufacturing" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -470,7 +470,7 @@ const TIMELINE_ITEMS = [
             <li>Advantages of and sectors relying on natural rubber production</li>
             <li>Sustainability of the rubber industry</li>
             <li>Scale-up of our tool in the rubber sector</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
+            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-natural-rubber-manufacturing" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -521,7 +521,7 @@ const TIMELINE_ITEMS = [
     id: 26,
     name: "Dr. Christian Zalai",
     description: "June, Therapeutics",
-    category: "Healthcare Provider",
+    category: "Healthcare Professional",
     color: "#e812d5",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/zalai.webp",
@@ -617,7 +617,7 @@ const TIMELINE_ITEMS = [
             <li>Associate Professor at the University of California San Diego Jacobs School of Engineering (Department of Chemical and Nano Engineering)</li>
             <li>Enthusiastic about an application of Cohera for improved compound diffusion in a co-culture biosynthesis system</li>
             <li>Insights into the scalability of coculturing within biomanufacturing</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
+            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-natural-rubber-manufacturing" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -638,7 +638,7 @@ const TIMELINE_ITEMS = [
             <li>Founder of RCM mtl, a local company working with recycled rubber materials </li>
             <li>Described roadblocks to entering the rubber industry</li>
             <li>Sustainability of producing natural rubber via biosynthesis</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
+            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-natural-rubber-manufacturing" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -648,7 +648,7 @@ const TIMELINE_ITEMS = [
     id: 32,
     name: "Dr. Jennifer Bell",
     description: "July, Therapeutics",
-    category: "Healthcare Provider",
+    category: "Healthcare Professional",
     color: "#e812d5",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/jennifer-bell.webp",
@@ -742,7 +742,7 @@ const TIMELINE_ITEMS = [
             <li>Advanced Biofuels and Bioproducts Process Development Unit </li>
             <li>Scale up biomanufacturing processes to commercial viability</li>
             <li>Guided tour given by Dr. Carolina Barcelos</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
+            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-natural-rubber-manufacturing" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -899,7 +899,7 @@ const TIMELINE_ITEMS = [
             <li>Evaluate the ethics of biomanufacturing application as a team</li>
             <li>Four consultations were held in advance of the event</li>
             <li>One consultation was held afterwards to close the loop</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
+            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-natural-rubber-manufacturing" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -1118,6 +1118,25 @@ const TIMELINE_ITEMS = [
           <ul>
             <li>Created a blueprint for a therapeutic that leverages both teams’ work</li>
              <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-gastrointestinal-therapeutic" className="custom-link"> here</a></li>
+          </ul>
+        </p>
+      </>
+    ),
+  },
+  {
+    id: 56,
+    name: "Interorganismal Proof of Concept",
+    description: "September, Wet Lab",
+    category: "Milestone",
+    color: "#ff0d00",
+    position: "top" as const,
+    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
+    modalContent: (
+      <>
+        <p>
+          <ul>
+            <li>Results obtained for proof of concept of the formation of a covalent bond between yeast and bacteria.</li>
+            <li>Results analyzed to prove statistical significance.</li>
           </ul>
         </p>
       </>
