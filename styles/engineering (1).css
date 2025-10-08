@@ -1,0 +1,58 @@
+/* 
+===========================
+HERO WRAPPER  START
+===========================
+*/
+.engineering-hero-wrapper {
+  position: relative;
+  background: #fefdf5;
+  padding: 3rem 1rem 2rem 1rem;
+  min-height: 30rem;
+  display: flex;
+  align-items: flex-start;
+}
+
+.engineering-hero-title {
+  font-size: 3rem;
+  color: #29457a;
+  font-weight: 700;
+  margin: 0;
+  z-index: 2;
+}
+
+.engineering-gear-blue {
+  position: absolute;
+  top: 1.5rem;
+  right: 7rem;
+  width: 80px;
+  z-index: 1;
+}
+
+.engineering-gear-orange {
+  position: absolute;
+  top: 3.5rem;
+  right: 3rem;
+  width: 60px;
+  z-index: 1;
+}
+
+.engineering-hero-circle {
+  position: absolute;
+  top: 1.2rem;
+  right: 2rem;
+  width: 50px;
+  height: 50px;
+  background: radial-gradient(circle, #ffb347 0%, #ff9900 100%);
+  border-radius: 50%;
+  z-index: 1;
+}
+
+/* 
+===========================
+HERO WRAPPER  END
+===========================
+*/
+
+.engineering-container {
+  font-size: 62.5%; /* 1rem = 10px */
+}

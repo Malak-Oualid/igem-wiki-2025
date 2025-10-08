@@ -200,7 +200,7 @@ const TIMELINE_ITEMS = [
   },
   {
     id: 10,
-    name: "Applying the System with Biomanufacturing",
+    name: "Applying the System in Biomanufacturing",
     description: "March, Biomanufacturing",
     category: "Milestone",
     color: "#30c244c0",
@@ -1232,7 +1232,7 @@ export const TimelineSection: React.FC = () => {
     <div >
       {/* Description */}
       <p className="timeline-description">
-        Key stages in our Human Practices journey 
+        Key stages in our Human Practices timeline 
       </p>
 
       {/* Filter Tags */}

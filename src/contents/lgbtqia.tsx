@@ -370,7 +370,6 @@ export function LGBTQIA() {
                   "https://static.igem.wiki/teams/5556/inclusivity/queercase/presentation-qc-1.webp",
                   "https://static.igem.wiki/teams/5556/inclusivity/queercase/presentation-qc-2.webp",
                   "https://static.igem.wiki/teams/5556/inclusivity/queercase/presentation-qc-3.webp",
-                  "/mcgill/desc-impact-4.png",
                 ]}
               />
             </div>          
