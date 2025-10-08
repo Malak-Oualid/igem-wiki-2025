@@ -169,7 +169,7 @@ function ProofOfConcept() {
               }}
             >
               <img
-                src="https://static.igem.wiki/teams/5556/results/yeast-aga-microscopy.webp"
+                src="https://static.igem.wiki/teams/5556/results/gfp-rfp-inducible-tev-microscopy.webp"
                 alt="Cleavage assay microscopy"
                 style={{
                   width: "min(40vw, 1048px)",//smaller + responsive,
