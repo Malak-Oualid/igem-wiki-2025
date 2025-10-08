@@ -682,15 +682,15 @@ export function HumanPractices() {
               <p style={styles.paragraph}>
                 
                 Our wet lab work was continually shaped by Human Practices input, ensuring that our experimental approaches were safe, well-planned, and that we were able to effectively troubleshoot when we encountered roadblocks in the lab.<br></br><br></br>
-                <b>Wet Lab Safety, Training, and Waste Management</b><br></br><br></br>
+                <span style={{ color: "#374D82", fontWeight: "bold" }}>Wet Lab Safety, Training, and Waste Management</span><br></br><br></br>
                 Under the guidance of Xavier Elisseeff, Dr. Yulemi Gonzalez Quesada, and Felipe Perez, we received training in safe wet lab practices. This included the proper use of Bunsen burners, restrictions on handling dangerous chemicals, and protocols for managing hazardous and biohazardous waste. We also underwent EHS and WHMIS safety training, reinforcing best practices for risk management in the lab.<br></br><br></br>
-                <b>Weekly Guidance and Protocol Support</b> <br></br><br></br>
+                <span style={{ color: "#374D82", fontWeight: "bold" }}>Weekly Guidance and Protocol Support</span><br></br><br></br>
                 From June through September, our graduate advisor Lee Marie attended weekly meetings with our team, providing ongoing feedback on our progress in the wet lab. Our second graduate advisor, Dustin Myskiw, also supported us in refining and executing our first successful protein purification protocol of the summer. <br></br><br></br>
-                <b>Consultation with Biosafety Risk Analysts at the Public Health Agency of Canada</b><br></br><br></br>
+                <span style={{ color: "#374D82", fontWeight: "bold" }}>Consultation with Biosafety Risk Analysts at the Public Health Agency of Canada</span><br></br><br></br>
                 While our consultation with employees at the Public Health Agency of Canada primarily focused on safety outside of the lab, we also discussed safe practices for the work we’d be conducting with yeast later in the summer. They highlighted that <b>sporulation of the yeast under stress would likely be the primary biosafety concern for any microorganisms we’d be working with in the wet lab. In response, we carefully reviewed our yeast growth conditions, confirmed that our protocols did not induce sporulation, and validated this with our graduate advisors, who confirmed that the strain we were using was safe under the chosen conditions.</b><br></br><br></br>
-                <b>Confocal Microscopy Training and Image Analysis</b><br></br><br></br>
+                <span style={{ color: "#374D82", fontWeight: "bold" }}>Confocal Microscopy Training and Image Analysis</span><br></br><br></br>
                 For downstream characterization, graduate students Gala Montiel Rubies and Narvada Bhurosah provided our wet lab team members with confocal microscopy training, including training on best practices for imaging live microbes. We later consulted Dr. Joel Ryan, who supported us with troubleshooting and advanced image analysis, further strengthening our ability to collect and interpret our experimental results. <br></br><br></br>
-                <b>Electron Microscopy</b><br></br><br></br>
+                <span style={{ color: "#374D82", fontWeight: "bold" }}>Electron Microscopy</span><br></br><br></br>
                 After meeting with team advisors in the spring, we were encouraged to explore electron microscopy for the visualization and validation of our ‘clicked microbes’ system later down the line.<br></br><br></br>
                 Lacking a team member with a strong background in electron microscopy, we knew we’d have to seek the advice of those well-established in the field. With this in mind, a team advisor recommended we register for the 2025 Summer School on Electron Microscopy Techniques hosted by McGill University.<br></br><br></br>
                 Our goals entering this conference included learning more about the different types of electron microscopy and their various applications, while also establishing contact with those who use or manage the electron microscopy facilities here at McGill.<br></br><br></br>
@@ -1045,16 +1045,88 @@ export function HumanPractices() {
                 <span style={{ color: "#374D82", fontWeight: "bold" }}>Dual Use Analysis for the Cohera System  </span><br></br><br></br>
                 As part of our safety and security work, we took a step back from our project to ask: could someone use our system for nefarious purposes?<br></br><br></br>
                 To explore this, we met with biosafety analyst Jennifer Mihowich and scientific evaluator Dr. Christian Bellehumeur from the Public Health Agency of Canada. Mihowich, who has also served on the iGEM Safety and Security Committee, provided valuable insight into dual-use considerations within an iGEM context. She directed us to the Decision Tree for Dual Use Potential in the Life Sciences, a structured resource to help research teams decide whether their project may have dual use potential. <br></br><br></br>
+                <img
+                  src="https://static.igem.wiki/teams/5556/hp/decision-tree.webp"
+                  alt="Yue Li"
+                  style={{
+                    width: "500px",
+                    height: "600px",
+                    objectFit: "cover",
+                    border: "4px solid #8FA8D3",
+                    marginLeft: "15em",
+                    flexShrink: 0,
+                  }}
+                  />
+                  <br></br><br></br>
                 <span style={{ color: "#374D82", fontWeight: "bold" }}>Application-Based Safety Considerations:</span><br></br><br></br>
                 For each of the three primary use cases of our system, we evaluated the potential for harm within their specific contexts. To do so, we engaged with both experts and individuals with lived experience, examining possible environmental, health-related, and sociological risks. These conversations guided us in advancing our research responsibly while anticipating and mitigating unintended consequences, before sharing it more broadly.<br></br><br></br>
                 You can read more about the safety considerations explored in this branch of our Human Practices work on each of the three application pages. <br></br><br></br>
-                Integrating the Perspectives of Vulnerable Populations in iGEM Research: A Best Practices Report
-                While planning how to integrate patient perspectives into the human-health area of our research, we recognized both the importance of including these voices and the challenges of doing so responsibly. Patients are a group we identified as a vulnerable population, and we were mindful of how to approach these conversations in an ethical and sensitive manner. At the same time, we found few resources available to guide iGEM teams in this area.
-                To address this gap, we developed a framework to guide our own process and documented it as a resource for future teams seeking to integrate the perspectives of vulnerable populations into their projects.
-                [EMBED PATIENT GUIDE PDF]
-                Bioethics Debating to Address Ethical Dilemmas in iGEM Projects
-                After recognizing that the rubber application of our system could potentially harm labourers in the rubber industry, we hosted an internal bioethics debate to carefully examine the ethical concerns and brainstorm ways our team could move forward responsibly with this application of Cohera.
+                <span style={{ color: "#374D82", fontWeight: "bold" }}>Integrating the Perspectives of Vulnerable Populations in iGEM Research: A Best Practices Report</span><br></br><br></br>
+                While planning how to integrate patient perspectives into the human-health area of our research, we recognized both the importance of including these voices and the challenges of doing so responsibly. Patients are a group we identified as a vulnerable population, and we were mindful of how to approach these conversations in an ethical and sensitive manner. At the same time, we found few resources available to guide iGEM teams in this area.<br></br><br></br>
+                To address this gap, we developed a framework to guide our own process and documented it as a resource for future teams seeking to integrate the perspectives of vulnerable populations into their projects.<br></br><br></br>
+                </p>
+                <div style={{display: "flex", flexDirection: "column", alignItems: "center", margin: "2em 0"}}>
+                <div style={{width: "100%", maxWidth: "600px"}}> 
+                <embed
+                src="https://static.igem.wiki/teams/5556/hp/integrated-perspectives-compressed.pdf"
+                type="application/pdf"
+                width="100%"
+                height="850px"
+                style={{border: "1px solid #ccc", borderRadius: "8px"}}
+                />
+                </div>
+                </div>
+                <p style={styles.paragraph}>
+                <span style={{ color: "#374D82", fontWeight: "bold" }}>Bioethics Debating to Address Ethical Dilemmas in iGEM Projects</span><br></br><br></br>
+                After recognizing that the rubber application of our system could potentially harm labourers in the rubber industry, we hosted an internal bioethics debate to carefully examine the ethical concerns and brainstorm ways our team could move forward responsibly with this application of Cohera.<br></br><br></br>
                 We documented this process of reviewing ethical concerns in a debate format below as a resource for future iGEM teams seeking structured ways to reflect on and address ethical dilemmas in their own projects. 
+                </p>
+                <div style={{display: "flex", flexDirection: "column", alignItems: "center", margin: "2em 0"}}>
+                <div style={{width: "100%", maxWidth: "600px"}}> 
+                
+                <embed
+                src="https://static.igem.wiki/teams/5556/hp/hosting-debates-on-bioethical-issues-in-igem-1-merged.pdf"
+                type="application/pdf"
+                width="100%"
+                height="850px"
+                style={{border: "1px solid #ccc", borderRadius: "8px"}}
+                />
+                </div>
+                </div>
+              </div>
+
+              {/* Safety Outside the Lab */}
+              <div className="col-lg-9"></div>
+              <div id="heading8-section" style={styles.headingContainer}>
+                <h2
+                  style={{
+                    ...styles.heading,
+                    fontSize: "2.5rem",
+                    fontWeight: "bold",
+                  }}
+                >
+                  What's Next for Cohera?
+                </h2>
+              </div>
+              <div style={styles.separator}></div>
+              <div
+                style={{
+                  backgroundColor: "#E8F0FE",
+                  border: "2px solid #6288E7",
+                  borderRadius: "15px",
+                  padding: "30px",
+                  marginBottom: "30px",
+                }}
+              >
+                
+              <p style={styles.paragraph}>
+              The Cohera project and our vision for the future will not end at the iGEM Jamboree. To help ensure a successful transition out of iGEM and into the real world, we’ve developed an implementation plan that documents our next steps forward. <br></br><br></br>
+              [insert implementation plan here]<br></br><br></br>
+              A final step in this iteration of our journey will be a meeting with team alumni, team advisors, and key consultants who have shaped our progress on October 23rd.<br></br><br></br>
+              Finally, we would love for you to be a part of the Cohera story. Come join us in person at the Grand Jamboree for either of our two live stage talks:<br></br><br></br>
+              <i>Cohera: A New Foundation For Engineered Cell-Cell Adhesion</i><br></br><br></br>
+              <i>Bottom-Up Human Practices: The Challenge of Doing Good Human Practices Work as a Foundation Advances Team</i><br></br><br></br>
+              We can’t wait to hear your perspectives! 
               </p>
               </div>
             </div>
