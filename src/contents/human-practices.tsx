@@ -232,7 +232,7 @@ export function HumanPractices() {
             style={{
               width: "100%",
               height: "74rem",
-              perspective: "1000px",
+              //perspective: "1000px",
             }}
             onMouseEnter={() => setIsMapHovered(true)}
             onMouseLeave={() => setIsMapHovered(false)}
