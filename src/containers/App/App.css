@@ -113,6 +113,7 @@ main .container-fluid,
   position: relative;
   justify-content: left;
   z-index: 3;
+  margin-top:-30rem
 }
 
 
@@ -143,7 +144,7 @@ header .container {
 .bubble-decoration-img {
   width: 500px;
   height: 500px;
-  top: 50%;
+  top: 100rem;
   right: 150px;
   transform: translateY(-50%);
   z-index: 1;
@@ -517,7 +518,7 @@ body:has(.full-page-menu) .menu-button,
   }
 }
 
-@keyframes floatSmall2 {
+@keyframes floatSmall3 {
   0%,
   100% {
     transform: translate(-50%, -50%) translate(-145px, -230px) translateY(0px);
@@ -791,7 +792,7 @@ body:has(.full-page-menu) .menu-button,
   );
   top: 50%;
   left: 50%;
-  transform: translate(-50%, -50%) translate(280px, 0);
+  transform: translate(-50%, -50%) translate(280px, -120px);
   animation: floatHumanPractices 4.2s ease-in-out infinite;
   animation-delay: 1s;
 }
@@ -813,7 +814,7 @@ body:has(.full-page-menu) .menu-button,
   );
   top: 50%;
   left: 47%;
-  transform: translate(-50%, -50%) translate(-240px, 170px);
+  transform: translate(-50%, -50%) translate(-230px, -130px);
   animation: floatWetLab 3.8s ease-in-out infinite;
   animation-delay: 2s;
 }
@@ -834,7 +835,7 @@ body:has(.full-page-menu) .menu-button,
   );
   top: 40%;
   left: 50%;
-  transform: translate(-50%, -50%) translate(0, 280px);
+  transform: translate(-50%, -50%) translate(-200px, 280px);
   animation: floatDryLab 4.1s ease-in-out infinite;
   animation-delay: 0.5s;
 }
@@ -900,8 +901,8 @@ body:has(.full-page-menu) .menu-button,
   background: radial-gradient(50% 50% at 50% 50%, #ffae00 0%, #ff9000 100%);
   top: 50%;
   left: 50%;
-  transform: translate(-50%, -50%) translate(-280px, 0);
-  animation: floatSmall2 3.9s ease-in-out infinite;
+  transform: translate(-50%, -50%) translate(-145px, -230px);
+  animation: floatSmall3 3.9s ease-in-out infinite;
   animation-delay: 0.8s;
 }
 .bubble-small-4 {
@@ -915,7 +916,7 @@ body:has(.full-page-menu) .menu-button,
   );
   top: 50%;
   left: 53%;
-  transform: translate(-50%, -50%) translate(200px, -170px);
+  transform: translate(-50%, -50%) translate(230px, 47px);
   animation: floatSmall4 3.2s ease-in-out infinite;
   animation-delay: 1.4s;
 }
@@ -931,7 +932,7 @@ body:has(.full-page-menu) .menu-button,
   );
   top: 48%;
   left: 53%;
-  transform: translate(-50%, -50%) translate(0, 280px);
+  transform: translate(-50%, -50%) translate(-16px, 300px);
   animation: floatMed 3.2s ease-in-out infinite;
   animation-delay: 0.5s;
 }
@@ -946,7 +947,7 @@ body:has(.full-page-menu) .menu-button,
   );
   top: 52%;
   left: 50%;
-  transform: translate(-50%, -50%) translate(240px, 170px);
+  transform: translate(-50%, -50%) translate(-50px, 180px);
   animation: floatSmall5 3.7s ease-in-out infinite;
   animation-delay: 1.5s;
 }
@@ -962,7 +963,7 @@ body:has(.full-page-menu) .menu-button,
   );
   top: 50%;
   left: 47%;
-  transform: translate(-50%, -50%) translate(-240px, 170px);
+  transform: translate(-50%, -50%) translate(-215px, 45px);
   animation: floatMed2 3.8s ease-in-out infinite;
   animation-delay: 2s;
 }

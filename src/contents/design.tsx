@@ -98,18 +98,18 @@ export function Design() {
           <div style={styles.separator}></div>
 
           <p style={styles.paragraph}>
-            Cell-cell adhesion is a crucial component in multicellular systems,
+            <b>Cell-cell adhesion is a crucial component in multicellular systems</b>,
             mediating cooperation and communication. Cohera’s design aims to
             unlock the full potential of controllable synthetic cell-cell
             adhesion by achieving three goals:
             <ol>
-              <li>Creating strong bonds that are resilient to disturbances;</li>
+              <li>Creating strong bonds that are <b>resilient to disturbances</b>;</li>
               <li>
-                Creating reversible bonds that allow for fine-tuned control;
+                Creating reversible bonds that allow for <b>fine-tuned control</b>;
               </li>
               <li>
-                Developing a system to achieve both previous goals in two
-                different microbial species.
+                Developing a system to achieve both previous goals in two{" "}
+                <b>different microbial species</b>.
               </li>
             </ol>
           </p>
@@ -121,7 +121,7 @@ export function Design() {
           <div style={styles.separator}></div>
           <p style={styles.paragraph}>
             Tools for non-covalent cell-cell adhesion are relatively
-            well-developed: notably, nanobody-antigen (Nb-Ag) systems have been
+            well-developed: notably, nanobody-antigen systems have been
             designed to be highly modular, specific, and able to create complex
             self-assembling structures{" "}
             <a
@@ -139,7 +139,7 @@ export function Design() {
             In contrast, synthetic forms of covalent cell-cell adhesion are far
             less explored, but hold great potential to expand our ability to
             engineer robust multicellular systems. For instance, non-canonical
-            amino acids (ncAAs) with “click handle” functional groups capable of
+            amino acids with “click handle” functional groups capable of
             undergoing click chemistry reactions have been used to covalently
             adhere microbes together{" "}
             <a
@@ -149,18 +149,18 @@ export function Design() {
               [2]
             </a>
             . However, the microbes involved must be laboriously engineered via
-            genetic code expansion in order to be able to incorporate ncAAs into
-            proteins during translation. This adhesion method is thus difficult
-            to engineer and not very flexible across species.
+            genetic code expansion in order to be able to incorporate non-canonical
+            amino acids into proteins during translation. This adhesion method is
+            thus difficult to engineer and not very flexible across species.
             <br></br>
             <br></br>
-            For our proof of concept, we chose to work with the
-            SpyTag-SpyCatcher system, a pair of proteins engineered from the{" "}
+            For our proof of concept, we chose to work with the {" "}
+            <b>SpyTag-SpyCatcher system</b>, a pair of proteins engineered from the{" "}
             <i>Streptococcus pyogenes</i> fibronectin-binding protein FbaB by
             the Howarth Lab at Cambridge University. SpyTag and SpyCatcher are
             able to spontaneously form an isopeptide bond with each other. This
-            resilient covalent bond can withstand forces of up to 1 nN, which is
-            orders of magnitude higher than the upper threshold for non-covalent
+            resilient covalent bond can withstand forces of up to 1 nN, which is{" "}
+            <b>orders of magnitude stronger</b> than the upper threshold for non-covalent
             adhesion methods{" "}
             <a
               href="https://www.pnas.org/doi/abs/10.1073/pnas.1115485109"
@@ -309,8 +309,8 @@ export function Design() {
             <b>Conceptual Exploration</b>
           </p>
           <p style={styles.paragraph}>
-            Once we had identified the need for a standard, controllable, and
-            genetically-encoded way to sever covalent bonds between cells, we
+            Once we had identified the need for a <b>standard, controllable, and
+            genetically-encoded</b> way to sever covalent bonds between cells, we
             turned our attention to determining how we could actually build a
             system with such properties.
             <br></br>
@@ -350,8 +350,8 @@ export function Design() {
             </a>
             .<br></br>
             <br></br>A more creative solution was needed—to be most
-            generalizable and applicable, reversibility had to be achievable in
-            a standard way, independent from the chassis of choice. Just as
+            generalizable and applicable, <b>reversibility had to be achievable in
+            a standard way</b>, independent from the chassis of choice. Just as
             proteases are commonly used to specifically remove tags from
             recombinant proteins, we realized that a protease could similarly be
             used to cleave the bond between our cells{" "}
@@ -376,8 +376,8 @@ export function Design() {
             for faster and more consistent bond severing.
             <br></br>
             <br></br>
-            This design also allows Cohera to be easily standardizable across
-            species: if an organism can surface display SpyTag/SpyCatcher
+            This design also allows Cohera to be <b>easily standardizable across
+            species</b>: if an organism can surface display SpyTag/SpyCatcher
             fusions, it should be able to present the protease via the same
             mechanisms without the need to reengineer native degradation
             pathways.
@@ -394,8 +394,8 @@ export function Design() {
             <b>Fusion Protein Design</b>
           </p>
           <p style={styles.paragraph}>
-            We selected the tobacco etch virus (TEV) protease due to its high
-            specificity to its recognition sequence. This sequence does not
+            We selected the tobacco etch virus (TEV) protease due to its <b>high
+            specificity</b> to its recognition sequence. This sequence does not
             occur in most natural proteins, avoiding deleterious off-target
             effects{" "}
             <a

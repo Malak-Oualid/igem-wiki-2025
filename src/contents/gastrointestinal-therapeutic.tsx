@@ -446,7 +446,7 @@ export function GastrointestinalTherapeutic() {
           <DescriptionBox>
             <p>
               Within the sphere of human health, the Cohera tool can be leveraged to enhance the retention of live microbial therapies in the gut. <a href="http://2025.igem.wiki/mcgill/applications" className="custom-link">Click here</a> to learn more about the design of this application. <br></br><br></br>
-              To ensure that we are applying our tool in a technically sound, safe, and patient-centred manner, we have conducted   throughout the design process.
+              To ensure that we are applying our tool in a technically sound, safe, and patient-centred manner, we have conducted  <span style={{ color: "#F4A261", fontWeight: "bold"}}> 14 application specific consultations</span> throughout the design process.
               Scroll to learn more about our health-based Human Practices work.
 
             </p>

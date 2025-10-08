@@ -110,6 +110,9 @@ export function Footer() {
                   <img src="https://static.igem.wiki/teams/5556/sponsors/ghp.webp" alt="global-health-program" />
                 </div>
                 <div className="rectangle-logo">
+                  <img src="https://static.igem.wiki/teams/5556/sponsors/pharma.webp" alt="pharma" />
+                </div>
+                <div className="rectangle-logo">
                   <img src="https://static.igem.wiki/teams/5556/sponsors/box-one.webp" alt="boxone" />
                 </div>
                 <div className="rectangle-logo">
