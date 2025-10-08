@@ -30,7 +30,7 @@ export function Members() {
       role: "Wet Lab Lead",
       subteam: "Wet Lab",
       major: "BSc Neuroscience, ‘27",
-      bio: "iGEM is a catalyst for learning—both of science and of the self. In the lab, Chloe has honed their ability to navigate biological systems; in their heart, they have found that they are more capable and resilient than they had believed. Working with this passionate team has shown Chloe the importance that kindness plays in any project, big or small. Their time in iGEM has solidified their goals of pursuing work with positive impact and inspired their interest in science education. Aside from all this, Chloe enjoys reading, meditating, eating food, and spending time with loved ones.",
+      bio: "iGEM is a catalyst for learning—both of science and of the self. In the lab, Chloe has honed her ability to navigate biological systems; in her heart, she has found that she is more capable and resilient than she had believed. Working with this passionate team has shown Chloe the importance that kindness plays in any project, big or small. Her time in iGEM has solidified her goals of pursuing work with positive impact and inspired her interest in science education. Aside from all this, Chloe enjoys reading, spending time with loved ones, and figuring things out.",
       igem: "iGEM Fuel: 1kg jar of peanut butter",
       image: "https://static.igem.wiki/teams/5556/team/chloe-headshot1.webp",
       hoverImage: "https://static.igem.wiki/teams/5556/team/chole-silly.webp",
@@ -41,7 +41,7 @@ export function Members() {
       role: "Dry Lab Lead",
       subteam: "Dry Lab",
       major: "BSc Computer Science and Biology, ‘27",
-      bio: "On paper, iGEM is a lovely little package of the three things Annie fears most: teamwork, competitions, and molecular biology. In practice, it is a messy and gorgeous adventure of tea-fuelled work sessions, grinding through papers, and long hours spent staring at the wall. Outside of work, she indulges in late-night yap sessions with friends and ponders about how to live a good life. Her recent obsessions include piercings, discrete math, and Gabriel García Márquez.",
+      bio: "On paper, iGEM is a lovely little package of the three things Annie fears most: teamwork, competitions, and molecular biology. In practice, it is a messy and gorgeous adventure of tea-fuelled work sessions, grinding through papers, and long hours spent staring at the wall. Outside of work, Annie indulges in late-night yap sessions with friends and ponders about how to live a good life. Her recent obsessions include piercings, discrete math, and Gabriel García Márquez.",
       igem: "iGEM Fuel: You ;)",
       image: "https://static.igem.wiki/teams/5556/team/annie-headshot1.webp",
       hoverImage: "https://static.igem.wiki/teams/5556/team/annie-silly.webp",
@@ -98,8 +98,8 @@ export function Members() {
       major: "BSc. Statistics & Computer Science, ’27",
       bio: "Ruihang is passionate about using biotechnology to create solutions. Outside the lab, she enjoys playing the piano, tennis, swimming and ballet. To her, iGEM means innovation. Being part of iGEM means growing as a student researcher and education communicator.",
       igem: "iGEM Fuel: Cheesecake",
-      image: "https://static.igem.wiki/teams/5556/team/ruihang-headshot.webp",
-      hoverImage: "https://static.igem.wiki/teams/5556/team/ruihang-headshot.webp",
+      image: "https://static.igem.wiki/teams/5556/team/ruihang-headshot-1.webp",
+      hoverImage: "https://static.igem.wiki/teams/5556/team/ruihang-headshot-1.webp",
       linkedin: ""
     },
     {
@@ -130,25 +130,14 @@ export function Members() {
       subteam: "Wet Lab | Entrepreneurship | Finance",
       major: "BSc Anatomy and Cell Biology, ‘28",
       bio: "As the entrepreneurship lead, Evelyn can't help but notice the brand of every equipment, reagent, etc. that the team uses in the lab now... Through iGEM, learning new protocols has had the downstream effect of improving Evelyn’s ability in the kitchen to follow a recipe. More seriously, iGEM has shown her that she is capable of more than she thought, and that age is never a limit for building cool things. In Evelyn’s free time, she likes to draw, read unrealistic fantasy trilogies and play badminton with her friends!",
-      igem: "iGEM Fuel: Almond or pistachio croissants, matcha cookies, pecan and butter muffins, chocolate, mango bingsoo, cookies and cream croffles, nutella and strawberry crepes, coffee flavoured ice cream, any brown sugar variation of boba, also jasmine milk tea with grass jelly, chè ba màu (iykyk), tang yuan, custard buns, deep fried red bean sesame balls, molten chocolate lava cake, chocolate covered almonds, bubble waffles, chocolate chip bear paws, tim hortons hot chocolate...",
-      image: "https://static.igem.wiki/teams/5556/team/evelyn-headshot.webp",
+      igem: "iGEM Fuel: Almond or pistachio croissants, matcha cookies, pecan and butter muffins, chocolate, mango bingsoo, cookies and cream croffles, nutella and strawberry crepes, coffee flavoured ice cream, any brown sugar variation of boba, also jasmine milk tea with grass jelly, chè ba màu (iykyk), tang yuan, custard buns, deep fried red bean sesame balls, molten chocolate lava cake, chocolate covered almonds, bubble waffles, chocolate chip bear paws, tim hortons hot chocolate, oreos, hershey's cookies and cream chocolate bars, apple slices-- but with nutella, egg tarts, eggos (only classic type), mango macaroons, cake pops, ice cream cake, tiramisu, binggrae power cap soda ice cream, hazelnut beaver tails, ferrero rocher, red bean mochi, kit kat ice cream bars, thai mango sticky rice",
+      image: "https://static.igem.wiki/teams/5556/team/evelyn-headshot1.webp",
       hoverImage: "https://static.igem.wiki/teams/5556/team/evelyn-silly1.webp",
       linkedin: "https://www.linkedin.com/in/evelyn-yu-1031321b8/"
     },
     {
-      name: "Malak Oualid",
-      role: "Web Developper",
-      subteam: "",
-      major: "BEng Software Engineering, ‘27",
-      bio: "Malak is this year’s wiki developer, and she loves exploring the intersections software has with other domains, especially finding creative ways to bring ideas to life. iGEM has been an amazing space to do that with such a talented team, while also pushing herself to grow as a front-end developer. Beyond coding, she enjoys sharing perspectives through her lens, whether it’s building websites, taking photos, or capturing moments at concerts.",
-      igem: "iGEM Fuel: Maynard fuzzy peach and a banger 2000's pop playlist",
-      image: "https://static.igem.wiki/teams/5556/team/malak-headshot.webp",
-      hoverImage: "https://static.igem.wiki/teams/5556/team/malak-silly2.webp",
-      linkedin: "https://www.linkedin.com/in/malakoualid/"
-    },
-    {
       name: "Lucy Wiggers",
-      role: "Team Member",
+      role: "Inclusivity Lead",
       subteam: "Wet Lab | Education | Inclusivity | Media | Human Practices",
       major: "BEng Bioengineering, ‘28",
       bio: "When people ask Lucy what iGEM is, she always responds: “We're shoving DNA into bacteria to get them to do cool things.“ That’s synthetic biology in a nutshell, and also what she loves so much about it— the only limit is creativity. Throughout Lucy’s time with iGEM, she has been able to apply creativity not only in the lab, but in everything she does, from media to DEI work to educational initiatives. Beyond iGEM, Lucy is passionate about digital art, singing and piano, watching Studio Ghibli movies, and making lattes with her espresso machine, Sabrina (cuz she’s got that me espresso).",
@@ -156,6 +145,28 @@ export function Members() {
       image: "https://static.igem.wiki/teams/5556/team/lucy-headshot1.webp",
       hoverImage: "https://static.igem.wiki/teams/5556/team/lucy-silly.webp",
       linkedin: "https://www.linkedin.com/in/lucy-wiggers-990243249/"
+    },
+    {
+      name: "Camille Heaney",
+      role: "Inclusivity Lead",
+      subteam: "Wet Lab | Education | Inclusivity | Media",
+      major: "BEng Bioengineering, ‘28",
+      bio: "To Camille, iGEM feels like a family built on a shared passion for synthetic biology. Through it, she has met and formed lasting friendships with some of the most inspiring people. She is deeply passionate about STEM and about advocating for greater inclusivity within it. Beyond synthetic biology, Camille enjoys learning the anatomy of insects, especially spiders and centipedes. Outside of science, you’ll often find her cooking for friends, skiing, playing video games, or spending time with her cat, appropriately named Artificial Intelligence (AI for short).",
+      igem: "iGEM Fuel: Eggo Waffles with Nutella",
+      image: "https://static.igem.wiki/teams/5556/team/camille-headshot.webp",
+      hoverImage: "https://static.igem.wiki/teams/5556/team/camille-silly1.webp",
+      linkedin: "https://www.linkedin.com/in/camille-heaney-7a64b72b7/"
+    },
+    {
+      name: "Malak Oualid",
+      role: "Web Developer",
+      subteam: "",
+      major: "BEng Software Engineering, ‘27",
+      bio: "Malak is this year’s wiki developer, and she loves exploring the intersections software has with other domains, especially finding creative ways to bring ideas to life. iGEM has been an amazing space to do that with such a talented team, while also pushing herself to grow as a front-end developer. Beyond coding, she enjoys sharing perspectives through her lens, whether it’s building websites, taking photos, or capturing moments at concerts.",
+      igem: "iGEM Fuel: Maynard fuzzy peach and a banger 2000's pop playlist",
+      image: "https://static.igem.wiki/teams/5556/team/malak-headshot.webp",
+      hoverImage: "https://static.igem.wiki/teams/5556/team/malak-silly2.webp",
+      linkedin: "https://www.linkedin.com/in/malakoualid/"
     },
     {
       name: "Adrian Yehia",
@@ -167,17 +178,6 @@ export function Members() {
       image: "https://static.igem.wiki/teams/5556/team/adrian-headshot.webp",
       hoverImage: "https://static.igem.wiki/teams/5556/team/adrian-headshot.webp",
       linkedin: "https://www.linkedin.com/in/adrian-yehia-953114316/"
-    },
-    {
-      name: "Camille Heaney",
-      role: "Team Member",
-      subteam: "Wet Lab | Education | Inclusivity | Media",
-      major: "BEng Bioengineering, ‘28",
-      bio: "To Camille, iGEM feels like a family built on a shared passion for synthetic biology. Through it, she has met and formed lasting friendships with some of the most inspiring people. She is deeply passionate about STEM and about advocating for greater inclusivity within it. Beyond synthetic biology, Camille enjoys learning the anatomy of insects, especially spiders and centipedes. Outside of science, you’ll often find her cooking for friends, skiing, playing video games, or spending time with her cat, appropriately named Artificial Intelligence (AI for short).",
-      igem: "iGEM Fuel: Eggo Waffles with Nutella",
-      image: "https://static.igem.wiki/teams/5556/team/camille-headshot.webp",
-      hoverImage: "https://static.igem.wiki/teams/5556/team/camille-silly1.webp",
-      linkedin: "https://www.linkedin.com/in/camille-heaney-7a64b72b7/"
     },
     {
       name: "Rhianna Jiang",
@@ -255,6 +255,17 @@ export function Members() {
       image: "https://static.igem.wiki/teams/5556/team/elizabeth-headshot.webp",
       hoverImage: "https://static.igem.wiki/teams/5556/team/elizabeth-headshot.webp",
       linkedin: "https://www.linkedin.com/in/elizabeth-kourbatski-6aa24b29b/"
+    },
+    {
+      name: "Kevin Liu",
+      role: "Team Member",
+      subteam: "Dry Lab | Web Developer",
+      major: "BSc Computer Science, ‘26",
+      bio: "Being introduced to iGEM from the perspective of someone who dropped biology in the 10th grade has been a refreshing reminder of what Kevin missed out on. It’s so interesting to him that biology can mix and interact with computer science like this, and it almost made him regret dropping biology all those years back. iGEM has also done a wonderful job of showing Kevin what it’s like to work in a team environment, where it’s never one person doesn’t sleep, but rather no one sleeps.",
+      igem: "iGEM Fuel: Beer",
+      image: "https://static.igem.wiki/teams/5556/team/kevin-headshot.webp",
+      hoverImage: "https://static.igem.wiki/teams/5556/team/kev-mini.webp",
+      linkedin: "https://www.linkedin.com/in/kevin-liu-l9/"
     },
     {
       name: "Rayane Bennani",
@@ -629,7 +640,7 @@ export function Members() {
                   style={{
                     color: "#31373F",
                     fontFamily: "Onest",
-                    fontSize: "1.375rem",
+                    fontSize: "1.75rem",
                     fontStyle: "normal",
                     fontWeight: 600,
                     lineHeight: "152.8%" /* 2.101rem */,
@@ -822,12 +833,12 @@ export function Members() {
             style={{
               color: "#374D82",
               fontFamily: "Onest",
-              fontSize: "3rem",
+              fontSize: "3.5rem",
               fontStyle: "normal",
               fontWeight: 700,
               lineHeight: "normal",
               textAlign: "center",
-              marginBottom: "1rem",
+              marginBottom: "0.5rem",
             }}
           >
             Principal Investigators
@@ -836,7 +847,7 @@ export function Members() {
             style={{
               color: "#374D82",
               fontFamily: "Onest",
-              fontSize: "3rem",
+              fontSize: "3.5rem",
               fontStyle: "normal",
               fontWeight: 700,
               lineHeight: "normal",
@@ -888,7 +899,7 @@ export function Members() {
                   borderRadius: "50%",
                   backgroundColor: "#E8EBF0",
                   backgroundImage:
-                    "url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgdmlld0JveD0iMCAwIDEyMCAxMjAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiBmaWxsPSIjRThFQkYwIi8+CjxwYXRoIGQ9Ik0wIDBoMTIwdjEyMEgweiIgZmlsbD0iI0U4RUJGMCIvPgo8cGF0aCBkPSJNNjAgNjBMMTIwIDg3VjBIMjRMNjAgNjB6IiBmaWxsPSIjRDZEQURGIi8+CjxwYXRoIGQ9Ik02MCA2MEwwIDg3VjBINzJMNjAgNjB6IiBmaWxsPSIjRDlEREQwIi8+Cjwvc3ZnPgo=')",
+                    "url('https://static.igem.wiki/teams/5556/team/codruta-photo.webp')",
                   backgroundSize: "cover",
                   backgroundPosition: "center",
                   flexShrink: 0,
@@ -907,38 +918,46 @@ export function Members() {
               >
                 <h3
                   style={{
-                    fontSize: "4rem",
+                    fontSize: "3.2rem",
                     fontWeight: 700,
                     color: "#374D82",
                     margin: 0,
                     fontFamily: "Onest, sans-serif",
                   }}
                 >
-                  Jane Doe
+                  Dr. Codruta Ignea
                 </h3>
                 <div
                   style={{
                     color: "#F29807",
-                    fontSize: "3rem",
+                    fontSize: "2.2rem",
                     fontWeight: 700,
                     fontFamily: "Onest, sans-serif",
              
                   }}
                 >
-                  Role
+                  Principal Investigator
                 </div>
                 <p
                   style={{
                     color: "#31373F",
                     fontFamily: "Onest",
-                    fontSize: "1.5rem",
+                    fontSize: "1.35rem",
                     fontStyle: "normal",
                     fontWeight: 400,
                     lineHeight: "1.5rem",
                   }}
                 >
-                  Ut enim ad minim veniam, quis nostrud exercitation ullamco
-                  laboris nisi ut aliquip ex ea commodo consequat.
+                  Codruta Ignea is a professor in the Department of Bioengineering at 
+                  McGill University. Her research focuses on synthetic biology engineering 
+                  of metabolism to produce high-value compounds. As our primary PI, she has 
+                  supported us in providing reagents, acquiring several grants that allowed 
+                  the functioning of our team, providing lab space in the Department of 
+                  Bioengineering, ensuring compliance with safety policies, and providing 
+                  invaluable support with consultation on the project. Cohera would not be
+                  possible without her.
+                  <br></br><br></br>
+                  <b>Favourite Scientist:</b> George Emil Palade
                 </p>
               </div>
             </div>
@@ -960,7 +979,7 @@ export function Members() {
                   borderRadius: "50%",
                   backgroundColor: "#E8EBF0",
                   backgroundImage:
-                    "url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgdmlld0JveD0iMCAwIDEyMCAxMjAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiBmaWxsPSIjRThFQkYwIi8+CjxwYXRoIGQ9Ik0wIDBoMTIwdjEyMEgweiIgZmlsbD0iI0U4RUJGMCIvPgo8cGF0aCBkPSJNNjAgNjBMMTIwIDg3VjBIMjRMNjAgNjB6IiBmaWxsPSIjRDZEQURGIi8+CjxwYXRoIGQ9Ik02MCA2MEwwIDg3VjBINzJMNjAgNjB6IiBmaWxsPSIjRDlEREQwIi8+Cjwvc3ZnPgo=')",
+                    "url('https://static.igem.wiki/teams/5556/team/lisa-munter.webp')",
                   backgroundSize: "cover",
                   backgroundPosition: "center",
                   flexShrink: 0,
@@ -979,38 +998,370 @@ export function Members() {
               >
                 <h3
                   style={{
-                    fontSize: "4rem",
+                    fontSize: "3.2rem",
                     fontWeight: 700,
                     color: "#374D82",
                     margin: 0,
                     fontFamily: "Onest, sans-serif",
                   }}
                 >
-                  Jane Doe
+                  Dr. Lisa Münter
                 </h3>
                 <div
                   style={{
                     color: "#F29807",
-                    fontSize: "3rem",
+                    fontSize: "2.2rem",
                     fontWeight: 700,
                     fontFamily: "Onest, sans-serif",
              
                   }}
                 >
-                  Role
+                  Principal Investigator
                 </div>
                 <p
                   style={{
                     color: "#31373F",
                     fontFamily: "Onest",
-                    fontSize: "1.5rem",
+                    fontSize: "1.35rem",
                     fontStyle: "normal",
                     fontWeight: 400,
                     lineHeight: "1.5rem",
                   }}
                 >
-                  Ut enim ad minim veniam, quis nostrud exercitation ullamco
-                  laboris nisi ut aliquip ex ea commodo consequat.
+                  Lisa Münter is an associate professor in the Department 
+                  of Pharmacology at McGill University. Her area of research 
+                  is prevention of onset of Alzheimer’s disease. As our 
+                  secondary PI, she supported our team in helping acquire 
+                  space to safely run our educational workshops (SynBio 
+                  Collective) and provided us lab space through the 
+                  department of Pharmacology. She also extensively 
+                  supported us by consulting with us about the various 
+                  aspects of our project, and helped us give a more formal 
+                  structure to the existence of the team at McGill. This 
+                  would not have been possible without her support.
+                  <br></br><br></br>
+                  <b>Favourite Scientists:</b> Christiane Nüsslein-Volhard 
+                  and Gertrude Elion
+                </p>
+              </div>
+            </div>
+
+            {/* Attia Row */}
+            <div
+              style={{
+                display: "flex",
+                flexDirection: "row",
+                alignItems: "center",
+                gap: "5rem",
+              }}
+            >
+              {/* Circular image */}
+              <div
+                style={{
+                  width: "20rem",
+                  height: "20rem",
+                  borderRadius: "50%",
+                  backgroundColor: "#E8EBF0",
+                  backgroundImage:
+                    "url('https://static.igem.wiki/teams/5556/team/attia-iram.webp')",
+                  backgroundSize: "cover",
+                  backgroundPosition: "center",
+                  flexShrink: 0,
+                }}
+              />
+
+              {/* Text content */}
+              <div
+                style={{
+                  display: "flex",
+                  flexDirection: "column",
+                  alignItems: "flex-start",
+                  textAlign: "left",
+                  gap: "1rem",
+                }}
+              >
+                <h3
+                  style={{
+                    fontSize: "3.2rem",
+                    fontWeight: 700,
+                    color: "#374D82",
+                    margin: 0,
+                    fontFamily: "Onest, sans-serif",
+                  }}
+                >
+                  Dr. Attia Iram
+                </h3>
+                <div
+                  style={{
+                    color: "#F29807",
+                    fontSize: "2.2rem",
+                    fontWeight: 700,
+                    fontFamily: "Onest, sans-serif",
+             
+                  }}
+                >
+                  Instructor
+                </div>
+                <p
+                  style={{
+                    color: "#31373F",
+                    fontFamily: "Onest",
+                    fontSize: "1.35rem",
+                    fontStyle: "normal",
+                    fontWeight: 400,
+                    lineHeight: "1.5rem",
+                  }}
+                >
+                  Attia Iram is a postdoctoral fellow at McGill University 
+                  in the Ignea Lab. She has a Ph.D. in Biorenewable Systems, 
+                  and her research focuses on bioprocess engineering. Thanks
+                  to her deep Dry Lab expertise, she has provided us with 
+                  useful feedback at project presentations throughout 
+                  the year. She also served as a great contact in the 
+                  lab of our PI, Dr. Codruta Ignea.
+                  <br></br><br></br>
+                  <b>Favourite Scientist:</b> Alexander Fleming
+                </p>
+              </div>
+            </div>
+
+            {/* Lee-Marie Row */}
+           <div
+              style={{
+                display: "flex",
+                flexDirection: "row",
+                alignItems: "center",
+                gap: "5rem",
+              }}
+            >
+              {/* Circular image */}
+              <div
+                style={{
+                  width: "20rem",
+                  height: "20rem",
+                  borderRadius: "50%",
+                  backgroundColor: "#E8EBF0",
+                  backgroundImage:
+                    "url('https://static.igem.wiki/teams/5556/team/lee-marie.webp')",
+                  backgroundSize: "cover",
+                  backgroundPosition: "center",
+                  flexShrink: 0,
+                }}
+              />
+
+              {/* Text content */}
+              <div
+                style={{
+                  display: "flex",
+                  flexDirection: "column",
+                  alignItems: "flex-start",
+                  textAlign: "left",
+                  gap: "1rem",
+                }}
+              >
+                <h3
+                  style={{
+                    fontSize: "3.2rem",
+                    fontWeight: 700,
+                    color: "#374D82",
+                    margin: 0,
+                    fontFamily: "Onest, sans-serif",
+                  }}
+                >
+                  Lee-Marie Raytek
+                </h3>
+                <div
+                  style={{
+                    color: "#F29807",
+                    fontSize: "2.2rem",
+                    fontWeight: 700,
+                    fontFamily: "Onest, sans-serif",
+             
+                  }}
+                >
+                  Grad Advisor
+                </div>
+                <p
+                  style={{
+                    color: "#31373F",
+                    fontFamily: "Onest",
+                    fontSize: "1.35rem",
+                    fontStyle: "normal",
+                    fontWeight: 400,
+                    lineHeight: "1.5rem",
+                  }}
+                >
+                  Lee-Marie Raytek is a Ph.D. candidate at McGill 
+                  University working on applying synthetic biology
+                  with plant biochemistry. She has provided us with 
+                  useful feedback on the project’s development throughout 
+                  the year. In addition, she introduced the team to some 
+                  SynBio basics early on in the season, and heavily 
+                  helped us troubleshoot bacterial cloning and yeast 
+                  work through weekly meetings with our wet lab leads.
+
+                  <br></br><br></br>
+                  <b>Favourite Scientist:</b> Andrew D. Hanson
+                  </p>
+              </div>
+            </div>
+
+           {/* Dustin Row */}
+           <div
+              style={{
+                display: "flex",
+                flexDirection: "row",
+                alignItems: "center",
+                gap: "5rem",
+              }}
+            >
+              {/* Circular image */}
+              <div
+                style={{
+                  width: "20rem",
+                  height: "20rem",
+                  borderRadius: "50%",
+                  backgroundColor: "#E8EBF0",
+                  backgroundImage:
+                    "url('https://static.igem.wiki/teams/5556/team/dustin-myskiw.webp')",
+                  backgroundSize: "cover",
+                  backgroundPosition: "center",
+                  flexShrink: 0,
+                }}
+              />
+
+              {/* Text content */}
+              <div
+                style={{
+                  display: "flex",
+                  flexDirection: "column",
+                  alignItems: "flex-start",
+                  textAlign: "left",
+                  gap: "1rem",
+                }}
+              >
+                <h3
+                  style={{
+                    fontSize: "3.2rem",
+                    fontWeight: 700,
+                    color: "#374D82",
+                    margin: 0,
+                    fontFamily: "Onest, sans-serif",
+                  }}
+                >
+                  Dustin Myskiw
+                </h3>
+                <div
+                  style={{
+                    color: "#F29807",
+                    fontSize: "2.2rem",
+                    fontWeight: 700,
+                    fontFamily: "Onest, sans-serif",
+             
+                  }}
+                >
+                  Grad Advisor
+                </div>
+                <p
+                  style={{
+                    color: "#31373F",
+                    fontFamily: "Onest",
+                    fontSize: "1.35rem",
+                    fontStyle: "normal",
+                    fontWeight: 400,
+                    lineHeight: "1.5rem",
+                  }}
+                >
+                  Dustin Myskiw is a Masters in Biotechnology student
+                  at McGill University. He has provided us with useful 
+                  feedback on the project’s development throughout the 
+                  year. He also was a key resource on the front of 
+                  protein expression and purification in E. coli, 
+                  helping us achieve a level of success in the 
+                  purification of the proteins needed for our 
+                  project that would otherwise have been inaccessible.
+
+                  <br></br><br></br>
+                  <b>Favourite Scientist:</b> Rosalind Franklin
+                </p>
+              </div>
+            </div>
+
+           {/* Natalya Row */}
+           <div
+              style={{
+                display: "flex",
+                flexDirection: "row",
+                alignItems: "center",
+                gap: "5rem",
+              }}
+            >
+              {/* Circular image */}
+              <div
+                style={{
+                  width: "20rem",
+                  height: "20rem",
+                  borderRadius: "50%",
+                  backgroundColor: "#E8EBF0",
+                  backgroundImage:
+                    "url('https://static.igem.wiki/teams/5556/team/natalya-watson.webp')",
+                  backgroundSize: "cover",
+                  backgroundPosition: "center",
+                  flexShrink: 0,
+                }}
+              />
+
+              {/* Text content */}
+              <div
+                style={{
+                  display: "flex",
+                  flexDirection: "column",
+                  alignItems: "flex-start",
+                  textAlign: "left",
+                  gap: "1rem",
+                }}
+              >
+                <h3
+                  style={{
+                    fontSize: "3.2rem",
+                    fontWeight: 700,
+                    color: "#374D82",
+                    margin: 0,
+                    fontFamily: "Onest, sans-serif",
+                  }}
+                >
+                  Natalya Watson
+                </h3>
+                <div
+                  style={{
+                    color: "#F29807",
+                    fontSize: "2.2rem",
+                    fontWeight: 700,
+                    fontFamily: "Onest, sans-serif",
+             
+                  }}
+                >
+                  Grad Advisor
+                </div>
+                <p
+                  style={{
+                    color: "#31373F",
+                    fontFamily: "Onest",
+                    fontSize: "1.35rem",
+                    fontStyle: "normal",
+                    fontWeight: 400,
+                    lineHeight: "1.5rem",
+                  }}
+                >
+                  Natalya Watson is a Ph.D. student at Concordia University who
+                  researches Protein Biophysics in the Department of Physics. She
+                  was our main advisor for implementing molecular dynamics into our 
+                  dry lab work. Through multiple consultations, she provided 
+                  guidance for navigating, troubleshooting and interpreting the 
+                  results of the GROMACS platform.
+
+                  <br></br><br></br>
+                  <b>Favourite Scientist:</b> Commander Geordi Laforge
                 </p>
               </div>
             </div>

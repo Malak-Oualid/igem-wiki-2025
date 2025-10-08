@@ -19,6 +19,7 @@ export function Footer() {
     autoplay: true,
     autoplaySpeed: 1500,
     arrows: false,
+    variableWidth: true,
     centerMode: true,
     rows: 1,
     responsive: [
@@ -94,21 +95,50 @@ export function Footer() {
             <div className="slider-container">
               <Slider {...sliderSettings}>
                 <div className="rectangle-logo">
-                  <img src="https://static.igem.wiki/teams/5556/home/mcgill.webp" alt="Sponsor 1" />
+                  <img src="https://static.igem.wiki/teams/5556/sponsors/mcgill-bioeng.webp" alt="dept-of-bioeng" />
                 </div>
                 <div className="rectangle-logo">
-                  <img src="https://static.igem.wiki/teams/5556/home/mcgill.webp" alt="Sponsor 2" />
+                  <img src="https://static.igem.wiki/teams/5556/sponsors/sbs.webp" alt="school-biomed-science" />
                 </div>
                 <div className="rectangle-logo">
-                  <img src="https://static.igem.wiki/teams/5556/home/mcgill.webp" alt="Sponsor 3" />
+                  <img src="https://static.igem.wiki/teams/5556/sponsors/e-idea.webp" alt="e-idea" />
                 </div>
                 <div className="rectangle-logo">
-                  <img src="https://static.igem.wiki/teams/5556/home/mcgill.webp" alt="Sponsor 4" />
+                  <img src="https://static.igem.wiki/teams/5556/sponsors/fmhs.webp" alt="fac-med-health-sci" />
                 </div>
                 <div className="rectangle-logo">
-                  <img src="https://static.igem.wiki/teams/5556/home/mcgill.webp" alt="Sponsor 5" />
+                  <img src="https://static.igem.wiki/teams/5556/sponsors/ghp.webp" alt="global-health-program" />
                 </div>
-                {/* Add more logos as needed */}
+                <div className="rectangle-logo">
+                  <img src="https://static.igem.wiki/teams/5556/sponsors/box-one.webp" alt="boxone" />
+                </div>
+                <div className="rectangle-logo">
+                  <img src="https://static.igem.wiki/teams/5556/sponsors/crbs.webp" alt="center-research-bio-struct" />
+                </div>
+                <div className="rectangle-logo">
+                  <img src="https://static.igem.wiki/teams/5556/sponsors/genome-canada.webp" alt="genome-canada" />
+                </div>
+                <div className="rectangle-logo">
+                  <img src="https://static.igem.wiki/teams/5556/sponsors/smblair-family-logo.webp" alt="smblair-family" />
+                </div>
+                <div className="rectangle-logo">
+                  <img src="https://static.igem.wiki/teams/5556/sponsors/cultivarium-logo.webp" alt="cultivarium" />
+                </div>
+                <div className="rectangle-logo">
+                  <img src="https://static.igem.wiki/teams/5556/sponsors/d3-black-cmjn.webp" alt="district-3" />
+                </div>
+                <div className="rectangle-logo">
+                  <img src="https://static.igem.wiki/teams/5556/sponsors/frv-logo.webp" alt="front-row-ventures" />
+                </div>
+                <div className="rectangle-logo">
+                  <img src="https://static.igem.wiki/teams/5556/sponsors/idt-logo.webp" alt="integrated-dna-tech" />
+                </div>
+                <div className="rectangle-logo">
+                  <img src="https://static.igem.wiki/teams/5556/sponsors/molecular-forecaster-logo.webp" alt="molecular-forecaster" />
+                </div>
+                <div className="rectangle-logo">
+                  <img src="https://static.igem.wiki/teams/5556/sponsors/sus-logo.webp" alt="sci-undergrad-society" />
+                </div>
               </Slider>
             </div>
           </div>

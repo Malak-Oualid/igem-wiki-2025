@@ -347,8 +347,8 @@ Following this methodology, we eventually got successful results for all of our 
                       marginTop: 8,
                     }}
                   >
-                    Figure 3: Uninduced <i>E. coli</i> displaying aggregation
-                    and strange morphology. Careful examination of our samples
+                    <b>Figure 3: Uninduced <i>E. coli</i> displaying aggregation
+                    and strange morphology.</b> Careful examination of our samples
                     revealed that this was due to the drying of the sample on
                     the slide over time. This was evidenced by the accumulation
                     of microbes at the very edges of the sample caused by rapid
@@ -460,7 +460,7 @@ Following this methodology, we eventually got successful results for all of our 
                     src="https://static.igem.wiki/teams/5556/results/e-coli-aggregation.webp"
                     alt="(placeholder) — replace later"
                     style={{
-                      width: "60%",
+                      width: "100%",
                       height: "auto",
                       borderRadius: 8,
                       border: "1px dashed #ccd3e0",
@@ -478,17 +478,18 @@ Following this methodology, we eventually got successful results for all of our 
                   >
                     <b>
                       Figure 5. Composite red fluorescence and bright-field of
-                      cleavage assay microscopy image.
+                      cleavage assay microscopy image. 
                     </b>{" "}
-                  </figcaption>
-                </figure>
-                (a) 60× magnification. Uninduced SpyTag-EhaA in BL21 and
+                    (a) 60× magnification. Uninduced SpyTag-EhaA in BL21 and
                 SpyCatcher-EhaA in BL21 demonstrates no aggregation of E. coli.
                 (b) 100× magnification. SpyTag-EhaA in BL21 and SpyCatcher-EhaA
                 in BL21 induced with 0.1 mM IPTG demonstrates aggregation of E.
                 coli. (c) 100× magnification. SpyTag-EhaA in BL21 and
                 SpyCatcher-EhaA in BL21 induced with 1.0 mM IPTG demonstrates
                 large aggregations of E. coli.
+                  </figcaption>
+                </figure>
+                
               </>
             ),
             Learn:

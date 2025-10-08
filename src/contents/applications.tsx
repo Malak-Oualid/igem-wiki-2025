@@ -7,7 +7,7 @@ export function Applications() {
   const navigationHeadings = [
     {
       id: 'crc-section',
-      title: 'Colorectal Cancer',
+      title: 'Gastrointestinal Therapeutic',
       subHeadings: [
         { id: 'crc-background', title: 'Background' },
         { id: 'crc-status-quo', title: 'Gaps in Current Solutions' },
@@ -25,11 +25,11 @@ export function Applications() {
     },
     {
       id: 'wastewater-section',
-      title: 'Biomanufacturing',
+      title: 'Wastewater Treatment',
       subHeadings: [
         { id: 'wastewater-background', title: 'Background' },
         { id: 'wastewater-status-quo', title: 'Gaps in Current Solution' },
-        { id: 'wasterwater-cohera', title: 'Solution with Cohera' }
+        { id: 'wastewater-cohera', title: 'Solution with Cohera' }
       ]
     },
     {
@@ -170,7 +170,7 @@ export function Applications() {
               }}
             >
               <span style={styles.buttonText}>
-                Colorectal Cancer
+                Gastrointestinal Therapeutic
               </span>
             </div>
 
@@ -309,8 +309,8 @@ export function Applications() {
 
               <img src="https://static.igem.wiki/teams/5556/description/rubber-pathway-1.webp" alt="rubber-pathway" style={{width: "60rem", height: "40rem", objectFit: "contain"}}></img>
               <b>Figure 1. Coculture synthesis pathway using Cohera.</b>
+              <div style={styles.separator}></div>
 
-              <br></br><br></br>
               The basis of this application case comes from recent experiments in co-culture of other plant-based compounds, including strigolactone production [13]. We spoke to Dr. Yanran Li, the professor leading this bioproduction effort, and she reaffirmed our theory that engineered proximity could improve production in co-culture. Natural rubber was the clearest use case of a compound that could significantly benefit from production in co-culture with engineered proximity, giving us a clear choice for this application case study.
               <br></br><br></br>
 
@@ -336,7 +336,7 @@ export function Applications() {
               Importantly, MBGS builds off of aerobic granular sludge (AGS) technology by introducing an algal layer on top of these traditional aerobic bacterial granules and providing significant treatment advantages. Namely, MBGS reduces the need for external aeration, a costly, GHG-heavy process, by using microalgae and bacteria as primary oxygen and CO2 sources [18]. In fact, MBGS has been shown to reduce aeration costs by 30-50% compared to CAS systems [20], and has equally proven to reduce CO2 emissions by 30-40% compared to AGS technology [21]. Hence, MBGS provides a competitive alternative to current CAS and AGS systems and shows promise for revolutionizing the field of sustainable, low-cost wastewater treatment. 
             </p>
 
-            <h2 id="waterwater-status-quo"><span style={styles.textBlue}><b><u>Gaps in Current Solutions</u></b></span></h2>
+            <h2 id="wastewater-status-quo"><span style={styles.textBlue}><b><u>Gaps in Current Solutions</u></b></span></h2>
             <p style={styles.paragraph}>
               While highly efficient, current MBGS technology faces several limitations that affect its scalability and use in real-world systems. For our purposes, these challenges can be summarized into two key areas.
               <br></br><br></br> 
