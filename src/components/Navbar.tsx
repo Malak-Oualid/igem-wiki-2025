@@ -146,7 +146,7 @@ export function Navbar() {
               ) : (
                 <Link to="/" className="central-logo" onClick={closeFullMenu}>
                   <img 
-                    src="https://static.igem.wiki/teams/5556/home/logo.webp"
+                    src="https://static.igem.wiki/teams/5556/vscodepublic/cohera.webp"
                     alt="Team Logo"
                   />
                 </Link>
@@ -206,6 +206,11 @@ export function Navbar() {
               {/* Small decorative bubbles */}
               <div className="menu-bubble bubble-small"></div>
               <div className="menu-bubble bubble-small-2"></div>
+              <div className="menu-bubble bubble-small-3"></div>
+              <div className="menu-bubble bubble-small-4"></div>
+              <div className="menu-bubble bubble-med"></div>
+              <div className="menu-bubble bubble-med2"></div>
+              <div className="menu-bubble bubble-small-5"></div>
             </div>
           </div>
         </div>

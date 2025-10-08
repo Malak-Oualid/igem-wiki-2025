@@ -442,30 +442,49 @@ body:has(.full-page-menu) .menu-button,
 @keyframes floatHumanPractices {
   0%,
   100% {
-    transform: translate(-50%, -50%) translate(280px, 0) translateY(0px);
+    transform: translate(-50%, -50%) translate(280px, -120px) translateY(0px);
   }
   50% {
-    transform: translate(-50%, -50%) translate(280px, 0) translateY(-8px);
+    transform: translate(-50%, -50%) translate(280px, -120px) translateY(-8px);
   }
 }
 
 @keyframes floatWetLab {
   0%,
   100% {
-    transform: translate(-50%, -50%) translate(-240px, 170px) translateY(0px);
+    transform: translate(-50%, -50%) translate(-230px, -130px) translateY(0px);
   }
   50% {
-    transform: translate(-50%, -50%) translate(-240px, 170px) translateY(-6px);
+    transform: translate(-50%, -50%) translate(-230px, -130px) translateY(-6px);
   }
 }
 
 @keyframes floatDryLab {
   0%,
   100% {
-    transform: translate(-50%, -50%) translate(0, 280px) translateY(0px);
+    transform: translate(-50%, -50%) translate(-200px, 280px) translateY(0px);
   }
   50% {
-    transform: translate(-50%, -50%) translate(0, 280px) translateY(-10px);
+    transform: translate(-50%, -50%) translate(-200px, 280px) translateY(-10px);
+  }
+}
+@keyframes floatMed {
+  0%,
+  100% {
+    transform: translate(-50%, -50%) translate(-16px, 300px) translateY(0px);
+  }
+  50% {
+    transform: translate(-50%, -50%) translate(-16px, 300px) translateY(-10px);
+  }
+}
+
+@keyframes floatMed2 {
+  0%,
+  100% {
+    transform: translate(-50%, -50%) translate(-215px, 45px) translateY(0px);
+  }
+  50% {
+    transform: translate(-50%, -50%) translate(-215px, 45px) translateY(-10px);
   }
 }
 
@@ -499,6 +518,36 @@ body:has(.full-page-menu) .menu-button,
   }
 }
 
+@keyframes floatSmall3 {
+  0%,
+  100% {
+    transform: translate(-50%, -50%) translate(-145px, -230px) translateY(0px);
+  }
+  50% {
+    transform: translate(-50%, -50%) translate(-145px, -230px) translateY(-8px);
+  }
+}
+
+@keyframes floatSmall5 {
+  0%,
+  100% {
+    transform: translate(-50%, -50%) translate(-50px, 180px) translateY(0px);
+  }
+  50% {
+    transform: translate(-50%, -50%) translate(-50px, 180px) translateY(-8px);
+  }
+}
+
+@keyframes floatSmall4 {
+  0%,
+  100% {
+    transform: translate(-50%, -50%) translate(230px, 47px) translateY(0px);
+  }
+  50% {
+    transform: translate(-50%, -50%) translate(230px, 47px) translateY(-8px);
+  }
+}
+
 .menu-content {
   position: relative;
   width: 100%;
@@ -511,7 +560,7 @@ body:has(.full-page-menu) .menu-button,
 /* Central Logo */
 .menu-content .central-logo {
   position: absolute;
-  top: 50%;
+  top: 47%;
   left: 50%;
   transform: translate(-50%, -50%);
   z-index: 10;
@@ -655,6 +704,55 @@ body:has(.full-page-menu) .menu-button,
   text-decoration: none !important;
 }
 
+/* Bubble Navigation Items */
+.menu-items {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-bubble {
+  position: absolute;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.1),
+    inset 0 2px 8px rgba(255, 255, 255, 0.4);
+}
+
+.menu-bubble:hover {
+  box-shadow:
+    0 20px 45px rgba(0, 0, 0, 0.2),
+    inset 0 4px 15px rgba(255, 255, 255, 0.8);
+}
+
+.menu-bubble-text {
+  color: white;
+  font-family: "Onest", sans-serif;
+  font-weight: 600;
+  text-decoration: none !important;
+  text-align: center;
+  line-height: 1.2;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.menu-bubble {
+  text-decoration: none !important;
+}
+
+.menu-bubble:hover {
+  text-decoration: none !important;
+}
+
 /* Individual bubble positioning and styling - Circular arrangement */
 .bubble-project {
   width: 180px;
@@ -662,9 +760,9 @@ body:has(.full-page-menu) .menu-button,
   border-radius: 327px;
   background: radial-gradient(
     circle at center,
-    #7ea3f3 0%,
+    #92b1eb 0%,
     #6288e7 50%,
-    #b5ccf7 100%
+    #6288e7 100%
   );
   top: 50%;
   left: 50%;
@@ -683,8 +781,8 @@ body:has(.full-page-menu) .menu-button,
 }
 
 .bubble-human-practices {
-  width: 220px;
-  height: 220px;
+  width: 200px;
+  height: 200px;
   border-radius: 371.582px;
   background: radial-gradient(
     circle at center,
@@ -692,9 +790,9 @@ body:has(.full-page-menu) .menu-button,
     #ffae00 50%,
     #e67300 100%
   );
-  top: 45%;
+  top: 50%;
   left: 50%;
-  transform: translate(-50%, -50%) translate(280px, 0);
+  transform: translate(-50%, -50%) translate(280px, -120px);
   animation: floatHumanPractices 4.2s ease-in-out infinite;
   animation-delay: 1s;
 }
@@ -705,18 +803,18 @@ body:has(.full-page-menu) .menu-button,
 }
 
 .bubble-wet-lab {
-  width: 200px;
-  height: 200px;
+  width: 190px;
+  height: 190px;
   border-radius: 371.582px;
   background: radial-gradient(
     circle at center,
-    #7ea3f3 0%,
+    #92b1eb 0%,
     #6288e7 50%,
-    #b5ccf7 100%
+    #6288e7 100%
   );
-  top: 45%;
-  left: 50%;
-  transform: translate(-50%, -50%) translate(-240px, 170px);
+  top: 50%;
+  left: 47%;
+  transform: translate(-50%, -50%) translate(-230px, -130px);
   animation: floatWetLab 3.8s ease-in-out infinite;
   animation-delay: 2s;
 }
@@ -735,9 +833,9 @@ body:has(.full-page-menu) .menu-button,
     #ffae00 50%,
     #e67300 100%
   );
-  top: 50%;
+  top: 40%;
   left: 50%;
-  transform: translate(-50%, -50%) translate(0, 280px);
+  transform: translate(-50%, -50%) translate(-200px, 280px);
   animation: floatDryLab 4.1s ease-in-out infinite;
   animation-delay: 0.5s;
 }
@@ -747,17 +845,17 @@ body:has(.full-page-menu) .menu-button,
 }
 
 .bubble-team {
-  width: 170px;
-  height: 170px;
+  width: 190px;
+  height: 190px;
   border-radius: 327px;
   background: radial-gradient(
     circle at center,
-    #7ea3f3 0%,
+    #92b1eb 0%,
     #6288e7 50%,
-    #b5ccf7 100%
+    #6288e7 100%
   );
-  top: 50%;
-  left: 50%;
+  top: 52%;
+  left: 48%;
   transform: translate(-50%, -50%) translate(240px, 170px);
   animation: floatTeam 3.7s ease-in-out infinite;
   animation-delay: 1.5s;
@@ -768,32 +866,107 @@ body:has(.full-page-menu) .menu-button,
 }
 
 .bubble-small {
-  width: 80px;
-  height: 80px;
+  width: 70px;
+  height: 70px;
   background: radial-gradient(
     60% 60% at 60% 50%,
     #92a9e4 14.9%,
     #7494e4 55.29%
   );
   top: 45%;
+  left: 46%;
+  transform: translate(-50%, -50%) translate(200px, -170px);
+  animation: floatSmall 3.2s ease-in-out infinite;
+  animation-delay: 2.2s;
+}
+.bubble-small-3 {
+  width: 50px;
+  height: 50px;
+  background: radial-gradient(
+    circle at center,
+    #ffcc00 0%,
+    #ffae00 50%,
+    #e67300 100%
+  );
+  top: 38%;
   left: 50%;
   transform: translate(-50%, -50%) translate(200px, -170px);
   animation: floatSmall 3.2s ease-in-out infinite;
   animation-delay: 2.2s;
 }
-
 .bubble-small-2 {
-  width: 150px;
-  height: 150px;
+  width: 80px;
+  height: 80px;
   border-radius: 300.801px;
   background: radial-gradient(50% 50% at 50% 50%, #ffae00 0%, #ff9000 100%);
-  top: 35%;
+  top: 50%;
   left: 50%;
-  transform: translate(-50%, -50%) translate(-280px, 0);
-  animation: floatSmall2 3.9s ease-in-out infinite;
+  transform: translate(-50%, -50%) translate(-145px, -230px);
+  animation: floatSmall3 3.9s ease-in-out infinite;
   animation-delay: 0.8s;
 }
-
+.bubble-small-4 {
+  width: 80px;
+  height: 80px;
+  background: radial-gradient(
+    circle at center,
+    #ffcc00 0%,
+    #ffae00 50%,
+    #e67300 100%
+  );
+  top: 50%;
+  left: 53%;
+  transform: translate(-50%, -50%) translate(230px, 47px);
+  animation: floatSmall4 3.2s ease-in-out infinite;
+  animation-delay: 1.4s;
+}
+.bubble-med {
+  width: 130px;
+  height: 130px;
+  border-radius: 300.801px;
+  background: radial-gradient(
+    circle at center,
+    #ffcc00 0%,
+    #ff9d00 50%,
+    #e67300 100%
+  );
+  top: 48%;
+  left: 53%;
+  transform: translate(-50%, -50%) translate(-16px, 300px);
+  animation: floatMed 3.2s ease-in-out infinite;
+  animation-delay: 0.5s;
+}
+.bubble-small-5 {
+  width: 60px;
+  height: 60px;
+  background: radial-gradient(
+    circle at center,
+    #92b1eb 0%,
+    #6288e7 50%,
+    #6288e7 100%
+  );
+  top: 52%;
+  left: 50%;
+  transform: translate(-50%, -50%) translate(-50px, 180px);
+  animation: floatSmall5 3.7s ease-in-out infinite;
+  animation-delay: 1.5s;
+}
+.bubble-med2 {
+  width: 110px;
+  height: 110px;
+  border-radius: 371.582px;
+  background: radial-gradient(
+    circle at center,
+    #92b1eb 0%,
+    #6288e7 50%,
+    #6288e7 100%
+  );
+  top: 50%;
+  left: 47%;
+  transform: translate(-50%, -50%) translate(-215px, 45px);
+  animation: floatMed2 3.8s ease-in-out infinite;
+  animation-delay: 2s;
+}
 /* Responsive design */
 @media (max-width: 768px) {
   .menu-content .central-logo img {
@@ -825,7 +998,7 @@ body:has(.full-page-menu) .menu-button,
   .bubble-dry-lab {
     width: 140px;
     height: 140px;
-    transform: translate(-50%, -50%) translate(0, 210px);
+    transform: translate(-50%, -50%) translate(-180px, 130px);
   }
 
   .bubble-team {
@@ -845,6 +1018,36 @@ body:has(.full-page-menu) .menu-button,
     height: 60px;
     transform: translate(-50%, -50%) translate(-210px, 0);
   }
+
+  .bubble-small-3 {
+    width: 40px;
+    height: 40px;
+    transform: translate(-50%, -50%) translate(-210px, 0);
+  }
+
+  .bubble-med {
+    width: 110px;
+    height: 110px;
+    transform: translate(-50%, -50%) translate(-16px, 300px);
+  }
+
+  .bubble-med2 {
+    width: 90px;
+    height: 90px;
+    transform: translate(-50%, -50%) translate(-16px, 300px);
+  }
+
+  .bubble-small-5 {
+    width: 50px;
+    height: 50px;
+    transform: translate(-50%, -50%) translate(-50px, 180px)
+  }
+  
+  .bubble-small-4 {
+    width: 60px;
+    height: 60px;
+    transform: translate(-50%, -50%) translate(230px, 47px)
+  } 
 }
 
 /* ...existing code... */
