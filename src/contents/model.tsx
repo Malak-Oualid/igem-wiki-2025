@@ -143,7 +143,7 @@ export function Model() {
             <br></br>
             <br></br>1. Current efforts in optimizing proteins are limited in their capacity to understand and apply insertion and deletion mutations (indels) (Savino, Desmet, & Franceus, 2022). CoheraTune is capable of mapping and navigating the indel landscape of any protein sequence to identify indels with high potential.
             <br></br>
-            <br></br>2. pLMs are a type of large language model in protein design that have been trained on millions of protein sequences to learn the relationship between protein sequence, structure, and function (Ruffolo & Madani, 2024). As a result, pLMs can be used to predict the effect of modifying or mutating protein sequences. However, these large models can struggle with more specific, downstream tasks (Wang et al., 2025).  Studies have shown that fine-tuning can boost a model’s prediction abilities over a diversity of tasks (Schmirler, Heinzinger, & Rost, 2024). Our modelling pipeline applies fine-tuning methods to improve CoheraTune’s understanding of relevant protein families. CoheraTune is computationally light, but still capable of generating accurate predictions.
+            <br></br>2. pLMs are a type of large language model in protein design that have been trained on millions of protein sequences to learn the relationship between protein sequence, structure, and function (Ruffolo & Madani, 2024). As a result, pLMs can be used to predict the effect of modifying or mutating protein sequences. However, these large models can struggle with more specific, downstream tasks (Wang et al., 2025).  Studies have shown that fine-tuning can boost a model’s prediction abilities over a diversity of tasks (Schmirler, Heinzinger, & Rost, 2024). Our modelling pipeline applies fine-tuning methods to improve CoheraTune’s understanding of relevant protein families. CoheraTune is computationally light, but still capable of generate accurate predictions.
             <br></br>
             <br></br>3. Rational protein design with wet lab validation is a costly and time-consuming endeavour. For example, it took many years to advance from SpyTag001/SpyCatcher001 (Zakeri et al., 2012) to SpyTag003/SpyCatcher003 (Keeble et al., 2019). Our proposed pipeline is capable of rapid mutant generation.
             <br></br>
@@ -161,7 +161,7 @@ export function Model() {
               <div style={{ display: "flex", flexDirection: "column", alignItems: "center", margin: "2em 0" }}>
                 <div style={{ width: "100%", maxWidth: "600px" }}>
                   <embed
-                    src="https://static.igem.wiki/teams/5556/model/user-manual.pdf"
+                    src="https://static.igem.wiki/teams/5556/model/user-manual-2025.pdf"
                     type="application/pdf"
                     width="100%"
                     height="850px"
@@ -859,7 +859,7 @@ Below is the convergence plot for SpyTag with a mutation strategy of 2 mutations
     style={{ width: "75rem", height: "65rem", objectFit: "contain" }}
   />
 </div>
-<br></br>Below are the molecular dynamics simulation results of our most stable SpyCatcher mutant with the original SpyTag.
+<br></br>Below are the molecular dynamics simulation results of our most stable SpyCatcher mutant with the original SpyTag. This SpyCatcher was produced using the mutation strategy of 6 mutations + indels not permitted + optimize ddG first.  These mutations were substitutions at position 1 with glutamine, position 57 with serine, position 85 with aspartic acid, position 37 with glycine, position 28 with glutamine, and position 22 with glutamic acid.
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/md-r1-best-sc.webp"
@@ -867,7 +867,7 @@ Below is the convergence plot for SpyTag with a mutation strategy of 2 mutations
     style={{ width: "75rem", height: "65rem", objectFit: "contain" }}
   />
 </div>
-<br></br>Below are the molecular dynamics simulation results of our most stable SpyTag mutant with the original SpyCatcher.
+<br></br>Below are the molecular dynamics simulation results of our most stable SpyTag mutant with the original SpyCatcher. This SpyTag was produced using the mutation strategy of mutation strategy of 2 mutations + indels not permitted + optimize ddG first. These mutations substituted the first amino acid with proline, and the sixth amino acid with glycine.
                         <div style={{ textAlign: "center" }}>
   <img
     src="https://static.igem.wiki/teams/5556/model/md-r1-best-st.webp"
@@ -880,7 +880,7 @@ Below is the convergence plot for SpyTag with a mutation strategy of 2 mutations
 <br></br>
 <br></br>More importantly, our molecular dynamics simulations reveal to us several intriguing insights on the structure of SpyCatcher and SpyTag and their response to mutations. First, as hinted to us by our fitness heatmaps, SpyTag is significantly more tolerant to mutations than SpyCatcher. This is evident in that mutated SpyTag proteins have a less deleterious effect on the stability of the complex than do SpyCatcher proteins. In particular, mutations to the first and sixth indices of SpyTag are comparatively more desirable.
 <br></br>
-<br></br>Secondly, although our Bayesian optimization did identify many indels of high potential, overall, substitution mutations were more stabilizing than indels. Therefore, we propose that future endeavours to optimize SpyCatcher and SpyTag direct focus towards these mutations.
+<br></br>Secondly, although our Bayesian optimization did identify many indels of high potential, overall, substitution mutations were more stabilizing than indels. This aligned with our expectations, due to the prominence of the beta sheet secondary structure in SpyCatcher. Therefore, we propose that future endeavours to optimize SpyCatcher and SpyTag direct focus towards these mutations.
 <br></br>
 <br></br>Lastly, we found that directly optimizing for ddG first was more effective at preserving stability than optimizing for PPPL. We hypothesize that this is due to PPPL being a more general metric of protein fitness, which encompasses a variety of properties including stability, function, and similarity to pre-existing natural proteins. Thus, we propose that future applications of CoheraTune focus on generating mutants based on the ddG-first strategy.
 <br></br>

@@ -455,9 +455,7 @@ export function Design() {
             Benchling before ordering synthesized DNA. In addition to the
             proteins described above, we also generated constructs containing
             coding sequences for fluorescent proteins to be able to use
-            fluorescent confocal microscopy to study our microbes. Simplified
-            plasmid maps are presented here for review and relevant choices made
-            during the design process are detailed below.
+            fluorescent confocal microscopy to study our microbes.
             <br></br>
             <br></br>
           </p>

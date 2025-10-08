@@ -224,7 +224,7 @@ export function Inclusivity() {
           maxWidth: 320,
           zIndex: 2,
         }}>
-          Reached <span style={{ color: '#F29807', fontWeight: 600 }}>2 million queer people</span> in STEM on TikTok
+          Reached <span style={{ color: '#F29807', fontWeight: 600 }}>5k queer people</span> in STEM on TikTok
         </div>
       </div>
 

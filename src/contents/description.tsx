@@ -86,21 +86,16 @@ export function Description() {
 
           </p>
           <div style={{
-            width: "60vw",
-            height: "80vh",
             display: "flex",
             flexDirection: "row",
             alignItems: "stretch",
             justifyContent: "center",
-            margin: "2em 0 2em 0",
           }}
           >
-          <img src="https://static.igem.wiki/teams/5556/description/bullseye-riedel-kruse.webp" alt="microbial-bullseye" style={{ objectFit: "contain"}}></img>
+          <img src="https://static.igem.wiki/teams/5556/description/bullseye-riedel-kruse.webp" alt="microbial-bullseye" style={{ objectFit: "contain" }}></img>
           </div>
-          <p style ={{
-            fontSize: "2.2rem",
-          }}>
-              <b>Figure 1: An Engineered Microbial "Bullseye," made with Nanobody-Antigen Binding <a href="https://doi.org/10.1016/j.cell.2018.06.041"className="custom-link">[1]</a> </b>
+          <p style ={styles.paragraph}>
+              <b>Figure 1: An Engineered Microbial "Bullseye," made with Nanobody-Antigen Binding <a href="https://doi.org/10.1016/j.cell.2018.06.041" className="custom-link">[1]</a> </b>
               <br></br><i> An “aggregate,” or assembly of many microorganisms through synthetic adhesion that creates large blobs.</i>
           </p>
           <p style={styles.paragraph}>
@@ -114,9 +109,7 @@ export function Description() {
             alt="Nanobody-Antigen Binding"
             style={{ width: "100%", height: "auto", marginBottom: 8 }}
           />
-          <p style ={{
-            fontSize: "2.2rem",
-          }}>
+          <p style ={styles.paragraph}>
               <b>Figure 2: Nanobody-Antigen Binding </b>
               <br></br><i> A simplified diagram of a notable systems for synthetic cell-cell adhesion.</i>
           </p>
@@ -140,9 +133,7 @@ export function Description() {
             <p style={styles.paragraph}>
               Cohera fills the gap in existing synthetic cell-cell adhesion methods as a modular, standard toolkit usable in a diverse roster of organisms, eliminating the trade-off between bond strength and tunable control.<br></br>
               
-              <p style={{
-                fontSize: "2.5rem"
-              }}>
+              <p style={styles.paragraph}>
                 <br></br>
                 Specifically, Cohera aims to:
                 <ul>  
@@ -156,18 +147,20 @@ export function Description() {
 
             </p>
             <div style={styles.separator}></div>
-        <div style={{
-        width: "60vw",
-        height: "60vh",
-        display: "flex",
-        flexDirection: "row",
-        alignItems: "stretch",
-        justifyContent: "center",
-        margin: "-10em -2em -10em 0",
-        }}
-        >
-        <img src="https://static.igem.wiki/teams/5556/description/spytag-and-spy-catcher-clicking-and-tev-protease.webp" alt="Cohera Clicks!" style={{maxWidth: "200rem", maxHeight: "120rem"}}></img>
-        </div>  
+        <div style={{ margin: "0 10em" }}>
+          <video 
+            width="582" 
+            height="400" 
+            autoPlay
+            loop
+            muted
+            playsInline
+            style={{border: "0px"}}
+          >
+            <source src="https://static.igem.org/peertube/streaming-playlists/hls/2be61d71-92bf-4bb5-a075-1c3ca9c7d0f3/76b73c61-7c08-4a46-8b7b-8c2a654856de-1080-fragmented.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
 
         
         
@@ -177,13 +170,11 @@ export function Description() {
           </p>
           <div style={styles.separator}></div>
           <div style={{
-        width: "60vw",
-        height: "35vh",
         display: "flex",
         flexDirection: "row",
         alignItems: "stretch",
         justifyContent: "center",
-        margin: "5em 0 2em 0",
+        margin: "5em 7em 2em 7em",
         }}
         >
         <img src="https://static.igem.wiki/teams/5556/description/st-sc-tev-revised.webp" alt="E. Coli Fusion Proteins" style={{maxWidth: "34rem", maxHeight: "20rem"}}></img>
@@ -192,28 +183,23 @@ export function Description() {
           <p style={styles.paragraph}>
             In our system, <b>SpyTag, SpyCatcher,</b> and the <b> TEV protease </b> are presented on the membrane of selected microbes through surface display methods. <br></br><br></br>
             In <i>E. coli,</i> these proteins are fused to a truncated EhaA autotransporter, which is derived from the enterohemorrhagic <i>E. coli,</i> strain O157:H7 <a href="https://doi.org/10.1111/j.1462-2920.2007.01479.x"className="custom-link">[6]</a>. <br></br><br></br>
-            In <i>S. cerevisiae</i>, they are displayed via the synthetic 649-stalk and attached to the yeast cell wall by the GPI anchor [citation needed].
+            In <i>S. cerevisiae</i>, they are displayed via the synthetic 649-stalk and attached to the yeast cell wall by the GPI anchor.
           </p>
           <div style={styles.separator}></div>
-          <div
-            style={{
-              width: "65vw",
-              position: "relative",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              overflow: "hidden",
-              padding: "2em 2em",
-            }}
+           <div style={{ margin: "2em 10rem" }}>
+          <video 
+            width="582" 
+            height="3%" 
+            autoPlay
+            loop
+            muted
+            playsInline
+            style={{border: "0px"}}
           >
-          <iframe 
-          title="McGill: Bonds Shake (2025)" 
-          width="620" height="349" 
-          src="https://video.igem.org/videos/embed/5JWpWbU6wF3m245EHTbEFi?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0" allow="fullscreen" sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
-          style={{border: "0px"}}>
-          
-          </iframe>
-          </div>
+            <source src="https://static.igem.org/peertube/streaming-playlists/hls/26635372-f875-417f-afd8-bb6727e5171f/0a9f48ea-552c-4c10-b69f-8b024c28e0ab-1080-fragmented.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
           
           <p style={styles.paragraph}>
             A TEV protease cleavage site is then engineered into the linker sequences of the membrane-bound adhesion proteins, allowing for the controllable separation of cells following the inducible expression of the protease.
@@ -264,10 +250,10 @@ export function Description() {
             engineered therapeutic properties to treat the disease.
             Current versions of these therapies have shown promising results in
             mice models, but suffer from short gastrointestinal transit times
-            that greatly limit their efficacy <a href="https://pubmed.ncbi.nlm.nih.gov/39571582/"className="custom-link">[7]</a>.<br></br><br></br> By using <span style={styles.highlightOrange}><b>Cohera</b></span> to tether
-            the therapeutic yeast to a gut microbe with a strong gut-colonizing
-            capacity, we can mitigate the retention challenge currently faced by
-            LMTs and thus elevate CRC treatment to start saving lives.
+            that greatly limit their efficacy <a href="https://pubmed.ncbi.nlm.nih.gov/39571582/"className="custom-link">[7]</a>.
+            <br></br><br></br> 
+            More broadly, we can use Cohera to tether any therapeutic live microbial to a gut microbe with a strong gut-colonizing capacity, 
+            allowing us to mitigate the retention challenge currently faced by LMTs and improve our capacity to treat gastrointestinal disorders.
           </p>
             <div>
               <ImpactScrollImages
@@ -278,34 +264,29 @@ export function Description() {
                   "https://static.igem.wiki/teams/5556/project/description/desc-impact-4.webp",
                 ]}
               />
-        <p style ={{
-          fontSize: "2.2rem",
-        }}>
+        <p style ={styles.paragraph}>
           <b>Figure 3: An Example of Improved Retention Treatment for Colorectal Cancer.</b>
           <br></br><i> Stages 1-4 describe initial dosage, treatment start, treatment end and cleavage, and final treatment release.</i>
         </p>
             </div>
             <div style={styles.separator}></div>
               <p style={styles.paragraph}>
-                In <span style={styles.highlight}><b>manufacturing</b></span>, we propose a revolution in the way we currently produce <b>natural rubber</b>. This material is an indispensable element for almost all human activities—for instance, it is used to make airplane tires, medical gloves, and machinery. It is currently made by processing latex harvested from the rubber tree, <i>Hevea brasiliensis</i> <a href="https://doi.org/10.1146/annurev-biochem-013118-111107"className="custom-link">[8]</a>. The industry surrounding this process is deeply exploitative of workers in local communities in Southeast Asia, where over Y% of all natural rubber is produced. In addition, the drastic deforestation and establishment of large rubber tree monocultures involved in rubber cultivation are profoundly disruptive to the local landscape and have dire environmental consequences [X+7]. <br></br><br></br>
+                In <span style={styles.highlight}><b>manufacturing</b></span>, we propose a revolution in the way we currently produce <b>natural rubber</b>. This material is an indispensable element for almost all human activities—for instance, it is used to make airplane tires, medical gloves, and machinery. It is currently made by processing latex harvested from the rubber tree, <i>Hevea brasiliensis</i> <a href="https://doi.org/10.1146/annurev-biochem-013118-111107"className="custom-link">[8]</a>. The industry surrounding this process is deeply exploitative of workers in local communities in Southeast Asia, where over 80% of all natural rubber is produced. In addition, the drastic deforestation and establishment of large rubber tree monocultures involved in rubber cultivation are profoundly disruptive to the local landscape and have dire environmental consequences <a href="https://www.hqts.com/south-east-asia-rubber-markets-in-2020/"className="custom-link">[9]</a>. <br></br><br></br>
                 With <span style={styles.highlightOrange}><b>Cohera</b></span>, we envision the creation of <b>multicellular biofactories</b>, where cells with distinct specializations are linked together in a joint effort to synthesize a product of interest. In this case, we plan to engineer <i>E. coli </i>to drive the generation of a large amount of Isopentenyl Pyrophosphate (IPP), the key monomer comprising natural rubber. The <i>E. coli </i>will be physically linked to a strain of <i>S. cerevisiae</i> capable of rapidly stringing together IPP molecules into the desired final product of natural rubber, thereby overcoming current biosynthesis challenges.
               </p>
 
         <div style={{
-        width: "60vw",
-        height: "80vh",
+        height: "3%",
         display: "flex",
         flexDirection: "row",
         alignItems: "stretch",
         justifyContent: "center",
-        margin: "5em 0 2em 0",
+        margin: "5em 10rem 2em 10rem",
         }}
         >
         <img src="https://static.igem.wiki/teams/5556/description/rubber-pathway-1.webp" alt="Natural Rubber Biosynthesis Pathway" style={{ objectFit: "contain"}}></img>
         </div>
-        <p style ={{
-          fontSize: "1.6rem",
-        }}>
+        <p style ={styles.paragraph}>
           <b>Figure 4: A Projection of The Pathway for Natural Rubber Production in Co-Culture </b>
           <br></br><i> Enzymes of interest identified in recent natural rubber biosynthesis review papers.</i>
         </p>
@@ -316,20 +297,18 @@ export function Description() {
                 With <span style={styles.highlightOrange}><b>Cohera</b></span>, these symbiotic granules can be assembled in a fraction of the time and sustain significant environmental stress without dissociation. Granule size can also be modulated via selective bond cleavage, thus enabling the consistent maintenance of optimal geometry for efficient purification. By optimizing MBGS wastewater treatment, Cohera paves the way for greater bio-based environmental remediation.<br></br><br></br>
               </p>
               <div style={{
-        width: "55vw",
-        height: "55vh",
+        width: "50%",
+        height: "3%",
         display: "flex",
         flexDirection: "row",
         alignItems: "stretch",
         justifyContent: "center",
-        margin: "1em 0 1em 0",
+        margin: "1em 12rem 1em 12rem",
         }}
         >
         <img src="https://static.igem.wiki/teams/5556/description/algae-ball.webp" alt="Microalgal-Bacterial Granular Sludge" style={{ objectFit: "contain"}}></img>
         </div>
-        <p style ={{
-          fontSize: "2.2rem",
-        }}>
+        <p style ={styles.paragraph}>
           <b>Figure 5: An Illustrated Diagram of the Assembly of Microalgal-Bacterial Granular Sludge </b>
           <br></br><i> Microbial zones approximated for understanding.</i>
         </p>
