@@ -20,7 +20,7 @@ const TIMELINE_ITEMS = [
     category: "Milestone",
     color: "#A67A4B",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
+    image: "https://static.igem.wiki/teams/5556/hp/team-onboarding.avif",
     modalContent: (
       <>
         <p>
@@ -39,7 +39,7 @@ const TIMELINE_ITEMS = [
     category: "Milestone",
     color: "#A67A4B",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
+    image: "https://static.igem.wiki/teams/5556/hp/ideation-min.avif",
     modalContent: (
       <>
         <p>
@@ -57,7 +57,7 @@ const TIMELINE_ITEMS = [
     category: "Milestone",
     color: "#A67A4B",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
+    image: "https://static.igem.wiki/teams/5556/hp/origin-of-idea.avif",
     modalContent: (
       <>
         <p>
@@ -94,10 +94,10 @@ const TIMELINE_ITEMS = [
     id: 5,
     name: "Presentations for Team Alumni",
     description: "February, General System",
-    category: "Presentations",
+    category: "Presentation",
     color: "#EF6464",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
+    image: " https://static.igem.wiki/teams/5556/hp/advisory-meeting-min.avif",
     modalContent: (
       <>
         <p>
@@ -163,7 +163,7 @@ const TIMELINE_ITEMS = [
     category: "Presentation",
     color: "#EF6464",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
+    image: "https://static.igem.wiki/teams/5556/hp/meeting-w-advisors-min.avif",
     modalContent: (
       <>
         <p>
@@ -205,7 +205,7 @@ const TIMELINE_ITEMS = [
     category: "Milestone",
     color: "#A67A4B",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
+    image: "https://static.igem.wiki/teams/5556/hp/timeline-point.avif",
     modalContent: (
       <>
         <p>
@@ -382,7 +382,7 @@ const TIMELINE_ITEMS = [
     category: "Milestone",
     color: "#A67A4B",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
+    image: "https://static.igem.wiki/teams/5556/hp/wetlab-safety.avif",
     modalContent: (
       <>
         <p>
@@ -441,7 +441,7 @@ const TIMELINE_ITEMS = [
     category: "Conference",
     color: "#73CD52",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
+    image: "https://static.igem.wiki/teams/5556/hp/moml.webp",
     modalContent: (
       <>
         <p>
@@ -456,7 +456,7 @@ const TIMELINE_ITEMS = [
   },
   {
     id: 23,
-    name: "Shiyu John (Infinity Rubber)",
+    name: "Shyju John (Infinity Rubber)",
     description: "June, Biomanufacturing",
     category: "Industry",
     color: "#64A9EF",
@@ -483,7 +483,7 @@ const TIMELINE_ITEMS = [
     category: "Milestone",
     color: "#A67A4B",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
+    image: "https://static.igem.wiki/teams/5556/hp/screenshot-2025-10-08-at-6-17-30-pm.avif",
     modalContent: (
       <>
         <p>
@@ -715,7 +715,7 @@ const TIMELINE_ITEMS = [
     category: "Milestone",
     color: "#A67A4B",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
+    image: "https://static.igem.wiki/teams/5556/hp/background-wastewater.webp",
     modalContent: (
       <>
         <p>
@@ -817,7 +817,7 @@ const TIMELINE_ITEMS = [
     category: "Milestone",
     color: "#A67A4B",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
+    image: "https://static.igem.wiki/teams/5556/hp/cloning-min.avif",
     modalContent: (
       <>
         <p>
@@ -932,7 +932,7 @@ const TIMELINE_ITEMS = [
     category: "Presentation",
     color: "#EF6464",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
+    image: "https://static.igem.wiki/teams/5556/hp/sureposter.webp",
     modalContent: (
       <>
         <p>
@@ -1032,7 +1032,7 @@ const TIMELINE_ITEMS = [
     category: "Milestone",
     color: "#A67A4B",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
+    image: "https://static.igem.wiki/teams/5556/hp/reversibility-min.avif",
     modalContent: (
       <>
         <p>
@@ -1111,7 +1111,7 @@ const TIMELINE_ITEMS = [
     category: "Milestone",
     color: "#A67A4B",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
+    image: "https://static.igem.wiki/teams/5556/hp/concordia-collab.avif",
     modalContent: (
       <>
         <p>
@@ -1130,7 +1130,7 @@ const TIMELINE_ITEMS = [
     category: "Milestone",
     color: "#A67A4B",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
+    image: "https://static.igem.wiki/teams/5556/hp/yeast-aggregates-min.avif",
     modalContent: (
       <>
         <p>
