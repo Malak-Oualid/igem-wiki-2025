@@ -87,12 +87,12 @@ export function Education() {
         <div className="col-12">
           <DescriptionBox>
             <p>
-            Perspective in Synbio is often obscured by a lack of understanding. We focused on broadening the understanding of various groups, and
-            landed on one of the foundational iGEM pillars as our focus - <span style={styles.highlight}>Abstraction</span>.   
-             Our goal was not to make everyone into a synthetic biologist, but to bring understanding to the field to engage people in the manner they see fit. 
-            At the core of our educational goals this year was, <span style={styles.highlight}>‘Make it simple. Make it fun. Teach them something.’</span> And through the wide
-            range of initiatives we ran, we were able to accomplish that goal, reaching <span style={styles.highlightOrange}>over 10,680 people</span> across all our initiatives, working
-            with <span style={styles.highlightOrange}>15 iGEM teams/organizations.</span> Keep reading to find out exactly how we made this happen!
+            Perspective in SynBio is often obscured by a lack of understanding. We focused on broadening the understanding of various groups and
+            landed on one of the foundational iGEM pillars as our focus: <span style={styles.highlight}>Abstraction</span>.   
+            Our goal was not to make everyone into a synthetic biologist, but to bring understanding to the field and engage people in the manner they see fit. 
+            At the core of our educational goals this year were the goals: <span style={styles.highlight}>"Make it simple. Make it fun. Teach them something."</span> And through the wide
+            range of initiatives we ran, we were able to accomplish that goal, reaching <span style={styles.highlightOrange}>over 10,680 people</span> across all of our initiatives, working
+            with <span style={styles.highlightOrange}>15 iGEM teams/organizations</span>. Keep reading to find out exactly how we made this happen!
             </p>
           </DescriptionBox>
         </div>
@@ -221,11 +221,11 @@ export function Education() {
             <div id="subheading-4-section">
               <p>
                 MiniGEM was a full team effort drawing support from media, human practices, and entrepreneurship and wetlab subteams in addition to the education subteam. It was also supported by
-                <b> Twist Biosciences, Cultavarium, and the Montreal Science Center </b>who all played their part in both making the competition happen, and also in providing prizes for outstanding student submissions.
+                <b> Twist Biosciences, Cultivarium, and the Montréal Science Center </b>who all played their part in both making the competition happen, and also in providing prizes for outstanding student submissions.
                 Moving forward, our plan is to start school outreach for miniGEM 2026 while teachers are still finalizing their plans for the year. We also want to take the time to revise our student resources, building on feedback we received from teaching staff at the high  schools. And finally, to capture the heart of synthetic biology, we're looking into ways of taking miniGEM past ideation, giving students the opportunity to get hands-on experience engineering biology. Some of our ideas down this lane include:
-                <br></br>- Starting high school iGEM teams at schools that have the capacity for it 
-                <br></br>- Connecting graduating high school students with iGEM teams or synthetic biology opportunities connected to their higher education
-                <br></br>- Collaborating with professors, industry professionals, and other iGEM teams to include local, in-person lab/facility tours as well as having students run simple protocols
+                <br></br><ol>· Starting high school iGEM teams at schools that have the capacity for it;</ol>
+                <ol>· Connecting graduating high school students with iGEM teams or synthetic biology opportunities connected to their higher education;</ol>
+                <ol>· Collaborating with professors, industry professionals, and other iGEM teams to include local, in-person lab/facility tours as well as having students run simple protocols.</ol>
                 This is just the beginning for miniGEM and consequently, the start of synthetic biology in high schools all around Canada.
               </p>
             </div>
@@ -251,9 +251,17 @@ export function Education() {
                 Our newest initiative targeting the digital space was Lab Rats, a video series on Instagram that answered pertinent, everyday questions about science and synbio.
                 Lab Rats ran alongside STEMcast, also a bi-weekly schedule on the alternate weeks, breaking down concepts such as, “How do vaccines work,” “What is a mutation,” and “What is CRISPR Cas9?” 
                 Lab Rats averaged 1,750 views per episode, generating comments from viewers inquiring to know more. Creating the videos served as a double-edged sword, not only helping the public work through some confusing concepts, but also teaching the team about how to teach others.
-                As scientists, while what we do in the lab or in practice is very important, one of the major components of our work is how we communicate that to the public. In research fields, especially ones that can be seen as controversial, such as synthetic biology, communication can be the “make it or break it” moment for months and years of work. Becoming more immersed in science causes what was once complex concepts to become more “intuitive” and it’s easy to forget what it’s like to learn those things from scratch. Lab Rats grew our team’s ability to teach, which served us well during the in-person workshops we ran throughout the year
-                [use a picture of the lab rats graphic, insert a popular video into the wiki - I can get a screenshot, but I’d like an original]
+                As scientists, while what we do in the lab or in practice is very important, one of the major components of our work is how we communicate that to the public. In research fields, especially ones that can be seen as controversial, such as synthetic biology, communication can be the “make it or break it” moment for months and years of work. Becoming more immersed in science causes what was once complex concepts to become more “intuitive” and it’s easy to forget what it’s like to learn those things from scratch. Lab Rats grew our team’s ability to teach, which served us well during the in-person workshops we ran throughout the year.
               </p>
+              <div style={{
+            display: "flex",
+            flexDirection: "row",
+            alignItems: "stretch",
+            justifyContent: "center",
+            }}
+            >
+            <img src="https://static.igem.wiki/teams/5556/education/lab-rats-visual.webp" alt="Lab Rats" style={{ objectFit: "contain", margin: "2rem 0 ", border: "4px"}}></img>
+            </div>
             </div>
           </DropdownSection>
 
@@ -283,13 +291,25 @@ export function Education() {
                 By simplifying these tools with a comparison to things that people are more familiar with, it gives room for greater understanding. Why did we choose to use using personalities as the basis of comparison instead of objects, which is more commonly seen in iGEM?
                 By using a dynamic character, we unlock the ability to explain the same tools with more depth, capturing some of their more complex natures like dual-function without requiring multiple analogies and focal points.
                 Teams were queried for:
-                <br></br>- The name of a biomolecule that plays a key role in your iGEM project this year (i.e. the “main character”).
-                <br></br>- The name of a popular person (ex., movie star, pop singer, artist, etc.) that your biomolecule is similar to.
-                <br></br>- A short description of how your biomolecule similar to your chosen star.
-                <br></br>- The role of your biomolecule in your project. Specifically, how does it stand out from other tools? (What makes it a star?)
-                <br></br>- Any artistic suggestions for what you would like the final illustration to look like.
-                <br></br>The final product features submissions from 14 teams across 8 countries in 4 different continents. 
-                [insert BIOME Book, not pdf if possible but flippable] [See UCopenhagen: http://2020.igem.org/Team:UCopenhagen/Education]
+                <ul>· The name of a biomolecule that plays a key role in your iGEM project this year (i.e. the “main character”).</ul>
+                <ul>· The name of a popular person (ex., movie star, pop singer, artist, etc.) that your biomolecule is similar to.</ul>
+                <ul>· A short description of how your biomolecule similar to your chosen star.</ul>
+                <ul>· The role of your biomolecule in your project. Specifically, how does it stand out from other tools? (What makes it a star?)</ul>
+                <ul>· Any artistic suggestions for what you would like the final illustration to look like.</ul>  
+                The final product features submissions from 14 teams across 8 countries in 4 different continents. 
+              </p>
+              <div style={{
+            display: "flex",
+            flexDirection: "row",
+            alignItems: "stretch",
+            justifyContent: "center",
+            }}
+            >
+            <img src="https://static.igem.wiki/teams/5556/education/biome-st-sc-sherlock-watson.avif" alt="BIOME Book - SpyTag-SpyCatcher Sherlock/Watson Drawing" style={{ objectFit: "contain", margin: "1rem 2rem", border: "6px"}}></img>
+              <p><i><br></br>Drawing of the SpyTag-SpyCatcher peptide-protein pair as Sherlock Holmes and John Watson.<br></br><br></br>Artist: Lucy Wiggers from McGill iGEM</i></p>
+              </div>
+              <p>
+
               </p>
             </div>
           </DropdownSection>
