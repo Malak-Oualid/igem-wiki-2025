@@ -20,7 +20,7 @@ export function HumanPractices() {
   const animTimeouts = useRef<NodeJS.Timeout[]>([]);
 
   const mapImages = [
-    "https://static.igem.wiki/teams/5556/hp/stakeholders-collage.webp",
+    "https://static.igem.wiki/teams/5556/hp/get-collaged.avif",
     "https://static.igem.wiki/teams/5556/hp/stakeholder-map.webp",
   ];
 
