@@ -20,7 +20,7 @@ const fadeInStyle = {
 import React, { useRef, useEffect, useState } from "react";
 
 export const EiffelSection: React.FC = () => {
-  const eifellRef = useRef<HTMLIFrameElement>(null);
+  const eifellRef = useRef<HTMLVideoElement>(null);
   const [showText1, setShowText1] = useState(false);
   const [showText2, setShowText2] = useState(false);
 
@@ -113,18 +113,22 @@ export const EiffelSection: React.FC = () => {
           Cellular networks exhibit <span style={{ fontWeight: 700 }}>stability </span> to retain function...
         </p>
         <div style={{ margin: "0.5em 0" }}>
-          <iframe
+          <video
             ref={eifellRef}
-            src="https://video.igem.org/videos/embed/fz3cDTv5BSUBSDgfuxJgTN?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0"
-            allow="fullscreen"
-            sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
+            autoPlay
+            loop
+            muted
+            playsInline
             style={{
               width: 300,
               height: 320,
               objectFit: "contain",
               border: "0px",
             }}
-          />
+          >
+            <source src="https://static.igem.org/peertube/streaming-playlists/hls/75fcd78e-3600-45f2-8159-e0587509e7d8/0b98988f-6334-4da5-8769-13863289a794-480-fragmented.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
         </div>
         <p
           style={{
@@ -175,15 +179,18 @@ export const EiffelSection: React.FC = () => {
           However,<span style={{ fontWeight: 700 }}> current synthetic adhesion methods fall short </span>of the standard nature sets.
         </p>
         <div style={{ margin: "2em 0" }}>
-          <iframe 
-            title="McGill: eiffel2 (2025)" 
+          <video 
             width="582" 
             height="400" 
-            src="https://video.igem.org/videos/embed/2Ahfh37cQF6pMnvZsMpniV?autoplay=1&loop=1&muted=1&controls=0&title=0&warningTitle=0&start=1s" 
-            style={{border: "0px"}} 
-            allow="fullscreen" 
-            sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
-          />
+            autoPlay
+            loop
+            muted
+            playsInline
+            style={{border: "0px"}}
+          >
+            <source src="https://static.igem.org/peertube/streaming-playlists/hls/0ce2705a-a9b6-4ced-9150-f27c17b09f6b/fddd52b9-e655-42e8-b3d5-60ecd2ecd0c0-998-fragmented.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
         </div>
       </section>
     </>

@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import EngineeringHero from "../components/EngineeringHero";
 
 export function Engineering() {
@@ -347,12 +347,15 @@ Following this methodology, we eventually got successful results for all of our 
                       marginTop: 8,
                     }}
                   >
-                    Figure 3: Uninduced <i>E. coli</i> displaying aggregation
-                    and strange morphology. Careful examination of our samples
-                    revealed that this was due to the drying of the sample on
-                    the slide over time. This was evidenced by the accumulation
-                    of microbes at the very edges of the sample caused by rapid
-                    contraction of the sample post-spreading on the slide.
+                    <b>
+                      Figure 3: Uninduced <i>E. coli</i> displaying aggregation
+                      and strange morphology.
+                    </b>{" "}
+                    Careful examination of our samples revealed that this was
+                    due to the drying of the sample on the slide over time. This
+                    was evidenced by the accumulation of microbes at the very
+                    edges of the sample caused by rapid contraction of the
+                    sample post-spreading on the slide.
                   </figcaption>
                 </figure>
                 <p>
@@ -460,7 +463,7 @@ Following this methodology, we eventually got successful results for all of our 
                     src="https://static.igem.wiki/teams/5556/results/e-coli-aggregation.webp"
                     alt="(placeholder) — replace later"
                     style={{
-                      width: "60%",
+                      width: "100%",
                       height: "auto",
                       borderRadius: 8,
                       border: "1px dashed #ccd3e0",
@@ -480,15 +483,15 @@ Following this methodology, we eventually got successful results for all of our 
                       Figure 5. Composite red fluorescence and bright-field of
                       cleavage assay microscopy image.
                     </b>{" "}
+                    (a) 60× magnification. Uninduced SpyTag-EhaA in BL21 and
+                    SpyCatcher-EhaA in BL21 demonstrates no aggregation of E.
+                    coli. (b) 100× magnification. SpyTag-EhaA in BL21 and
+                    SpyCatcher-EhaA in BL21 induced with 0.1 mM IPTG
+                    demonstrates aggregation of E. coli. (c) 100× magnification.
+                    SpyTag-EhaA in BL21 and SpyCatcher-EhaA in BL21 induced with
+                    1.0 mM IPTG demonstrates large aggregations of E. coli.
                   </figcaption>
                 </figure>
-                (a) 60× magnification. Uninduced SpyTag-EhaA in BL21 and
-                SpyCatcher-EhaA in BL21 demonstrates no aggregation of E. coli.
-                (b) 100× magnification. SpyTag-EhaA in BL21 and SpyCatcher-EhaA
-                in BL21 induced with 0.1 mM IPTG demonstrates aggregation of E.
-                coli. (c) 100× magnification. SpyTag-EhaA in BL21 and
-                SpyCatcher-EhaA in BL21 induced with 1.0 mM IPTG demonstrates
-                large aggregations of E. coli.
               </>
             ),
             Learn:
@@ -1134,7 +1137,7 @@ Following this methodology, we eventually got successful results for all of our 
                     <b>Figure 15. Fluorescence microscopy images</b> of (a) 1:1
                     induced <i>S. cerevisiae</i> to induced <i>E. coli</i>, (b)
                     1:1 induced <i>S. cerevisiae</i> to uninduced <i>E. coli</i>
-                    , (c) 5:1 induced <i>S. cerevisiae</i> to induced{" "}
+                    , (c) 5:1 induced <i>S. cerevisiae</i> to induced {""}
                     <i>E. coli</i>, (d) 5:1 induced <i>S. cerevisiae</i> to
                     uninduced <i>E. coli</i>. All conditions lacked evidence of
                     intercellular adhesion between <i>E. coli</i> and{" "}
@@ -1605,7 +1608,8 @@ Following this methodology, we eventually got successful results for all of our 
           dbtl: {
             Design: (
               <>
-                We returned to the previously attempted <i>E. coli</i>-
+                We returned to the previously attempted <i>E. coli</i>
+                {" - "}
                 <i>S. cerevisiae</i> mixing experiment described in previous
                 iterations, but this time with our newly validated strains of
                 EBY100 containing the SpyTag/SpyCatcher-Aga2p constructs.
@@ -1860,6 +1864,17 @@ Following this methodology, we eventually got successful results for all of our 
   const [currentPhase, setCurrentPhase] = useState<DBTLPhase>("Design");
   const currentCycle = selectedCategory.cycles[cycleIdx];
 
+  // Reset phase to Design whenever cycle or category changes
+  useEffect(() => {
+    setCurrentPhase("Design");
+  }, [cycleIdx, selectedCategory]);
+
+  // Only show description box if the category has a non-empty description
+  const hasDescription =
+    selectedCategory.description &&
+    (typeof selectedCategory.description !== "string" ||
+      selectedCategory.description.trim() !== "");
+
   // Compute clean display title like: "Cycle X: Name of cycle"
   const cycleTitle = currentCycle?.name || `Cycle ${cycleIdx + 1}`;
 
@@ -1900,10 +1915,12 @@ Following this methodology, we eventually got successful results for all of our 
           />
         </div>
 
-        {/* Category Description Box */}
-        <div className="category-description-box">
-          {selectedCategory.description}
-        </div>
+        {/* Category Description Box (render only if content exists) */}
+        {hasDescription && (
+          <div className="category-description-box">
+            {selectedCategory.description}
+          </div>
+        )}
 
         {/* Category Header and Description */}
         <div className="category-content-row">
