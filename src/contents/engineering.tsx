@@ -347,12 +347,15 @@ Following this methodology, we eventually got successful results for all of our 
                       marginTop: 8,
                     }}
                   >
-                    <b>Figure 3: Uninduced <i>E. coli</i> displaying aggregation
-                    and strange morphology.</b> Careful examination of our samples
-                    revealed that this was due to the drying of the sample on
-                    the slide over time. This was evidenced by the accumulation
-                    of microbes at the very edges of the sample caused by rapid
-                    contraction of the sample post-spreading on the slide.
+                    <b>
+                      Figure 3: Uninduced <i>E. coli</i> displaying aggregation
+                      and strange morphology.
+                    </b>{" "}
+                    Careful examination of our samples revealed that this was
+                    due to the drying of the sample on the slide over time. This
+                    was evidenced by the accumulation of microbes at the very
+                    edges of the sample caused by rapid contraction of the
+                    sample post-spreading on the slide.
                   </figcaption>
                 </figure>
                 <p>
@@ -478,18 +481,17 @@ Following this methodology, we eventually got successful results for all of our 
                   >
                     <b>
                       Figure 5. Composite red fluorescence and bright-field of
-                      cleavage assay microscopy image. 
+                      cleavage assay microscopy image.
                     </b>{" "}
                     (a) 60× magnification. Uninduced SpyTag-EhaA in BL21 and
-                SpyCatcher-EhaA in BL21 demonstrates no aggregation of E. coli.
-                (b) 100× magnification. SpyTag-EhaA in BL21 and SpyCatcher-EhaA
-                in BL21 induced with 0.1 mM IPTG demonstrates aggregation of E.
-                coli. (c) 100× magnification. SpyTag-EhaA in BL21 and
-                SpyCatcher-EhaA in BL21 induced with 1.0 mM IPTG demonstrates
-                large aggregations of E. coli.
+                    SpyCatcher-EhaA in BL21 demonstrates no aggregation of E.
+                    coli. (b) 100× magnification. SpyTag-EhaA in BL21 and
+                    SpyCatcher-EhaA in BL21 induced with 0.1 mM IPTG
+                    demonstrates aggregation of E. coli. (c) 100× magnification.
+                    SpyTag-EhaA in BL21 and SpyCatcher-EhaA in BL21 induced with
+                    1.0 mM IPTG demonstrates large aggregations of E. coli.
                   </figcaption>
                 </figure>
-                
               </>
             ),
             Learn:
@@ -1134,8 +1136,8 @@ Following this methodology, we eventually got successful results for all of our 
                   >
                     <b>Figure 15. Fluorescence microscopy images</b> of (a) 1:1
                     induced <i>S. cerevisiae</i> to induced <i>E. coli</i>, (b)
-                    1:1 induced <i>S. cerevisiae</i> to uninduced <i>E. coli</i>,
-                    (c) 5:1 induced <i>S. cerevisiae</i> to induced {""}
+                    1:1 induced <i>S. cerevisiae</i> to uninduced <i>E. coli</i>
+                    , (c) 5:1 induced <i>S. cerevisiae</i> to induced {""}
                     <i>E. coli</i>, (d) 5:1 induced <i>S. cerevisiae</i> to
                     uninduced <i>E. coli</i>. All conditions lacked evidence of
                     intercellular adhesion between <i>E. coli</i> and{" "}
