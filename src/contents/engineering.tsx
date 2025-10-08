@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import EngineeringHero from "../components/EngineeringHero";
 
 export function Engineering() {
@@ -1133,8 +1133,8 @@ Following this methodology, we eventually got successful results for all of our 
                   >
                     <b>Figure 15. Fluorescence microscopy images</b> of (a) 1:1
                     induced <i>S. cerevisiae</i> to induced <i>E. coli</i>, (b)
-                    1:1 induced <i>S. cerevisiae</i> to uninduced <i>E. coli</i>
-                    , (c) 5:1 induced <i>S. cerevisiae</i> to induced{" "}
+                    1:1 induced <i>S. cerevisiae</i> to uninduced <i>E. coli</i>,
+                    (c) 5:1 induced <i>S. cerevisiae</i> to induced {""}
                     <i>E. coli</i>, (d) 5:1 induced <i>S. cerevisiae</i> to
                     uninduced <i>E. coli</i>. All conditions lacked evidence of
                     intercellular adhesion between <i>E. coli</i> and{" "}
@@ -1605,7 +1605,8 @@ Following this methodology, we eventually got successful results for all of our 
           dbtl: {
             Design: (
               <>
-                We returned to the previously attempted <i>E. coli</i>-
+                We returned to the previously attempted <i>E. coli</i>
+                {" - "}
                 <i>S. cerevisiae</i> mixing experiment described in previous
                 iterations, but this time with our newly validated strains of
                 EBY100 containing the SpyTag/SpyCatcher-Aga2p constructs.
@@ -1860,6 +1861,17 @@ Following this methodology, we eventually got successful results for all of our 
   const [currentPhase, setCurrentPhase] = useState<DBTLPhase>("Design");
   const currentCycle = selectedCategory.cycles[cycleIdx];
 
+  // Reset phase to Design whenever cycle or category changes
+  useEffect(() => {
+    setCurrentPhase("Design");
+  }, [cycleIdx, selectedCategory]);
+
+  // Only show description box if the category has a non-empty description
+  const hasDescription =
+    selectedCategory.description &&
+    (typeof selectedCategory.description !== "string" ||
+      selectedCategory.description.trim() !== "");
+
   // Compute clean display title like: "Cycle X: Name of cycle"
   const cycleTitle = currentCycle?.name || `Cycle ${cycleIdx + 1}`;
 
@@ -1900,10 +1912,12 @@ Following this methodology, we eventually got successful results for all of our 
           />
         </div>
 
-        {/* Category Description Box */}
-        <div className="category-description-box">
-          {selectedCategory.description}
-        </div>
+        {/* Category Description Box (render only if content exists) */}
+        {hasDescription && (
+          <div className="category-description-box">
+            {selectedCategory.description}
+          </div>
+        )}
 
         {/* Category Header and Description */}
         <div className="category-content-row">
