@@ -304,7 +304,7 @@ export function Description() {
               </p>
               <div style={{
         width: "50%",
-        height: "3%",
+        height: "2%",
         display: "flex",
         flexDirection: "row",
         alignItems: "stretch",
