@@ -79,9 +79,9 @@ export function Description() {
           <div style={styles.separator}></div>
 
           <p style={styles.paragraph}>
-          Evolution is biology’s best engineer. Selective pressures in nature drive adaptation in living organisms, giving rise to unique features that allow life to prosper in new habitats. One of nature’s greatest feats is multicellularity—joining together single cells into a whole that is greater than the sum of its parts. The existence of multicellular systems enables complex phenomena, such as pattern formation and division of labour, and culminates in the emergence of higher-order life. <br></br>
-          The basis of multicellularity is cell-cell adhesion, dictating the organization of larger structures: tissues, organs, and multicellular organisms. A few in the field of synthetic biology (SynBio) have recognized the power of natural adhesion, and have developed synthetic adhesion systems to mimic its properties. Engineering adhesion creates possibilities for SynBio to flourish in novel niches—anything as simple as bringing two cells together and as complex as controlling the architecture of entire organisms.<br></br>
-          Existing adhesion systems employ various inter-cell bond formation strategies, each with its own set of strengths and weaknesses. A popular method of synthetic adhesion utilizes nanobody-antigen binding <a href="https://doi.org/10.1016/j.cell.2018.06.041"className="custom-link">[1]</a>. 
+          Evolution is biology’s best engineer. Selective pressures in nature drive adaptation in living organisms, giving rise to unique features that allow life to prosper in new habitats. One of nature’s greatest feats is multicellularity—joining together single cells into a whole that is greater than the sum of its parts. The existence of multicellular systems enables complex phenomena, such as pattern formation and division of labour, and culminates in the emergence of higher-order life. <br></br><br></br>
+          The basis of multicellularity is cell-cell adhesion, dictating the organization of larger structures: tissues, organs, and multicellular organisms. A few in the field of synthetic biology (SynBio) have recognized the power of natural adhesion, and have developed synthetic adhesion systems to mimic its properties. Engineering adhesion creates possibilities for SynBio to flourish in novel niches—anything as simple as bringing two cells together and as complex as controlling the architecture of entire organisms.<br></br><br></br>
+          Existing adhesion systems employ various inter-cell bond formation strategies, each with its own set of strengths and weaknesses. A popular method of synthetic adhesion utilizes nanobody-antigen binding <a href="https://doi.org/10.1016/j.cell.2018.06.041"className="custom-link">[1]</a>. <br></br><br></br>
           While highly specific and interchangeable, this method suffers from relatively low bond strength and vulnerability to environmental disruption, which limits its use in diverse applications where resilient adhesion is required.
 
           </p>
@@ -92,16 +92,15 @@ export function Description() {
             justifyContent: "center",
           }}
           >
-          <img src="https://static.igem.wiki/teams/5556/description/bullseye-riedel-kruse.webp" alt="microbial-bullseye" style={{ objectFit: "contain" }}></img>
+          <img src="https://static.igem.wiki/teams/5556/description/bullseye-riedel-kruse.webp" alt="microbial-bullseye" style={{ objectFit: "contain", margin: "2rem 0 "}}></img>
           </div>
           <p style ={styles.paragraph}>
               <b>Figure 1: An Engineered Microbial "Bullseye," made with Nanobody-Antigen Binding <a href="https://doi.org/10.1016/j.cell.2018.06.041" className="custom-link">[1]</a> </b>
               <br></br><i> An “aggregate,” or assembly of many microorganisms through synthetic adhesion that creates large blobs.</i>
           </p>
-          <div style={styles.separator}></div>
           <p style={styles.paragraph}>
-            Alternatively, covalent adhesion through click chemistry-based bonding can be implemented with non-canonical amino acids (ncAAs) using genetic code expansion (GCE) <a href="https://doi.org/10.1021/acscentsci.2c00533."className="custom-link">[2].</a>.
-            While these bonds are significantly stronger than nanobody-antigen interactions, GCE cannot be implemented in a wide roster of organisms (cit). This inflexibility limits modular implementation across organisms.
+            Alternatively, covalent adhesion through click chemistry-based bonding can be implemented with non-canonical amino acids (ncAAs) using genetic code expansion (GCE) <a href="https://doi.org/10.1021/acscentsci.2c00533."className="custom-link">[2]</a>.
+            While these bonds are significantly stronger than nanobody-antigen interactions, GCE cannot be implemented in a wide roster of organisms. This inflexibility limits modular implementation across organisms.
             Additionally, while the adhesion strength conferred by ncAA systems is desirable, this binding is irreversible, leaving little control over systems requiring flexibility.
 
           </p>
@@ -114,10 +113,9 @@ export function Description() {
               <b>Figure 2: Nanobody-Antigen Binding </b>
               <br></br><i> A simplified diagram of a notable systems for synthetic cell-cell adhesion.</i>
           </p>
-          <div style={styles.separator}></div>
           <p style={styles.paragraph}>
-            These tools for cell-cell adhesion have enabled new possibilities in multicellular engineering in limited environments. They have begun to approach the prowess of natural adhesion, but a critical gap remains. <br></br>
-            What if you wanted to create a complex, layered system to clean up the environment with hardy microbes? You might need multiple species collaborating to uptake pollutants or provide nutrition, with resilient bonds to keep the system together in turbulent water. <br></br>
+            These tools for cell-cell adhesion have enabled new possibilities in multicellular engineering in limited environments. They have begun to approach the prowess of natural adhesion, but a critical gap remains. <br></br><br></br>
+            What if you wanted to create a complex, layered system to clean up the environment with hardy microbes? You might need multiple species collaborating to uptake pollutants or provide nutrition, with resilient bonds to keep the system together in turbulent water. <br></br><br></br>
             Or what if you dreamed up a live therapeutic that combines the strengths of different microbes to treat a disease, while being adjustable on command? You’d need a tailor-made administrative method to account for every patient.<br></br><br></br>
             <p style= {{
               fontSize: "3rem"
@@ -148,8 +146,8 @@ export function Description() {
               To achieve our goals, we engineered <b>a set of complementary fusion proteins</b> for expression in each of our proof-of-concept organisms.
 
             </p>
-            <div style={styles.separator}></div>
-        <div style={{ margin: "0 10em" }}>
+            
+        <div style={{ margin: "0 17em" }}>
           <video 
             width="582" 
             height="400" 
@@ -163,14 +161,14 @@ export function Description() {
             Your browser does not support the video tag.
           </video>
         </div>
-
-        
-        
+        <p style ={styles.paragraph}>
+              <b>Figure 3: SpyTag SpyCatcher Bond Formation </b>
+              <br></br><i> A simplified animation of our chosen foundation for adhesion.</i>
+          </p>
           <p style={styles.paragraph}>
             SpyTag and SpyCatcher are a pair of highly specific adhesion partners engineered from the <i>S. pyogenes</i> fibronectin-binding protein FbaB by the Howarth Lab at Cambridge University. This peptide-protein pair is capable of rapidly forming an isopeptide bond with each other and, when combined with other protein domains, can form the basis of complex protein assemblies <a href="https://doi.org/10.1073/pnas.1115485109"className="custom-link">[3]</a>. <br></br><br></br>
-            The Tobacco Etch Virus (TEV) protease is a sequence-specific cysteine protease. Its efficiency and high specificity to its cleavage site (ENLYFQ/S) makes it a popular choice for researchers to controllably remove affinity tags from or cleave fusion proteins <a href="https://doi.org/10.1016/j.jbiotec.2016.06.012"className="custom-link">[4]</a>.
+            The Tobacco Etch Virus (TEV) protease is a sequence-specific cysteine protease. Its efficiency and high specificity to its cleavage site (ENLYFQ/S) makes it a popular choice for researchers to cleave fusion proteins in a highly controlled manner <a href="https://doi.org/10.1016/j.jbiotec.2016.06.012"className="custom-link">[4]</a>.
           </p>
-          <div style={styles.separator}></div>
           <div style={{
         display: "flex",
         flexDirection: "row",
@@ -182,13 +180,16 @@ export function Description() {
         <img src="https://static.igem.wiki/teams/5556/description/st-sc-tev-revised.webp" alt="E. Coli Fusion Proteins" style={{maxWidth: "34rem", maxHeight: "20rem"}}></img>
         <img src="https://static.igem.wiki/teams/5556/description/s-cerevisiae-membrane-1.webp" alt="E. Coli Fusion Proteins" style={{maxWidth: "34rem", maxHeight: "20rem"}}></img>
         </div>
+        <p style ={styles.paragraph}>
+              <b>Figure 4: Membrane Bound Parts </b>
+              <br></br><i> The arrows depict SpyTag, the complimentary holder is SpyCatcher, and the pacman-esque symbol is TEV Protease</i>
+          </p>
           <p style={styles.paragraph}>
             In our system, <b>SpyTag, SpyCatcher,</b> and the <b> TEV protease </b> are presented on the membrane of selected microbes through surface display methods. <br></br><br></br>
             In <i>E. coli,</i> these proteins are fused to a truncated EhaA autotransporter, which is derived from the enterohemorrhagic <i>E. coli,</i> strain O157:H7 <a href="https://doi.org/10.1111/j.1462-2920.2007.01479.x"className="custom-link">[6]</a>. <br></br><br></br>
             In <i>S. cerevisiae</i>, they are displayed via the synthetic 649-stalk and attached to the yeast cell wall by the GPI anchor.
           </p>
-          <div style={styles.separator}></div>
-           <div style={{ margin: "2em 10rem" }}>
+           <div style={{ margin: "2em 17rem" }}>
           <video 
             width="582" 
             height="3%" 
@@ -198,10 +199,14 @@ export function Description() {
             playsInline
             style={{border: "0px"}}
           >
-            <source src="https://static.igem.org/peertube/streaming-playlists/hls/26635372-f875-417f-afd8-bb6727e5171f/0a9f48ea-552c-4c10-b69f-8b024c28e0ab-1080-fragmented.mp4" type="video/mp4" />
+            <source src="https://static.igem.org/peertube/streaming-playlists/hls/f4a5ac93-16b6-4600-a516-95dacffb4ebb/e2fe6f6a-90db-4dff-9ea3-69795224be5a-1080-fragmented.mp4" type="video/mp4" />
             Your browser does not support the video tag.
           </video>
         </div>
+        <p style ={styles.paragraph}>
+              <b>Figure 5: Bond Cleavage with TEV Protease </b>
+              <br></br><i> A simplified version of the cleavage of the bond between our organisms of interest.</i>
+          </p>
           
           <p style={styles.paragraph}>
             A TEV protease cleavage site is then engineered into the linker sequences of the membrane-bound adhesion proteins, allowing for the controllable separation of cells following the inducible expression of the protease.
@@ -211,7 +216,6 @@ export function Description() {
             See our <a href="http://2025.igem.wiki/mcgill/design"className="custom-link">Design Page</a> for more details regarding engineering choices.
             </p>
 
-          <div style={styles.separator}></div>
           <p style={styles.paragraph}>
             We confirmed the proper functioning of our system through microscopy-based validation experiments. Confocal microscopy following the induction of <b>SpyTag, SpyCatcher,</b> and/or the <b>TEV protease</b> in <i>E. coli </i> and <i>S. cerevisiae</i> was used to visualize aggregation formation and dissociation respectively between the two species. <br></br><br></br>
             See our <a href="http://2025.igem.wiki/mcgill/proofofconcept"className="custom-link">Proof of Concept</a> and <a href="http://2025.igem.wiki/mcgill/results"className="custom-link">Results </a> pages for more details regarding experimental validation.
@@ -267,7 +271,7 @@ export function Description() {
                 ]}
               />
         <p style ={styles.paragraph}>
-          <b>Figure 3: An Example of Improved Retention Treatment for Colorectal Cancer.</b>
+          <b>Figure 6: An Example of Improved Retention Treatment for Colorectal Cancer.</b>
           <br></br><i> Stages 1-4 describe initial dosage, treatment start, treatment end and cleavage, and final treatment release.</i>
         </p>
             </div>
@@ -289,13 +293,13 @@ export function Description() {
         <img src="https://static.igem.wiki/teams/5556/description/rubber-pathway-1.webp" alt="Natural Rubber Biosynthesis Pathway" style={{ objectFit: "contain"}}></img>
         </div>
         <p style ={styles.paragraph}>
-          <b>Figure 4: A Projection of The Pathway for Natural Rubber Production in Co-Culture </b>
+          <b>Figure 7: A Projection of The Pathway for Natural Rubber Production in Co-Culture </b>
           <br></br><i> Enzymes of interest identified in recent natural rubber biosynthesis review papers.</i>
         </p>
       
             <div style={styles.separator}></div>
               <p style={styles.paragraph}>
-                Finally, in <span style={styles.highlight}><b>the environment</b></span>, Cohera has the potential to amplify symbiotic relationships used in wastewater treatment to never-before-seen efficiencies. Micro-algal Bacterial Granular Sludge (MBGS) is a technology that uses multicellular structures composed of microalgae and bacteria to purify water. In these structures, a layer of microalgae surrounds a core of bacteria, forming spherical biofilms. The different species trade oxygen and carbon dioxide while metabolizing organic pollutants in wastewater, thereby acting as a self-sustaining treatment system <a href="https://doi.org/10.3390/ijerph192113950"className="custom-link">[10]</a>. The catch: existing technology is limited by lengthy assembly times, ranging from weeks to several months, as well as a high risk of structural disruption from environmental stressors <a href="https://doi.org/10.1016/j.biortech.2022.127089"className="custom-link">[11]</a>.<br></br><br></br>
+                Finally, in the <span style={styles.highlight}><b> environment</b></span>, Cohera has the potential to amplify symbiotic relationships used in wastewater treatment to never-before-seen efficiencies. Micro-algal Bacterial Granular Sludge (MBGS) is a technology that uses multicellular structures composed of microalgae and bacteria to purify water. In these structures, a layer of microalgae surrounds a core of bacteria, forming spherical biofilms. The different species trade oxygen and carbon dioxide while metabolizing organic pollutants in wastewater, thereby acting as a self-sustaining treatment system <a href="https://doi.org/10.3390/ijerph192113950"className="custom-link">[10]</a>. The catch: existing technology is limited by lengthy assembly times, ranging from weeks to several months, as well as a high risk of structural disruption from environmental stressors <a href="https://doi.org/10.1016/j.biortech.2022.127089"className="custom-link">[11]</a>.<br></br><br></br>
                 With <span style={styles.highlightOrange}><b>Cohera</b></span>, these symbiotic granules can be assembled in a fraction of the time and sustain significant environmental stress without dissociation. Granule size can also be modulated via selective bond cleavage, thus enabling the consistent maintenance of optimal geometry for efficient purification. By optimizing MBGS wastewater treatment, Cohera paves the way for greater bio-based environmental remediation.<br></br><br></br>
               </p>
               <div style={{
@@ -305,14 +309,14 @@ export function Description() {
         flexDirection: "row",
         alignItems: "stretch",
         justifyContent: "center",
-        margin: "1em 12rem 1em 12rem",
+        margin: "1em 18rem",
         }}
         >
         <img src="https://static.igem.wiki/teams/5556/description/algae-ball.webp" alt="Microalgal-Bacterial Granular Sludge" style={{ objectFit: "contain"}}></img>
         </div>
         <div style={styles.separator}></div>
         <p style ={styles.paragraph}>
-          <b>Figure 5: An Illustrated Diagram of the Assembly of Microalgal-Bacterial Granular Sludge </b>
+          <b>Figure 8: An Illustrated Diagram of the Assembly of Microalgal-Bacterial Granular Sludge </b>
           <br></br><i> Microbial zones approximated for understanding.</i>
         </p>
         <p style={styles.paragraph}>

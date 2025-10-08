@@ -411,7 +411,8 @@ export function LGBTQIA() {
           the mathematical world at all educational levels, all while dressed in drag! Many members 
           of our team consistently engaged with OnlineKyne’s content, so we reached out and organized a STEMcast 
           episode. Our goal was to discuss the importance of communication in STEM and how drag, as an art form, 
-          can expand access to STEM engagement. We also talked about what iGEM is and introduced the basics of synthetic biology, with the hope of sparking curiosity in synbio amongst OnlineKyne’s followers. We promoted our podcast collaboration via OnlineKyne’s social media platform, with 390K+ followers, effectively reaching a broad queer population with our content. 
+          can expand access to STEM engagement. We also talked about what iGEM is and introduced the basics of synthetic biology, with the hope of sparking curiosity in synbio amongst
+           OnlineKyne’s followers. We promoted our podcast collaboration via OnlineKyne’s social media platform, with 390K+ followers, effectively reaching a broad queer population with our content. 
           <br/>
           <br/>
           <DropdownSection title="OnlineKyne STEMcast Questions">
