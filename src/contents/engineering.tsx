@@ -30,11 +30,18 @@ export function Engineering() {
             Build:
               "PCR was conducted using Q5 polymerase from NEB. PCR products, gel extraction products, and miniprep products were all purified via spin-column based purification, using columns from BioBasic.",
             Test: "We evaluated the concentration and quality of the DNA we obtained from the different steps of our cloning workflow in two ways: via Nanodrop quantification, and by running our products in an agarose gel and comparing the brightness of our bands with those in a ladder with defined masses of DNA at various lengths.",
-            Learn: `A key lesson that improved our yields across all workflows was to pool the products of several reactions if we foresee that the yields from any individual reaction will be poor. For instance, in the case of agarose gel extraction, it was very difficult for us to obtain highly concentrated and pure DNA post-purification. We resolved this issue by running DNA samples in duplicate or triplicate in agarose gels, and pooling the gel extracts into a single spin column, thereby amplifying our yields.
-Specifically regarding gel extraction, we learnt that this process could be avoided entirely in special cases in which the DNA fragments which we wish to remove from our sample are small, such as when cutting off the very ends of a PCR amplicon using restriction enzymes. In such cases, simple spin-column based purification is enough, as small fragments are not retained. This allowed us to avoid the significant bottleneck imposed by poor gel extraction yields.
-On the PCR front, we learnt that it is often favorable to drop annealing temperature and increase extension time when amplifying off of a pure template, as the risk of unspecific product formation is low. This allowed us to significantly improve our yields across amplicons.
-Finally, a key learning for minipreps was that the size of the culture grown overnight should be scaled to the size of the container the culture is being grown in: the volume of the culture should not exceed a quarter of the volume of the container. We already applied this principle when working with recombinant protein expression, but it took us some time to realize that we should also be doing this for minipreps. This served to make our yields more consistent and larger.`,
-          },
+            Learn: (
+              <>
+              A key lesson that improved our yields across all workflows was to pool the products of several reactions if we foresee that the yields from any individual reaction will be poor. For instance, in the case of agarose gel extraction, it was very difficult for us to obtain highly concentrated and pure DNA post-purification. We resolved this issue by running DNA samples in duplicate or triplicate in agarose gels, and pooling the gel extracts into a single spin column, thereby amplifying our yields.
+              <br></br><br></br>
+              Specifically regarding gel extraction, we learnt that this process could be avoided entirely in special cases in which the DNA fragments which we wish to remove from our sample are small, such as when cutting off the very ends of a PCR amplicon using restriction enzymes. In such cases, simple spin-column based purification is enough, as small fragments are not retained. This allowed us to avoid the significant bottleneck imposed by poor gel extraction yields.
+              <br></br><br></br>
+              On the PCR front, we learnt that it is often favorable to drop annealing temperature and increase extension time when amplifying off of a pure template, as the risk of unspecific product formation is low. This allowed us to significantly improve our yields across amplicons.
+              <br></br><br></br>
+              Finally, a key learning for minipreps was that the size of the culture grown overnight should be scaled to the size of the container the culture is being grown in: the volume of the culture should not exceed a quarter of the volume of the container. We already applied this principle when working with recombinant protein expression, but it took us some time to realize that we should also be doing this for minipreps. This served to make our yields more consistent and larger.
+              </>
+            )
+},
         },
         {
           name: (
@@ -65,11 +72,16 @@ Finally, a key learning for minipreps was that the size of the culture grown ove
                 storage.
               </>
             ),
-            Test: `The competency of different competent cell batches was tested by transforming them with a set amount of a standard purified plasmid backbone, plating the cells, and comparing colony counts. Some representative results are presented below.
-[ test transfo of CaCl2 cells (mid), test transfo of ccmb80 cells (good) ] // cant find plates, if we find add, if not just delete.
-`,
-            Learn:
-              "The cells competized by the CCMB80 method were clearly superior to the other method we tested, so these cells were used for the remainder of our cloning work throughout the summer.",
+            Test: (
+              <>
+              The competencies of different competent cell batches were tested by transforming them with a set amount of a standard purified plasmid backbone, plating the cells, and comparing colony counts.
+              </>
+            ),
+              Learn: (
+                <>
+              The cells competized by the CCMB80 method were clearly superior to the other method we tested, so these cells were used for the remainder of our cloning work throughout the summer.
+                </>
+            ),
           },
         },
         {
@@ -79,7 +91,7 @@ Finally, a key learning for minipreps was that the size of the culture grown ove
             Design:
               "All cloning workflows end with screening of colonies following transformation to identify successfully built constructs. Our method of choice for this task was colony PCR. For this purpose, we initially made use of the same insert-specific primers as we used for amplification of our inserts for regular PCR. However, we also decided to experiment with using backbone-specific sequencing primers.",
             Build:
-              "Colony PCR for all of our transformations was performed using Taq polymerase master mix from FroggaBio. ",
+              "Colony PCR for all of our transformations was performed using Taq polymerase master mix from FroggaBio.",
             Test: (
               <>
                 <p>
@@ -131,8 +143,11 @@ Finally, a key learning for minipreps was that the size of the culture grown ove
           dbtl: {
             Design:
               "The cloning troubleshooting described in previous iterations was completed throughout the time during which we were assembling the core constructs required for Cohera to function: pET-28-SpyTag-EhaA, pET-28-SpyCatcher-EhaA, pTwist-Tet-mRuby-TEV-EhaA, pESC-W-SpyCatcher-649, and pESC-L-GFP. Consequently, the construction of these plasmids is described together in this final iteration of our cloning cycles. ",
-            Build:
-              "As described in previous iterations, we used the restriction-ligation method of cloning. Inserts were ordered from IDT as gBlock fragments and were amplified by PCR. Backbones were transformed into <i>E. coli</i> DH5a. Cultures of the <i>E. coli</i> were then grown and our plasmid was miniprepped. PCR and miniprep products were purified via spin column-based purification. Both inserts and backbones were then digested with the appropriate restriction enzymes and purified once more before ligation. Ligation reactions were transformed into <i>E. coli</i> DH5a and plated onto selective LB-agar plates.",
+            Build: (
+              <>
+              As described in previous iterations, we used the restriction-ligation method of cloning. Inserts were ordered from IDT as gBlock fragments and were amplified by PCR. Backbones were transformed into <i>E. coli</i> DH5a. Cultures of the <i>E. coli</i> were then grown and our plasmid was miniprepped. PCR and miniprep products were purified via spin column-based purification. Both inserts and backbones were then digested with the appropriate restriction enzymes and purified once more before ligation. Ligation reactions were transformed into <i>E. coli</i> DH5a and plated onto selective LB-agar plates.
+              </>
+            ),
             Test: `Colonies that grew on selective plates were screened via colony PCR, with backbone specific primers. Any colonies which showed amplification at the correct size by this test then had plasmid miniprepped out, and a diagnostic digest was run as a secondary validation test. If this too showed a plasmid at the right size, plasmids were sent for whole-plasmid sequencing.
 Following this methodology, we eventually got successful results for all of our basic constructs.
 `,
@@ -189,17 +204,18 @@ Following this methodology, we eventually got successful results for all of our 
                   >
                     <b>
                       Figure 2. Inconclusive protein expression Coomassie assay
-                      for SpyTag-GFP.
+                      for SpyTag-GFP.{" "}
                     </b>
+                       Cell lysates of SpyTag-GFP in BL21 grown at 37 °C, induced with
+                       0 mM or induced with 0.5 mM IPTF, and pelleted at 0 hours, 1
+                       hour, 2 hours, or one day after induction were loaded onto the
+                       SDS-PAGE. Bands possibly corresponding to SpyTag-GFP are visible
+                       in the samples induced with 0.5 mM IPTG and pelleted after 1
+                       hour, 2 hours, and one day after induction, but are too faint to
+                       determine with confidence.
                   </figcaption>
                 </figure>
-                Cell lysates of SpyTag-GFP in BL21 grown at 37 °C, induced with
-                0 mM or induced with 0.5 mM IPTF, and pelleted at 0 hours, 1
-                hour, 2 hours, or one day after induction were loaded onto the
-                SDS-PAGE. Bands possibly corresponding to SpyTag-GFP are visible
-                in the samples induced with 0.5 mM IPTG and pelleted after 1
-                hour, 2 hours, and one day after induction, but are too faint to
-                determine with confidence.
+
               </>
             ),
             Learn:
@@ -260,18 +276,18 @@ Following this methodology, we eventually got successful results for all of our 
                   >
                     <b>
                       Figure 2. Protein expression Coomassie assay of
-                      SpyTag-GFP.
+                      SpyTag-GFP.{" "}
                     </b>
+                      SpyTag-GFP in BL21 grown at 37 °C induced with 0 mM, 0.1 mM, or
+                      0.5 mM IPTG, collected and lysed at 0 hours or one day after
+                      induction, and separated into whole cell and soluble fractions
+                      were loaded onto this SDS-PAGE gel. At the expected size of
+                      SpyTag-GFP, a concentrated band of protein was present in our
+                      induced overnight samples that was not present in the control 0
+                      hour or 0 mM IPTG samples, indicating successful protein
+                      expression.
                   </figcaption>
                 </figure>
-                SpyTag-GFP in BL21 grown at 37 °C induced with 0 mM, 0.1 mM, or
-                0.5 mM IPTG, collected and lysed at 0 hours or one day after
-                induction, and separated into whole cell and soluble fractions
-                were loaded onto this SDS-PAGE gel. At the expected size of
-                SpyTag-GFP, a concentrated band of protein was present in our
-                induced overnight samples that was not present in the control 0
-                hour or 0 mM iPTG samples, indicating successful protein
-                expression.
               </>
             ),
             Learn:
@@ -376,7 +392,7 @@ Following this methodology, we eventually got successful results for all of our 
                     src="https://static.igem.wiki/teams/5556/engineering/cover-slip-microscopy.webp"
                     alt="(placeholder) — replace later"
                     style={{
-                      width: "60%",
+                      width: "90%",
                       height: "auto",
                       borderRadius: 8,
                       border: "1px dashed #ccd3e0",
@@ -392,7 +408,7 @@ Following this methodology, we eventually got successful results for all of our 
                       marginTop: 8,
                     }}
                   >
-                    Figure 4: <i>E. coli</i> aggregates visualized on (a) the
+                    <b>Figure 4: <i>E. coli</i> aggregates</b> visualized on (a) the
                     inside of the cover slip and on (b) the outside of the cover
                     slip.
                   </figcaption>
@@ -525,7 +541,7 @@ Following this methodology, we eventually got successful results for all of our 
                     src="https://static.igem.wiki/teams/5556/results/gfp-rfp-soluble-tev.webp"
                     alt="(placeholder) — replace later"
                     style={{
-                      width: "60%",
+                      width: "100%",
                       height: "auto",
                       borderRadius: 8,
                       border: "1px dashed #ccd3e0",
@@ -545,12 +561,12 @@ Following this methodology, we eventually got successful results for all of our 
                       Figure 6. An SDS-PAGE gel loaded with GFP-RFP samples with
                       varying volumes of soluble TEV ordered from NEB.
                     </b>{" "}
-                  </figcaption>
-                </figure>
-                The mass of GFP-RFP is 56 kDa, while the mass of both GFP and
+                    The mass of GFP-RFP is 56 kDa, while the mass of both GFP and
                 RFP are approximately 27 kDa. Samples of GFP-RFP with as little
                 as 0.1uL of TEV protease added demonstrate successful
                 recognition and cleavage of TEV recognition sites.
+                  </figcaption>
+                </figure>
               </>
             ),
             Learn:
@@ -561,11 +577,16 @@ Following this methodology, we eventually got successful results for all of our 
           name: "Iteration 4 (Membrane-Bound TEV Protease Testing)",
           key: "reversibility-cycle-4",
           dbtl: {
-            Design:
-              "As an intermediate checkpoint in our journey to show that a protease-based system was able to dismantle cellular assemblies formed with our surface-displayed adhesion proteins, we evaluated our ability to cleave the bonds between our microbes with purified TEV protease not bound to any specific cells. We also wanted to make sure that our <i>E. coli</i> did not exhibit a significant stress response when grown in a buffer optimized for TEV protease activity. ",
-            Build:
-              "Assemblies of <i>E. coli</i> were formed as determined in previous DBTL cycle iterations. They were then washed and resuspended in TEV protease buffer, and were incubated with pure TEV protease before confocal imaging. The time delay between mixing of cultures and the addition of protease was varied to allow for the formation of different sized structures before cleavage.",
-
+            Design: (
+              <>
+              As an intermediate checkpoint in our journey to show that a protease-based system was able to dismantle cellular assemblies formed with our surface-displayed adhesion proteins, we evaluated our ability to cleave the bonds between our microbes with purified TEV protease not bound to any specific cells. We also wanted to make sure that our <i>E. coli</i> did not exhibit a significant stress response when grown in a buffer optimized for TEV protease activity.
+              </>
+            ),
+            Build: (
+              <>
+              Assemblies of <i>E. coli</i> were formed as determined in previous DBTL cycle iterations. They were then washed and resuspended in TEV protease buffer, and were incubated with pure TEV protease before confocal imaging. The time delay between mixing of cultures and the addition of protease was varied to allow for the formation of different sized structures before cleavage.
+              </>
+            ),
             Test: (
               <>
                 Microscopy images showed that the mixed samples with TEV
@@ -578,7 +599,7 @@ Following this methodology, we eventually got successful results for all of our 
                     src="https://static.igem.wiki/teams/5556/engineering/tev-ehaa-cleavage-success.webp"
                     alt="TEV-EhaA cleavage success microscopy"
                     style={{
-                      width: "60%",
+                      width: "100%",
                       height: "auto",
                       borderRadius: 8,
                       border: "1px dashed #ccd3e0",
@@ -594,16 +615,16 @@ Following this methodology, we eventually got successful results for all of our 
                       marginTop: 8,
                     }}
                   >
-                    Figure 7: Composite red fluorescence and bright-field
+                    <b>Figure 7: Composite red fluorescence and bright-field
                     microscopy image of TEV-EhaA cleavage assay; 100×
-                    magnification.
-                  </figcaption>
-                </figure>
-                (a) SpyCatcher-EhaA and SpyTag-EhaA in BL21 induced with 0.1 mM
+                    magnification.</b>{" "}
+                    (a) SpyCatcher-EhaA and SpyTag-EhaA in BL21 induced with 0.1 mM
                 IPTG without TEV protease added showed aggregation of bacteria.
                 (b) SpyCatcher-EhaA and SpyTag-EhaA in BL21 induced with 0.1 mM
                 IPTG incubated with 5 μL soluble TEV protease for 1 hour 45
                 minutes showed no aggregation of bacteria.
+                  </figcaption>
+                </figure>
               </>
             ),
             Learn:
@@ -616,9 +637,12 @@ Following this methodology, we eventually got successful results for all of our 
           dbtl: {
             Design:
               "We applied the cleavable GFP-RFP assay developed in an earlier iteration to our inducible membrane-bound TEV protease to confirm its functionality and assay its activity relative to its pure counterpart.",
-            Build:
-              "Expression of our TEV fusion protein in <i>E. coli</i> was induced with anhydrotetracycline (aTc). Cells were grown 1.5 h post-induction before being harvested, washed, and resuspended in TEV protease buffer supplemented with aTc. Set amounts of cells were then used in a GFP-RFP cleavage assay. After incubation, the cells were pelleted out of solution and the supernatant was analyzed via SDS-PAGE.",
-            Test: (
+            Build: (
+              <>
+              Expression of our TEV fusion protein in <i>E. coli</i> was induced with anhydrotetracycline (aTc). Cells were grown 1.5 h post-induction before being harvested, washed, and resuspended in TEV protease buffer supplemented with aTc. Set amounts of cells were then used in a GFP-RFP cleavage assay. After incubation, the cells were pelleted out of solution and the supernatant was analyzed via SDS-PAGE.
+              </>
+            ),
+              Test: (
               <>
                 The supernatant collected from the cleavage reactions was run on
                 an SDS-PAGE gel, and protein bands were subsequently visualized
@@ -629,7 +653,7 @@ Following this methodology, we eventually got successful results for all of our 
                     src="https://static.igem.wiki/teams/5556/results/gfp-rfp-tev-ehaa-sds-page.webp"
                     alt="SDS-PAGE of GFP/RFP TEV EhaA cleavage results"
                     style={{
-                      width: "60%",
+                      width: "100%",
                       height: "auto",
                       borderRadius: 8,
                       border: "1px dashed #ccd3e0",
@@ -649,15 +673,15 @@ Following this methodology, we eventually got successful results for all of our 
                       Figure 8. An SDS-PAGE gel loaded with GFP-RFP samples
                       cleaved by induced TEV-EhaA.
                     </b>{" "}
-                  </figcaption>
-                </figure>
-                TEV-EhaA in BL21 cultures were either induced with 100 ng/mL aTc
+                    TEV-EhaA in BL21 cultures were either induced with 100 ng/mL aTc
                 or not induced, then incubated for 1 hour and diluted to OD 0.1,
                 OD 0.5, or OD 1.0. GFP-RFP were added into all TEV-EhaA in BL21
                 cultures and run through an SDS-PAGE gel in addition to pure
                 GFP-RFP. Bands at 27 kDa corresponding to the size of cleaved
                 GFP-RFP were observed for GFP-RFP added to TEV-EhaA in BL21 with
                 OD 0.5 and OD 1.0.
+                  </figcaption>
+                </figure>
               </>
             ),
             Learn: (
@@ -690,7 +714,7 @@ Following this methodology, we eventually got successful results for all of our 
                     src="https://static.igem.wiki/teams/5556/results/gfp-rfp-tev-lb-cleavage-sds-page.webp"
                     alt="SDS-PAGE of GFP/RFP TEV LB cleavage"
                     style={{
-                      width: "60%",
+                      width: "100%",
                       height: "auto",
                       borderRadius: 8,
                       border: "1px dashed #ccd3e0",
@@ -709,15 +733,15 @@ Following this methodology, we eventually got successful results for all of our 
                     <b>
                       Figure 9. An SDS-PAGE gel loaded with GFP-RFP samples
                       cleaved in TEV buffer or LB broth.
-                    </b>
-                  </figcaption>
-                </figure>
-                GFP-RFP cleaved with membrane-bound TEV protease in LB broth and
+                    </b>{" "}
+                    GFP-RFP cleaved with membrane-bound TEV protease in LB broth and
                 in TEV buffer show significant amounts of proteins at 27 kDa
                 compared with GFP-RFP samples that were not cleaved with TEV
                 protease, indicating successful cleavage of GFP-RFP by
                 membrane-bound TEV protease in both reducing and non-reducing
                 environments.
+                  </figcaption>
+                </figure>
               </>
             ),
             Learn:
@@ -762,7 +786,7 @@ Following this methodology, we eventually got successful results for all of our 
                     src="https://static.igem.wiki/teams/5556/results/gfp-rfp-inducible-tev-microscopy.webp"
                     alt="GFP/RFP inducible TEV microscopy"
                     style={{
-                      width: "60%",
+                      width: "100%",
                       height: "auto",
                       borderRadius: 8,
                       border: "1px dashed #ccd3e0",
@@ -782,14 +806,15 @@ Following this methodology, we eventually got successful results for all of our 
                       Figure 10: Composite red fluorescence and bright-field
                       microscopy image of the cleavage assay between the
                       cotransformed SpyCatcher-EhaA and TEV-EhaA BL21 mixed with
-                      SpyTag-EhaA BL21; 100× magnification.
-                    </b>
-                  </figcaption>
-                </figure>
-                \(a) <i>E. coli</i> expressing TEV-EhaA shows a lack of
+                      SpyTag-EhaA BL21; 100× magnification. 
+                    </b>{" "}
+                     (a) <i>E. coli</i> expressing TEV-EhaA shows a lack of
                 aggregates compared to (b) the sample not expressing the
                 protease, and is very similar to (c) the uninduced negative
                 control.
+                  </figcaption>
+                </figure>
+                
               </>
             ),
             Learn:
@@ -824,7 +849,7 @@ Following this methodology, we eventually got successful results for all of our 
                     src="https://static.igem.wiki/teams/5556/engineering/tev-ehaa-induction-time-assay.webp"
                     alt="TEV–EhaA induction time course assay"
                     style={{
-                      width: "60%",
+                      width: "100%",
                       height: "auto",
                       borderRadius: 8,
                       border: "1px dashed #ccd3e0",
@@ -844,10 +869,10 @@ Following this methodology, we eventually got successful results for all of our 
                       Figure 11: An SDS-PAGE gel of GFP-RFP cleavage assay for
                       induction of TEV-EhaA production at different times from
                       induction of SpyTag-EhaA and SpyCatcher-EhaA productions.
-                    </b>
+                    </b>{" "}
+                    No significant difference was observed.
                   </figcaption>
                 </figure>
-                No significant difference was observed.
               </>
             ),
             Learn: (
@@ -909,11 +934,9 @@ Following this methodology, we eventually got successful results for all of our 
                     <b>
                       Figure 12. Composite red fluorescence and bright-field
                       microscopy image of aggregate reformation; 100×
-                      magnification.
+                      magnification.{" "}
                     </b>
-                  </figcaption>
-                </figure>
-                <i>E. coli</i> BL21 were co-transformed with SpyTag-EhaA or
+                    <i>E. coli</i> BL21 were co-transformed with SpyTag-EhaA or
                 SpyCatcher-EhaA under an IPTG-inducible promoter and TEV-EhaA
                 under an anhydrotetracycline (aTc) promoter. (a) E. coli which
                 were not induced with IPTG exhibited no aggregation. (b) E. coli
@@ -923,6 +946,8 @@ Following this methodology, we eventually got successful results for all of our 
                 coli which were induced with IPTG, induced with aTc to express
                 TEV-EhaA, and then reinduced with IPTG exhibited E. coli
                 aggregation similar to pre-aTc induction.
+                  </figcaption>
+                </figure>
               </>
             ),
             Learn:
@@ -1003,14 +1028,14 @@ Following this methodology, we eventually got successful results for all of our 
                       Figure 13: Fluorescence and bright-field microscopy image
                       for <i>S. cerevisiae</i>-<i>E. coli</i> clicking assay;
                       100× magnification.
-                    </b>
-                  </figcaption>
-                </figure>
-                <i>S. cerevisiae</i> was induced in SC/galactose media for 1 day
+                    </b>{" "}
+                    <i>S. cerevisiae</i> was induced in SC/galactose media for 1 day
                 and mixed with <i>E. coli</i> induced with 0.1 mM IPTG. No
                 adhesion between members of different microbial species was
                 observed, and <i>S. cerevisiae</i> cells exhibited
                 self-aggregation.
+                  </figcaption>
+                </figure>
               </>
             ),
             Learn: (
@@ -1054,7 +1079,7 @@ Following this methodology, we eventually got successful results for all of our 
                     src="https://static.igem.wiki/teams/5556/engineering/diluted-undiluted-yeast.webp"
                     alt="Diluted vs Undiluted Yeast Microscopy"
                     style={{
-                      width: "60%",
+                      width: "80%",
                       height: "auto",
                       borderRadius: 8,
                       border: "1px dashed #ccd3e0",
@@ -1070,12 +1095,14 @@ Following this methodology, we eventually got successful results for all of our 
                       marginTop: 8,
                     }}
                   >
-                    Figure 14: Dilutions of modified and unmodified{" "}
-                    <i>S. cerevisiae</i>.
+                    <b>
+                      Figure 14: Dilutions of modified and unmodified{" "}
+                      <i>S. cerevisiae</i>.{" "}
+                    </b>            
+                      (a) Modified, undiluted. (b) Modified, diluted. (c) Unmodified,
+                undiluted. (d) Unmodified, diluted.
                   </figcaption>
                 </figure>
-                (a) Modified, undiluted. (b) Modified, diluted. (c) Unmodified,
-                undiluted. (d) Unmodified, diluted.
               </>
             ),
             Learn:
@@ -1118,7 +1145,7 @@ Following this methodology, we eventually got successful results for all of our 
                     src="https://static.igem.wiki/teams/5556/engineering/bacteria-yeast-ratios.webp"
                     alt="Bacteria to Yeast Ratio Microscopy"
                     style={{
-                      width: "60%",
+                      width: "80%",
                       height: "auto",
                       borderRadius: 8,
                       border: "1px dashed #ccd3e0",
@@ -1190,7 +1217,7 @@ Following this methodology, we eventually got successful results for all of our 
                     src="https://static.igem.wiki/teams/5556/results/sc-649-western-blot.webp"
                     alt="Western blot for SC-649 samples"
                     style={{
-                      width: "60%",
+                      width: "80%",
                       height: "auto",
                       borderRadius: 8,
                       border: "1px dashed #ccd3e0",
@@ -1211,12 +1238,12 @@ Following this methodology, we eventually got successful results for all of our 
                       with samples of lysed SpyCatcher-649 in CEN.PK2 and lysed
                       pESC-W in CEN.PK2 and anti-FLAG antibodies.{" "}
                     </b>
-                  </figcaption>
-                </figure>
-                Anti-FLAG antibodies on the membrane should adhere to the FLAG
+                    Anti-FLAG antibodies on the membrane should adhere to the FLAG
                 tag present on SpyCatcher-649, however, all samples presented
                 bands around 100 kDa regardless of whether pESC-W-SpyCatcher-649
                 was transformed into the cell samples.
+                  </figcaption>
+                </figure>
               </>
             ),
             Learn: (
@@ -1286,7 +1313,7 @@ Following this methodology, we eventually got successful results for all of our 
                     src="https://static.igem.wiki/teams/5556/results/sc-ehaa-st-gfp.webp"
                     alt="SC EhaA, SpyTag-GFP microscopy"
                     style={{
-                      width: "60%",
+                      width: "100%",
                       height: "auto",
                       borderRadius: 8,
                       border: "1px dashed #ccd3e0",
@@ -1366,6 +1393,7 @@ Following this methodology, we eventually got successful results for all of our 
                     src="https://static.igem.wiki/teams/5556/results/sc-649-st-gfp.webp"
                     alt="SC-649 + SpyTag-GFP microscopy"
                     style={{
+                      width: "80%",
                       height: "auto",
                       borderRadius: 8,
                       border: "1px dashed #ccd3e0",
@@ -1449,7 +1477,7 @@ Following this methodology, we eventually got successful results for all of our 
                     src="https://static.igem.wiki/teams/5556/results/sc-649-tev-westernblot.webp"
                     alt="SC-649 TEV Western Blot"
                     style={{
-                      width: "60%",
+                      width: "80%",
                       height: "auto",
                       borderRadius: 8,
                       border: "1px dashed #ccd3e0",
@@ -1564,7 +1592,7 @@ Following this methodology, we eventually got successful results for all of our 
                     src="https://static.igem.wiki/teams/5556/results/yeast-aga-microscopy.webp"
                     alt="Yeast Aga display microscopy"
                     style={{
-                      width: "60%",
+                      width: "100%",
                       height: "auto",
                       borderRadius: 8,
                       border: "1px dashed #ccd3e0",
@@ -1624,7 +1652,38 @@ Following this methodology, we eventually got successful results for all of our 
                 mixed and allowed to incubate for 1h30min.
               </>
             ),
-            Test: <>Samples were imaged via confocal microscopy.</>,
+            Test: 
+              <>
+                <p>Samples were imaged via confocal microscopy.</p>
+                <figure className="dbtl-media">
+                  {/* NOTE: Replace the src below with your actual asset path (e.g., put a file in /public and reference it as /images/..., or import a file and use that variable) */}
+                  <img
+                    src="https://static.igem.wiki/teams/5556/engineering/aga2-yeast-st-bacteria.webp"
+                    alt="Successful aggregation of yeast and bacteria compared to negative control"
+                    style={{
+                      width: "100%",
+                      height: "auto",
+                      borderRadius: 8,
+                      border: "1px dashed #ccd3e0",
+                      background: "#f7f9ff",
+                      padding: 8,
+                    }}
+                  />
+                  <figcaption
+                    style={{
+                      textAlign: "center",
+                      color: "#5a6b8a",
+                      fontSize: 14,
+                      marginTop: 8,
+                    }}
+                  >
+                    <b>
+                      Figure 21: Composite red fluorescence and bright field microscopy image for SpyTag-Aga2 in <i>S. cerevisiae</i> and SpyCatcher-EhaA in <i>E. coli</i>; 100x magnification.
+                    </b>{" "}
+                    (a) The mixed uninduced species show no sign of assembly formation. (b) Induced SpyTag and SpyCatcher create aggregates in the experimental sample.
+                  </figcaption>
+                </figure>
+              </>,
             Learn: (
               <>
                 We finally managed to make mixed species aggregates! After many
@@ -1676,7 +1735,7 @@ Following this methodology, we eventually got successful results for all of our 
                     src="https://static.igem.wiki/teams/5556/engineering/individual-growth-curves.webp"
                     alt="Individual growth curves for E. coli and S. cerevisiae"
                     style={{
-                      width: "60%",
+                      width: "100%",
                       height: "auto",
                       borderRadius: 8,
                       border: "1px dashed #ccd3e0",
@@ -1745,7 +1804,7 @@ Following this methodology, we eventually got successful results for all of our 
                     src="https://static.igem.wiki/teams/5556/engineering/first-coculture.webp"
                     alt="Individual growth curves of E. coli and S. cerevisiae"
                     style={{
-                      width: "60%",
+                      width: "80%",
                       height: "auto",
                       borderRadius: 8,
                       border: "1px dashed #ccd3e0",
@@ -1775,7 +1834,7 @@ Following this methodology, we eventually got successful results for all of our 
                 Coculture demonstrated OD<sub>600</sub> measurements between
                 that of individual DH5α and CEN.PK2 cultures up until hour 44,
                 implying contamination of the cocultures between hour 24 and 44
-                (<b>Figure 23</b>).
+                (Figure 23).
                 <br />
               </>
             ),
@@ -1817,7 +1876,7 @@ Following this methodology, we eventually got successful results for all of our 
                     src="https://static.igem.wiki/teams/5556/results/coculture-growth-curve.webp"
                     alt="Coculture growth curve"
                     style={{
-                      width: "60%",
+                      width: "80%",
                       height: "auto",
                       borderRadius: 8,
                       border: "1px dashed #ccd3e0",
