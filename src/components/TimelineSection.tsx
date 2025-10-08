@@ -1,15 +1,15 @@
 import React, { useState } from "react";
 
 const FILTER_TAGS = [
-  { label: "All" },
-  { label: "Academia" },
-  { label: "Industry" },
-  { label: "Healthcare Professional" },
-  { label: "Conference" },
-  { label: "Public" },
-  { label: "Government" },
-  { label: "Presentation" },
-  { label: "Milestone" },
+  { label: "All", color: "#FFFFFF", borderColor: "#121212" },
+  { label: "Academia", color: "#EF64D1", borderColor: "#7A015A"},
+  { label: "Industry", color: "#64A9EF", borderColor: "#005B7A" },
+  { label: "Healthcare Professional", color: "#BEECED", borderColor: "#25787B" },
+  { label: "Conference", color: "#73CD52", borderColor: "#257B28" },
+  { label: "Public", color: "#E4D355", borderColor: "#A68500" },
+  { label: "Government", color: "#EFA064", borderColor: "#BF6821" },
+  { label: "Presentation", color: "#EF6464", borderColor: "#7A0002" },
+  { label: "Milestone", color: "#A67A4B", borderColor: "#482E15" },
 ];
 
 const TIMELINE_ITEMS = [
@@ -18,7 +18,7 @@ const TIMELINE_ITEMS = [
     name: "Team Onboarding",
     description: "November, General System",
     category: "Milestone",
-    color: "#8e24aa",
+    color: "#A67A4B",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
@@ -37,7 +37,7 @@ const TIMELINE_ITEMS = [
     name: "The Ideation Process Begins!",
     description: "December, General System",
     category: "Milestone",
-    color: "#8e24aa",
+    color: "#A67A4B",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
@@ -55,7 +55,7 @@ const TIMELINE_ITEMS = [
     name: "Origins of the Cohera Idea",
     description: "January, General System",
     category: "Milestone",
-    color: "#8e24aa",
+    color: "#A67A4B",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
@@ -75,7 +75,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Jean-François Trempe",
     description: "February, Academia",
     category: "Academia",
-    color: "#ff9800",
+    color: "#EF64D1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/trempe.webp",
     modalContent: (
@@ -95,7 +95,7 @@ const TIMELINE_ITEMS = [
     name: "Presentations for Team Alumni",
     description: "February, General System",
     category: "Presentations",
-    color: "#8e24aa",
+    color: "#EF6464",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
@@ -119,7 +119,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Corinne Maurice",
     description: "January, Therapeutics",
     category: "Academia",
-    color: "#e812d5",
+    color: "#EF64D1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/corinne-maurice-0614.webp",
     modalContent: (
@@ -140,7 +140,7 @@ const TIMELINE_ITEMS = [
     name: "Andrew Blackadar",
     description: "February, Therapeutics",
     category: "Healthcare Professional",
-    color: "#e812d5",
+    color: "#57A5BD",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/andrew-blackadar-correct.webp",
     modalContent: (
@@ -161,7 +161,7 @@ const TIMELINE_ITEMS = [
     name: "Team Advisory Meetings",
     description: "February, General System",
     category: "Presentation",
-    color: "#8e24aa",
+    color: "#EF6464",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
@@ -183,7 +183,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Cassandra Joiner",
     description: "March, General System",
     category: "Academia",
-    color: "#8e24aa",
+    color: "#EF64D1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/joiner.webp",
     modalContent: (
@@ -203,7 +203,7 @@ const TIMELINE_ITEMS = [
     name: "Biomanufacturing Application",
     description: "March, Biomanufacturing",
     category: "Milestone",
-    color: "#30c244",
+    color: "#A67A4B",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
@@ -222,7 +222,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Codruta Ignea",
     description: "March, Biomanufacturing",
     category: "Academia",
-    color: "#30c244",
+    color: "#EF64D1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/codruta-photo.webp",
     modalContent: (
@@ -243,7 +243,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Hector Garcia Martin",
     description: "March, Biomanufacturing",
     category: "Academia",
-    color: "#30c244",
+    color: "#EF64D1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/garciamartin.webp",
     modalContent: (
@@ -263,7 +263,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Cassandra Joiner - Revisited",
     description: "April, General System",
     category: "Academia",
-    color: "#8e24aa",
+    color: "#EF64D1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/joiner.webp",
     modalContent: (
@@ -281,7 +281,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Xiaofan Jin",
     description: "April, General System",
     category: "Academia",
-    color: "#8e24aa",
+    color: "#EF64D1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/jin-xiaofan.webp",
     modalContent: (
@@ -300,7 +300,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Mark Howarth",
     description: "April, General System",
     category: "Academia",
-    color: "#8e24aa",
+    color: "#EF64D1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/howarth-min.webp",
     modalContent: (
@@ -320,7 +320,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Yue Li",
     description: "May, Dry Lab",
     category: "Academia",
-    color: "#cacaed",
+    color: "#EF64D1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/yueli.webp",
     modalContent: (
@@ -340,7 +340,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Codruta Ignea - Revisited",
     description: "May, Biomanufacturing",
     category: "Academia",
-    color: "#30c244",
+    color: "#EF64D1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/codruta-photo.webp",
     modalContent: (
@@ -360,7 +360,7 @@ const TIMELINE_ITEMS = [
     name: "Megan Munipalle",
     description: "May, Dry Lab",
     category: "Academia",
-    color: "#cacaed",
+    color: "#EF64D1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/meghanamunipalle-9222-1-871x1000.webp",
     modalContent: (
@@ -380,7 +380,7 @@ const TIMELINE_ITEMS = [
     name: "Safety in the Wet Lab",
     description: "May, Wet Lab",
     category: "Milestone",
-    color: "#ff0d00",
+    color: "#A67A4B",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
@@ -399,7 +399,7 @@ const TIMELINE_ITEMS = [
     name: "Lee Marie Raytek",
     description: "May, Wet Lab",
     category: "Academia",
-    color: "#ff0d00",
+    color: "#EF64D1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/lee-marie.webp",
     modalContent: (
@@ -419,7 +419,7 @@ const TIMELINE_ITEMS = [
     name: "2025 Electron Microscopy Classes",
     description: "June, Wet Lab",
     category: "Conference",
-    color: "#ff0d00",
+    color: "#73CD52",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/em-conference.webp",
     modalContent: (
@@ -439,7 +439,7 @@ const TIMELINE_ITEMS = [
     name: "Molecular Machine Learning Event",
     description: "June, Dry Lab",
     category: "Conference",
-    color: "#cacaed",
+    color: "#73CD52",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
@@ -459,7 +459,7 @@ const TIMELINE_ITEMS = [
     name: "Shiyu John (Infinity Rubber)",
     description: "June, Biomanufacturing",
     category: "Industry",
-    color: "#30c244",
+    color: "#64A9EF",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/shyju-john.webp",
     modalContent: (
@@ -481,7 +481,7 @@ const TIMELINE_ITEMS = [
     name: "Therapeutics Application",
     description: "June, Therapeutics",
     category: "Milestone",
-    color: "#e812d5",
+    color: "#A67A4B",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
@@ -500,7 +500,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Shuaiqi Guo",
     description: "June, Therapeutics",
     category: "Academia",
-    color: "#e812d5",
+    color: "#EF64D1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/shuaiqi-guo.webp",
     modalContent: (
@@ -522,7 +522,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Christian Zalai",
     description: "June, Therapeutics",
     category: "Healthcare Professional",
-    color: "#e812d5",
+    color: "#57A5BD",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/zalai.webp",
     modalContent: (
@@ -565,7 +565,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Miranda Wallace",
     description: "June, Therapeutics",
     category: "Academia",
-    color: "#e812d5",
+    color: "#EF64D1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/wallace.webp",
     modalContent: (
@@ -587,7 +587,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Daniel Roderer",
     description: "July, Therapeutics",
     category: "Academia",
-    color: "#e812d5",
+    color: "#EF64D1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/roderer.webp",
     modalContent: (
@@ -607,7 +607,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Yanran Li",
     description: "July, Biomanufacturing",
     category: "Academia",
-    color: "#30c244",
+    color: "#EF64D1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/yanran-li.webp",
     modalContent: (
@@ -628,7 +628,7 @@ const TIMELINE_ITEMS = [
     name: "Stephan Frigon (RCM MTL)",
     description: "July, Biomanufacturing",
     category: "Industry",
-    color: "#30c244",
+    color: "#64A9EF",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/stephan-frigon.webp",
     modalContent: (
@@ -649,7 +649,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Jennifer Bell",
     description: "July, Therapeutics",
     category: "Healthcare Professional",
-    color: "#e812d5",
+    color: "#57A5BD",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/jennifer-bell.webp",
     modalContent: (
@@ -671,7 +671,7 @@ const TIMELINE_ITEMS = [
     name: "Public Health Agency of Canada ",
     description: "July, General System",
     category: "Government",
-    color: "#8e24aa",
+    color: "#EFA064",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/public-health-agency-of-canada.webp",
     modalContent: (
@@ -692,7 +692,7 @@ const TIMELINE_ITEMS = [
     name: "Patient Engagement",
     description: "July, Therapeutics",
     category: "Public",
-    color: "#e812d5",
+    color: "#E4D355",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/patient-engagement-image-timeline.avif",
     modalContent: (
@@ -713,7 +713,7 @@ const TIMELINE_ITEMS = [
     name: "Wastewater Treatment Application",
     description: "July, Environment",
     category: "Milestone",
-    color: "#1e5df1",
+    color: "#A67A4B",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
@@ -732,7 +732,7 @@ const TIMELINE_ITEMS = [
     name: "Guided Tour: ABPDU Department",
     description: "July, Biomanufacturing",
     category: "Industry",
-    color: "#30c244",
+    color: "#64A9EF",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/abpdu-berkley-national-laboratory.webp",
     modalContent: (
@@ -753,7 +753,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Agnes Klein",
     description: "July, Therapeutics",
     category: "Government",
-    color: "#e812d5",
+    color: "#EFA064",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/agnes-klein.webp",
     modalContent: (
@@ -774,7 +774,7 @@ const TIMELINE_ITEMS = [
     name: "Natalya Watson",
     description: "July, Dry Lab",
     category: "Academia",
-    color: "#cacaed",
+    color: "#EF64D1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/natalya-watson.webp",
     modalContent: (
@@ -794,7 +794,7 @@ const TIMELINE_ITEMS = [
     name: "2025 Best of ASCO Conference",
     description: "July, Therapeutics",
     category: "Conference",
-    color: "#e812d5",
+    color: "#73CD52",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/best-of-asco.webp",
     modalContent: (
@@ -815,7 +815,7 @@ const TIMELINE_ITEMS = [
     name: "All Constructs Cloned",
     description: "July, Wet Lab",
     category: "Milestone",
-    color: "#ff0d00",
+    color: "#A67A4B",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
@@ -833,7 +833,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Rania Hamza",
     description: "August, Environment",
     category: "Academia",
-    color: "#1e5df1e9",
+    color: "#EF64D1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/rania-hamza.webp",
     modalContent: (
@@ -853,7 +853,7 @@ const TIMELINE_ITEMS = [
     name: "First Successful Protein Purification",
     description: "August, Wet Lab",
     category: "Milestone",
-    color: "#ff0d00",
+    color: "#A67A4B",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/protein-purification.webp",
     modalContent: (
@@ -871,7 +871,7 @@ const TIMELINE_ITEMS = [
     name: "The Great Canadian Meetup",
     description: "August, General System",
     category: "Presentation",
-    color: "#8e24aa",
+    color: "#EF6464",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/gcm.webp",
     modalContent: (
@@ -889,7 +889,7 @@ const TIMELINE_ITEMS = [
     name: "Bioethics Debate",
     description: "August, Biomanufacturing",
     category: "Milestone",
-    color: "#30c244",
+    color: "#A67A4B",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/bioethics-debate.webp",
     modalContent: (
@@ -910,7 +910,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Corinne Maurice",
     description: "August, Therapeutics",
     category: "Academia",
-    color: "#e812d5",
+    color: "#EF64D1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/corinne-maurice-0614.webp",
     modalContent: (
@@ -930,7 +930,7 @@ const TIMELINE_ITEMS = [
     name: "SURE Poster Program Presentations",
     description: "August, General System",
     category: "Presentation",
-    color: "#8e24aa",
+    color: "#EF6464",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
@@ -949,7 +949,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Pierre Juteau",
     description: "August, Environment",
     category: "Government",
-    color: "#1e5df1",
+    color: "#EFA064",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/pierre-juteau.webp",
     modalContent: (
@@ -969,7 +969,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Isabel Desgangé-Penix",
     description: "September, Environment",
     category: "Academia",
-    color: "#1e5df1",
+    color: "#EF64D1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/isabel-desgagne-penix.webp",
     modalContent: (
@@ -989,7 +989,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Pierre Naider Fanfan",
     description: "September, Environment",
     category: "Industry",
-    color: "#1e5df1",
+    color: "#64A9EF",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/pierre-naider-fanfan.webp",
     modalContent: (
@@ -1010,7 +1010,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Miguel Uyaguari-Diaz",
     description: "September, Environment",
     category: "Academia",
-    color: "#1e5df1",
+    color: "#EF64D1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/miguel-uyaguari-diaz.webp",
     modalContent: (
@@ -1030,7 +1030,7 @@ const TIMELINE_ITEMS = [
     name: "Proof of Concept for Reversibility",
     description: "September, Wet Lab",
     category: "Milestone",
-    color: "#ff0d00",
+    color: "#A67A4B",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
@@ -1048,7 +1048,7 @@ const TIMELINE_ITEMS = [
     name: "Gustavo Muro Marchini",
     description: "September, Environment",
     category: "Academia",
-    color: "#1e5df1",
+    color: "#EF64D1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/gustavo.webp",
     modalContent: (
@@ -1068,7 +1068,7 @@ const TIMELINE_ITEMS = [
     name: "Caroline Duncan",
     description: "September, Environment",
     category: "Academia",
-    color: "#1e5df1",
+    color: "#EF64D1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/caroline-duncan.webp",
     modalContent: (
@@ -1089,7 +1089,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Irah King",
     description: "September, Therapeutics",
     category: "Academia",
-    color: "#e812d5",
+    color: "#EF64D1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/irah-king.webp",
     modalContent: (
@@ -1109,7 +1109,7 @@ const TIMELINE_ITEMS = [
     name: "HP Collab with iGEM Concordia",
     description: "September, Therapeutics",
     category: "Milestone",
-    color: "#e812d5",
+    color: "#A67A4B",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
@@ -1128,7 +1128,7 @@ const TIMELINE_ITEMS = [
     name: "Interorganismal Proof of Concept",
     description: "September, Wet Lab",
     category: "Milestone",
-    color: "#ff0d00",
+    color: "#A67A4B",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
@@ -1260,23 +1260,24 @@ export const TimelineSection: React.FC = () => {
       <div className="timeline-filters-container" style={{ display: 'flex', gap: '0.5rem', marginBottom: '1.5rem' }}>
         {FILTER_TAGS.map((tag) => {
           const isActive = activeFilter === tag.label;
+          const translucent = `${tag.color}78`;
           return (
             <button
               key={tag.label}
               onClick={() => setActiveFilter(tag.label)}
               style={{
-                border: isActive ? '2.5px solid #ff9800' : '2.5px solid #1976d2',
-                background: isActive ? '#ff9800' : '#e3f2fd',
-                color: isActive ? '#fff' : '#1976d2',
+                border:`2.5px solid ${tag.borderColor}`,
+                background: isActive ? tag.color : translucent,
+                color: tag.borderColor,
                 fontWeight: isActive ? 700 : 500,
                 borderRadius: '14px',
                 padding: '0.85rem 2.2rem',
                 fontFamily: 'Onest, sans-serif',
                 fontSize: '1.25rem',
                 cursor: 'pointer',
-                boxShadow: isActive ? '0 4px 16px rgba(255, 152, 0, 0.14)' : 'none',
+                boxShadow: isActive ? '0 4px 16px rgba(0, 0, 0, 0.14)' : 'none',
                 transition: 'background 0.2s, color 0.2s, box-shadow 0.2s',
-                outline: isActive ? '2px solid #ff9800' : 'none',
+                outline: isActive ? '2px solid #FFFFFF' : 'none',
               }}
             >
               {tag.label}

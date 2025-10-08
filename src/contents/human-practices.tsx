@@ -77,6 +77,10 @@ export function HumanPractices() {
       id: "heading11-section",
       title: "What's Next for Cohera?",
     },
+    {
+      id: "heading12-section",
+      title: "References",
+    },
   ];
 
   // Style objects
@@ -1183,7 +1187,7 @@ export function HumanPractices() {
                     fontWeight: "bold",
                   }}
                 >
-                  What's Next for Cohera?
+                  References
                 </h2>
               </div>
               <div style={styles.separator}></div>
