@@ -184,7 +184,7 @@ export function Experiments() {
       subHeadings: [
         { id: 'Cloning', title: 'Cloning' },
         { id: 'Membrane Protein Assays', title: 'Membrane Protein Assays' },
-        { id: 'Microscopy (NOT FINISHED)', title: 'Microscopy (NOT FINISHED)' }
+        { id: 'Microscopy', title: 'Microscopy' }
       ]
     }
   ];
@@ -230,17 +230,45 @@ export function Experiments() {
    
           <DescriptionBox>
             <p>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
-              tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
-              veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
-              commodo consequat.
+              Wet lab work for Cohera started at the beginning of May 2025. The activities that took place 
+              have been divided on a weekly basis and further categorized into four main sub-sections: 
+              cloning, membrane protein assays, protein purification, and microscopy. At times, only one workflow 
+              was being developed while at other moments, our team was investigating all four at once.
+              The following weekly descriptions of the activities we completed can be used to understand our wet 
+              lab timeline. 
+              <br></br><br></br>
+              We have also included our lab protocols below.              
             </p>
           </DescriptionBox>
+
+        <br></br><br></br>
+          {/* Subheading 1 using DropdownSection */}
+          <DropdownSection title="Lab Protocols">
+            <div id="subheading-1-section" style={{ padding: "1em 0" }}>
+              {/* Centered Sample PDF embedding */}
+              <div style={{ display: "flex", flexDirection: "column", alignItems: "center", margin: "2em 0" }}>
+                <div style={{ width: "100%", maxWidth: "600px" }}>
+                  <embed
+                    src="https://static.igem.wiki/teams/5556/experiments/lab-protocols-2.pdf"
+                    type="application/pdf"
+                    width="100%"
+                    height="850px"
+                    style={{ border: "1px solid #ccc", borderRadius: "8px" }}
+                  />
+                </div>
+              
+              </div>
+            </div>
+            </DropdownSection>
+            <br></br><br></br>
+
           <div className="row">
         {/* Sidebar Navigation */}
         <PageNavigation headings={navigationHeadings} />
         {/* Main Content */}
         <div className="col-lg-9">
+
+      
 
           {/* Heading Section */}
 
@@ -1478,7 +1506,7 @@ export function Experiments() {
               <p>
                 <span style={{fontWeight: 'bold'}}>SpyCatcher-649</span>
                 <div>
-                  Lysates from the previous week were run in an SDS-PAGE and used in a Western blot. The mouse anti-FLAG primary antibody from Sigma and anti-mouse IgG secondary antibody from Promega were used to detect if our fusion protein was expressed somewhere in the sample. See our <a href = "http://localhost:5173/mcgill/results"> Results page</a> for more details.
+                  <br></br>Lysates from the previous week were run in an SDS-PAGE and used in a Western blot. The mouse anti-FLAG primary antibody from Sigma and anti-mouse IgG secondary antibody from Promega were used to detect if our fusion protein was expressed somewhere in the sample. See our <a href = "http://localhost:5173/mcgill/results"> Results page</a> for more details.
                   <br></br><br></br>
                   Protein extraction, using the same method as the last week, was performed again on an induced culture to re-run the Western blot with better controls next week.
                 </div>
@@ -1527,6 +1555,7 @@ export function Experiments() {
               <p>
                 <span style={{fontWeight: 'bold'}}>SpyCatcher-649</span>
                 <div>
+                  <br></br>
                   Western blot was performed on samples prepared during the previous week. See our <a href = "http://localhost:5173/mcgill/results"> Results page</a> for more details.
                   <br></br><br></br>
                   To elucidate whether or not SpyCatcher-649 was actually expressed on the cell surface (and perhaps just unfunctional), samples of SpyCatcher-649 induced in yeast were incubated with soluble TEV protease for several hours. The supernatant was collected and the yeast were lysed mechanically; the supernatant, whole cell lysate, soluble fraction, and insoluble fraction were all analyzed via SDS-PAGE. See our <a href = "http://localhost:5173/mcgill/results"> Results page</a> for more details.
@@ -1534,6 +1563,7 @@ export function Experiments() {
                 </div>
                 <span style={{fontWeight: 'bold'}}>TEV-EhaA</span> 
                 <div>
+                  <br></br>
                   To better characterize whether TEV-EhaA function or expression fades over time following the removal of aTc from the media, we incubated our inducible TEV protease with mNeonGreen-mRuby3 protein, which contains the TEV cleavage site. We induced TEV-EhaA with 100 ng/mL of aTc and let the culture grow for 2 hours before washing the cells in SC/raffinose (-W) media. mNeonGreen-mRuby3 was added to the samples in 1-hour increments; all samples were visualized via SDS-PAGE the next day. See our <a href = "http://localhost:5173/mcgill/results"> Results page</a> for more details.
                 </div>
               </p>
@@ -1541,37 +1571,20 @@ export function Experiments() {
           </DropdownSection>
 
           {/* Heading 2 - Subheading 3 using DropdownSection */}
-          <DropdownSection title="Microscopy (NOT FINISHED)">
+          <DropdownSection title="Microscopy">
             <div id="heading2-subheading2-section">
               <p>
-                NOT FINISHED
+                Upon more literature review on membrane protein expression in S. cerevisiae, we speculated that perhaps a “strong” induction with a higher percentage of galactose and a long incubation time may actually cause the cells to begin intaking the surface-displayed proteins into the endoplasmic reticulum. We tested a lighter induction method: cells were grown overnight in a 4% raffinose pre-culture and 1-3% galactose was added to culture aliquots at different time points during the following day before mixing with E. coli and/or SpyTag003-sfGFP. Sadly, no adhesion was observed.
+                <br></br><br></br>  
+                EBY100 expressing Aga2p-SpyTag and Aga2p-SpyCatcher were grown in a raffinose pre-culture overnight and induced with 3% galactose at different time points throughout the day. Samples were allowed to mix for 1 hour 30 minutes—SpyTag003-sfGFP mixes were additionally washed to remove unbound protein—before imaging under a confocal microscope. Formation of yeast-yeast aggregates was observed with reasonable confidence compared to negative controls containing uninduced yeast or yeast expressing only one protein of the binding pair. See our <a href = "http://localhost:5173/mcgill/results"> Results page</a> for more details.
+                <br></br><br></br>    
+                Following successful yeast-yeast adhesion, we attempted E. coli-S. cerevisiae clicking with the Aga2p constructs. Unfortunately, results were inconclusive as samples were mixed at cell densities too low to confidently assess aggregate formation. This experiment was repeated and E. coli and S. cerevisiae were mixed at higher concentrations and diluted at the time of microscopy to maximise cell collision probability. Various mixing conditions were tested: shaking at 250 rpm, pelleting at 3000 xg before resuspension and shaking at 250 rpm, and no agitation. The formation of bacteria-yeast aggregates was observed under confocal microscopy! See our <a href = "http://localhost:5173/mcgill/results"> Results page</a> for more details.
               </p>
             </div>
           </DropdownSection>
 
         </div>
         </div>
-
-        <br></br><br></br>
-
-          {/* Subheading 1 using DropdownSection */}
-          <DropdownSection title="Lab Protocols">
-            <div id="subheading-1-section" style={{ padding: "1em 0" }}>
-              {/* Centered Sample PDF embedding */}
-              <div style={{ display: "flex", flexDirection: "column", alignItems: "center", margin: "2em 0" }}>
-                <div style={{ width: "100%", maxWidth: "600px" }}>
-                  <embed
-                    src="https://static.igem.wiki/teams/5556/experiments/lab-protocols-2.pdf"
-                    type="application/pdf"
-                    width="100%"
-                    height="850px"
-                    style={{ border: "1px solid #ccc", borderRadius: "8px" }}
-                  />
-                </div>
-              
-              </div>
-            </div>
-            </DropdownSection>
  
     </>
   );

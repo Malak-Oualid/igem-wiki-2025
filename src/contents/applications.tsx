@@ -7,7 +7,7 @@ export function Applications() {
   const navigationHeadings = [
     {
       id: 'crc-section',
-      title: 'Colorectal Cancer',
+      title: 'Gastrointestinal Therapeutic',
       subHeadings: [
         { id: 'crc-background', title: 'Background' },
         { id: 'crc-status-quo', title: 'Gaps in Current Solutions' },
@@ -170,7 +170,7 @@ export function Applications() {
               }}
             >
               <span style={styles.buttonText}>
-                Colorectal Cancer
+                Gastrointestinal Therapeutic
               </span>
             </div>
 
@@ -309,8 +309,8 @@ export function Applications() {
 
               <img src="https://static.igem.wiki/teams/5556/description/rubber-pathway-1.webp" alt="rubber-pathway" style={{width: "60rem", height: "40rem", objectFit: "contain"}}></img>
               <b>Figure 1. Coculture synthesis pathway using Cohera.</b>
+              <div style={styles.separator}></div>
 
-              <br></br><br></br>
               The basis of this application case comes from recent experiments in co-culture of other plant-based compounds, including strigolactone production [13]. We spoke to Dr. Yanran Li, the professor leading this bioproduction effort, and she reaffirmed our theory that engineered proximity could improve production in co-culture. Natural rubber was the clearest use case of a compound that could significantly benefit from production in co-culture with engineered proximity, giving us a clear choice for this application case study.
               <br></br><br></br>
 

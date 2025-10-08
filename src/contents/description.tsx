@@ -86,21 +86,19 @@ export function Description() {
 
           </p>
           <div style={{
-            width: "30vw",
-            height: "40vh",
             display: "flex",
             flexDirection: "row",
             alignItems: "stretch",
             justifyContent: "center",
-            margin: "2em 25em 2em 25em",
           }}
           >
-          <img src="https://static.igem.wiki/teams/5556/description/bullseye-riedel-kruse.webp" alt="microbial-bullseye" style={{ objectFit: "contain"}}></img>
+          <img src="https://static.igem.wiki/teams/5556/description/bullseye-riedel-kruse.webp" alt="microbial-bullseye" style={{ objectFit: "contain" }}></img>
           </div>
           <p style ={styles.paragraph}>
-              <b>Figure 1: An Engineered Microbial "Bullseye," made with Nanobody-Antigen Binding <a href="https://doi.org/10.1016/j.cell.2018.06.041"className="custom-link">[1]</a> </b>
+              <b>Figure 1: An Engineered Microbial "Bullseye," made with Nanobody-Antigen Binding <a href="https://doi.org/10.1016/j.cell.2018.06.041" className="custom-link">[1]</a> </b>
               <br></br><i> An “aggregate,” or assembly of many microorganisms through synthetic adhesion that creates large blobs.</i>
           </p>
+          <div style={styles.separator}></div>
           <p style={styles.paragraph}>
             Alternatively, covalent adhesion through click chemistry-based bonding can be implemented with non-canonical amino acids (ncAAs) using genetic code expansion (GCE) <a href="https://doi.org/10.1021/acscentsci.2c00533."className="custom-link">[2].</a>.
             While these bonds are significantly stronger than nanobody-antigen interactions, GCE cannot be implemented in a wide roster of organisms (cit). This inflexibility limits modular implementation across organisms.
@@ -116,6 +114,7 @@ export function Description() {
               <b>Figure 2: Nanobody-Antigen Binding </b>
               <br></br><i> A simplified diagram of a notable systems for synthetic cell-cell adhesion.</i>
           </p>
+          <div style={styles.separator}></div>
           <p style={styles.paragraph}>
             These tools for cell-cell adhesion have enabled new possibilities in multicellular engineering in limited environments. They have begun to approach the prowess of natural adhesion, but a critical gap remains. <br></br>
             What if you wanted to create a complex, layered system to clean up the environment with hardy microbes? You might need multiple species collaborating to uptake pollutants or provide nutrition, with resilient bonds to keep the system together in turbulent water. <br></br>
@@ -150,7 +149,7 @@ export function Description() {
 
             </p>
             <div style={styles.separator}></div>
-        <div style={{ margin: "0 20em" }}>
+        <div style={{ margin: "0 10em" }}>
           <video 
             width="582" 
             height="400" 
@@ -173,8 +172,6 @@ export function Description() {
           </p>
           <div style={styles.separator}></div>
           <div style={{
-        width: "60vw",
-        height: "35vh",
         display: "flex",
         flexDirection: "row",
         alignItems: "stretch",
@@ -191,10 +188,10 @@ export function Description() {
             In <i>S. cerevisiae</i>, they are displayed via the synthetic 649-stalk and attached to the yeast cell wall by the GPI anchor.
           </p>
           <div style={styles.separator}></div>
-           <div style={{ margin: "2em 20rem" }}>
+           <div style={{ margin: "2em 10rem" }}>
           <video 
             width="582" 
-            height="400" 
+            height="3%" 
             autoPlay
             loop
             muted
@@ -255,10 +252,10 @@ export function Description() {
             engineered therapeutic properties to treat the disease.
             Current versions of these therapies have shown promising results in
             mice models, but suffer from short gastrointestinal transit times
-            that greatly limit their efficacy <a href="https://pubmed.ncbi.nlm.nih.gov/39571582/"className="custom-link">[7]</a>.<br></br><br></br> By using <span style={styles.highlightOrange}><b>Cohera</b></span> to tether
-            the therapeutic yeast to a gut microbe with a strong gut-colonizing
-            capacity, we can mitigate the retention challenge currently faced by
-            LMTs and thus elevate CRC treatment to start saving lives.
+            that greatly limit their efficacy <a href="https://pubmed.ncbi.nlm.nih.gov/39571582/"className="custom-link">[7]</a>.
+            <br></br><br></br> 
+            More broadly, we can use Cohera to tether any therapeutic live microbial to a gut microbe with a strong gut-colonizing capacity, 
+            allowing us to mitigate the retention challenge currently faced by LMTs and improve our capacity to treat gastrointestinal disorders.
           </p>
             <div>
               <ImpactScrollImages
@@ -281,13 +278,12 @@ export function Description() {
               </p>
 
         <div style={{
-        width: "51vw",
-        height: "68vh",
+        height: "3%",
         display: "flex",
         flexDirection: "row",
         alignItems: "stretch",
         justifyContent: "center",
-        margin: "5em 14rem 2em 14rem",
+        margin: "5em 10rem 2em 10rem",
         }}
         >
         <img src="https://static.igem.wiki/teams/5556/description/rubber-pathway-1.webp" alt="Natural Rubber Biosynthesis Pathway" style={{ objectFit: "contain"}}></img>
@@ -303,8 +299,8 @@ export function Description() {
                 With <span style={styles.highlightOrange}><b>Cohera</b></span>, these symbiotic granules can be assembled in a fraction of the time and sustain significant environmental stress without dissociation. Granule size can also be modulated via selective bond cleavage, thus enabling the consistent maintenance of optimal geometry for efficient purification. By optimizing MBGS wastewater treatment, Cohera paves the way for greater bio-based environmental remediation.<br></br><br></br>
               </p>
               <div style={{
-        width: "50vw",
-        height: "50vh",
+        width: "50%",
+        height: "3%",
         display: "flex",
         flexDirection: "row",
         alignItems: "stretch",
@@ -314,6 +310,7 @@ export function Description() {
         >
         <img src="https://static.igem.wiki/teams/5556/description/algae-ball.webp" alt="Microalgal-Bacterial Granular Sludge" style={{ objectFit: "contain"}}></img>
         </div>
+        <div style={styles.separator}></div>
         <p style ={styles.paragraph}>
           <b>Figure 5: An Illustrated Diagram of the Assembly of Microalgal-Bacterial Granular Sludge </b>
           <br></br><i> Microbial zones approximated for understanding.</i>
