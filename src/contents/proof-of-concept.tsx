@@ -1,15 +1,15 @@
 // ProofOfConcept.tsx / ProofOfConcept.jsx
 // "use client"; // si tu es en app router et utilises des hooks côté client
+import { DescriptionBox } from "../components/DescriptionBox";
 import { DropdownSection, PageNavigation } from "../components";
 // import { ImpactScrollImages } from "../components/ImpactScrollImages"; // décommente si tu l’utilises
 
 function ProofOfConcept() {
   // Navigation latérale
   const navigationHeadings = [
-    { id: "heading-section",  title: "Introduction",                 subHeadings: [] },
-    { id: "heading2-section", title: "Bond Formation (SpyTag/SC)",   subHeadings: [] },
-    { id: "heading3-section", title: "Bond Cleavage (TEV)",          subHeadings: [] },
-    { id: "heading4-section", title: "Inter-organismal Adhesion",    subHeadings: [] },
+    { id: "heading2-section", title: "Bond Formation",   subHeadings: [] },
+    { id: "heading3-section", title: "Bond Cleavage",          subHeadings: [] },
+    { id: "heading4-section", title: "Inter-Organismal Adhesion",    subHeadings: [] },
     { id: "heading5-section", title: "Discussion",                   subHeadings: [] },
   ];
 
@@ -39,23 +39,26 @@ function ProofOfConcept() {
 
   return (
     <>
-      <div className="row">
+          <DescriptionBox>
+            <p>
+            McGill iGEM 2025 designed Cohera to create system-based cell-cell adhesion that is strong, flexible, and adaptable across domains of life.
+            <br></br><br></br>
+            See our <a href="https://2025.igem.wiki/mcgill/design" className="custom-link">Design page</a>, <a href="https://2025.igem.wiki/mcgill/engineering" className="custom-link">Engineering page</a>, and <a href="https://2025.igem.wiki/mcgill/results" className="custom-link">Results page</a> for 
+            more details on how we were able to achieve our proof of concept.              
+            </p>
+          </DescriptionBox>
+
+          {/* Subheading 1 using DropdownSection */}
+
+          <div className="row">
         {/* Sidebar Navigation */}
         <PageNavigation headings={navigationHeadings} />
-
         {/* Main Content */}
+        
         <div className="col-lg-9">
-          {/* Introduction */}
-          <H2 id="heading-section">Introduction</H2>
-          <Separator />
-          <p style={styles.paragraph}>
-            McGill iGEM 2025 designed Cohera to create system-based cell-cell adhesion that is strong, flexible,
-            and adaptable across domains of life. See our Design page, Engineering page, and Results page for
-            more details on how we were able to achieve our proof of concept.
-          </p>
 
-          {/* Bond Formation */}
-          <H2 id="heading2-section">Bond Formation Between Membrane-Bound SpyTag and SpyCatcher</H2>
+           {/* Bond Cleavage */}
+          <H2 id="heading2-section">Bond Formation</H2>
           <Separator />
 
           <p style={styles.paragraph}>
@@ -74,8 +77,7 @@ function ProofOfConcept() {
           </p>
 
 
-          <DropdownSection title="Figure">
-
+          <DropdownSection title="Figure 1">
           <div
             style={{
               width: "100%",
@@ -98,12 +100,15 @@ function ProofOfConcept() {
           <p style={styles.caption}>
             <b>Figure 1. Composite red fluorescence and bright-field of cleavage assay microscopy image.</b> (a) 10× magnification. Uninduced SpyTag-EhaA in BL21 and SpyCatcher-EhaA in BL21 demonstrates no aggregation of <i>E. coli</i>. (b) 40× magnification. SpyTag-EhaA in BL21 and SpyCatcher-EhaA in BL21 induced with 0.1 mM IPTG demonstrates aggregation of <i>E. coli</i>. (c) 40× magnification. SpyTag-EhaA in BL21 and SpyCatcher-EhaA in BL21 induced with 1.0 mM IPTG demonstrates large aggregations of <i>E. coli</i>.
           </p>
+          </DropdownSection>
 
           <p style={styles.paragraph}>
-            <b>Samples of <i>S. cerevisiae</i></b> EBY100 transformed with either pYD1-SpyCatcher-Aga2 or pYD1-SpyTag-Aga2
+            Samples of <i>S. cerevisiae</i> EBY100 transformed with either pYD1-SpyCatcher-Aga2 or pYD1-SpyTag-Aga2
             were induced in SC/galactose media and subsequently mixed together. Imaging under confocal microscopy revealed
             successful formation of yeast-only aggregates in our induced samples (Figure 2).
           </p>
+
+           <DropdownSection title="Figure 2">
           <div
             style={{
               width: "100%",
@@ -130,7 +135,7 @@ function ProofOfConcept() {
           </DropdownSection>
 
           {/* Bond Cleavage */}
-          <H2 id="heading3-section">Bond Cleavage via Membrane-Bound TEV Protease</H2>
+          <H2 id="heading3-section">Bond Cleavage</H2>
           <Separator />
 
 
@@ -153,8 +158,7 @@ function ProofOfConcept() {
           </p>
 
 
-
-          <DropdownSection title="Figure">
+          <DropdownSection title="Figure 3">
 
             <div
               style={{
@@ -199,7 +203,7 @@ function ProofOfConcept() {
             induced with IPTG after cleavage by TEV-EhaA, indicating successful re-formation after cleavage (Figure 4).
           </p>
 
-          <DropdownSection title="Figure">
+          <DropdownSection title="Figure 4">
             <div
               style={{
                 width: "100%",
@@ -220,8 +224,8 @@ function ProofOfConcept() {
 
           </DropdownSection>
 
-          {/* Inter-organismal Adhesion */}
-          <H2 id="heading4-section">Inter-organismal Adhesion</H2>
+          {/* Inter-Organismal Adhesion */}
+          <H2 id="heading4-section">Inter-Organismal Adhesion</H2>
           <Separator />
 
           <p style={styles.paragraph}>
@@ -231,7 +235,7 @@ function ProofOfConcept() {
             lacking in the controls (Figure 5).
           </p>
 
-          <DropdownSection title="Figure">
+          <DropdownSection title="Figure 5">
 
           <div
             style={{
@@ -276,8 +280,8 @@ function ProofOfConcept() {
             synthetic biologists can use to construct solutions by bringing cells together like pieces in a puzzle.
           </p>
           <p style={styles.paragraph}>
-            See our Part Collection page for how Cohera can be modified and expanded beyond its proof of concept and our
-            Applications page for more detail on how Cohera can tackle real-world issues.
+            See our <a href="https://2025.igem.wiki/mcgill/parts" className="custom-link">Part Collection page</a> for how Cohera can be modified and expanded beyond its proof of concept and 
+            our <a href="https://2025.igem.wiki/mcgill/applications" className="custom-link">Applications page</a> for more detail on how Cohera can tackle real-world issues.
           </p>
         </div>
       </div>
