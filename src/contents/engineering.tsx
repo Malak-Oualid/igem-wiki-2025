@@ -302,7 +302,7 @@ Following this methodology, we eventually got successful results for all of our 
       title: "Reversibility",
       cycles: [
         {
-          name: "Iteration 1 (Sample Health)",
+          name: "Iteration 1: Sample Health",
           key: "reversibility-cycle-1",
           dbtl: {
             Design: (
@@ -441,8 +441,8 @@ Following this methodology, we eventually got successful results for all of our 
         {
           name: (
             <>
-              Iteration 2 (<i>E. coli</i>-<i>E. coli</i> Aggregate Size
-              Modulation)
+              Iteration 2: <i>E. coli</i>-<i>E. coli</i> Aggregate Size
+              Modulation
             </>
           ),
           key: "reversibility-cycle-2",
@@ -515,7 +515,7 @@ Following this methodology, we eventually got successful results for all of our 
           },
         },
         {
-          name: "Iteration 3 (Initial GFP-RFP Assay Testing)",
+          name: "Iteration 3: Initial GFP-RFP Assay Testing",
           key: "reversibility-cycle-3",
           dbtl: {
             Design:
@@ -574,7 +574,7 @@ Following this methodology, we eventually got successful results for all of our 
           },
         },
         {
-          name: "Iteration 4 (Membrane-Bound TEV Protease Testing)",
+          name: "Iteration 4: Membrane-Bound TEV Protease Testing",
           key: "reversibility-cycle-4",
           dbtl: {
             Design: (
@@ -632,7 +632,7 @@ Following this methodology, we eventually got successful results for all of our 
           },
         },
         {
-          name: "Iteration 5 (Inducible TEV Testing via GFP-RFP Assay)",
+          name: "Iteration 5: Inducible TEV Testing via GFP-RFP Assay",
           key: "reversibility-cycle-5",
           dbtl: {
             Design:
@@ -696,7 +696,7 @@ Following this methodology, we eventually got successful results for all of our 
           },
         },
         {
-          name: "Iteration 6 (TEV Activity in LB vs TEV Buffer)",
+          name: "Iteration 6: TEV Activity in LB vs TEV Buffer",
           key: "reversibility-cycle-6",
           dbtl: {
             Design:
@@ -749,7 +749,7 @@ Following this methodology, we eventually got successful results for all of our 
           },
         },
         {
-          name: "Iteration 7 (Assembly Dismantling with Inducible TEVp)",
+          name: "Iteration 7: Assembly Dismantling with Inducible TEVp",
           key: "reversibility-cycle-7",
           dbtl: {
             Design: (
@@ -822,7 +822,7 @@ Following this methodology, we eventually got successful results for all of our 
           },
         },
         {
-          name: "Iteration 8 (TEVp Activity Decay)",
+          name: "Iteration 8: TEVp Activity Decay",
           key: "reversibility-cycle-8",
           dbtl: {
             Design:
@@ -891,7 +891,7 @@ Following this methodology, we eventually got successful results for all of our 
           },
         },
         {
-          name: "Iteration 9 (Aggregate Reformation)",
+          name: "Iteration 9: Aggregate Reformation",
           key: "reversibility-cycle-9",
           dbtl: {
             Design:
