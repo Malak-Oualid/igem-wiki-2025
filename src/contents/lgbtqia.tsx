@@ -403,9 +403,16 @@ export function LGBTQIA() {
             </h2>
           </div>
           <div style={styles.separator}></div>
-          
+          <img src="https://static.igem.wiki/teams/5556/inclusivity/2slgbtqia/onlinekyne-zoom.webp" alt="queercase photo of winners"style={{ width: "30rem" }}></img>
+          <img src="https://static.igem.wiki/teams/5556/inclusivity/2slgbtqia/onlinekyne-igem.webp" alt="queercase photo of winners"style={{ width: "30rem" }}></img>
           <p style={styles.paragraph}>
-          Kyne Santos, known familiarly on TikTok and Instagram as OnlineKyne, is a renowned math communicator and drag queen. With short content math explanation videos, she explores the mathematical world at all educational levels, all while dressed in drag! Many members of our team consistently engaged with OnlineKyne’s content, so we reached out and organized a STEMcast episode. Our goal was to discuss the importance of communication in STEM and how drag, as an art form, can expand access to STEM engagement. We also talked about what iGEM is and introduced the basics of synthetic biology, with the hope of sparking curiosity in synbio amongst OnlineKyne’s followers. We promoted our podcast collaboration via OnlineKyne’s social media platform, with 390K+ followers, effectively reaching a broad queer population with our content. 
+            <br/>
+          Kyne Santos, known familiarly on TikTok and Instagram as OnlineKyne, is a renowned math 
+          communicator and drag queen. With short content math explanation videos, she explores 
+          the mathematical world at all educational levels, all while dressed in drag! Many members 
+          of our team consistently engaged with OnlineKyne’s content, so we reached out and organized a STEMcast 
+          episode. Our goal was to discuss the importance of communication in STEM and how drag, as an art form, 
+          can expand access to STEM engagement. We also talked about what iGEM is and introduced the basics of synthetic biology, with the hope of sparking curiosity in synbio amongst OnlineKyne’s followers. We promoted our podcast collaboration via OnlineKyne’s social media platform, with 390K+ followers, effectively reaching a broad queer population with our content. 
           <br/>
           <br/>
           <DropdownSection title="OnlineKyne STEMcast Questions">

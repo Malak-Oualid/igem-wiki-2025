@@ -73,12 +73,12 @@ HERO WRAPPER  START
 */
 .engineering-hero-wrapper {
   display: flex;
-  justify-content: start;
+  justify-content: center;
   align-items: center;
   height: 60vh;
   padding: 2em;
   margin-top: 6em;
-  margin-left: 6em;
+  margin-right: 4em;
 
   /* Font:  */
   /* font-family: Onest; */
@@ -514,18 +514,24 @@ CYCLES SECTION
    ========================= */
 @media (max-width: 90em) {
   html {
+    font-size: 80%;
+  }
+}
+
+@media (max-width: 75em) {
+  html {
     font-size: 62.5%;
   }
 }
 
-@media (max-width: 48em) {
+@media (max-width: 50em) {
   html {
-    font-size: 40%;
+    font-size: 50%;
   }
 }
 
 @media (max-width: 30em) {
   html {
-    font-size: 30%;
+    font-size: 40%;
   }
 }
