@@ -162,8 +162,8 @@ export function Education() {
                 of holding student interest better, having access to classroom hours which would boost student participation, and being able to run supplementary initiatives alongside to give students
                 a full picture of what synthetic biology was like. 
                 Our target audience for miniGEM were students in grades 11/12 and CEGEP students, as they were on the verge of making decisions about what degrees they would pursue in university. In
-                addition, we also targeted rural communities and small schools around Canada.  As one teacher highlighted, these schools don’t often have access to opportunities such as this, “I think
-                it’s amazing that you are looking to provide more access to rural schools – we often get overlooked for some of these opportunities.” [in fancy quote bubbles]
+                addition, we also targeted rural communities and small schools around Canada.  As one teacher highlighted, these schools don’t often have access to opportunities such as this, <br></br><br></br>
+                <b>“I think it’s amazing that you are looking to provide more access to rural schools–we often get overlooked for some of these opportunities.”</b> <br></br><br></br>
                 From February until April, we reached out to schools, introducing our initiative to them with the <b>Teacher’s Package</b>. Concurrently, we began to develop the resources that would be included in the  
                 <b> Student’s Package</b>. Starting with our <b>SynBio Toolkit</b>, we built off the 2020 UCopenhagen’s 
                 <b> Idea Generation Guide</b> adding on synthetic biology techniques and host organisms to a list of global issues and proteins. 
@@ -182,10 +182,10 @@ export function Education() {
                 </div>
                 When we were participants in our miniGEM and during our ideation process for our iGEM project this year, one of the main areas of difficulty was reading research papers and
                 actually understanding what they were trying to communicate. Our proactivity in providing students with this resource right at the beginning helped them to break past what would’ve been a major struggle, retaining their
-                interest, and allowing them to actually enjoy the ideation process. With our <b>Paper Reading Guide</b>, we adapted S. Keshav from the University of Waterloo’s <b>Three Pass Approach</b>. [Hide these speech  bubbles under the cover image of the resources]
+                interest, and allowing them to actually enjoy the ideation process. With our <b>Paper Reading Guide</b>, we adapted S. Keshav from the University of Waterloo’s <b>Three Pass Approach</b>.<br></br><br></br>
                 Another barrier we observed through our team at the start of the year was not being able to speak the language of synthetic biology. For students, some of who were in their first ever biology class, reading papers without
                 any background would be more likely to be a source of confusion than beneficial to their project. The <b>SynBio Dictionary</b> was the key to breaking down language barriers, allowing students to get the most out of their experience.
-                Our final two resources, <b>Presenting Science</b> and <b>How to Run a Symposium</b>switched focus from project development to pitching. Communicating science in a manner that is clear, succinct, and engaging is a skill that every scientist
+                Our final two resources, <b>Presenting Science</b> and <b>How to Run a Symposium</b> switched focus from project development to pitching. <br></br><br></br>Communicating science in a manner that is clear, succinct, and engaging is a skill that every scientist
                 works on throughout their career, and so we wanted miniGEM to give students a head start practicing those skills. The <b>Presenting Science</b> resource was targeted towards students, giving them step-by-step direction on how to turn the ideas
                 they had spent a week developing into a pitch worthy of a gold medal. *How To Run A Symposium* was an optional resource for teaching staff, providing guidance on how they could create an in-class symposium where students would get to present
                 their work to each other, promoting shared knowledge. This way students would not only learn from what they had researched, but also from what fellow classmates had done.
@@ -201,10 +201,10 @@ export function Education() {
                 Understanding that our target audience had a limited biology background, the workshop started from the very basics, teaching students the essentials from the structure of DNA all the way up to the different ways that we can modify DNA to solve problems. To inspire
                 students as to what they could create, we created sample projects for all suggested formats, using only the tools that we were providing to them - the synbio toolkit and the concepts covered in the workshop. All the resources and tools we provided
                 to students were available in both French and English to make them accessible to all students across Canada.
-                <br></br>
+                <br></br><br></br>
                 While running miniGEM as a nation-wide competition was a unique way of connecting students through science, we also acknowledged that its online nature takes away the local connections that are usually formed through science competitions. To replicate this,
                 we reached out to professors from participating provinces, whose work had connections to synthetic biology, to serve on our judging panel. This raises the stakes for students, knowing that their work is getting reviewed by experts in the field, people who
-                they might one day be taught by or even work with.  
+                they might one day be taught by or even work with.<br></br><br></br>
                 Finally, we wanted to connect the skills students were learning to potential fields they may be interested in later. So, we brought in subject matter experts to speak about <b>How to get a Research Position</b> and <b>Turning Research into a Business</b> during after-school workshops.
                 We also ran a special workshop called <b>Meet The iGEM Judges</b>, where students could see the diverse body and roles that are a part of iGEM. This workshop was well loved and ended up becoming a feature on STEMcast!
                 We ran an online zoom meeting throughout the duration of the school day so students could contact us with questions if they had any. 
