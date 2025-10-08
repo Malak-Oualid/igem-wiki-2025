@@ -137,7 +137,7 @@ const TIMELINE_ITEMS = [
   },
   {
     id: 7,
-    name: "Andrew Blacakadar",
+    name: "Andrew Blackadar",
     description: "February, Therapeutics",
     category: "Healthcare Provider",
     color: "#fffb00ff",
