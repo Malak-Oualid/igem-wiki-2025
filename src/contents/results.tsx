@@ -383,7 +383,7 @@ export function Results() {
                     <h3>Soluble TEV Cleavage of <i>E. coli</i> Aggregates</h3>
                     The first step of validation for the ability of membrane-bound TEV protease to cleave the bond formed between membrane-bound SpyTag and SpyCatcher was to confirm the ability of soluble TEV to recognize and cleave the TEV recognition site on our fusion proteins. Since this TEV was known to be functional and was not limited by interactions with the membrane, it served as a strong positive control for our design.
                     <br></br><br></br>
-                    Samples of BL21 containing SpyTag-EhaA + TEV-EhaA or SpyCatcher-EhaA + TEV-EhaA were separately induced with 0.1 mM IPTG and incubated for 1 h. <i>E. coli</i> samples were then washed and resuspended in TEV buffer before being mixed together in order to form <i>E. coli</i> aggregates. Part of the samples was kept in LB broth as a control to study whether resuspension in TEV buffer had any influence on aggregate size. The similar size and shape of the aggregates in the two samples indicated that the use of TEV buffer instead of LB broth had no impact on aggregation formation (Figure 15).
+                    Samples of BL21 containing SpyTag-EhaA + TEV-EhaA or SpyCatcher-EhaA + TEV-EhaA were separately induced with 0.1 mM IPTG and incubated for 1 h. <i>E. coli</i> samples were then washed and resuspended in TEV buffer (50 mM Tris-HCl pH 7.5, 150 mM NaCl, 1 mM DTT) to promote TEV activity before being mixed together in order to form <i>E. coli</i> aggregates. Part of the samples was kept in LB broth as a control to study whether resuspension in TEV buffer had any influence on aggregate size. The similar size and shape of the aggregates in the two samples indicated that the use of TEV buffer instead of LB broth had no impact on aggregation formation (Figure 15).
                     <br></br><br></br>
                     <img src="https://static.igem.wiki/teams/5556/results/e-coli-aggregates-resuspended.webp" style={{width: "100%"}}></img>
                     <br></br><br></br>
@@ -587,9 +587,9 @@ export function Results() {
                     <br></br><br></br>
                     <img src="https://static.igem.wiki/teams/5556/results/sc-649-western-blot.webp" style={{width: "50rem"}}></img>
                     <br></br><br></br>
-                    <b>Figure 27: Western Blot nitrocellulose membrane loaded with samples of lysed SpyCatcher-649 in CEN.PK2 and lysed pESC-W in CEN.PK2 and anti-FLAG antibodies.</b> 
+                    <b>Figure 27: Western Blot analysis of lysed SpyCatcher-649 in CEN.PK2 and lysed pESC-W (negative control) in CEN.PK2.</b>
                     <br></br>
-                    <i>Anti-FLAG antibodies on the membrane should adhere to the FLAG tag present on SpyCatcher-649, however, all samples presented bands around 100 kDa regardless of whether pESC-W-SpyCatcher-649 was transformed into the cell samples.</i>
+                    <i>Mouse anti-FLAG (clone M2, Sigma cat#F1804) primary antibody from Sigma-Aldrich. Anti-Mouse IgG, HRP Conjugate secondary antibody (Cat.# W4021) from Promega. Antibodies on the membrane should adhere to the FLAG-tag present on SpyCatcher-649, however, all samples presented bands around 100 kDa regardless of whether pESC-W-SpyCatcher-649 was transformed into the cell samples.</i>
                     <div style={styles.separator}></div>
 
                     <h3>
@@ -619,7 +619,7 @@ export function Results() {
                     <br></br><br></br>
                     <b>Figure 29: Western Blot nitrocellulose membrane with anti-FLAG antibodies loaded with samples of lysed SpyCatcher-649 in CEN.PK2 with and without TEV protease from NEB added.</b> 
                     <br></br>
-                    <i>Samples of SpyCatcher-649 in CEN.PK2 in which TEV protease were added presented bands at 100 kDa, around the size of negative controls without TEV protease, instead of at the expected size of SpyCatcher cleaved from the 649 stalk at 12 kDa. </i>
+                    <i>Mouse anti-FLAG (clone M2, Sigma cat#F1804) primary antibody from Sigma-Aldrich. Anti-Mouse IgG, HRP Conjugate secondary antibody (Cat.# W4021) from Promega. Samples of SpyCatcher-649 in CEN.PK2 in which TEV protease were added presented bands at 100 kDa, around the size of negative controls without TEV protease, instead of at the expected size of SpyCatcher cleaved from the 649 stalk at 12 kDa. </i>
                   </p>
                 </div>
               </DropdownSection>
