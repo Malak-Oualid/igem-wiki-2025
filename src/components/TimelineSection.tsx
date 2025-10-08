@@ -211,7 +211,7 @@ const TIMELINE_ITEMS = [
         <p>
           <ul>
             <li>Idea to improve split pathway biosynthesis through engineered cellular proximity</li> 
-            <li>Read more on our biomanufacturing page <a href="https://2025.igem.wiki/mcgill/natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
+            <li>Read more on our biomanufacturing page <a href="https://2025.igem.wiki/mcgill/hp-natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -232,7 +232,7 @@ const TIMELINE_ITEMS = [
             <li>Assistant Professor at McGill University (Department of Bioengineering)</li>
             <li>Supported the idea of applying Cohera to improve split pathway biosynthesis yields</li>
             <li>Find a specific compound we could produce with this method</li>
-            <li>Read more on our biomanufacturing page <a href="https://2025.igem.wiki/mcgill/natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
+            <li>Read more on our biomanufacturing page <a href="https://2025.igem.wiki/mcgill/hp-natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -252,7 +252,7 @@ const TIMELINE_ITEMS = [
           <ul>
             <li>Staff scientist at Lawrence Berkeley National Labs</li>
             <li>Feasibility and high cost of scaling co-culture systems in industry</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
+            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -320,7 +320,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Yue Li",
     description: "May, Dry Lab",
     category: "Academia",
-    color: "#cacacaed",
+    color: "#cacaed",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/yueli.webp",
     modalContent: (
@@ -349,7 +349,7 @@ const TIMELINE_ITEMS = [
           <ul>
             <li>Suitability of natural rubber compound as a case study for applying the Cohera system to the biosynthesis of complex polymers </li>
             <li>Troubleshot the issue with the diffusion of a charged intermediate metabolite within a split-pathway system</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
+            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -360,7 +360,7 @@ const TIMELINE_ITEMS = [
     name: "Megan Munipalle",
     description: "May, Dry Lab",
     category: "Academia",
-    color: "#cacacaed",
+    color: "#cacaed",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/meghanamunipalle-9222-1-871x1000.webp",
     modalContent: (
@@ -380,9 +380,9 @@ const TIMELINE_ITEMS = [
     name: "Safety in the Wet Lab",
     description: "May, Wet Lab",
     category: "Milestone",
-    color: "#ff0d00ce",
+    color: "#ff0d00",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/hp/howarth-min.webp",
+    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
       <>
         <p>
@@ -399,7 +399,7 @@ const TIMELINE_ITEMS = [
     name: "Lee Marie Raytek",
     description: "May, Wet Lab",
     category: "Academia",
-    color: "#ff0d00ce",
+    color: "#ff0d00",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/lee-marie.webp",
     modalContent: (
@@ -419,7 +419,7 @@ const TIMELINE_ITEMS = [
     name: "2025 Electron Microscopy Classes",
     description: "June, Wet Lab",
     category: "Conference",
-    color: "#ff0d00ce",
+    color: "#ff0d00",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/em-conference.webp",
     modalContent: (
@@ -439,7 +439,7 @@ const TIMELINE_ITEMS = [
     name: "Molecular Machine Learning Event",
     description: "June, Dry Lab",
     category: "Conference",
-    color: "#cacacaed",
+    color: "#cacaed",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
@@ -470,7 +470,7 @@ const TIMELINE_ITEMS = [
             <li>Advantages of and sectors relying on natural rubber production</li>
             <li>Sustainability of the rubber industry</li>
             <li>Scale-up of our tool in the rubber sector</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
+            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -617,7 +617,7 @@ const TIMELINE_ITEMS = [
             <li>Associate Professor at the University of California San Diego Jacobs School of Engineering (Department of Chemical and Nano Engineering)</li>
             <li>Enthusiastic about an application of Cohera for improved compound diffusion in a co-culture biosynthesis system</li>
             <li>Insights into the scalability of coculturing within biomanufacturing</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
+            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -630,7 +630,7 @@ const TIMELINE_ITEMS = [
     category: "Industry",
     color: "#30c244",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/hp/zalai.webp",
+    image: "https://static.igem.wiki/teams/5556/hp/stephan-frigon.webp",
     modalContent: (
       <>
         <p>
@@ -638,7 +638,7 @@ const TIMELINE_ITEMS = [
             <li>Founder of RCM mtl, a local company working with recycled rubber materials </li>
             <li>Described roadblocks to entering the rubber industry</li>
             <li>Sustainability of producing natural rubber via biosynthesis</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
+            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -681,7 +681,7 @@ const TIMELINE_ITEMS = [
             <li>Consultation with two employees of the Public Health Agency of Canada: Jennifer Mihowich and Dr. Christian Bellehumeur</li>
             <li>Discussed safety in the wet lab </li>
             <li>Directed to the resource used to conduct dual-use analysis for Cohera</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
+            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-gastrointestinal-therapeutic" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -713,7 +713,7 @@ const TIMELINE_ITEMS = [
     name: "Wastewater Treatment Application",
     description: "July, Environment",
     category: "Milestone",
-    color: "#1e5df1e9",
+    color: "#1e5df1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
@@ -721,7 +721,7 @@ const TIMELINE_ITEMS = [
         <p>
           <ul>
             <li>Idea to apply Cohera to improve microalgal-bacterial granular sludge wastewater treatment</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/wastewater-treatment" className="custom-link"> here</a></li>
+            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-wastewater-treatment" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -742,7 +742,7 @@ const TIMELINE_ITEMS = [
             <li>Advanced Biofuels and Bioproducts Process Development Unit </li>
             <li>Scale up biomanufacturing processes to commercial viability</li>
             <li>Guided tour given by Dr. Carolina Barcelos</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
+            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -763,7 +763,7 @@ const TIMELINE_ITEMS = [
             <li>Senior Medical Advisor to the Biologics and Genetic Therapies Directorate in Health Canada</li>
             <li>Discussed the safe implementation of Cohera in the body</li>
             <li>Translation of a new therapeutic to clinical use</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
+            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-gastrointestinal-therapeutic" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -774,7 +774,7 @@ const TIMELINE_ITEMS = [
     name: "Natalya Watson",
     description: "July, Dry Lab",
     category: "Academia",
-    color: "#cacacaed",
+    color: "#cacaed",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/natalya-watson.webp",
     modalContent: (
@@ -815,7 +815,7 @@ const TIMELINE_ITEMS = [
     name: "All Constructs Cloned",
     description: "July, Wet Lab",
     category: "Milestone",
-    color: "#ff0d00ce",
+    color: "#ff0d00",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
@@ -842,7 +842,7 @@ const TIMELINE_ITEMS = [
           <ul>
             <li>Associate Professor at Toronto Metropolitan University</li>
             <li>Feasibility of applying Cohera to MGBS wastewater treatment</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/wastewater-treatment" className="custom-link"> here</a></li>
+            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-wastewater-treatment" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -853,7 +853,7 @@ const TIMELINE_ITEMS = [
     name: "First Successful Protein Purification",
     description: "August, Wet Lab",
     category: "Milestone",
-    color: "#ff0d00ce",
+    color: "#ff0d00",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/protein-purification.webp",
     modalContent: (
@@ -899,7 +899,7 @@ const TIMELINE_ITEMS = [
             <li>Evaluate the ethics of biomanufacturing application as a team</li>
             <li>Four consultations were held in advance of the event</li>
             <li>One consultation was held afterwards to close the loop</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
+            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-natural-rubber-biomanufacturing" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -949,7 +949,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Pierre Juteau",
     description: "August, Environment",
     category: "Government",
-    color: "#1e5df1e9",
+    color: "#1e5df1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/pierre-juteau.webp",
     modalContent: (
@@ -958,7 +958,7 @@ const TIMELINE_ITEMS = [
           <ul>
             <li>Advisor to the city of Montreal</li>
             <li>Feasibility of implementing Cohera in municipal water systems </li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/wastewater-treatment" className="custom-link"> here</a></li>
+            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-wastewater-treatment" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -969,7 +969,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Isabel Desgangé-Penix",
     description: "September, Environment",
     category: "Academia",
-    color: "#1e5df1e9",
+    color: "#1e5df1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/isabel-desgagne-penix.webp",
     modalContent: (
@@ -978,7 +978,7 @@ const TIMELINE_ITEMS = [
           <ul>
             <li>Professor at the University of Quebec at Trois-Rivières (department of biochemistry)</li>
             <li>Surface display of the Cohera system</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/wastewater-treatment" className="custom-link"> here</a></li>
+            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-wastewater-treatment" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -989,7 +989,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Pierre Naider Fanfan",
     description: "September, Environment",
     category: "Industry",
-    color: "#1e5df1e9",
+    color: "#1e5df1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/pierre-naider-fanfan.webp",
     modalContent: (
@@ -999,7 +999,7 @@ const TIMELINE_ITEMS = [
             <li>Founder of the biological wastewater treatment company Probiosphere</li>
             <li>Barriers to becoming established in the sector</li>
             <li>Feedback on Cohera applied to wastewater treatment</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/wastewater-treatment" className="custom-link"> here</a></li>
+            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-wastewater-treatment" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -1010,7 +1010,7 @@ const TIMELINE_ITEMS = [
     name: "Dr. Migeul Uyaguari-Diaz",
     description: "September, Environment",
     category: "Academia",
-    color: "#1e5df1e9",
+    color: "#1e5df1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/miguel-uyaguari-diaz.webp",
     modalContent: (
@@ -1019,7 +1019,7 @@ const TIMELINE_ITEMS = [
           <ul>
             <li>Assistant professor at the University of Manitoba (Department of Microbiology)</li>
             <li>Implementing the Cohera system for wastewater treatment in rural Canadian communities</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/wastewater-treatment" className="custom-link"> here</a></li>
+            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-wastewater-treatment" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -1030,7 +1030,7 @@ const TIMELINE_ITEMS = [
     name: "Proof of Concept for Reversibility",
     description: "September, Wet Lab",
     category: "Milestone",
-    color: "#ff0d00ce",
+    color: "#ff0d00",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
     modalContent: (
@@ -1048,7 +1048,7 @@ const TIMELINE_ITEMS = [
     name: "Gustavo Muro Marchini",
     description: "September, Environment",
     category: "Academia",
-    color: "#1e5df1e9",
+    color: "#1e5df1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/gustavo.webp",
     modalContent: (
@@ -1057,7 +1057,7 @@ const TIMELINE_ITEMS = [
           <ul>
             <li>Founder of UBC Okanagan iGEM team/current iGEM judge</li>
             <li>Tips for working with algal strains in the wet lab</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/wastewater-treatment" className="custom-link"> here</a></li>
+            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-wastewater-treatment" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -1068,7 +1068,7 @@ const TIMELINE_ITEMS = [
     name: "Caroline Duncan",
     description: "September, Environment",
     category: "Academia",
-    color: "#1e5df1e9",
+    color: "#1e5df1",
     position: "top" as const,
     image: "https://static.igem.wiki/teams/5556/hp/caroline-duncan.webp",
     modalContent: (
@@ -1078,7 +1078,7 @@ const TIMELINE_ITEMS = [
             <li>PhD student at York University (civil engineering program)</li>
             <li>Social factors affecting access to water services in Canada</li>
             <li>Adoption of a tool like our own in rural communities</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/wastewater-treatment" className="custom-link"> here</a></li>
+            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-wastewater-treatment" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
