@@ -32,16 +32,50 @@ export function HumanPractices() {
   const navigationHeadings = [
     {
       id: "heading-section",
-      title: "CRC",
-      subHeadings: [
-        { id: "subheading-1-section", title: "Subheading" },
-        { id: "subheading-2-section", title: "Subheading 2" },
-      ],
+      title: "Project Origins",
     },
     {
       id: "heading2-section",
-      title: "Biomanufacturing",
-      subHeadings: [{ id: "heading2-subheading-section", title: "Subheading" }],
+      title: "Gaining Traction",
+    },
+    {
+      id: "heading3-section",
+      title: "Integrating Human Practices in the Dry Lab",
+    },
+    {
+      id: "heading4-section",
+      title: "Integrating Human Practices in the Wet Lab",
+    },
+    {
+      id: "heading5-section",
+      title: "What Good is a Tool if there's No One to Use it?",
+    },
+    {
+      id: "heading6-section",
+      title: "From Healthcare to Biomanufacturing",
+    },
+    {
+      id: "heading7-section",
+      title: "Expanding Cohera's Reach",
+    },
+    {
+      id: "heading8-section",
+      title: "Receiving Feedback",
+    },
+
+    {
+      id: "heading9-section",
+      title: "For a Better Future",
+    },
+
+    {
+      id: "heading10-section",
+      title: "Safety Outside the Lab",
+    },
+
+    {
+      id: "heading11-section",
+      title: "What's Next for Cohera?",
     },
   ];
 
@@ -495,7 +529,7 @@ export function HumanPractices() {
               </DropdownSection> */}
               </div>
 
-              <div id="heading1-section" style={styles.headingContainer}>
+              <div id="heading2-section" style={styles.headingContainer}>
                 <h2
                   style={{
                     ...styles.heading,
@@ -532,7 +566,7 @@ export function HumanPractices() {
               </DropdownSection> */}
               </div>
 
-              <div id="heading2-section" style={styles.headingContainer}>
+              <div id="heading3-section" style={styles.headingContainer}>
                 <h2
                   style={{
                     ...styles.heading,
@@ -644,7 +678,7 @@ export function HumanPractices() {
 
               {/* Wet Lab Section */}
               <div className="col-lg-9"></div>
-              <div id="heading3-section" style={styles.headingContainer}>
+              <div id="heading4-section" style={styles.headingContainer}>
                 <h2
                   style={{
                     ...styles.heading,
@@ -722,7 +756,7 @@ export function HumanPractices() {
 
               {/* Health Application */}
               <div className="col-lg-9"></div>
-              <div id="heading4-section" style={styles.headingContainer}>
+              <div id="heading5-section" style={styles.headingContainer}>
                 <h2
                   style={{
                     ...styles.heading,
@@ -756,7 +790,7 @@ export function HumanPractices() {
 
                {/* Biomanufacturing Application */}
               <div className="col-lg-9"></div>
-              <div id="heading5-section" style={styles.headingContainer}>
+              <div id="heading6-section" style={styles.headingContainer}>
                 <h2
                   style={{
                     ...styles.heading,
@@ -789,7 +823,7 @@ export function HumanPractices() {
 
               {/* Expanding Cohera's Reach */}
               <div className="col-lg-9"></div>
-              <div id="heading5-section" style={styles.headingContainer}>
+              <div id="heading7-section" style={styles.headingContainer}>
                 <h2
                   style={{
                     ...styles.heading,
@@ -822,7 +856,7 @@ export function HumanPractices() {
 
                {/* Receiving Feedback */}
               <div className="col-lg-9"></div>
-              <div id="heading5-section" style={styles.headingContainer}>
+              <div id="heading8-section" style={styles.headingContainer}>
                 <h2
                   style={{
                     ...styles.heading,
@@ -896,7 +930,7 @@ export function HumanPractices() {
                 
                 {/* Receiving Feedback */}
               <div className="col-lg-9"></div>
-              <div id="heading6-section" style={styles.headingContainer}>
+              <div id="heading9-section" style={styles.headingContainer}>
                 <h2
                   style={{
                     ...styles.heading,
@@ -1016,7 +1050,7 @@ export function HumanPractices() {
 
               {/* Safety Outside the Lab */}
               <div className="col-lg-9"></div>
-              <div id="heading7-section" style={styles.headingContainer}>
+              <div id="heading10-section" style={styles.headingContainer}>
                 <h2
                   style={{
                     ...styles.heading,
@@ -1097,7 +1131,7 @@ export function HumanPractices() {
 
               {/* Safety Outside the Lab */}
               <div className="col-lg-9"></div>
-              <div id="heading8-section" style={styles.headingContainer}>
+              <div id="heading11-section" style={styles.headingContainer}>
                 <h2
                   style={{
                     ...styles.heading,
@@ -1118,10 +1152,22 @@ export function HumanPractices() {
                   marginBottom: "30px",
                 }}
               >
-                
               <p style={styles.paragraph}>
               The Cohera project and our vision for the future will not end at the iGEM Jamboree. To help ensure a successful transition out of iGEM and into the real world, we’ve developed an implementation plan that documents our next steps forward. <br></br><br></br>
-              [insert implementation plan here]<br></br><br></br>
+              </p>
+              <div style={{display: "flex", flexDirection: "column", alignItems: "center", margin: "2em 0"}}>
+                <div style={{width: "100%", maxWidth: "600px"}}> 
+                
+                <embed
+                src="https://static.igem.wiki/teams/5556/hp/implementation-plan-merged.pdf"
+                type="application/pdf"
+                width="100%"
+                height="900px"
+                style={{border: "1px solid #ccc", borderRadius: "8px"}}
+                />
+                </div>
+                </div>
+              <p style={styles.paragraph}>
               A final step in this iteration of our journey will be a meeting with team alumni, team advisors, and key consultants who have shaped our progress on October 23rd.<br></br><br></br>
               Finally, we would love for you to be a part of the Cohera story. Come join us in person at the Grand Jamboree for either of our two live stage talks:<br></br><br></br>
               <i>Cohera: A New Foundation For Engineered Cell-Cell Adhesion</i><br></br><br></br>
