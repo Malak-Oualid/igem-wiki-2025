@@ -118,14 +118,14 @@ export function Education() {
             they felt the pressures of trying to decide on a future career without having experienced much outside of a
             classroom lifestyle. We met their questions and anxieties with <span style={styles.highlightOrange}>miniGEM</span>, a week long synthetic biology 
             exploration that allowed them to see what options were available outside the realm of traditional jobs they
-            were used to.
+            were used to.<br></br><br></br>
             As mentioned earlier, synthetic biology is a lot to process upon first exposure to the concept. The addition of iGEM and a competition to that field amplifies the complexity 
             further. When the previous team was in the recruiting process, they noted that one of the major reasons why people did not join iGEM was simply due to a lack of understanding 
-            of what it was. And even with the 2024/2025 team, most new members were struggled at first, having never done anything like this before. 
+            of what it was. And even with the 2024/2025 team, most new members were struggled at first, having never done anything like this before.<br></br><br></br>
             However, during the course of our first meeting in the Fall of 2024, something switched and the concept of iGEM started to click for everyone on the team. The something that 
             flicked the switch was miniGEM - a 45 minute condensed competition where we were given a topic and told to develop a solution using synthetic biology, taking into consideration
             both dry and wet lab, as well as human practices and project implementation. Our team leads had tossed us into the deep end where at first we felt like we were drowning, but by
-            the end of our pitches, we left having learned to doggy paddle in the ocean of synthetic biology, feeling more competent in ourselves and the team.
+            the end of our pitches, we left having learned to doggy paddle in the ocean of synthetic biology, feeling more competent in ourselves and the team.<br></br><br></br>
             Reflecting on that experience during the initial education brainstorm led the team back to our recruitment process, where we went through a similar challenge, but in a more guided
             manner. There we given a short list of organisms with some gene parts (BioBricks) and asked to created any biological device of our choice. The combination of those two initiatives
             became the foundation for our miniGEM initiative.
@@ -138,10 +138,19 @@ export function Education() {
                 In its simplest form, miniGEM is a week of synthetic biology exploration for students that are about to enter university. It was designed to address the current gap in secondary
                 education, where existing curriculums do not cover content related to synthetic biology. Compared to other fields in science, this puts students at a disadvantage, coming into 
                 higher education without any prior exposure. How much stronger could the whole field of synthetic biology be if students could come into university more informed, already thinking
-                critically about how to solve field-specific problems?
+                critically about how to solve field-specific problems?<br></br><br></br>
                 Instead of just reminiscing about what we could be, we decided to take action and make it happen for high students within our reach. 
-                [Oh images… Any chance someone took one of us presenting that first day…?]
               </p>
+            <div style={{
+            display: "flex",
+            flexDirection: "row",
+            alignItems: "stretch",
+            justifyContent: "center",
+            }}
+            >
+            <img src="https://static.igem.wiki/teams/5556/education/minigem-logo.webp" alt="minigem" style={{ objectFit: "contain", margin: "2rem 0 ", border: "4px"}}></img>
+            </div>
+              
             </div>
           </DropdownSection>
 
@@ -159,9 +168,18 @@ export function Education() {
                 <b> Student’s Package</b>. Starting with our <b>SynBio Toolkit</b>, we built off the 2020 UCopenhagen’s 
                 <b> Idea Generation Guide</b> adding on synthetic biology techniques and host organisms to a list of global issues and proteins. 
                 Building up, we developed some resources for students and teachers to consult in the development of their project: <b>Paper Reading Guide, SynBio Dictionary, Presenting Science, and How To Run A Symposium. </b>
-                [^ include all their cover images here] 
-                <br></br>
-                <br></br>
+                <div style={{
+                display: "flex",
+                flexDirection: "row",
+                alignItems: "stretch",
+                justifyContent: "center",
+                }}
+                >
+                <img src="https://static.igem.wiki/teams/5556/education/how-to-run-a-symposium-cover.webp" alt="minigem1" style={{maxWidth:"15rem", margin: "1.5rem 2rem", border: "4px"}}></img>
+                <img src="https://static.igem.wiki/teams/5556/education/paper-reading-guide-cover.webp" alt="minigem2" style={{ maxWidth:"15rem", margin: "1.5rem 2rem ", border: "4px"}}></img>
+                <img src="https://static.igem.wiki/teams/5556/education/presenting-science-cover.webp" alt="minigem3" style={{ maxWidth:"15rem", margin: "1.5rem 2rem ", border: "4px"}}></img>
+                <img src="https://static.igem.wiki/teams/5556/education/synbio-toolkit-cover.webp" alt="minigem4" style={{ maxWidth:"15rem", margin: "1.5rem 2rem ", border: "4px"}}></img>
+                </div>
                 When we were participants in our miniGEM and during our ideation process for our iGEM project this year, one of the main areas of difficulty was reading research papers and
                 actually understanding what they were trying to communicate. Our proactivity in providing students with this resource right at the beginning helped them to break past what would’ve been a major struggle, retaining their
                 interest, and allowing them to actually enjoy the ideation process. With our <b>Paper Reading Guide</b>, we adapted S. Keshav from the University of Waterloo’s <b>Three Pass Approach</b>. [Hide these speech  bubbles under the cover image of the resources]
