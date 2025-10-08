@@ -694,7 +694,7 @@ const TIMELINE_ITEMS = [
     category: "Public",
     color: "#e812d5",
     position: "top" as const,
-    image: "https://static.igem.wiki/teams/5556/vscodepublic/bubbles.webp",
+    image: "https://static.igem.wiki/teams/5556/hp/patient-engagement-image-timeline.avif",
     modalContent: (
       <>
         <p>
@@ -1007,7 +1007,7 @@ const TIMELINE_ITEMS = [
   },
   {
     id: 50,
-    name: "Dr. Migeul Uyaguari-Diaz",
+    name: "Dr. Miguel Uyaguari-Diaz",
     description: "September, Environment",
     category: "Academia",
     color: "#1e5df1",

@@ -967,7 +967,7 @@ export function HumanPractices() {
                   />
                   <br></br><br></br>
                   The 2030 Agenda for Sustainable Development, adopted by every UN Member State in 2015, serves as a shared blueprint for prosperity, peace, and sustainability for the people and the planet. It’s centred around 17 Sustainable Development Goals, or SDGs, which serve as a call to action for all countries, regardless of their current stage of development. The UN recognizes that these goals are deeply intertwined, with any progress in one category being a step forward toward a better future. <br></br><br></br>
-                  Unfortunately, progress in these 17 SDGs has been incredibly varied. While some have experienced some positive advancement, progress for many others has stagnated or even regressed in their targets. At our current pace, we are on track to reach only 18% of the outlined goals by 2030. [1] <br></br><br></br>
+                  Unfortunately, progress in these 17 SDGs has been incredibly varied. While some have experienced some positive advancement, progress for many others has stagnated or even regressed in their targets. At our current pace, we are on track to reach only 18% of the outlined goals by 2030. <a href="https://www.weforum.org/stories/2025/09/sdg-progress-report-2025/" className="custom-link"> [1].</a> <br></br><br></br>
                   McGill iGEM strongly believes that synthetic biology has a place in the fight to put these goals back on track for 2030. However, if we do not work to consider the implications our ideas may have on the world’s development and success, we are less likely to make progress. We hope that this analysis of our project’s implications on the UN’s SDGs will encourage other teams to strongly consider their project’s potential impact and more consciously design their project for the world’s needs. <br></br><br></br>
                   
                   
@@ -975,10 +975,10 @@ export function HumanPractices() {
                   <DropdownSection title="SDG 3: Good Health and Wellbeing">
                 <p>
                 <span style={{ color: "#374D82", fontWeight: "bold" }}>Therapeutic Application: </span><br></br><br></br>
-                Colorectal cancer continues to be one of the most common forms of cancer in the world. In 2024 alone, it was estimated that up to 25,200 Canadians would be diagnosed with the disease, which encompasses 10% of all cancer diagnoses in the nation. The net 5-year survival rate after a diagnosis hovers around 66% in Canada, which is a harrowing percentage. [2] This highlights a clear need for a more effective approach to treating this disease. <br></br><br></br>
+                Colorectal cancer continues to be one of the most common forms of cancer in the world. In 2024 alone, it was estimated that up to 25,200 Canadians would be diagnosed with the disease, which encompasses 10% of all cancer diagnoses in the nation. The net 5-year survival rate after a diagnosis hovers around 66% in Canada, which is a harrowing percentage. <a href="https://cancer.ca/en/cancer-information/cancer-types/colorectal/statistics" className="custom-link"> [2].</a> This highlights a clear need for a more effective approach to treating this disease. <br></br><br></br>
                 We considered SDG-3’s Target 3.4.1, which aims to reduce deaths due to chronic diseases, such as cancer, as the basis for our live microbial therapy. Our method seeks to be both less invasive than the current therapeutic method and much less expensive than experimental methods. We hope that the introduction of our novel therapy will help increase accessibility to colorectal cancer treatment and reduce the heavy burden current treatments impose on their patients. <br></br><br></br>
                  <span style={{ color: "#374D82", fontWeight: "bold" }}>Bioremediation Application:  </span><br></br><br></br>
-                The World Health Organization prioritizes clean and safe drinking water as one of its key objectives in enhancing global health. The organization recognizes that hundreds of millions of people only have access to heavily polluted or contaminated water. Agricultural and industrial wastewater often contains high levels of arsenic, fluoride, and lead, all of which are well-known contributors to various diseases and disorders. [3]<br></br><br></br>
+                The World Health Organization prioritizes clean and safe drinking water as one of its key objectives in enhancing global health. The organization recognizes that hundreds of millions of people only have access to heavily polluted or contaminated water. Agricultural and industrial wastewater often contains high levels of arsenic, fluoride, and lead, all of which are well-known contributors to various diseases and disorders.<a href="https://sac-isc.gc.ca/eng/1506514143353/1533317130660" className="custom-link"> [3]</a><br></br><br></br>
                 SDG3, by Target 3.9.2, aims to reduce the “mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene” as a component to reducing worldwide deaths due to pollution and contamination of the natural environment by untreated water. By applying our design to algal bioremediation of wastewater, we aim to introduce a cost-effective and sustainable method of wastewater treatment to these communities worldwide, bringing them one step closer to realizing this goal. <br></br><br></br>
 
                 </p>
@@ -987,7 +987,7 @@ export function HumanPractices() {
                <DropdownSection title="SDG 6: Clean Water and Sanitation">
                 <p>
                 <span style={{ color: "#374D82", fontWeight: "bold" }}>Bioremediation Application: </span><br></br><br></br>
-                Many nations worldwide struggle to maintain clean sources of drinking water for their citizens. Our World in Data reports that more than 25% of people lack access to a safe drinking source. This risk factor alone causes more than 1 million deaths a year, with a majority of mortalities occurring in lower-income nations. [4]
+                Many nations worldwide struggle to maintain clean sources of drinking water for their citizens. Our World in Data reports that more than 25% of people lack access to a safe drinking source. This risk factor alone causes more than 1 million deaths a year, with a majority of mortalities occurring in lower-income nations. <a href="https://sac-isc.gc.ca/eng/1506514143353/1533317130660" className="custom-link"> [4].</a>
                 Under SDG6’s Target 6.3.1, which aims to improve the “proportion of domestic and industrial wastewater flows safely treated, ” we anticipate our algal bioremediation application could make it easier for many of these lower-income nations to provide sustainable wastewater treatment to their citizens. The design prioritizes cost and efficiency in anticipation of this need, and the usage of a biological source may be easier than more chemical-intensive methods to manage. 
                 </p>
               </DropdownSection>
@@ -996,7 +996,7 @@ export function HumanPractices() {
                 <p>
                 <span style={{ color: "#374D82", fontWeight: "bold" }}>Biomanufacturing Application: </span><br></br><br></br>
                 Modern-day natural rubber production is heavily reliant on agricultural production, a common economic driver in less developed nations. However, the agricultural economy in these nations is often subject to a variety of environmental and human rights abuses. This issue was heavily researched by both sides in McGill iGEM’s Bioethics debate and more thoroughly discussed in with consultations with Nyuma Bondi and Johnathan Kaufman. <br></br><br></br>
-                On the other hand, the bioreactor-mediated biomanufacturing market is concentrated in developed nations and accounts for a relatively small portion of the global market, currently valued at only 5.56 billion USD. However, the market is expected to grow by 7.1% annually and continues to grow strongly in Eastern Asia and North America. [7]<br></br><br></br>
+                On the other hand, the bioreactor-mediated biomanufacturing market is concentrated in developed nations and accounts for a relatively small portion of the global market, currently valued at only 5.56 billion USD. However, the market is expected to grow by 7.1% annually and continues to grow strongly in Eastern Asia and North America. <a href="https://www.mordorintelligence.com/industry-reports/bioreactor-market" className="custom-link"> [7].</a><br></br><br></br>
                 The introduction of this technology could create a boon for the further industrialization of natural rubber production, which would directly improve Target 9.2’s emphasis on sustainable industrialization. The usage and development of bioreactors in mass industrial production continues to be a highly regulated and technological process, which would aid Target 9.5’s focus on advancing scientific research and development worldwide.
                 </p>
               </DropdownSection>
@@ -1004,7 +1004,7 @@ export function HumanPractices() {
                <DropdownSection title="SDG 10: Reduced Inequalities">
                 <p>
                 <span style={{ color: "#374D82", fontWeight: "bold" }}>Therapeutic Application: </span><br></br><br></br>
-                As mentioned in SDG3, more experimental colorectal cancer therapies, which can be much less invasive, can run over $600,000 in specialized centers. [8] It is known that residents in lower-income areas are more likely to suffer worse outcomes in cancer cases due to a lack of access to screening or treatment. This leads to a clear inequality in healthcare outcomes due to a lack of access and high costs, both issues we kept in mind when developing our oncologic application.<br></br><br></br>
+                As mentioned in SDG3, more experimental colorectal cancer therapies, which can be much less invasive, can run over $600,000 in specialized centers. <a href="https://doi.org/10.1080/10428194.2025.2518440" className="custom-link"> [8].</a> It is known that residents in lower-income areas are more likely to suffer worse outcomes in cancer cases due to a lack of access to screening or treatment. This leads to a clear inequality in healthcare outcomes due to a lack of access and high costs, both issues we kept in mind when developing our oncologic application.<br></br><br></br>
                 SDG10 prioritizes reducing inequality in Target 10.2, which specifically aims to “empower and promote the social, economic and political inclusion of all.” Our project focuses on the economic aspect of this target by alleviating the financial burden on those affected by colorectal cancer. 
                 </p>
               </DropdownSection>
@@ -1012,7 +1012,7 @@ export function HumanPractices() {
                <DropdownSection title="SDG 12: Responsible Consumption and Production">
                 <p>
                  <span style={{ color: "#374D82", fontWeight: "bold" }}>Biomanufacturing Application:  </span><br></br><br></br>
-                As of 2018, global rubber production consumed 10 million hectares of arable land and 149 billion litres of freshwater, both of which are resources that many nations are struggling to manage. The rubber tree cultivation cycle is also responsible for 65.15 CO2-eq tons per hectare, which is a massive addition to the greenhouse effect. [9] The environmental impacts of large-scale plantation farming also extend beyond just the rubber itself, with large-scale agricultural water pollution, deforestation, and habitat destruction common to these developments. <br></br><br></br>
+                As of 2018, global rubber production consumed 10 million hectares of arable land and 149 billion litres of freshwater, both of which are resources that many nations are struggling to manage. The rubber tree cultivation cycle is also responsible for 65.15 CO2-eq tons per hectare, which is a massive addition to the greenhouse effect <a href="https://doi.org/10.1016/j.indcrop.2024.120350" className="custom-link"> [9]</a>. The environmental impacts of large-scale plantation farming also extend beyond just the rubber itself, with large-scale agricultural water pollution, deforestation, and habitat destruction common to these developments. <br></br><br></br>
                 Bioreactors, on the other hand, do not exert any of these environmental impacts. Therefore, the switch from farm to bioreactor would aid Target 12.2’s focus on sustainable consumption of natural resources, Target 12.4’s management of chemicals and wastes, and Target 12.5’s emphasis on waste reduction. 
                 </p>
               </DropdownSection>
@@ -1026,7 +1026,7 @@ export function HumanPractices() {
               <DropdownSection title="SDG 14: Life Below Water">
                 <p>
                  <span style={{ color: "#374D82", fontWeight: "bold" }}>Bioremediation Application:  </span><br></br><br></br>
-                Up to 80% of global wastewater is discharged into the environment with little to no treatment, posing a significant environmental risk to all aquatic ecosystems. Wastewater can easily pollute crucial watersheds through surface runoff, direct and treated discharge, and groundwater infiltration. Wastewater pollution is a direct contributor to eutrophication, habitat destruction, and marine ecosystem collapse. [10]<br></br><br></br>
+                Up to 80% of global wastewater is discharged into the environment with little to no treatment, posing a significant environmental risk to all aquatic ecosystems. Wastewater can easily pollute crucial watersheds through surface runoff, direct and treated discharge, and groundwater infiltration. Wastewater pollution is a direct contributor to eutrophication, habitat destruction, and marine ecosystem collapse. <a href="https://reefresilience.org/wastewater-pollution-introduction/" className="custom-link"> [10].</a><br></br><br></br>
                 Through the use of algae, our technology aims to reduce the investment necessary for these communities to institute wastewater treatment. Any method to reduce wastewater pollution would be a massive help for this planet’s various aquatic regions. This would be a direct improvement to Target 14.1’s goal to “prevent and significantly reduce marine pollution of all kinds and 14.5’s benchmark to “conserve at least 10 per cent of coastal and marine areas.”
 
                 </p>
@@ -1087,7 +1087,7 @@ export function HumanPractices() {
                     height: "600px",
                     objectFit: "cover",
                     border: "4px solid #8FA8D3",
-                    marginLeft: "15em",
+                    marginLeft: "9em",
                     flexShrink: 0,
                   }}
                   />
@@ -1175,6 +1175,29 @@ export function HumanPractices() {
               We can’t wait to hear your perspectives! 
               </p>
               </div>
+              <div id="heading12-section" style={styles.headingContainer}>
+                <h2
+                  style={{
+                    ...styles.heading,
+                    fontSize: "2.5rem",
+                    fontWeight: "bold",
+                  }}
+                >
+                  What's Next for Cohera?
+                </h2>
+              </div>
+              <div style={styles.separator}></div>
+              <p style={styles.paragraph}>
+              [1]&emsp;A. Willige, “Five years to go: Are we on track to meet the sustainable development goals?,” World Economic Forum, Sep. 12, 2012. <a href="https://www.weforum.org/stories/2025/09/sdg-progress-report-2025/" className="custom-link"> https://www.weforum.org/stories/2025/09/sdg-progress-report-2025/</a> (accessed Sep. 25, 2025).<br></br>
+              [2]&emsp;C. C. S. / S. C. Du Cancer, “Colorectal Cancer Statistics,” Canadian Cancer Society, May 01, 2024. <a href="https://cancer.ca/en/cancer-information/cancer-types/colorectal/statistics" className="custom-link"> https://cancer.ca/en/cancer-information/cancer-types/colorectal/statistics/</a>. <br></br>
+              [4]&emsp;Government of Canada; Indigenous Services Canada, “Ending Long-term Drinking Water Advisories,” Aug. 29, 2025. <a href="https://sac-isc.gc.ca/eng/1506514143353/1533317130660" className="custom-link"> https://sac-isc.gc.ca/eng/1506514143353/1533317130660</a><br></br>
+              [5]&emsp;“Topic: Rubber Industry Worldwide,” Statista, Nov. 28, 2024. <a href="https://www.statista.com/topics/3268/rubber/#editorsPicks" className="custom-link"> https://www.statista.com/topics/3268/rubber/#editorsPicks</a><br></br>
+              [6]&emsp;Wikipedia contributors, “List of Countries by GDP (Nominal) - Wikipedia,” Sep. 18, 2025. <a href="https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)" className="custom-link"> https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)</a><br></br>
+              [7]&emsp;M. Intelligence, “Bioreactors Market Size, Share & Growth | Global Industry Analysis, 2030,” Mordor Intelligence, Jun. 05, 2025. <a href="https://www.mordorintelligence.com/industry-reports/bioreactor-market" className="custom-link"> https://www.mordorintelligence.com/industry-reports/bioreactor-market</a><br></br>
+              [8]&emsp;L. Masucci, J. Kuruvilla, B. Sander, A. Prica, W. W. L. Wong, and K. K. W. Chan, “Real-world healthcare costs for patients treated with chimeric antigen receptor T-cell therapy in Canada,” Leukemia & Lymphoma/Leukemia and Lymphoma, pp. 1–9, Jun. 2025, <a href="https://doi.org/10.1080/10428194.2025.2518440" className="custom-link"> doi: 10.1080/10428194.2025.2518440</a>.<br></br>
+              [9]&emsp;“Environmental impacts associated with the life cycle of natural rubbers: A review and scientometric analysis,” ScienceDirect, vol. 224, Feb. 2025, [Online]. Available: <a href="https://doi.org/10.1016/j.indcrop.2024.120350" className="custom-link"> https://doi.org/10.1016/j.indcrop.2024.120350</a><br></br>
+              [10]&emsp;“Wastewater Pollution Introduction | Reef Resilience Network.” <a href="https://reefresilience.org/wastewater-pollution-introduction/" className="custom-link"> https://reefresilience.org/wastewater-pollution-introduction/</a><br></br>
+            </p>
             </div>
           </div>
         </div>
