@@ -541,10 +541,10 @@ body:has(.full-page-menu) .menu-button,
 @keyframes floatSmall4 {
   0%,
   100% {
-    transform: translate(-50%, -50%) translate(230px, 47px) translateY(0px);
+    transform: translate(-50%, -50%) translate(215px, 40px) translateY(0px);
   }
   50% {
-    transform: translate(-50%, -50%) translate(230px, 47px) translateY(-8px);
+    transform: translate(-50%, -50%) translate(215px, 40px) translateY(-8px);
   }
 }
 
@@ -916,7 +916,7 @@ body:has(.full-page-menu) .menu-button,
   );
   top: 50%;
   left: 53%;
-  transform: translate(-50%, -50%) translate(230px, 47px);
+  transform: translate(-50%, -50%) translate(215px, 40px);
   animation: floatSmall4 3.2s ease-in-out infinite;
   animation-delay: 1.4s;
 }
