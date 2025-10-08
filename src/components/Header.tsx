@@ -36,7 +36,7 @@ export function Header({ title }: HeaderProps) {
 // New component for Human Practices header with bubble, with extra top margin
 export function HumanPracticesHeader() {
   return (
-    <header style={{ marginTop: "6rem", marginBottom: "6rem" }}>
+    <header style={{ marginTop: "25rem", marginBottom: "-13rem" }}>
       <div className="container">
         <div className="row">
           <div className="col-12">
@@ -49,13 +49,13 @@ export function HumanPracticesHeader() {
               }}
             >
               <h1 className="hp-heading">Human Practices</h1>
-
-              <div>
-                <img
+              <img
                   src="https://static.igem.wiki/teams/5556/home/human-practices.webp"
                   alt="decorative bubble"
                   className="bubble-decoration-img"
                 />
+              <div>
+                
               </div>
             </div>
           </div>

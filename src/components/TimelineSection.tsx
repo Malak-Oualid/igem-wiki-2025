@@ -388,7 +388,7 @@ const TIMELINE_ITEMS = [
         <p>
           <ul>
             <li>Underwent training to uphold safe practices in the wet lab</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/engineering" className="custom-link"> here</a></li>
+            <li>Read more <a href="https://2025.igem.wiki/mcgill/design" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -408,7 +408,7 @@ const TIMELINE_ITEMS = [
           <ul>
             <li>PhD student at McGill University (Department of Metabolomics & Strain Engineering)</li>
             <li>First of many weekly meetings to plan and troubleshoot protocols in the wet lab</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/engineering" className="custom-link"> here</a></li>
+            <li>Read more <a href="https://2025.igem.wiki/mcgill/design" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
@@ -428,7 +428,7 @@ const TIMELINE_ITEMS = [
           <ul>
             <li>Learned more about different types of electron microscopy (EM)</li>
             <li>Viewed EM facilities available at McGill </li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/engineering" className="custom-link"> here</a></li>
+            <li>Read more <a href="https://2025.igem.wiki/mcgill/design" className="custom-link"> here</a></li>
           </ul>
         </p>
       </>
