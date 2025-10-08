@@ -98,6 +98,7 @@ export function Description() {
               <b>Figure 1: An Engineered Microbial "Bullseye," made with Nanobody-Antigen Binding <a href="https://doi.org/10.1016/j.cell.2018.06.041" className="custom-link">[1]</a> </b>
               <br></br><i> An “aggregate,” or assembly of many microorganisms through synthetic adhesion that creates large blobs.</i>
           </p>
+          <div style={styles.separator}></div>
           <p style={styles.paragraph}>
             Alternatively, covalent adhesion through click chemistry-based bonding can be implemented with non-canonical amino acids (ncAAs) using genetic code expansion (GCE) <a href="https://doi.org/10.1021/acscentsci.2c00533."className="custom-link">[2].</a>.
             While these bonds are significantly stronger than nanobody-antigen interactions, GCE cannot be implemented in a wide roster of organisms (cit). This inflexibility limits modular implementation across organisms.
@@ -113,6 +114,7 @@ export function Description() {
               <b>Figure 2: Nanobody-Antigen Binding </b>
               <br></br><i> A simplified diagram of a notable systems for synthetic cell-cell adhesion.</i>
           </p>
+          <div style={styles.separator}></div>
           <p style={styles.paragraph}>
             These tools for cell-cell adhesion have enabled new possibilities in multicellular engineering in limited environments. They have begun to approach the prowess of natural adhesion, but a critical gap remains. <br></br>
             What if you wanted to create a complex, layered system to clean up the environment with hardy microbes? You might need multiple species collaborating to uptake pollutants or provide nutrition, with resilient bonds to keep the system together in turbulent water. <br></br>
@@ -308,6 +310,7 @@ export function Description() {
         >
         <img src="https://static.igem.wiki/teams/5556/description/algae-ball.webp" alt="Microalgal-Bacterial Granular Sludge" style={{ objectFit: "contain"}}></img>
         </div>
+        <div style={styles.separator}></div>
         <p style ={styles.paragraph}>
           <b>Figure 5: An Illustrated Diagram of the Assembly of Microalgal-Bacterial Granular Sludge </b>
           <br></br><i> Microbial zones approximated for understanding.</i>
