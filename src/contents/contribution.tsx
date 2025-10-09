@@ -378,7 +378,7 @@ export function Contribution() {
             fun manner for students everywhere.
             <br></br><br></br>
             For more information on our Two-Eyed Seeing Microbial Workshops, 
-            please visit our <a href="http://2025.igem.wiki/mcgill/education"className="custom-link">Education page</a>.
+            please visit our Art and Science section of the <a href="http://2025.igem.wiki/mcgill/inclusivity"className="custom-link">Inclusivity page</a>.
           </p>
 
           {/* Heading 7 Section */}

@@ -315,7 +315,7 @@ export function Internal() {
             <p style={styles.paragraph}>
             To learn more about the results of the study read the report below:
             </p>
-          <embed src="https://static.igem.wiki/teams/5556/inclusivity/survey/inclusivity-wiki-2.pdf" type="application/pdf" width="100%" height="600px" title="Embedded PDF Document" />
+          <embed src="https://static.igem.wiki/teams/5556/inclusivity/survey/investigating-financial-institutional-and-language-barriers-faced-by-undergraduate-igem-teams.pdf" type="application/pdf" width="100%" height="600px" title="Embedded PDF Document" />
           
           {/* Heading Section */}
           <div id="Calls To Action" style={styles.headingContainer}>

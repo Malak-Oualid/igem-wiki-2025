@@ -1126,7 +1126,7 @@ const TIMELINE_ITEMS = [
   {
     id: 56,
     name: "Interorganismal Proof of Concept",
-    description: "September, Wet Lab",
+    description: "October, Wet Lab",
     category: "Milestone",
     color: "#A67A4B",
     position: "top" as const,

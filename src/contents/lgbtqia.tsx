@@ -132,7 +132,7 @@ export function LGBTQIA() {
         working in STEM fields are 30% more likely to experience workplace
         harassment compared to their peers. Equally, they are significantly less
         likely to access the same career opportunities as non-2SLBGTQIA+
-        professionals¹. 
+        professionals [1]. 
         <br/>
         <br/>With statistics like this, it’s evident why queer
         people are often reluctant—or unable—to pursue careers in STEM.  <br/>
@@ -142,7 +142,7 @@ export function LGBTQIA() {
         vicious cycle: one where the scientific community consistently fails the
         queer population. Notably, the erasure of gender and sex diversity in
         research has led to consistent scientific disparities, namely in the
-        healthcare sector^2. 
+        healthcare sector [2]. 
         <br/>
       </DescriptionBox>
 
@@ -246,9 +246,9 @@ export function LGBTQIA() {
           </p>
       
       <DropdownSection title="Citations"> <p>
-        1. E. A. Cech, T. J. Waidzunas ,Systemic inequalities for LGBTQ professionals in STEM.Sci. Adv.7,eabe0933(2021).DOI:10.1126/sciadv.abe0933
+        [1] E. A. Cech, T. J. Waidzunas ,Systemic inequalities for LGBTQ professionals in STEM.Sci. Adv.7,eabe0933(2021).DOI:10.1126/sciadv.abe0933
         <br/>
-        2. E. Wong et al., "Advancing LGBTQ+ inclusion in STEM education and AI research," Patterns, vol. 5, no. 6, p. 101010, 2024/06/14/ 2024, doi: https://doi.org/10.1016/j.patter.2024.101010
+        [2] E. Wong et al., "Advancing LGBTQ+ inclusion in STEM education and AI research," Patterns, vol. 5, no. 6, p. 101010, 2024/06/14/ 2024, doi: https://doi.org/10.1016/j.patter.2024.101010
         
         </p> </DropdownSection>
         
