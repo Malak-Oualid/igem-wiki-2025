@@ -79,48 +79,24 @@ export function Description() {
           <div style={styles.separator}></div>
 
           <p style={styles.paragraph}>
-          Evolution is biology’s best engineer. Selective pressures in nature drive adaptation in living organisms, giving rise to unique features that allow life to prosper in new habitats. One of nature’s greatest feats is multicellularity—joining together single cells into a whole that is greater than the sum of its parts. The existence of multicellular systems enables complex phenomena, such as pattern formation and division of labour, and culminates in the emergence of higher-order life. <br></br><br></br>
-          The basis of multicellularity is cell-cell adhesion, dictating the organization of larger structures: tissues, organs, and multicellular organisms. A few in the field of synthetic biology (SynBio) have recognized the power of natural adhesion, and have developed synthetic adhesion systems to mimic its properties. Engineering adhesion creates possibilities for SynBio to flourish in novel niches—anything as simple as bringing two cells together and as complex as controlling the architecture of entire organisms.<br></br><br></br>
+          One of nature’s greatest feats is <b>multicellularity</b>—joining together single cells into a whole that is greater than the sum of its parts. The existence of multicellular systems enables complex phenomena, and culminates in the emergence of higher-order life. <br></br><br></br>
+          The basis of multicellularity is <b>cell-cell adhesion</b>, dictating the organization of larger structures: tissues, organs, and multicellular organisms. A few in the field of synthetic biology (SynBio) have developed synthetic adhesion systems to mimic its properties. <b>Engineering adhesion creates possibilities for SynBio to flourish in novel niches</b>—anything as simple as bringing two cells together and as complex as controlling the architecture of entire organisms.<br></br><br></br>
           Existing adhesion systems employ various inter-cell bond formation strategies, each with its own set of strengths and weaknesses. A popular method of synthetic adhesion utilizes nanobody-antigen binding <a href="https://doi.org/10.1016/j.cell.2018.06.041"className="custom-link">[1]</a>. <br></br><br></br>
           While highly specific and interchangeable, this method suffers from relatively low bond strength and vulnerability to environmental disruption, which limits its use in diverse applications where resilient adhesion is required.
 
           </p>
-          <div style={{
-            display: "flex",
-            flexDirection: "row",
-            alignItems: "stretch",
-            justifyContent: "center",
-          }}
-          >
-          <img src="https://static.igem.wiki/teams/5556/description/bullseye-riedel-kruse.webp" alt="microbial-bullseye" style={{ objectFit: "contain", margin: "2rem 0 "}}></img>
-          </div>
-          <p style ={styles.paragraph}>
-              <b>Figure 1: An Engineered Microbial "Bullseye," made with Nanobody-Antigen Binding <a href="https://doi.org/10.1016/j.cell.2018.06.041" className="custom-link">[1]</a> </b>
-              <br></br><i> An “aggregate,” or assembly of many microorganisms through synthetic adhesion that creates large blobs.</i>
+          <p style={styles.paragraph}>
+            Alternatively, covalent adhesion through click chemistry can be implemented with non-canonical amino acids (ncAAs) using genetic code expansion (GCE) <a href="https://doi.org/10.1021/acscentsci.2c00533."className="custom-link">[2]</a>.
+            While these bonds are significantly stronger, GCE cannot be implemented in a wide roster of organisms
+            Additionally, while the adhesion strength conferred by ncAA systems is desirable, this binding is irreversible, leaving little control over systems. These tools for cell-cell adhesion have begun to approach the prowess of natural adhesion, but <b>a critical gap remains</b>. 
           </p>
           <p style={styles.paragraph}>
-            Alternatively, covalent adhesion through click chemistry-based bonding can be implemented with non-canonical amino acids (ncAAs) using genetic code expansion (GCE) <a href="https://doi.org/10.1021/acscentsci.2c00533."className="custom-link">[2]</a>.
-            While these bonds are significantly stronger than nanobody-antigen interactions, GCE cannot be implemented in a wide roster of organisms. This inflexibility limits modular implementation across organisms.
-            Additionally, while the adhesion strength conferred by ncAA systems is desirable, this binding is irreversible, leaving little control over systems requiring flexibility.
-
-          </p>
-          <img
-            src="https://static.igem.wiki/teams/5556/project/description/desc-intro.webp"
-            alt="Nanobody-Antigen Binding"
-            style={{ width: "100%", height: "auto", marginBottom: 8 }}
-          />
-          <p style ={styles.paragraph}>
-              <b>Figure 2: Nanobody-Antigen Binding </b>
-              <br></br><i> A simplified diagram of a notable systems for synthetic cell-cell adhesion.</i>
-          </p>
-          <p style={styles.paragraph}>
-            These tools for cell-cell adhesion have enabled new possibilities in multicellular engineering in limited environments. They have begun to approach the prowess of natural adhesion, but a critical gap remains. <br></br><br></br>
             What if you wanted to create a complex, layered system to clean up the environment with hardy microbes? You might need multiple species collaborating to uptake pollutants or provide nutrition, with resilient bonds to keep the system together in turbulent water. <br></br><br></br>
             Or what if you dreamed up a live therapeutic that combines the strengths of different microbes to treat a disease, while being adjustable on command? You’d need a tailor-made administrative method to account for every patient.<br></br><br></br>
             <p style= {{
               fontSize: "3rem"
             }}>
-            <b>There is a need for a synthetic adhesion system that balances fortitude and control.</b><br></br> <br></br>
+            There is a need for a <b>synthetic adhesion system that balances fortitude and control.</b><br></br> <br></br>
             That’s why <span style={styles.highlight}> <b> McGill iGEM </b> </span>endeavored to deliver a solution: <span style={styles.highlightOrange}> <b>Cohera</b>. </span>
             </p>
             
@@ -177,8 +153,8 @@ export function Description() {
         margin: "5em 7em 2em 7em",
         }}
         >
-        <img src="https://static.igem.wiki/teams/5556/description/st-sc-tev-revised.webp" alt="E. Coli Fusion Proteins" style={{maxWidth: "34rem", maxHeight: "20rem"}}></img>
-        <img src="https://static.igem.wiki/teams/5556/description/s-cerevisiae-membrane-1.webp" alt="E. Coli Fusion Proteins" style={{maxWidth: "34rem", maxHeight: "20rem"}}></img>
+        <img src="https://static.igem.wiki/teams/5556/description/st-sc-tev-revised.webp" alt="E. coli Fusion Proteins" style={{maxWidth: "34rem", maxHeight: "20rem"}}></img>
+        <img src="https://static.igem.wiki/teams/5556/description/s-cerevisiae-membrane-1.webp" alt="S. cerevisiae Fusion Proteins" style={{maxWidth: "34rem", maxHeight: "20rem"}}></img>
         </div>
         <p style ={styles.paragraph}>
               <b>Figure 4: Membrane Bound Parts </b>
