@@ -88,17 +88,15 @@ export function Description() {
           <p style={styles.paragraph}>
           One of nature’s greatest feats is <b>multicellularity</b>—joining together single cells into a whole that is greater than the sum of its parts. The existence of multicellular systems enables complex phenomena, and culminates in the emergence of higher-order life. <br></br><br></br>
           The basis of multicellularity is <b>cell-cell adhesion</b>, dictating the organization of larger structures: tissues, organs, and multicellular organisms. A few in the field of synthetic biology (SynBio) have developed synthetic adhesion systems to mimic its properties. <b>Engineering adhesion creates possibilities for SynBio to flourish in novel niches</b>—anything as simple as bringing two cells together and as complex as controlling the architecture of entire organisms.<br></br><br></br>
-          Existing adhesion systems employ various inter-cell bond formation strategies, each with its own set of strengths and weaknesses. A popular method of synthetic adhesion utilizes nanobody-antigen binding <a href="https://doi.org/10.1016/j.cell.2018.06.041"className="custom-link">[1]</a>. <br></br><br></br>
+          Existing adhesion systems employ various inter-cell bond formation strategies, each with its own set of strengths and weaknesses. A popular method of synthetic adhesion utilizes nanobody-antigen binding <a href="https://doi.org/10.1016/j.cell.2018.06.041"className="custom-link">[1]</a>.
           While highly specific and interchangeable, this method suffers from relatively low bond strength and vulnerability to environmental disruption, which limits its use in diverse applications where resilient adhesion is required.
+          Alternatively, covalent adhesion through click chemistry can be implemented with non-canonical amino acids (ncAAs) using genetic code expansion (GCE) <a href="https://doi.org/10.1021/acscentsci.2c00533."className="custom-link">[2]</a>.
+            While these bonds are significantly stronger, GCE cannot be implemented in a wide roster of organisms
+            Additionally, while the adhesion strength conferred by ncAA systems is desirable, this binding is irreversible, leaving little control over systems. These tools for cell-cell adhesion have begun to approach the prowess of natural adhesion, but <b>a critical gap remains</b>. 
 
           </p>
           <p style={styles.paragraph}>
-            Alternatively, covalent adhesion through click chemistry can be implemented with non-canonical amino acids (ncAAs) using genetic code expansion (GCE) <a href="https://doi.org/10.1021/acscentsci.2c00533."className="custom-link">[2]</a>.
-            While these bonds are significantly stronger, GCE cannot be implemented in a wide roster of organisms
-            Additionally, while the adhesion strength conferred by ncAA systems is desirable, this binding is irreversible, leaving little control over systems. These tools for cell-cell adhesion have begun to approach the prowess of natural adhesion, but <b>a critical gap remains</b>. 
-          </p>
-          <p style={styles.paragraph}>
-            What if you wanted to create a complex, layered system to clean up the environment with hardy microbes? You might need multiple species collaborating to uptake pollutants or provide nutrition, with resilient bonds to keep the system together in turbulent water. <br></br><br></br>
+            What if you wanted to create a complex, layered system to clean up the environment with hardy microbes? You might need multiple species collaborating to uptake pollutants or provide nutrition, with resilient bonds to keep the system together in turbulent water. 
             Or what if you dreamed up a live therapeutic that combines the strengths of different microbes to treat a disease, while being adjustable on command? You’d need a tailor-made administrative method to account for every patient.<br></br><br></br>
             <p style= {{
               fontSize: "3rem"
@@ -130,7 +128,7 @@ export function Description() {
 
             </p>
             
-        <div style={{ margin: "0 17em" }}>
+        <div style={{ margin: "0em 17em" }}>
           <video 
             width="582" 
             height="400" 
@@ -229,7 +227,6 @@ export function Description() {
             manufacturing, we hope to inspire synthetic biologists tackling
             problems of many different natures to think about how our system
             could create unexpected connections in their own work.<br></br><br></br>
-            <div style={styles.separator}></div>
             In <span style={styles.highlight}><b>healthcare</b></span>, our tool could make yeast-based <b>Live Microbial Therapies </b>
             (LMTs) for the treatment of Colorectal Cancer (CRC) a reality. CRC
             claims nearly <b>one million lives every year</b>, and current therapeutic
@@ -297,11 +294,11 @@ export function Description() {
         >
         <img src="https://static.igem.wiki/teams/5556/description/algae-ball.webp" alt="Microalgal-Bacterial Granular Sludge" style={{ objectFit: "contain"}}></img>
         </div>
-        <div style={styles.separator}></div>
         <p style ={styles.paragraph}>
           <b>Figure 6: An Illustrated Diagram of the Assembly of Microalgal-Bacterial Granular Sludge </b>
           <br></br><i> Microbial zones approximated for understanding.</i>
         </p>
+        <div style={styles.separator}></div>
         <p style={styles.paragraph}>
           To learn more about the challenges we have selected as case studies and how exactly Cohera can solve them, please consult our <a href="http://2025.igem.wiki/mcgill/applications"className="custom-link">Applications</a> page.<br></br><br></br>
         </p>
@@ -323,7 +320,7 @@ export function Description() {
             [8]&emsp;&emsp; S. Yamashita and S. Takahashi, "Molecular Mechanisms of Natural Rubber Biosynthesis," (in eng), Annu Rev Biochem, vol. 89, pp. 821-851, Jun 20 2020, doi: <a href="https://doi.org/10.1146/annurev-biochem-013118-111107"className="custom-link">https://doi.org/10.1146/annurev-biochem-013118-111107</a>.<br></br>
             [9]&emsp;&emsp; “South East Asia Rubber Markets in 2020,” HQTS, May 14, 2020. <a href="https://www.hqts.com/south-east-asia-rubber-markets-in-2020/"className="custom-link">https://www.hqts.com/south-east-asia-rubber-markets-in-2020/</a><br></br>
             [10]&emsp;&emsp; Q. Jiang et al., "Current Progress, Challenges and Perspectives in the Microalgal-Bacterial Aerobic Granular Sludge Process: A Review. LID - <a href="https://doi.org/10.3390/ijerph192113950"className="custom-link">https://doi.org/10.3390/ijerph192113950</a> LID - 13950," no. 1660-4601 (Electronic).<br></br>
-            [11]&emsp;&emsp; Y. Sun, H. Chang, C. Zhang, Y. Xie, and S.-H. Ho, "Emerging biological wastewater treatment using microalgal-bacterial granules: A review," Bioresource Technology, vol. 351, p. 127089, 2022/05/01/ 2022, doi: <a href="https://doi.org/10.1016/j.biortech.2022.127089"className="custom-link">https://doi.org/10.1016/j.biortech.2022.127089</a>.<br></br>
+            [11]&emsp;&emsp; Y. Sun, H. Chang, C. Zhang, Y. Xie, and S.-H. Ho, "Emerging biological wastewater treatment using microalgal-bacterial granules: A review," Bioresource Technology, vol. 351, p. 127089, 2022/05/01/ 2022, doi: <a href="https://doi.org/10.1016/j.biortech.2022.127089"className="custom-link">https://doi.org/10.1016/j.biortech.2022.127089</a>.
           </p>
           </div>
         </div>
