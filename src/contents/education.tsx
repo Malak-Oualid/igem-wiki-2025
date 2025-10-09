@@ -278,6 +278,8 @@ export function Education() {
                 So, for this reason, we released a four-part series, recognizing and highlighting the different voices in STEM to serve as that inspiration. 
                 By being consistent with posting, and having engaging conversations, we reached over 200 unique listeners over the year with downloads all around the globe.
               </p>
+              <img src="https://static.igem.wiki/teams/5556/education/stemcast-stats.webp" alt="map of all STEMcast listeners" style={{ objectFit: "contain", margin: "0.5rem 2rem 2rem 2rem", border: "6px", width: 850}}></img>
+              <img src="https://static.igem.wiki/teams/5556/education/stemcast-meet-igem-judges.webp" alt="STEMcast with iGEM judges" style={{ objectFit: "contain", margin: "0.5rem 2rem 2rem 2rem", border: "6px", width: 850}}></img>
             </div>
           </DropdownSection>
           {/* Heading 2 - Subheading 3 using DropdownSection */}
@@ -341,6 +343,7 @@ export function Education() {
                 This allowed for a more informal space to address questions and facilitate intergeneration conversation on some of the complexities of the ethics of synthetic biology advancements.
                 The slides and script used for the presentation are attached below as a resource to other teams!
               </p>
+              <img src="https://static.igem.wiki/teams/5556/education/almage.webp" alt="Almage Community Center Workshop" style={{ objectFit: "contain", margin: "0.5rem 2rem 2rem 2rem", border: "6px", width: 850}}></img>
             </div>
           </DropdownSection>
 
@@ -359,6 +362,10 @@ export function Education() {
                 Further still, having students continue to use what they had made in previous labs moving forward mimics the process of working in a professional lab where it is not just one isolated experiment but a series of well thought-out and executed processes which lead to the ideal final product. 
                 Student feedback from the workshops was very positive with nearly perfect attendance at every session. It was a chance for them to learn but also to build connections with other student-scientists from around campus!
               </p>
+              <img src="https://static.igem.wiki/teams/5556/education/sbc-carousel-1.webp" alt="SBC certificates" style={{ objectFit: "contain", margin: "1rem", border: "6px", width: 400}}></img>
+              <img src="https://static.igem.wiki/teams/5556/education/sbc-carousel-2.webp" alt="SBC nanodrop" style={{ objectFit: "contain", margin: "1rem", border: "6px", width: 400}}></img>
+              <img src="https://static.igem.wiki/teams/5556/education/sbc-carousel-3.webp" alt="SBC" style={{ objectFit: "contain", margin: "1rem 1rem", border: "6px", width: 400}}></img>
+              <img src="https://static.igem.wiki/teams/5556/education/sbc-carousel-4.webp" alt="SBC" style={{ objectFit: "contain", margin: "1rem 1rem", border: "6px", width: 400}}></img>
             </div>
           </DropdownSection>
           {/* Subheading 3 using DropdownSection */}
@@ -375,6 +382,8 @@ export function Education() {
                 Since AI agents represent a highly promising and sought-after application of LLMs in industry and research, we thought that this would be an appreciated primer for building tomorrow’s autonomous systems. We wrapped up our activity with free and approachable learning resources offered by HuggingFace for developing AI systems for natural language, audio, computer vision and agentic applications.
                 Students furthermore asked questions about agentic AI, LLMs for biology and their utility during the question period at the end, further refining their understanding of the relevance of the technologies discussed. In the aftermath of the workshop, we received feedback from organizers telling us that the students appreciated the workshop and the resources provided after all.
               </p>
+              <img src="https://static.igem.wiki/teams/5556/education/socs-1.webp" alt="School of Computer Science Workshop" style={{ objectFit: "contain", margin: "1rem 2rem 2rem 6rem", border: "6px", width: 300}}></img>
+              <img src="https://static.igem.wiki/teams/5556/education/socs-2.webp" alt="School of Computer Science Workshop" style={{ objectFit: "contain", margin: "1rem 6rem 2rem 1rem", border: "6px", width: 300}}></img>
             </div>
           </DropdownSection>
 
@@ -404,7 +413,7 @@ export function Education() {
           <div style={styles.separator}></div>
           
           <p style={styles.paragraph}>
-            This year of educational initiatives did not just make an impact on Canadians and the iGEM community at large, but it was a space for growth  learning for our team. Beyond the numbers, we were able to share one of our greatest passions with others — science!
+            This year of educational initiatives did not just make an impact on Canadians and the iGEM community at large, but it was a space for growth and learning for our team. Beyond the numbers, we were able to share one of our greatest passions with others — science!
             Through sharing, we were met with questions which caused us to grow in curiosity and think in new ways. It was a struggle to have such a wide breadth of initiatives without losing the depth and the passion that needed  to be poured into each one, but we overcame.
             Each member of the team worked tirelessly to make visions into reality and now at the end of the race, we can look back and smile upon what we’ve accomplished.
             We met the challenge of abstraction, making synthetic biology much more easily accessible to diverse populations. We kept it simple and had lots of fun in the process. Most importantly, we not only taught others something, but we ourselves learned and grew.

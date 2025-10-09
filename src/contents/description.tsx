@@ -218,7 +218,7 @@ export function Description() {
 
           <p style={styles.paragraph}>
             We confirmed the proper functioning of our system through microscopy-based validation experiments. Confocal microscopy following the induction of <b>SpyTag, SpyCatcher,</b> and/or the <b>TEV protease</b> in <i>E. coli </i> and <i>S. cerevisiae</i> was used to visualize aggregation formation and dissociation respectively between the two species. <br></br><br></br>
-            See our <a href="http://2025.igem.wiki/mcgill/proofofconcept"className="custom-link">Proof of Concept</a> and <a href="http://2025.igem.wiki/mcgill/results"className="custom-link">Results </a> pages for more details regarding experimental validation.
+            See our <a href="http://2025.igem.wiki/mcgill/proof-of-concepts"className="custom-link">Proof of Concept</a> and <a href="http://2025.igem.wiki/mcgill/results"className="custom-link">Results</a> pages for more details regarding experimental validation.
           </p>
       
           {/* Heading Section */}
@@ -304,7 +304,7 @@ export function Description() {
               </p>
               <div style={{
         width: "50%",
-        height: "3%",
+        height: "2%",
         display: "flex",
         flexDirection: "row",
         alignItems: "stretch",
