@@ -2,6 +2,7 @@
 //import { DropdownSection } from "../components/DropdownSection";
 import { ImpactScrollImages } from "../components/ImpactScrollImages";
 import { PageNavigation } from "../components/PageNavigation";
+import { DescriptionBox } from "../components";
 
 export function Description() {
   // Define the navigation structure
@@ -66,6 +67,12 @@ export function Description() {
 
   return (
     <>
+      <DescriptionBox>
+            <p>
+            <b><span style={styles.highlightOrange}>Cohera</span></b> is a toolbox for <b>robust and flexible cell-cell adhesion,</b> enabling the construction of <b>complex inter-species assemblies.</b><br></br><br></br>
+            Our model, <b><span style={styles.highlight}>CoheraTune</span></b>, improves the ability of our system to function in a <b>broad range of conditions</b>.
+            </p>
+          </DescriptionBox>
       <div className="row">
         {/* Sidebar Navigation */}
         <PageNavigation headings={navigationHeadings} />
@@ -138,8 +145,8 @@ export function Description() {
           </video>
         </div>
         <p style ={styles.paragraph}>
-              <b>Figure 3: SpyTag SpyCatcher Bond Formation </b>
-              <br></br><i> A simplified animation of our chosen foundation for adhesion.</i>
+              <b>Figure 1: SpyTag SpyCatcher Bond Formation </b>
+              <br></br><i> The spontaneous formation of an covalent isopeptide bond with SpyTag and SpyCatcher.</i>
           </p>
           <p style={styles.paragraph}>
             SpyTag and SpyCatcher are a pair of highly specific adhesion partners engineered from the <i>S. pyogenes</i> fibronectin-binding protein FbaB by the Howarth Lab at Cambridge University. This peptide-protein pair is capable of rapidly forming an isopeptide bond with each other and, when combined with other protein domains, can form the basis of complex protein assemblies <a href="https://doi.org/10.1073/pnas.1115485109"className="custom-link">[3]</a>. <br></br><br></br>
@@ -157,7 +164,7 @@ export function Description() {
         <img src="https://static.igem.wiki/teams/5556/description/s-cerevisiae-membrane-1.webp" alt="S. cerevisiae Fusion Proteins" style={{maxWidth: "34rem", maxHeight: "20rem"}}></img>
         </div>
         <p style ={styles.paragraph}>
-              <b>Figure 4: Membrane Bound Parts </b>
+              <b>Figure 2: Membrane Bound Parts </b>
               <br></br><i> The arrows depict SpyTag, the complimentary holder is SpyCatcher, and the pacman-esque symbol is TEV Protease</i>
           </p>
           <p style={styles.paragraph}>
@@ -180,7 +187,7 @@ export function Description() {
           </video>
         </div>
         <p style ={styles.paragraph}>
-              <b>Figure 5: Bond Cleavage with TEV Protease </b>
+              <b>Figure 3: Bond Cleavage with TEV Protease </b>
               <br></br><i> A simplified version of the cleavage of the bond between our organisms of interest.</i>
           </p>
           
@@ -247,7 +254,7 @@ export function Description() {
                 ]}
               />
         <p style ={styles.paragraph}>
-          <b>Figure 6: An Example of Improved Retention Treatment for Colorectal Cancer.</b>
+          <b>Figure 4: An Example of Improved Retention Treatment for Colorectal Cancer.</b>
           <br></br><i> Stages 1-4 describe initial dosage, treatment start, treatment end and cleavage, and final treatment release.</i>
         </p>
             </div>
@@ -269,7 +276,7 @@ export function Description() {
         <img src="https://static.igem.wiki/teams/5556/description/rubber-pathway-1.webp" alt="Natural Rubber Biosynthesis Pathway" style={{ objectFit: "contain"}}></img>
         </div>
         <p style ={styles.paragraph}>
-          <b>Figure 7: A Projection of The Pathway for Natural Rubber Production in Co-Culture </b>
+          <b>Figure 5: A Projection of The Pathway for Natural Rubber Production in Co-Culture </b>
           <br></br><i> Enzymes of interest identified in recent natural rubber biosynthesis review papers.</i>
         </p>
       
@@ -292,7 +299,7 @@ export function Description() {
         </div>
         <div style={styles.separator}></div>
         <p style ={styles.paragraph}>
-          <b>Figure 8: An Illustrated Diagram of the Assembly of Microalgal-Bacterial Granular Sludge </b>
+          <b>Figure 6: An Illustrated Diagram of the Assembly of Microalgal-Bacterial Granular Sludge </b>
           <br></br><i> Microbial zones approximated for understanding.</i>
         </p>
         <p style={styles.paragraph}>
