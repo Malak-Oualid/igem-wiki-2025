@@ -70,7 +70,7 @@ export function Description() {
       <DescriptionBox>
             <p>
             <b><span style={styles.highlightOrange}>Cohera</span></b> is a toolbox for <b>robust and flexible cell-cell adhesion,</b> enabling the construction of <b>complex inter-species assemblies.</b><br></br><br></br>
-            Our model, <b><span style={styles.highlight}>CoheraTune</span></b>, improves the ability of our system to function in a <b>broad range of conditions</b>.
+            Our model, <b><span style={styles.highlight}>CoheraTune</span></b>, customizes the ability of our system to function in a <b>broad range of conditions</b>.
             </p>
           </DescriptionBox>
       <div className="row">
