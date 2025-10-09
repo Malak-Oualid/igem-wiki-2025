@@ -117,7 +117,7 @@ const TIMELINE_ITEMS = [
   {
     id: 6,
     name: "Dr. Corinne Maurice",
-    description: "January, Therapeutics",
+    description: "February, Therapeutics",
     category: "Academia",
     color: "#EF64D1",
     position: "top" as const,
@@ -329,7 +329,7 @@ const TIMELINE_ITEMS = [
           <ul>
             <li>Assistant Professor at McGill University (School of Computer Science)</li>
             <li>Leveraging machine learning to optimize our cellular adhesion system</li>
-            <li>Read more on our model page <a href="https://2025.igem.wiki/mcgill/model" className="custom-link"> here</a></li>
+            <li>Read more below under the section 'Implementing Human Practices in the Dry Lab' </li>
           </ul>
         </p>
       </>
@@ -369,7 +369,7 @@ const TIMELINE_ITEMS = [
           <ul>
             <li>PhD student at McGill (Biomedical Engineering Program)</li>
             <li>Suggested DRAC servers</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/model" className="custom-link"> here</a></li>
+            <li>Read more below under the section 'implementing Human Practices in the Dry Lab' </li>
           </ul>
         </p>
       </>
@@ -388,7 +388,7 @@ const TIMELINE_ITEMS = [
         <p>
           <ul>
             <li>Underwent training to uphold safe practices in the wet lab</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/design" className="custom-link"> here</a></li>
+            <li>Read more below under the section 'Implementing Human Practices in the Wet Lab' </li>
           </ul>
         </p>
       </>
@@ -428,7 +428,7 @@ const TIMELINE_ITEMS = [
           <ul>
             <li>Learned more about different types of electron microscopy (EM)</li>
             <li>Viewed EM facilities available at McGill </li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/design" className="custom-link"> here</a></li>
+            <li>Read more below under the section 'Implementing Human Practices in the Wet Lab' </li>
           </ul>
         </p>
       </>
@@ -448,7 +448,7 @@ const TIMELINE_ITEMS = [
           <ul>
             <li>Learned how machine learning can be harnessed for a better understanding of biological molecules</li>
             <li>Learned that many molecular dynamics data sets are not trained on covalent bonds</li>
-            <li>Read more here<a href="https://2025.igem.wiki/mcgill/model" className="custom-link"> here</a></li>
+            <li>Read more below under the section 'Implementing Human Practices in the Dry Lab' </li>
           </ul>
         </p>
       </>
@@ -681,7 +681,7 @@ const TIMELINE_ITEMS = [
             <li>Consultation with two employees of the Public Health Agency of Canada: Jennifer Mihowich and Dr. Christian Bellehumeur</li>
             <li>Discussed safety in the wet lab </li>
             <li>Directed to the resource used to conduct dual-use analysis for Cohera</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/hp-gastrointestinal-therapeutic" className="custom-link"> here</a></li>
+            <li>Read more below under the section 'Safety Outside the Lab' </li>
           </ul>
         </p>
       </>
@@ -783,7 +783,7 @@ const TIMELINE_ITEMS = [
           <ul>
             <li>PhD student at Concordia University (Department of Physics) </li>
             <li>Ongoing point of contact for work in the dry lab with molecular dynamics</li>
-            <li>Read more <a href="https://2025.igem.wiki/mcgill/model" className="custom-link"> here</a></li>
+            <li>Read more below under the section 'Implementing Human Practices in the Dry Lab' </li>
           </ul>
         </p>
       </>
