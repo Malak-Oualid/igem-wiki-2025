@@ -1467,7 +1467,7 @@ export function GastrointestinalTherapeutic() {
           <DropdownSection title="Safety">
             <div>
             <p style={styles.paragraph}>
-            Across consultations with a diverse group of stakeholders, the safety of Cohera in the human body was a primary concern. To address this issue, we first spoke to multiple experts in academia to obtain theoretical validation that the reversibility of our system could help mitigate safety concerns and then conducted proof of concept experiments in the wet lab, with inducible TEV-Protease bond cleavage results obtained on Wednesday, September 17th (see our experimental results here).<br></br><br></br>
+            Across consultations with a diverse group of stakeholders, the safety of Cohera in the human body was a primary concern. To address this issue, we first spoke to multiple experts in academia to obtain theoretical validation that the reversibility of our system could help mitigate safety concerns and then conducted proof of concept experiments in the wet lab, with inducible TEV-Protease bond cleavage results obtained on Wednesday, September 17th <a href="https://2025.igem.wiki/mcgill/results" className="custom-link">(see our experimental results here)</a>.<br></br><br></br>
             </p>
             </div>
           </DropdownSection>

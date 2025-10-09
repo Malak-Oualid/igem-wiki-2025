@@ -2,6 +2,7 @@
 //import { DropdownSection } from "../components/DropdownSection";
 import { ImpactScrollImages } from "../components/ImpactScrollImages";
 import { PageNavigation } from "../components/PageNavigation";
+import { DescriptionBox } from "../components";
 
 export function Description() {
   // Define the navigation structure
@@ -66,6 +67,12 @@ export function Description() {
 
   return (
     <>
+      <DescriptionBox>
+            <p>
+            <b><span style={styles.highlightOrange}>Cohera</span></b> is a toolbox for <b>robust and flexible cell-cell adhesion,</b> enabling the construction of <b>complex inter-species assemblies.</b><br></br><br></br>
+            Our model, <b><span style={styles.highlight}>CoheraTune</span></b>, customizes the ability of our system to function in a <b>broad range of conditions</b>.
+            </p>
+          </DescriptionBox>
       <div className="row">
         {/* Sidebar Navigation */}
         <PageNavigation headings={navigationHeadings} />
@@ -79,48 +86,22 @@ export function Description() {
           <div style={styles.separator}></div>
 
           <p style={styles.paragraph}>
-          Evolution is biology’s best engineer. Selective pressures in nature drive adaptation in living organisms, giving rise to unique features that allow life to prosper in new habitats. One of nature’s greatest feats is multicellularity—joining together single cells into a whole that is greater than the sum of its parts. The existence of multicellular systems enables complex phenomena, such as pattern formation and division of labour, and culminates in the emergence of higher-order life. <br></br><br></br>
-          The basis of multicellularity is cell-cell adhesion, dictating the organization of larger structures: tissues, organs, and multicellular organisms. A few in the field of synthetic biology (SynBio) have recognized the power of natural adhesion, and have developed synthetic adhesion systems to mimic its properties. Engineering adhesion creates possibilities for SynBio to flourish in novel niches—anything as simple as bringing two cells together and as complex as controlling the architecture of entire organisms.<br></br><br></br>
-          Existing adhesion systems employ various inter-cell bond formation strategies, each with its own set of strengths and weaknesses. A popular method of synthetic adhesion utilizes nanobody-antigen binding <a href="https://doi.org/10.1016/j.cell.2018.06.041"className="custom-link">[1]</a>. <br></br><br></br>
+          One of nature’s greatest feats is <b>multicellularity</b>—joining together single cells into a whole that is greater than the sum of its parts. The existence of multicellular systems enables complex phenomena, and culminates in the emergence of higher-order life. <br></br><br></br>
+          The basis of multicellularity is <b>cell-cell adhesion</b>, dictating the organization of larger structures: tissues, organs, and multicellular organisms. A few in the field of synthetic biology (SynBio) have developed synthetic adhesion systems to mimic its properties. <b>Engineering adhesion creates possibilities for SynBio to flourish in novel niches</b>—anything as simple as bringing two cells together and as complex as controlling the architecture of entire organisms.<br></br><br></br>
+          Existing adhesion systems employ various inter-cell bond formation strategies, each with its own set of strengths and weaknesses. A popular method of synthetic adhesion utilizes nanobody-antigen binding <a href="https://doi.org/10.1016/j.cell.2018.06.041"className="custom-link">[1]</a>.
           While highly specific and interchangeable, this method suffers from relatively low bond strength and vulnerability to environmental disruption, which limits its use in diverse applications where resilient adhesion is required.
+          Alternatively, covalent adhesion through click chemistry can be implemented with non-canonical amino acids (ncAAs) using genetic code expansion (GCE) <a href="https://doi.org/10.1021/acscentsci.2c00533."className="custom-link">[2]</a>.
+            While these bonds are significantly stronger, GCE cannot be implemented in a wide roster of organisms
+            Additionally, while the adhesion strength conferred by ncAA systems is desirable, this binding is irreversible, leaving little control over systems. These tools for cell-cell adhesion have begun to approach the prowess of natural adhesion, but <b>a critical gap remains</b>. 
 
           </p>
-          <div style={{
-            display: "flex",
-            flexDirection: "row",
-            alignItems: "stretch",
-            justifyContent: "center",
-          }}
-          >
-          <img src="https://static.igem.wiki/teams/5556/description/bullseye-riedel-kruse.webp" alt="microbial-bullseye" style={{ objectFit: "contain", margin: "2rem 0 "}}></img>
-          </div>
-          <p style ={styles.paragraph}>
-              <b>Figure 1: An Engineered Microbial "Bullseye," made with Nanobody-Antigen Binding <a href="https://doi.org/10.1016/j.cell.2018.06.041" className="custom-link">[1]</a> </b>
-              <br></br><i> An “aggregate,” or assembly of many microorganisms through synthetic adhesion that creates large blobs.</i>
-          </p>
           <p style={styles.paragraph}>
-            Alternatively, covalent adhesion through click chemistry-based bonding can be implemented with non-canonical amino acids (ncAAs) using genetic code expansion (GCE) <a href="https://doi.org/10.1021/acscentsci.2c00533."className="custom-link">[2]</a>.
-            While these bonds are significantly stronger than nanobody-antigen interactions, GCE cannot be implemented in a wide roster of organisms. This inflexibility limits modular implementation across organisms.
-            Additionally, while the adhesion strength conferred by ncAA systems is desirable, this binding is irreversible, leaving little control over systems requiring flexibility.
-
-          </p>
-          <img
-            src="https://static.igem.wiki/teams/5556/project/description/desc-intro.webp"
-            alt="Nanobody-Antigen Binding"
-            style={{ width: "100%", height: "auto", marginBottom: 8 }}
-          />
-          <p style ={styles.paragraph}>
-              <b>Figure 2: Nanobody-Antigen Binding </b>
-              <br></br><i> A simplified diagram of a notable systems for synthetic cell-cell adhesion.</i>
-          </p>
-          <p style={styles.paragraph}>
-            These tools for cell-cell adhesion have enabled new possibilities in multicellular engineering in limited environments. They have begun to approach the prowess of natural adhesion, but a critical gap remains. <br></br><br></br>
-            What if you wanted to create a complex, layered system to clean up the environment with hardy microbes? You might need multiple species collaborating to uptake pollutants or provide nutrition, with resilient bonds to keep the system together in turbulent water. <br></br><br></br>
+            What if you wanted to create a complex, layered system to clean up the environment with hardy microbes? You might need multiple species collaborating to uptake pollutants or provide nutrition, with resilient bonds to keep the system together in turbulent water. 
             Or what if you dreamed up a live therapeutic that combines the strengths of different microbes to treat a disease, while being adjustable on command? You’d need a tailor-made administrative method to account for every patient.<br></br><br></br>
             <p style= {{
               fontSize: "3rem"
             }}>
-            <b>There is a need for a synthetic adhesion system that balances fortitude and control.</b><br></br> <br></br>
+            There is a need for a <b>synthetic adhesion system that balances fortitude and control.</b><br></br> <br></br>
             That’s why <span style={styles.highlight}> <b> McGill iGEM </b> </span>endeavored to deliver a solution: <span style={styles.highlightOrange}> <b>Cohera</b>. </span>
             </p>
             
@@ -147,7 +128,7 @@ export function Description() {
 
             </p>
             
-        <div style={{ margin: "0 17em" }}>
+        <div style={{ margin: "0em 17em" }}>
           <video 
             width="582" 
             height="400" 
@@ -162,8 +143,8 @@ export function Description() {
           </video>
         </div>
         <p style ={styles.paragraph}>
-              <b>Figure 3: SpyTag SpyCatcher Bond Formation </b>
-              <br></br><i> A simplified animation of our chosen foundation for adhesion.</i>
+              <b>Figure 1: SpyTag SpyCatcher Bond Formation </b>
+              <br></br><i> The spontaneous formation of an covalent isopeptide bond with SpyTag and SpyCatcher.</i>
           </p>
           <p style={styles.paragraph}>
             SpyTag and SpyCatcher are a pair of highly specific adhesion partners engineered from the <i>S. pyogenes</i> fibronectin-binding protein FbaB by the Howarth Lab at Cambridge University. This peptide-protein pair is capable of rapidly forming an isopeptide bond with each other and, when combined with other protein domains, can form the basis of complex protein assemblies <a href="https://doi.org/10.1073/pnas.1115485109"className="custom-link">[3]</a>. <br></br><br></br>
@@ -177,11 +158,11 @@ export function Description() {
         margin: "5em 7em 2em 7em",
         }}
         >
-        <img src="https://static.igem.wiki/teams/5556/description/st-sc-tev-revised.webp" alt="E. Coli Fusion Proteins" style={{maxWidth: "34rem", maxHeight: "20rem"}}></img>
-        <img src="https://static.igem.wiki/teams/5556/description/s-cerevisiae-membrane-1.webp" alt="E. Coli Fusion Proteins" style={{maxWidth: "34rem", maxHeight: "20rem"}}></img>
+        <img src="https://static.igem.wiki/teams/5556/description/st-sc-tev-revised.webp" alt="E. coli Fusion Proteins" style={{maxWidth: "34rem", maxHeight: "20rem"}}></img>
+        <img src="https://static.igem.wiki/teams/5556/description/s-cerevisiae-membrane-1.webp" alt="S. cerevisiae Fusion Proteins" style={{maxWidth: "34rem", maxHeight: "20rem"}}></img>
         </div>
         <p style ={styles.paragraph}>
-              <b>Figure 4: Membrane Bound Parts </b>
+              <b>Figure 2: Membrane Bound Parts </b>
               <br></br><i> The arrows depict SpyTag, the complimentary holder is SpyCatcher, and the pacman-esque symbol is TEV Protease</i>
           </p>
           <p style={styles.paragraph}>
@@ -204,7 +185,7 @@ export function Description() {
           </video>
         </div>
         <p style ={styles.paragraph}>
-              <b>Figure 5: Bond Cleavage with TEV Protease </b>
+              <b>Figure 3: Bond Cleavage with TEV Protease </b>
               <br></br><i> A simplified version of the cleavage of the bond between our organisms of interest.</i>
           </p>
           
@@ -246,7 +227,6 @@ export function Description() {
             manufacturing, we hope to inspire synthetic biologists tackling
             problems of many different natures to think about how our system
             could create unexpected connections in their own work.<br></br><br></br>
-            <div style={styles.separator}></div>
             In <span style={styles.highlight}><b>healthcare</b></span>, our tool could make yeast-based <b>Live Microbial Therapies </b>
             (LMTs) for the treatment of Colorectal Cancer (CRC) a reality. CRC
             claims nearly <b>one million lives every year</b>, and current therapeutic
@@ -271,7 +251,7 @@ export function Description() {
                 ]}
               />
         <p style ={styles.paragraph}>
-          <b>Figure 6: An Example of Improved Retention Treatment for Colorectal Cancer.</b>
+          <b>Figure 4: An Example of Improved Retention Treatment for Colorectal Cancer.</b>
           <br></br><i> Stages 1-4 describe initial dosage, treatment start, treatment end and cleavage, and final treatment release.</i>
         </p>
             </div>
@@ -293,7 +273,7 @@ export function Description() {
         <img src="https://static.igem.wiki/teams/5556/description/rubber-pathway-1.webp" alt="Natural Rubber Biosynthesis Pathway" style={{ objectFit: "contain"}}></img>
         </div>
         <p style ={styles.paragraph}>
-          <b>Figure 7: A Projection of The Pathway for Natural Rubber Production in Co-Culture </b>
+          <b>Figure 5: A Projection of The Pathway for Natural Rubber Production in Co-Culture </b>
           <br></br><i> Enzymes of interest identified in recent natural rubber biosynthesis review papers.</i>
         </p>
       
@@ -314,11 +294,11 @@ export function Description() {
         >
         <img src="https://static.igem.wiki/teams/5556/description/algae-ball.webp" alt="Microalgal-Bacterial Granular Sludge" style={{ objectFit: "contain"}}></img>
         </div>
-        <div style={styles.separator}></div>
         <p style ={styles.paragraph}>
-          <b>Figure 8: An Illustrated Diagram of the Assembly of Microalgal-Bacterial Granular Sludge </b>
+          <b>Figure 6: An Illustrated Diagram of the Assembly of Microalgal-Bacterial Granular Sludge </b>
           <br></br><i> Microbial zones approximated for understanding.</i>
         </p>
+        <div style={styles.separator}></div>
         <p style={styles.paragraph}>
           To learn more about the challenges we have selected as case studies and how exactly Cohera can solve them, please consult our <a href="http://2025.igem.wiki/mcgill/applications"className="custom-link">Applications</a> page.<br></br><br></br>
         </p>
@@ -340,7 +320,7 @@ export function Description() {
             [8]&emsp;&emsp; S. Yamashita and S. Takahashi, "Molecular Mechanisms of Natural Rubber Biosynthesis," (in eng), Annu Rev Biochem, vol. 89, pp. 821-851, Jun 20 2020, doi: <a href="https://doi.org/10.1146/annurev-biochem-013118-111107"className="custom-link">https://doi.org/10.1146/annurev-biochem-013118-111107</a>.<br></br>
             [9]&emsp;&emsp; “South East Asia Rubber Markets in 2020,” HQTS, May 14, 2020. <a href="https://www.hqts.com/south-east-asia-rubber-markets-in-2020/"className="custom-link">https://www.hqts.com/south-east-asia-rubber-markets-in-2020/</a><br></br>
             [10]&emsp;&emsp; Q. Jiang et al., "Current Progress, Challenges and Perspectives in the Microalgal-Bacterial Aerobic Granular Sludge Process: A Review. LID - <a href="https://doi.org/10.3390/ijerph192113950"className="custom-link">https://doi.org/10.3390/ijerph192113950</a> LID - 13950," no. 1660-4601 (Electronic).<br></br>
-            [11]&emsp;&emsp; Y. Sun, H. Chang, C. Zhang, Y. Xie, and S.-H. Ho, "Emerging biological wastewater treatment using microalgal-bacterial granules: A review," Bioresource Technology, vol. 351, p. 127089, 2022/05/01/ 2022, doi: <a href="https://doi.org/10.1016/j.biortech.2022.127089"className="custom-link">https://doi.org/10.1016/j.biortech.2022.127089</a>.<br></br>
+            [11]&emsp;&emsp; Y. Sun, H. Chang, C. Zhang, Y. Xie, and S.-H. Ho, "Emerging biological wastewater treatment using microalgal-bacterial granules: A review," Bioresource Technology, vol. 351, p. 127089, 2022/05/01/ 2022, doi: <a href="https://doi.org/10.1016/j.biortech.2022.127089"className="custom-link">https://doi.org/10.1016/j.biortech.2022.127089</a>.
           </p>
           </div>
         </div>
