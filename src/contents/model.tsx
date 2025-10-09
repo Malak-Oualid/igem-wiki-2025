@@ -885,7 +885,7 @@ Below is the convergence plot for SpyTag with a mutation strategy of 2 mutations
 <br></br>Below are the molecular dynamics simulation results of our most stable SpyCatcher mutant with the original SpyTag.
                         <div style={{ textAlign: "center", paddingTop: "5%", paddingBottom: "5%" }}>
   <img
-    src="https://static.igem.wiki/teams/5556/model/md-r1-best-sc.webp"
+    src="https://static.igem.wiki/teams/5556/model/md-r1-best-sc-200.avif"
     alt="md simulation"
     style={{ width: "100%", height: "auto", objectFit: "contain" }}
   />

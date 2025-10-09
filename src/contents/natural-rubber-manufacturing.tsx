@@ -891,6 +891,32 @@ export function NaturalRubberManufacturing() {
               alignItems: "center",
               gap: "1em",
             }}>
+               <img
+              src="https://static.igem.wiki/teams/5556/hp/yuejing-yang.webp"
+              alt="Yuejing Yang"
+              style={{
+                width: "112px",
+                height: "112px",
+                borderRadius: "50%",
+                objectFit: "cover",
+                border: "2px solid #8FA8D3",
+                marginRight: "0.5em",
+                flexShrink: 0,
+              }}
+            />
+            <img
+              src="https://static.igem.wiki/teams/5556/hp/yuefeng-yang.webp"
+              alt="Yuefeng Yang"
+              style={{
+                width: "112px",
+                height: "112px",
+                borderRadius: "50%",
+                objectFit: "cover",
+                border: "2px solid #8FA8D3",
+                marginRight: "0.5em",
+                flexShrink: 0,
+              }}
+            />
             <h2 style={styles.heading}>Yuejing and Yuefeng Yang</h2>
           </div>
           <div style={styles.separator}></div>

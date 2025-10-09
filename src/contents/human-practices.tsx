@@ -20,8 +20,8 @@ export function HumanPractices() {
   const animTimeouts = useRef<NodeJS.Timeout[]>([]);
 
   const mapImages = [
-    "https://static.igem.wiki/teams/5556/hp/get-collaged.avif",
-    "https://static.igem.wiki/teams/5556/hp/stakeholder-map.webp",
+    "https://static.igem.wiki/teams/5556/hp/hp-stakeholders-collage.avif",
+    "https://static.igem.wiki/teams/5556/hp/new-consultations-map.avif",
   ];
 
   const mapStats = [
@@ -76,6 +76,10 @@ export function HumanPractices() {
     {
       id: "heading11-section",
       title: "What's Next for Cohera?",
+    },
+    {
+      id: "heading12-section",
+      title: "References",
     },
   ];
 
@@ -231,7 +235,7 @@ export function HumanPractices() {
           <div
             style={{
               width: "100%",
-              height: "74rem",
+              height: "52rem",
               //perspective: "1000px",
             }}
             onMouseEnter={() => setIsMapHovered(true)}
@@ -600,20 +604,22 @@ export function HumanPractices() {
                     height: "224px",
                     objectFit: "cover",
                     border: "4px solid #8FA8D3",
-                    marginLeft: "20em",
+                    display: "block",
+                    margin: "0 auto -20px auto",
                     flexShrink: 0,
                   }}
                 /> <br></br><br></br>
                   To explore the potential for Protein Language Models to be integrated into our dry lab work, we spoke with McGill assistant professor, Dr. Yue Li. Dr. Li’s research focuses on developing machine learning approaches in the healthcare field. He contributed to our understanding of machine learning models that handle omics data and how our team could leverage these models to optimize Cohera. <br></br><br></br>
                   <img
                   src="https://static.igem.wiki/teams/5556/hp/meghanamunipalle-9222-1-871x1000.webp"
-                  alt="Yue Li"
+                  alt="Meghana Munipalle"
                   style={{
                     width: "224px",
                     height: "224px",
                     objectFit: "cover",
                     border: "4px solid #8FA8D3",
-                    marginLeft: "20em",
+                    display: "block",
+                    margin: "0 auto -20px auto",
                     flexShrink: 0,
                   }}
                   />
@@ -653,21 +659,23 @@ export function HumanPractices() {
                     height: "224px",
                     objectFit: "cover",
                     border: "4px solid #8FA8D3",
-                    marginLeft: "20em",
+                    display: "block",
+                    margin: "0 auto -20px auto",
                     flexShrink: 0,
                   }}
                   />
                   <br></br><br></br>
-                  As the work in the dry lab progressed and we began working with the GROMACS system, we reached out to PhD student Natalya Watson, who studies physics at Concordia University. Natalya continued to serve as a <b>primary point of contact for our dry lab team as we progressed with implementing molecular dynamics into the project.</b> Through multiple consultations, she provided guidance on navigating the GROMACS platform and worked with us to properly set the system's parameters. <b>Natalya helped us troubleshoot, overcome roadblocks, and pivot to new ideas when necessary</b><br></br><br></br>
+                  As the work in the dry lab progressed and we began working with the GROMACS system, we reached out to PhD student Natalya Watson, who studies physics at Concordia University. Natalya continued to serve as a <b>primary point of contact for our dry lab team as we progressed with implementing molecular dynamics into the project.</b> Through multiple consultations, she provided guidance on navigating the GROMACS platform and worked with us to properly set the system's parameters. <b>Natalya helped us troubleshoot, overcome roadblocks, and pivot to new ideas when necessary.</b><br></br><br></br>
                   <img
                   src="https://static.igem.wiki/teams/5556/hp/midsummer-meeting-dry-lab.webp"
-                  alt="Yue Li"
+                  alt="Summer Meeting Dry Lab"
                   style={{
                     width: "400px",
                     height: "224px",
                     objectFit: "cover",
                     border: "4px solid #8FA8D3",
-                    marginLeft: "15em",
+                    display: "block",
+                    margin: "0 auto -20px auto",
                     flexShrink: 0,
                   }}
                   />
@@ -700,13 +708,13 @@ export function HumanPractices() {
                 }}
               >
                 <div style={{
-                width: "60vw",
-                height: "35vh",
+                width: "100%",
+                height: "33vh",
                 display: "flex",
                 flexDirection: "row",
                 alignItems: "stretch",
                 justifyContent: "center",
-                margin: "5em 0em 2em 0em",
+                margin: "3em 0em 2em 0em",
                 }}
               >
               <img src="https://static.igem.wiki/teams/5556/hp/em-conference.webp" alt="Electron Microscopy Conference 1" style={{maxWidth: "34rem", maxHeight: "20rem", margin: "0em 2em", border: "4px solid #8FA8D3",}}></img>
@@ -746,7 +754,7 @@ export function HumanPractices() {
                   Quote of the day:<br></br><br></br>
                   <i>“Electron microscopy is about the people here today- together we find support in a connected network”</i><br></br>
                   -Dr. Audrey Moores, McGill University<br></br><br></br>
-                  The three-day conference concluded with a fascinating hands-on workshop on image analysis and a guided tour of McGill’s electron microscopy facilities. These final activities provided us with the opportunity to apply the knowledge we had gained over the past few days and to begin planning the concrete work within the field of electron microscopy that we aim to undertake for the Cohera project.<br></br><br></br>
+                  The three-day conference concluded with a fascinating hands-on workshop on image analysis and a guided tour of McGill’s electron microscopy facilities. These final activities provided us with the opportunity to apply the knowledge we had gained over the past few days and to begin planning the concrete work within the field of electron microscopy that we aim to undertake for the Cohera project.
                 </p>
               </DropdownSection>
               <p style={styles.paragraph}>
@@ -882,13 +890,14 @@ export function HumanPractices() {
                 <span style={{ color: "#374D82", fontWeight: "bold" }}>Great Canadian Meetup</span><br></br><br></br>
                 <img
                   src="https://static.igem.wiki/teams/5556/hp/gcm.webp"
-                  alt="Yue Li"
+                  alt="Great Canadian Meetup"
                   style={{
                     width: "400px",
                     height: "224px",
                     objectFit: "cover",
                     border: "4px solid #8FA8D3",
-                    marginLeft: "15em",
+                    display: "block",
+                    margin: "0 auto -20px auto",
                     flexShrink: 0,
                   }}
                   />
@@ -897,13 +906,14 @@ export function HumanPractices() {
                 <span style={{ color: "#374D82", fontWeight: "bold" }}>BoxOne Partnership</span><br></br><br></br>
                 <img
                   src="https://static.igem.wiki/teams/5556/hp/box-one.webp"
-                  alt="Yue Li"
+                  alt="Box One"
                   style={{
                     width: "400px",
                     height: "224px",
                     objectFit: "cover",
                     border: "4px solid #8FA8D3",
-                    marginLeft: "15em",
+                    display: "block",
+                    margin: "0 auto -20px auto",
                     flexShrink: 0,
                   }}
                   />
@@ -913,13 +923,14 @@ export function HumanPractices() {
                 <span style={{ color: "#374D82", fontWeight: "bold" }}>McGill Engineering SURE Program Poster Presentation</span><br></br><br></br>
                 <img
                   src="https://static.igem.wiki/teams/5556/hp/sure-posters-full-photo.webp"
-                  alt="Yue Li"
+                  alt="SURE posters"
                   style={{
                     width: "400px",
                     height: "224px",
                     objectFit: "cover",
                     border: "4px solid #8FA8D3",
-                    marginLeft: "15em",
+                    display: "block",
+                    margin: "0 auto -20px auto",
                     flexShrink: 0,
                   }}
                   />
@@ -955,13 +966,14 @@ export function HumanPractices() {
               <p style={styles.paragraph}>
                 <img
                   src="https://static.igem.wiki/teams/5556/hp/sdgs.webp"
-                  alt="Yue Li"
+                  alt="Sustainable Development Goals"
                   style={{
                     width: "500px",
                     height: "300px",
                     objectFit: "cover",
                     border: "4px solid #8FA8D3",
-                    marginLeft: "12em",
+                    display: "block",
+                    margin: "0 auto -20px auto",
                     flexShrink: 0,
                   }}
                   />
@@ -1081,13 +1093,14 @@ export function HumanPractices() {
                 To explore this, we met with biosafety analyst Jennifer Mihowich and scientific evaluator Dr. Christian Bellehumeur from the Public Health Agency of Canada. Mihowich, who has also served on the iGEM Safety and Security Committee, provided valuable insight into dual-use considerations within an iGEM context. She directed us to the Decision Tree for Dual Use Potential in the Life Sciences, a structured resource to help research teams decide whether their project may have dual use potential. <br></br><br></br>
                 <img
                   src="https://static.igem.wiki/teams/5556/hp/decision-tree.webp"
-                  alt="Yue Li"
+                  alt="Decision Tree"
                   style={{
-                    width: "500px",
-                    height: "600px",
+                    width: "800px",
+                    height: "auto",
                     objectFit: "cover",
                     border: "4px solid #8FA8D3",
-                    marginLeft: "9em",
+                    display: "block",
+                    margin: "0 auto -20px auto",
                     flexShrink: 0,
                   }}
                   />
@@ -1183,7 +1196,7 @@ export function HumanPractices() {
                     fontWeight: "bold",
                   }}
                 >
-                  What's Next for Cohera?
+                  References
                 </h2>
               </div>
               <div style={styles.separator}></div>

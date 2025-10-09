@@ -1168,7 +1168,7 @@ export function Members() {
                     fontFamily: "Onest, sans-serif",
                   }}
                 >
-                  Lee-Marie Raytek
+                  Lee Marie Raytek
                 </h3>
                 <div
                   style={{
@@ -1191,7 +1191,7 @@ export function Members() {
                     lineHeight: "1.5rem",
                   }}
                 >
-                  Lee-Marie Raytek is a Ph.D. candidate at McGill 
+                  Lee Marie Raytek is a Ph.D. candidate at McGill 
                   University working on applying synthetic biology
                   with plant biochemistry. She has provided us with 
                   useful feedback on the project’s development throughout 
